@@ -6,14 +6,25 @@
     "habilitado": true,
     "tmdb_max_por_execucao": 80,
     "max_chars": 120,
+    "negativo_ttl_dias": 7,
     "incluir_description": false,
     "incluir_vlc_opts": false
   },
   "particionamento": {
-    "modo": "categoria_letra",
-    "limite_por_categoria": 500
+    "modo": "macro_departamento_letra",
+    "limite_por_categoria": 500,
+    "min_itens_letra": 3
   },
   "filtros": {
-    "bloquear_grupos": ["xxx", "adult", "porn", "sex", "+18", "hentai"]
+    "bloquear_grupos": ["xxx", "adult", "porn", "sex", "+18", "hentai"],
+    "grupos_forcar_streams": ["ao vivo", "24h", "esporte", "esportes", "premiere", "combate", "filmes e series", "filmes e séries"]
+  },
+  "departamentos_alias": {
+    "filmes_lancamentos": "lancamentos",
+    "filmes_4k": "filmes",
+    "filmes_fhd": "filmes",
+    "filmes_dublados": "filmes",
+    "series_novelas": "novelas",
+    "canais_abertos": "abertos"
   }
 }
