@@ -1,3 +1,4 @@
+import hashlib
 import json
 import re
 import shutil
@@ -13,17 +14,22 @@ DATA_DIR = OUT_DIR / "data"
 LOGOS_DIR = Path("logos")
 
 
-def slug(texto: str) -> str:
-    txt = unicodedata.normalize("NFKD", texto or "")
+def slug(texto: str, max_len: int = 64) -> str:
+    limpo = re.sub(r"(?i)(tvg-logo|group-title|tvg-id|tvg-name)=[\"']?[^\"']*[\"']?", " ", texto or "")
+    txt = unicodedata.normalize("NFKD", limpo)
     txt = "".join(c for c in txt if not unicodedata.combining(c)).lower()
-    s = re.sub(r"[^a-z0-9]+", "-", txt).strip("-")
-    return s or "geral"
+    s = re.sub(r"[^a-z0-9]+", "-", txt).strip("-") or "geral"
+    if len(s) <= max_len:
+        return s
+    h = hashlib.md5(s.encode("utf-8")).hexdigest()[:8]
+    corte = max(1, max_len - 9)
+    return f"{s[:corte].rstrip('-')}-{h}"
 
 
 def chave_logo_local(nome: str, grupo: str) -> str:
     if not LOGOS_DIR.exists():
         return ""
-    candidatos = [slug(nome).replace("-", "_"), slug(grupo).replace("-", "_")]
+    candidatos = [slug(nome, 48).replace("-", "_"), slug(grupo, 48).replace("-", "_")]
     for base in candidatos:
         for ext in (".png", ".jpg", ".jpeg", ".webp"):
             arq = LOGOS_DIR / f"{base}{ext}"
@@ -61,6 +67,7 @@ def main() -> None:
     repo_nome = cfg.get("catalogo_nome") or cfg.get("fonte_nome") or "catalogo"
     base_url = (cfg.get("base_url_pages") or f"https://{repo_owner}.github.io/{repo_nome}").rstrip("/")
     limite = int(cfg.get("particionamento", {}).get("limite_por_categoria", 500))
+    max_seg = int(cfg.get("particionamento", {}).get("max_segmento_chars", 64))
     incluir_adultos_raiz = bool(cfg.get("particionamento", {}).get("incluir_adultos_no_raiz", False))
 
     itens = json.loads((TMP_DIR / "normalizado.json").read_text(encoding="utf-8"))
@@ -104,7 +111,7 @@ def main() -> None:
         logo_final = f"{base_url}/{logo_local}" if logo_local else logo_ext
         it["logo_resolvida"] = logo_final
 
-        chave_capa = slug(nome)
+        chave_capa = slug(nome, 48)
         if logo_final and chave_capa not in capas_cache:
             capas_cache[chave_capa] = logo_final
 
@@ -144,7 +151,7 @@ def main() -> None:
     idx_streams = ["#EXTM3U"]
     for cat in sorted(streams.keys(), key=str.lower):
         lista = sorted(streams[cat], key=lambda x: x["nome"].lower())
-        rel = f"ssiptv/streams/{slug(cat)}.m3u"
+        rel = f"ssiptv/streams/{slug(cat, max_seg)}.m3u"
         gravar_m3u(OUT_DIR / rel, lista, cat)
         url = f"{base_url}/{rel}"
         manifest["streams"][cat] = {"quantidade": len(lista), "url": url}
@@ -157,7 +164,7 @@ def main() -> None:
     idx_filmes = ["#EXTM3U"]
     for cat in sorted(filmes.keys(), key=str.lower):
         lista = sorted(filmes[cat], key=lambda x: x["nome"].lower())
-        rel = f"ssiptv/filmes/{slug(cat)}.m3u"
+        rel = f"ssiptv/filmes/{slug(cat, max_seg)}.m3u"
         gravar_m3u(OUT_DIR / rel, lista, cat)
         url = f"{base_url}/{rel}"
         manifest["filmes"][cat] = {"quantidade": len(lista), "url": url}
@@ -170,19 +177,19 @@ def main() -> None:
     idx_series = ["#EXTM3U"]
     total_series_titulos = 0
     for cat in sorted(series.keys(), key=str.lower):
-        cat_slug = slug(cat)
+        cat_slug = slug(cat, max_seg)
         manifest["series"][cat] = {}
         idx_cat = ["#EXTM3U"]
         for serie in sorted(series[cat].keys(), key=str.lower):
             total_series_titulos += 1
-            serie_slug = slug(serie)
+            serie_slug = slug(serie, max_seg)
             manifest["series"][cat][serie] = {}
             idx_serie = ["#EXTM3U"]
             serie_json = {"serie": serie, "categoria": cat, "temporadas": {}}
 
             for temp in sorted(series[cat][serie].keys(), key=str.lower):
                 lista = sorted(series[cat][serie][temp], key=lambda x: x["nome"].lower())
-                temp_slug = slug(temp).replace("temporada-", "t")
+                temp_slug = slug(temp, 24).replace("temporada-", "t")
                 rel = f"ssiptv/series/{cat_slug}/{serie_slug}/{temp_slug}.m3u"
                 gravar_m3u(OUT_DIR / rel, lista, f"{serie} - {temp}")
                 url = f"{base_url}/{rel}"
@@ -191,11 +198,13 @@ def main() -> None:
                 idx_serie += [f'#EXTINF:-1 group-title="{serie}",{temp} ({len(lista)})', url]
 
             serie_dir = SSIPTV_DIR / "series" / cat_slug / serie_slug
+            serie_dir.mkdir(parents=True, exist_ok=True)
             (serie_dir / "index.json").write_text(json.dumps(serie_json, ensure_ascii=False, indent=2), encoding="utf-8")
             (serie_dir / "index.m3u").write_text("\n".join(idx_serie) + "\n", encoding="utf-8")
             idx_cat += [f'#EXTINF:-1 group-title="{cat}",{serie}', f"{base_url}/ssiptv/series/{cat_slug}/{serie_slug}/index.m3u"]
 
         cat_dir = SSIPTV_DIR / "series" / cat_slug
+        cat_dir.mkdir(parents=True, exist_ok=True)
         (cat_dir / "index.m3u").write_text("\n".join(idx_cat) + "\n", encoding="utf-8")
         idx_series += [f'#EXTINF:-1 group-title="series",{cat}', f"{base_url}/ssiptv/series/{cat_slug}/index.m3u"]
     (SSIPTV_DIR / "series/index.m3u").write_text("\n".join(idx_series) + "\n", encoding="utf-8")
@@ -205,7 +214,7 @@ def main() -> None:
     idx_adultos = ["#EXTM3U"]
     for cat in sorted(adultos.keys(), key=str.lower):
         lista = sorted(adultos[cat], key=lambda x: x["nome"].lower())
-        rel = f"ssiptv/adultos/{slug(cat)}.m3u"
+        rel = f"ssiptv/adultos/{slug(cat, max_seg)}.m3u"
         gravar_m3u(OUT_DIR / rel, lista, cat)
         url = f"{base_url}/{rel}"
         manifest["adultos"][cat] = {"quantidade": len(lista), "url": url}
@@ -292,17 +301,45 @@ def main() -> None:
         f"CATALOGO: {repo_owner}/{repo_nome}",
         f"ATUALIZADO: {agora_iso}",
         "",
-        f"RAIZ SS IPTV:   {base_url}/ssiptv/raiz.m3u",
-        f"MANIFEST:       {base_url}/ssiptv/manifest.json",
-        f"LISTA GERAL:    {base_url}/lista_geral.m3u",
-        f"SNAPSHOT:       {base_url}/data/snapshot_catalogo.json",
-        f"SAUDE VOD:      {base_url}/data/saude_vod.json",
-        f"CAPAS CACHE:    {base_url}/data/capas_cache.json",
-        f"COLECOES (TSV): {base_url}/colecoes.txt",
-        f"COLECOES (JSON):{base_url}/data/colecoes.json",
-        f"ATUALIZACOES:   {base_url}/atualizacoes.txt",
+        f"RAIZ SS IPTV:    {base_url}/ssiptv/raiz.m3u",
+        f"MANIFEST:        {base_url}/ssiptv/manifest.json",
+        f"LISTA GERAL:     {base_url}/lista_geral.m3u",
+        f"SNAPSHOT:        {base_url}/data/snapshot_catalogo.json",
+        f"SAUDE VOD:       {base_url}/data/saude_vod.json",
+        f"CAPAS CACHE:     {base_url}/data/capas_cache.json",
+        f"COLECOES (TSV):  {base_url}/colecoes.txt",
+        f"COLECOES (JSON): {base_url}/data/colecoes.json",
+        f"ATUALIZACOES:    {base_url}/atualizacoes.txt",
     ]) + "\n"
     (OUT_DIR / "guia.txt").write_text(guia_txt, encoding="utf-8")
+
+    (OUT_DIR / ".nojekyll").write_text("", encoding="utf-8")
+    index_html = f"""<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{repo_owner}/{repo_nome}</title>
+</head>
+<body>
+  <h1>{repo_owner}/{repo_nome}</h1>
+  <p>Atualizado: {agora_iso}</p>
+  <ul>
+    <li><a href="ssiptv/raiz.m3u">SS IPTV raiz.m3u</a></li>
+    <li><a href="ssiptv/manifest.json">SS IPTV manifest.json</a></li>
+    <li><a href="lista_geral.m3u">lista_geral.m3u</a></li>
+    <li><a href="colecoes.txt">colecoes.txt</a></li>
+    <li><a href="atualizacoes.txt">atualizacoes.txt</a></li>
+    <li><a href="guia.txt">guia.txt</a></li>
+    <li><a href="data/snapshot_catalogo.json">snapshot_catalogo.json</a></li>
+    <li><a href="data/saude_vod.json">saude_vod.json</a></li>
+    <li><a href="data/capas_cache.json">capas_cache.json</a></li>
+    <li><a href="data/colecoes.json">colecoes.json</a></li>
+  </ul>
+</body>
+</html>
+"""
+    (OUT_DIR / "index.html").write_text(index_html, encoding="utf-8")
 
     Path("cache").mkdir(parents=True, exist_ok=True)
     Path("cache/snapshot_anterior.json").write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
