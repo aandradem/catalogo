@@ -18,7 +18,7 @@ def main() -> None:
         raise SystemExit("Falha: nenhuma partição gerada.")
 
     macros = manifest.get("macros") or {}
-    for macro in ("streams", "series", "filmes"):
+    for macro in ("streams", "filmes", "series", "adultos"):
         index_arq = OUT_DIR / macro / "index.m3u"
         if macro not in macros or not index_arq.exists() or index_arq.stat().st_size == 0:
             raise SystemExit(f"Falha: índice ausente ou vazio para {macro}.")
