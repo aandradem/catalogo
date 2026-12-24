@@ -48,17 +48,10 @@ def parse_m3u(conteudo: str, origem: str) -> list[dict]:
             logo_m = re.search(r'tvg-logo="([^"]*)"', linha)
             nome = linha.split(",", 1)[-1].strip() if "," in linha else "Sem Nome"
             grupo = (grupo_m.group(1) if grupo_m else "Geral").strip() or "Geral"
-            g_low = grupo.lower()
-            tipo = "live"
-            if any(k in g_low for k in ("filme", "movie", "vod", "cinema")):
-                tipo = "movie"
-            elif any(k in g_low for k in ("serie", "série", "novela", "temporada", "tv")):
-                tipo = "series"
             atual = {
                 "nome": nome,
                 "grupo": grupo,
                 "logo": logo_m.group(1).strip() if logo_m else "",
-                "tipo": tipo,
                 "origem": origem,
                 "url": "",
             }
@@ -75,11 +68,10 @@ def main() -> None:
         + _split_urls(os.getenv("M3U_RESERVA_URL", ""))
         + _split_urls(os.getenv("NOVAS_LISTAS", ""))
     )
-    if not urls:
-        raise SystemExit("Nenhuma URL configurada em M3U_FONTE_URL, M3U_RESERVA_URL ou NOVAS_LISTAS.")
 
     todos_itens = []
     fontes_ok = 0
+
     for idx, url in enumerate(urls, start=1):
         try:
             conteudo = baixar_m3u(url)
@@ -90,8 +82,15 @@ def main() -> None:
         except Exception as exc:
             print(f"[AVISO] Fonte {idx} falhou: {exc}")
 
+    fallback_local = Path("listas/entrada.m3u")
+    if fontes_ok == 0 and fallback_local.exists():
+        parsed = parse_m3u(fallback_local.read_text(encoding="utf-8", errors="ignore"), "local")
+        todos_itens.extend(parsed)
+        fontes_ok = 1
+        print(f"[FALLBACK] Usando listas/entrada.m3u: {len(parsed)} itens.")
+
     if fontes_ok == 0:
-        raise SystemExit("Todas as fontes falharam na coleta.")
+        raise SystemExit("Todas as fontes falharam na coleta e não existe fallback local.")
 
     (TMP_DIR / "coletado.json").write_text(
         json.dumps(todos_itens, ensure_ascii=False),
@@ -102,4 +101,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-    
