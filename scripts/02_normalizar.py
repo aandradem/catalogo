@@ -42,7 +42,13 @@ def extrair_nome_serie(nome: str) -> str:
     return base or "Serie Sem Nome"
 
 
-def classificar_macro(nome: str, grupo: str, url: str, forcar_streams: set[str], grupos_adultos: tuple[str, ...]) -> str:
+def classificar_macro(
+    nome: str,
+    grupo: str,
+    url: str,
+    forcar_streams: set[str],
+    grupos_adultos: tuple[str, ...],
+) -> str:
     g_low = remover_acentos(grupo).lower().strip()
     n_low = remover_acentos(nome).lower().strip()
     u_low = (url or "").lower()
@@ -109,6 +115,7 @@ def main() -> None:
 
     filtros = cfg.get("filtros", {})
     bloqueados = tuple(remover_acentos(b).lower() for b in filtros.get("bloquear_grupos", []))
+    grupos_adultos = tuple(remover_acentos(a).lower() for a in filtros.get("grupos_adultos", []))
     forcar_streams = {remover_acentos(g).lower() for g in filtros.get("grupos_forcar_streams", [])}
     aliases = {slug(k): slug(v) for k, v in cfg.get("departamentos_alias", {}).items()}
 
@@ -131,7 +138,7 @@ def main() -> None:
 
         vistos.add(url)
         nome = re.sub(r"\s+", " ", (item.get("nome") or "Sem Nome").strip())
-        macro = classificar_macro(nome, grupo, url, forcar_streams)
+        macro = classificar_macro(nome, grupo, url, forcar_streams, grupos_adultos)
 
         dept_slug = slug(grupo)
         dept_slug = aliases.get(dept_slug, dept_slug)
@@ -158,6 +165,7 @@ def main() -> None:
             "macro": macro,
             "grupo": grupo,
             "departamento": dept_slug,
+            "serie_nome": extrair_nome_serie(nome) if macro == "series" else "",
             "letra": slug_letra(nome),
             "logo": item.get("logo", ""),
             "sinopse": sinopse,
