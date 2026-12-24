@@ -1,17 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="24h_animes",24h_animes (2)
-https://aandradem.github.io/catalogo/streams/l/24h_animes.m3u
-#EXTINF:-1 group-title="24h_dc_comics",24h_dc_comics (1)
-https://aandradem.github.io/catalogo/streams/l/24h_dc_comics.m3u
-#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (3)
-https://aandradem.github.io/catalogo/streams/l/24h_desenhos.m3u
-#EXTINF:-1 group-title="24h_discovery",24h_discovery (2)
-https://aandradem.github.io/catalogo/streams/l/24h_discovery.m3u
-#EXTINF:-1 group-title="24h_marvel",24h_marvel (1)
-https://aandradem.github.io/catalogo/streams/l/24h_marvel.m3u
-#EXTINF:-1 group-title="24h_series",24h_series (3)
-https://aandradem.github.io/catalogo/streams/l/24h_series.m3u
-#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (463)
-https://aandradem.github.io/catalogo/streams/l/animacao_animacao.m3u
-#EXTINF:-1 group-title="variedades",variedades (6)
-https://aandradem.github.io/catalogo/streams/l/variedades.m3u
+#EXTINF:-1 group-title="series",series (34)
+https://aandradem.github.io/catalogo/streams/l/series.m3u

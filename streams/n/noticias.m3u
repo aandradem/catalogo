@@ -1,9 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/NHK.png" group-title="NOTÍCIAS",NHK HD
-http://zzzip.lat:80/65689527/29278256/1773692
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/NHK.png" group-title="NOTÍCIAS",NHK FHD
-http://zzzip.lat:80/65689527/29278256/1773691
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/NHK.png" group-title="NOTÍCIAS",NHK WORLD JAPAN HD
-http://zzzip.lat:80/65689527/29278256/1773689
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/NHK.png" group-title="NOTÍCIAS",NHK WORLD JAPAN FHD
-http://zzzip.lat:80/65689527/29278256/1773690

@@ -1,21 +1,7 @@
 #EXTM3U
-#EXTINF:-1 group-title="24h_animes",24h_animes (3)
-https://aandradem.github.io/catalogo/streams/h/24h_animes.m3u
-#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (9)
-https://aandradem.github.io/catalogo/streams/h/24h_desenhos.m3u
-#EXTINF:-1 group-title="24h_discovery",24h_discovery (1)
-https://aandradem.github.io/catalogo/streams/h/24h_discovery.m3u
-#EXTINF:-1 group-title="24h_series",24h_series (1)
-https://aandradem.github.io/catalogo/streams/h/24h_series.m3u
-#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (500)
-https://aandradem.github.io/catalogo/streams/h/animacao_animacao.m3u
-#EXTINF:-1 group-title="canais_4k",canais_4k (2)
-https://aandradem.github.io/catalogo/streams/h/canais_4k.m3u
-#EXTINF:-1 group-title="canais_legendados",canais_legendados (21)
-https://aandradem.github.io/catalogo/streams/h/canais_legendados.m3u
-#EXTINF:-1 group-title="documentarios",documentarios (9)
-https://aandradem.github.io/catalogo/streams/h/documentarios.m3u
-#EXTINF:-1 group-title="hbo",hbo (24)
-https://aandradem.github.io/catalogo/streams/h/hbo.m3u
-#EXTINF:-1 group-title="portugal_variedades",portugal_variedades (2)
-https://aandradem.github.io/catalogo/streams/h/portugal_variedades.m3u
+#EXTINF:-1 group-title="filmes_drama",filmes_drama (1)
+https://aandradem.github.io/catalogo/streams/h/filmes_drama.m3u
+#EXTINF:-1 group-title="filmes_fantasia",filmes_fantasia (1)
+https://aandradem.github.io/catalogo/streams/h/filmes_fantasia.m3u
+#EXTINF:-1 group-title="series",series (32)
+https://aandradem.github.io/catalogo/streams/h/series.m3u

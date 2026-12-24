@@ -1,17 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="24h_animes",24h_animes (1)
-https://aandradem.github.io/catalogo/streams/0-9/24h_animes.m3u
-#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (3)
-https://aandradem.github.io/catalogo/streams/0-9/24h_desenhos.m3u
-#EXTINF:-1 group-title="24h_discovery",24h_discovery (2)
-https://aandradem.github.io/catalogo/streams/0-9/24h_discovery.m3u
-#EXTINF:-1 group-title="24h_shows",24h_shows (43)
-https://aandradem.github.io/catalogo/streams/0-9/24h_shows.m3u
-#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (214)
-https://aandradem.github.io/catalogo/streams/0-9/animacao_animacao.m3u
-#EXTINF:-1 group-title="eventos_do_dia",eventos_do_dia (7)
-https://aandradem.github.io/catalogo/streams/0-9/eventos_do_dia.m3u
-#EXTINF:-1 group-title="portugal_canais_abertos",portugal_canais_abertos (1)
-https://aandradem.github.io/catalogo/streams/0-9/portugal_canais_abertos.m3u
-#EXTINF:-1 group-title="radios",radios (4)
-https://aandradem.github.io/catalogo/streams/0-9/radios.m3u
+#EXTINF:-1 group-title="series",series (15)
+https://aandradem.github.io/catalogo/streams/0-9/series.m3u

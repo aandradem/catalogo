@@ -1,35 +1,9 @@
 #EXTM3U
-#EXTINF:-1 group-title="24h_animes",24h_animes (3)
-https://aandradem.github.io/catalogo/streams/m/24h_animes.m3u
-#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (10)
-https://aandradem.github.io/catalogo/streams/m/24h_desenhos.m3u
-#EXTINF:-1 group-title="24h_discovery",24h_discovery (1)
-https://aandradem.github.io/catalogo/streams/m/24h_discovery.m3u
-#EXTINF:-1 group-title="24h_marvel",24h_marvel (2)
-https://aandradem.github.io/catalogo/streams/m/24h_marvel.m3u
-#EXTINF:-1 group-title="24h_programas_de_tv",24h_programas_de_tv (1)
-https://aandradem.github.io/catalogo/streams/m/24h_programas_de_tv.m3u
-#EXTINF:-1 group-title="24h_series",24h_series (4)
-https://aandradem.github.io/catalogo/streams/m/24h_series.m3u
-#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (500)
-https://aandradem.github.io/catalogo/streams/m/animacao_animacao.m3u
-#EXTINF:-1 group-title="canais_4k",canais_4k (2)
-https://aandradem.github.io/catalogo/streams/m/canais_4k.m3u
-#EXTINF:-1 group-title="canais_legendados",canais_legendados (3)
-https://aandradem.github.io/catalogo/streams/m/canais_legendados.m3u
-#EXTINF:-1 group-title="esportes",esportes (3)
-https://aandradem.github.io/catalogo/streams/m/esportes.m3u
-#EXTINF:-1 group-title="filmes_e_series",filmes_e_series (3)
-https://aandradem.github.io/catalogo/streams/m/filmes_e_series.m3u
-#EXTINF:-1 group-title="max_tnt_sports",max_tnt_sports (52)
-https://aandradem.github.io/catalogo/streams/m/max_tnt_sports.m3u
-#EXTINF:-1 group-title="musica",musica (5)
-https://aandradem.github.io/catalogo/streams/m/musica.m3u
-#EXTINF:-1 group-title="portugal_esportes",portugal_esportes (1)
-https://aandradem.github.io/catalogo/streams/m/portugal_esportes.m3u
-#EXTINF:-1 group-title="portugal_variedades",portugal_variedades (4)
-https://aandradem.github.io/catalogo/streams/m/portugal_variedades.m3u
-#EXTINF:-1 group-title="radios",radios (3)
-https://aandradem.github.io/catalogo/streams/m/radios.m3u
-#EXTINF:-1 group-title="variedades",variedades (6)
-https://aandradem.github.io/catalogo/streams/m/variedades.m3u
+#EXTINF:-1 group-title="filmes_comedia",filmes_comedia (1)
+https://aandradem.github.io/catalogo/streams/m/filmes_comedia.m3u
+#EXTINF:-1 group-title="filmes_terror",filmes_terror (1)
+https://aandradem.github.io/catalogo/streams/m/filmes_terror.m3u
+#EXTINF:-1 group-title="filmes_thriller",filmes_thriller (1)
+https://aandradem.github.io/catalogo/streams/m/filmes_thriller.m3u
+#EXTINF:-1 group-title="series",series (126)
+https://aandradem.github.io/catalogo/streams/m/series.m3u

@@ -1,9 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png" group-title="COMBATE | UFC",COMBATE SD
-http://zzzip.lat:80/65689527/29278256/438043
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png" group-title="COMBATE | UFC",COMBATE HD
-http://zzzip.lat:80/65689527/29278256/438041
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png" group-title="COMBATE | UFC",COMBATE FHD
-http://zzzip.lat:80/65689527/29278256/438039
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png" group-title="COMBATE | UFC",COMBATE UHD
-http://zzzip.lat:80/65689527/29278256/809181

@@ -1,71 +1,33 @@
 #EXTM3U
-#EXTINF:-1 group-title="adultos",adultos_24h
-https://aandradem.github.io/catalogo/adultos/adultos_24h/index.m3u
-#EXTINF:-1 group-title="adultos",adultos_ao_vivo
-https://aandradem.github.io/catalogo/adultos/adultos_ao_vivo/index.m3u
-#EXTINF:-1 group-title="adultos",adultos_em_alta
-https://aandradem.github.io/catalogo/adultos/adultos_em_alta/index.m3u
-#EXTINF:-1 group-title="adultos",adultos_onlyfans_e_privacy_24h
-https://aandradem.github.io/catalogo/adultos/adultos_onlyfans_e_privacy_24h/index.m3u
-#EXTINF:-1 group-title="adultos",animacao
-https://aandradem.github.io/catalogo/adultos/animacao/index.m3u
-#EXTINF:-1 group-title="adultos",aventura
-https://aandradem.github.io/catalogo/adultos/aventura/index.m3u
-#EXTINF:-1 group-title="adultos",cinema_tv
-https://aandradem.github.io/catalogo/adultos/cinema_tv/index.m3u
-#EXTINF:-1 group-title="adultos",comedia
-https://aandradem.github.io/catalogo/adultos/comedia/index.m3u
-#EXTINF:-1 group-title="adultos",crime
-https://aandradem.github.io/catalogo/adultos/crime/index.m3u
-#EXTINF:-1 group-title="adultos",documentario
-https://aandradem.github.io/catalogo/adultos/documentario/index.m3u
-#EXTINF:-1 group-title="adultos",drama
-https://aandradem.github.io/catalogo/adultos/drama/index.m3u
-#EXTINF:-1 group-title="adultos",fantasia
-https://aandradem.github.io/catalogo/adultos/fantasia/index.m3u
-#EXTINF:-1 group-title="adultos",ficcao_cientifica
-https://aandradem.github.io/catalogo/adultos/ficcao_cientifica/index.m3u
 #EXTINF:-1 group-title="adultos",filmes
 https://aandradem.github.io/catalogo/adultos/filmes/index.m3u
-#EXTINF:-1 group-title="adultos",guerra
-https://aandradem.github.io/catalogo/adultos/guerra/index.m3u
-#EXTINF:-1 group-title="adultos",historia
-https://aandradem.github.io/catalogo/adultos/historia/index.m3u
-#EXTINF:-1 group-title="adultos",lancamento
-https://aandradem.github.io/catalogo/adultos/lancamento/index.m3u
-#EXTINF:-1 group-title="adultos",legendado
-https://aandradem.github.io/catalogo/adultos/legendado/index.m3u
-#EXTINF:-1 group-title="adultos",misterio
-https://aandradem.github.io/catalogo/adultos/misterio/index.m3u
-#EXTINF:-1 group-title="adultos",musica
-https://aandradem.github.io/catalogo/adultos/musica/index.m3u
-#EXTINF:-1 group-title="adultos",novelas_brasileiras
-https://aandradem.github.io/catalogo/adultos/novelas_brasileiras/index.m3u
-#EXTINF:-1 group-title="adultos",romance
-https://aandradem.github.io/catalogo/adultos/romance/index.m3u
-#EXTINF:-1 group-title="adultos",series_apple_tv
-https://aandradem.github.io/catalogo/adultos/series_apple_tv/index.m3u
-#EXTINF:-1 group-title="adultos",series_disney
-https://aandradem.github.io/catalogo/adultos/series_disney/index.m3u
-#EXTINF:-1 group-title="adultos",series_globoplay
-https://aandradem.github.io/catalogo/adultos/series_globoplay/index.m3u
-#EXTINF:-1 group-title="adultos",series_hbo_max
-https://aandradem.github.io/catalogo/adultos/series_hbo_max/index.m3u
-#EXTINF:-1 group-title="adultos",series_lancamento
-https://aandradem.github.io/catalogo/adultos/series_lancamento/index.m3u
-#EXTINF:-1 group-title="adultos",series_legendado
-https://aandradem.github.io/catalogo/adultos/series_legendado/index.m3u
-#EXTINF:-1 group-title="adultos",series_netflix
-https://aandradem.github.io/catalogo/adultos/series_netflix/index.m3u
-#EXTINF:-1 group-title="adultos",series_paramount
-https://aandradem.github.io/catalogo/adultos/series_paramount/index.m3u
-#EXTINF:-1 group-title="adultos",series_prime_video
-https://aandradem.github.io/catalogo/adultos/series_prime_video/index.m3u
-#EXTINF:-1 group-title="adultos",series_variados
-https://aandradem.github.io/catalogo/adultos/series_variados/index.m3u
-#EXTINF:-1 group-title="adultos",terror
-https://aandradem.github.io/catalogo/adultos/terror/index.m3u
-#EXTINF:-1 group-title="adultos",thriller
-https://aandradem.github.io/catalogo/adultos/thriller/index.m3u
-#EXTINF:-1 group-title="adultos",variedades
-https://aandradem.github.io/catalogo/adultos/variedades/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_acao
+https://aandradem.github.io/catalogo/adultos/filmes_acao/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_animacao
+https://aandradem.github.io/catalogo/adultos/filmes_animacao/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_comedia
+https://aandradem.github.io/catalogo/adultos/filmes_comedia/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_crime
+https://aandradem.github.io/catalogo/adultos/filmes_crime/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_documentario
+https://aandradem.github.io/catalogo/adultos/filmes_documentario/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_drama
+https://aandradem.github.io/catalogo/adultos/filmes_drama/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_familia
+https://aandradem.github.io/catalogo/adultos/filmes_familia/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_fantasia
+https://aandradem.github.io/catalogo/adultos/filmes_fantasia/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_ficcao_cientifica
+https://aandradem.github.io/catalogo/adultos/filmes_ficcao_cientifica/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_guerra
+https://aandradem.github.io/catalogo/adultos/filmes_guerra/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_misterio
+https://aandradem.github.io/catalogo/adultos/filmes_misterio/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_romance
+https://aandradem.github.io/catalogo/adultos/filmes_romance/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_terror
+https://aandradem.github.io/catalogo/adultos/filmes_terror/index.m3u
+#EXTINF:-1 group-title="adultos",filmes_thriller
+https://aandradem.github.io/catalogo/adultos/filmes_thriller/index.m3u
+#EXTINF:-1 group-title="adultos",series
+https://aandradem.github.io/catalogo/adultos/series/index.m3u

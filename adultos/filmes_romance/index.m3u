@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="filmes_romance",A (1)
+https://aandradem.github.io/catalogo/adultos/filmes_romance/a.m3u
+#EXTINF:-1 group-title="filmes_romance",D (2)
+https://aandradem.github.io/catalogo/adultos/filmes_romance/d.m3u
+#EXTINF:-1 group-title="filmes_romance",S (1)
+https://aandradem.github.io/catalogo/adultos/filmes_romance/s.m3u

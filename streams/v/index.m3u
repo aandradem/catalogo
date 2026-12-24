@@ -1,19 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="24h_animes",24h_animes (1)
-https://aandradem.github.io/catalogo/streams/v/24h_animes.m3u
-#EXTINF:-1 group-title="24h_comedia",24h_comedia (2)
-https://aandradem.github.io/catalogo/streams/v/24h_comedia.m3u
-#EXTINF:-1 group-title="24h_discovery",24h_discovery (2)
-https://aandradem.github.io/catalogo/streams/v/24h_discovery.m3u
-#EXTINF:-1 group-title="24h_programas_de_tv",24h_programas_de_tv (2)
-https://aandradem.github.io/catalogo/streams/v/24h_programas_de_tv.m3u
-#EXTINF:-1 group-title="24h_series",24h_series (1)
-https://aandradem.github.io/catalogo/streams/v/24h_series.m3u
-#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (175)
-https://aandradem.github.io/catalogo/streams/v/animacao_animacao.m3u
-#EXTINF:-1 group-title="canais_4k",canais_4k (1)
-https://aandradem.github.io/catalogo/streams/v/canais_4k.m3u
-#EXTINF:-1 group-title="portugal_variedades",portugal_variedades (1)
-https://aandradem.github.io/catalogo/streams/v/portugal_variedades.m3u
-#EXTINF:-1 group-title="variedades",variedades (3)
-https://aandradem.github.io/catalogo/streams/v/variedades.m3u
+#EXTINF:-1 group-title="filmes_terror",filmes_terror (1)
+https://aandradem.github.io/catalogo/streams/v/filmes_terror.m3u
+#EXTINF:-1 group-title="series",series (11)
+https://aandradem.github.io/catalogo/streams/v/series.m3u

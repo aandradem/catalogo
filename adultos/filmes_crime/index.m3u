@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="filmes_crime",S (1)
+https://aandradem.github.io/catalogo/adultos/filmes_crime/s.m3u
+#EXTINF:-1 group-title="filmes_crime",T (1)
+https://aandradem.github.io/catalogo/adultos/filmes_crime/t.m3u

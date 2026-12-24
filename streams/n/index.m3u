@@ -1,23 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="24h_animes",24h_animes (3)
-https://aandradem.github.io/catalogo/streams/n/24h_animes.m3u
-#EXTINF:-1 group-title="24h_series",24h_series (1)
-https://aandradem.github.io/catalogo/streams/n/24h_series.m3u
-#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (114)
-https://aandradem.github.io/catalogo/streams/n/animacao_animacao.m3u
-#EXTINF:-1 group-title="esportes",esportes (5)
-https://aandradem.github.io/catalogo/streams/n/esportes.m3u
-#EXTINF:-1 group-title="nba_league_pass",nba_league_pass (31)
-https://aandradem.github.io/catalogo/streams/n/nba_league_pass.m3u
-#EXTINF:-1 group-title="noticias",noticias (4)
-https://aandradem.github.io/catalogo/streams/n/noticias.m3u
-#EXTINF:-1 group-title="portugal_noticias",portugal_noticias (1)
-https://aandradem.github.io/catalogo/streams/n/portugal_noticias.m3u
-#EXTINF:-1 group-title="portugal_variedades",portugal_variedades (2)
-https://aandradem.github.io/catalogo/streams/n/portugal_variedades.m3u
-#EXTINF:-1 group-title="radios",radios (2)
-https://aandradem.github.io/catalogo/streams/n/radios.m3u
-#EXTINF:-1 group-title="religiosos",religiosos (2)
-https://aandradem.github.io/catalogo/streams/n/religiosos.m3u
-#EXTINF:-1 group-title="sbt",sbt (2)
-https://aandradem.github.io/catalogo/streams/n/sbt.m3u
+#EXTINF:-1 group-title="filmes_comedia",filmes_comedia (1)
+https://aandradem.github.io/catalogo/streams/n/filmes_comedia.m3u
+#EXTINF:-1 group-title="series",series (56)
+https://aandradem.github.io/catalogo/streams/n/series.m3u

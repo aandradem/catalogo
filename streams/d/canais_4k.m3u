@@ -1,7 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_HD.png" group-title="CANAIS 4K",DISCOVERY CHANNEL 4K
-http://zzzip.lat:80/65689527/29278256/231455
-#EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png" group-title="CANAIS 4K",DISCOVERY H&H 4K
-http://zzzip.lat:80/65689527/29278256/231456
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_TURBO_HD.png" group-title="CANAIS 4K",DISCOVERY TURBO 4K
-http://zzzip.lat:80/65689527/29278256/231457

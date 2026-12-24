@@ -1,39 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="24h_animes",24h_animes (15)
-https://aandradem.github.io/catalogo/streams/s/24h_animes.m3u
-#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (2)
-https://aandradem.github.io/catalogo/streams/s/24h_desenhos.m3u
-#EXTINF:-1 group-title="24h_discovery",24h_discovery (2)
-https://aandradem.github.io/catalogo/streams/s/24h_discovery.m3u
-#EXTINF:-1 group-title="24h_programas_de_tv",24h_programas_de_tv (2)
-https://aandradem.github.io/catalogo/streams/s/24h_programas_de_tv.m3u
-#EXTINF:-1 group-title="24h_series",24h_series (5)
-https://aandradem.github.io/catalogo/streams/s/24h_series.m3u
-#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (500)
-https://aandradem.github.io/catalogo/streams/s/animacao_animacao.m3u
-#EXTINF:-1 group-title="canais_4k",canais_4k (2)
-https://aandradem.github.io/catalogo/streams/s/canais_4k.m3u
-#EXTINF:-1 group-title="canais_legendados",canais_legendados (9)
-https://aandradem.github.io/catalogo/streams/s/canais_legendados.m3u
-#EXTINF:-1 group-title="filmes_e_series",filmes_e_series (9)
-https://aandradem.github.io/catalogo/streams/s/filmes_e_series.m3u
-#EXTINF:-1 group-title="noticias",noticias (3)
-https://aandradem.github.io/catalogo/streams/s/noticias.m3u
-#EXTINF:-1 group-title="portugal_canais_abertos",portugal_canais_abertos (10)
-https://aandradem.github.io/catalogo/streams/s/portugal_canais_abertos.m3u
-#EXTINF:-1 group-title="portugal_esportes",portugal_esportes (1)
-https://aandradem.github.io/catalogo/streams/s/portugal_esportes.m3u
-#EXTINF:-1 group-title="portugal_noticias",portugal_noticias (3)
-https://aandradem.github.io/catalogo/streams/s/portugal_noticias.m3u
-#EXTINF:-1 group-title="portugal_sport_tv",portugal_sport_tv (13)
-https://aandradem.github.io/catalogo/streams/s/portugal_sport_tv.m3u
-#EXTINF:-1 group-title="radios",radios (1)
-https://aandradem.github.io/catalogo/streams/s/radios.m3u
-#EXTINF:-1 group-title="sbt",sbt (61)
-https://aandradem.github.io/catalogo/streams/s/sbt.m3u
-#EXTINF:-1 group-title="sportv",sportv (12)
-https://aandradem.github.io/catalogo/streams/s/sportv.m3u
-#EXTINF:-1 group-title="sportynet",sportynet (17)
-https://aandradem.github.io/catalogo/streams/s/sportynet.m3u
-#EXTINF:-1 group-title="variedades",variedades (3)
-https://aandradem.github.io/catalogo/streams/s/variedades.m3u
+#EXTINF:-1 group-title="filmes_animacao",filmes_animacao (1)
+https://aandradem.github.io/catalogo/streams/s/filmes_animacao.m3u
+#EXTINF:-1 group-title="series",series (143)
+https://aandradem.github.io/catalogo/streams/s/series.m3u

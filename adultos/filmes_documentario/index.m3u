@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="filmes_documentario",M (1)
+https://aandradem.github.io/catalogo/adultos/filmes_documentario/m.m3u
+#EXTINF:-1 group-title="filmes_documentario",O (1)
+https://aandradem.github.io/catalogo/adultos/filmes_documentario/o.m3u
+#EXTINF:-1 group-title="filmes_documentario",P (1)
+https://aandradem.github.io/catalogo/adultos/filmes_documentario/p.m3u

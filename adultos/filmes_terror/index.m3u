@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="filmes_terror",J (1)
+https://aandradem.github.io/catalogo/adultos/filmes_terror/j.m3u
+#EXTINF:-1 group-title="filmes_terror",M (2)
+https://aandradem.github.io/catalogo/adultos/filmes_terror/m.m3u
+#EXTINF:-1 group-title="filmes_terror",S (9)
+https://aandradem.github.io/catalogo/adultos/filmes_terror/s.m3u

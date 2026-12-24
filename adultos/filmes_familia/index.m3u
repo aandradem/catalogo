@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="filmes_familia",F (1)
+https://aandradem.github.io/catalogo/adultos/filmes_familia/f.m3u
+#EXTINF:-1 group-title="filmes_familia",S (1)
+https://aandradem.github.io/catalogo/adultos/filmes_familia/s.m3u

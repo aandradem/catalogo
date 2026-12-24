@@ -1,11 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (1)
-https://aandradem.github.io/catalogo/streams/z/24h_desenhos.m3u
-#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (215)
-https://aandradem.github.io/catalogo/streams/z/animacao_animacao.m3u
-#EXTINF:-1 group-title="infantil",infantil (3)
-https://aandradem.github.io/catalogo/streams/z/infantil.m3u
-#EXTINF:-1 group-title="musica",musica (5)
-https://aandradem.github.io/catalogo/streams/z/musica.m3u
-#EXTINF:-1 group-title="portugal_variedades",portugal_variedades (1)
-https://aandradem.github.io/catalogo/streams/z/portugal_variedades.m3u
+#EXTINF:-1 group-title="series",series (1)
+https://aandradem.github.io/catalogo/streams/z/series.m3u

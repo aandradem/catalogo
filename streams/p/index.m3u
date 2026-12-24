@@ -1,27 +1,13 @@
 #EXTM3U
-#EXTINF:-1 group-title="24h_animes",24h_animes (4)
-https://aandradem.github.io/catalogo/streams/p/24h_animes.m3u
-#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (6)
-https://aandradem.github.io/catalogo/streams/p/24h_desenhos.m3u
-#EXTINF:-1 group-title="24h_discovery",24h_discovery (4)
-https://aandradem.github.io/catalogo/streams/p/24h_discovery.m3u
-#EXTINF:-1 group-title="24h_series",24h_series (5)
-https://aandradem.github.io/catalogo/streams/p/24h_series.m3u
-#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (500)
-https://aandradem.github.io/catalogo/streams/p/animacao_animacao.m3u
-#EXTINF:-1 group-title="canais_4k",canais_4k (1)
-https://aandradem.github.io/catalogo/streams/p/canais_4k.m3u
-#EXTINF:-1 group-title="filmes_e_series",filmes_e_series (3)
-https://aandradem.github.io/catalogo/streams/p/filmes_e_series.m3u
-#EXTINF:-1 group-title="musica",musica (3)
-https://aandradem.github.io/catalogo/streams/p/musica.m3u
-#EXTINF:-1 group-title="paramount",paramount (18)
-https://aandradem.github.io/catalogo/streams/p/paramount.m3u
-#EXTINF:-1 group-title="portugal_esportes",portugal_esportes (2)
-https://aandradem.github.io/catalogo/streams/p/portugal_esportes.m3u
-#EXTINF:-1 group-title="premiere",premiere (32)
-https://aandradem.github.io/catalogo/streams/p/premiere.m3u
-#EXTINF:-1 group-title="prime_video",prime_video (24)
-https://aandradem.github.io/catalogo/streams/p/prime_video.m3u
-#EXTINF:-1 group-title="variedades",variedades (3)
-https://aandradem.github.io/catalogo/streams/p/variedades.m3u
+#EXTINF:-1 group-title="filmes_acao",filmes_acao (1)
+https://aandradem.github.io/catalogo/streams/p/filmes_acao.m3u
+#EXTINF:-1 group-title="filmes_documentario",filmes_documentario (2)
+https://aandradem.github.io/catalogo/streams/p/filmes_documentario.m3u
+#EXTINF:-1 group-title="filmes_drama",filmes_drama (1)
+https://aandradem.github.io/catalogo/streams/p/filmes_drama.m3u
+#EXTINF:-1 group-title="filmes_ficcao_cientifica",filmes_ficcao_cientifica (1)
+https://aandradem.github.io/catalogo/streams/p/filmes_ficcao_cientifica.m3u
+#EXTINF:-1 group-title="filmes_romance",filmes_romance (1)
+https://aandradem.github.io/catalogo/streams/p/filmes_romance.m3u
+#EXTINF:-1 group-title="series",series (123)
+https://aandradem.github.io/catalogo/streams/p/series.m3u

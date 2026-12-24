@@ -1,0 +1,55 @@
+#EXTM3U
+#EXTINF:-1 group-title="series",0-9
+https://aandradem.github.io/catalogo/series/series/0-9/index.m3u
+#EXTINF:-1 group-title="series",A
+https://aandradem.github.io/catalogo/series/series/a/index.m3u
+#EXTINF:-1 group-title="series",B
+https://aandradem.github.io/catalogo/series/series/b/index.m3u
+#EXTINF:-1 group-title="series",C
+https://aandradem.github.io/catalogo/series/series/c/index.m3u
+#EXTINF:-1 group-title="series",D
+https://aandradem.github.io/catalogo/series/series/d/index.m3u
+#EXTINF:-1 group-title="series",E
+https://aandradem.github.io/catalogo/series/series/e/index.m3u
+#EXTINF:-1 group-title="series",F
+https://aandradem.github.io/catalogo/series/series/f/index.m3u
+#EXTINF:-1 group-title="series",G
+https://aandradem.github.io/catalogo/series/series/g/index.m3u
+#EXTINF:-1 group-title="series",H
+https://aandradem.github.io/catalogo/series/series/h/index.m3u
+#EXTINF:-1 group-title="series",I
+https://aandradem.github.io/catalogo/series/series/i/index.m3u
+#EXTINF:-1 group-title="series",J
+https://aandradem.github.io/catalogo/series/series/j/index.m3u
+#EXTINF:-1 group-title="series",K
+https://aandradem.github.io/catalogo/series/series/k/index.m3u
+#EXTINF:-1 group-title="series",L
+https://aandradem.github.io/catalogo/series/series/l/index.m3u
+#EXTINF:-1 group-title="series",M
+https://aandradem.github.io/catalogo/series/series/m/index.m3u
+#EXTINF:-1 group-title="series",N
+https://aandradem.github.io/catalogo/series/series/n/index.m3u
+#EXTINF:-1 group-title="series",O
+https://aandradem.github.io/catalogo/series/series/o/index.m3u
+#EXTINF:-1 group-title="series",P
+https://aandradem.github.io/catalogo/series/series/p/index.m3u
+#EXTINF:-1 group-title="series",Q
+https://aandradem.github.io/catalogo/series/series/q/index.m3u
+#EXTINF:-1 group-title="series",R
+https://aandradem.github.io/catalogo/series/series/r/index.m3u
+#EXTINF:-1 group-title="series",S
+https://aandradem.github.io/catalogo/series/series/s/index.m3u
+#EXTINF:-1 group-title="series",T
+https://aandradem.github.io/catalogo/series/series/t/index.m3u
+#EXTINF:-1 group-title="series",U
+https://aandradem.github.io/catalogo/series/series/u/index.m3u
+#EXTINF:-1 group-title="series",V
+https://aandradem.github.io/catalogo/series/series/v/index.m3u
+#EXTINF:-1 group-title="series",W
+https://aandradem.github.io/catalogo/series/series/w/index.m3u
+#EXTINF:-1 group-title="series",X
+https://aandradem.github.io/catalogo/series/series/x/index.m3u
+#EXTINF:-1 group-title="series",Y
+https://aandradem.github.io/catalogo/series/series/y/index.m3u
+#EXTINF:-1 group-title="series",Z
+https://aandradem.github.io/catalogo/series/series/z/index.m3u
