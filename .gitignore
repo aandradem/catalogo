@@ -5,3 +5,4 @@ __pycache__/
 .tmp/
 dist-pages/
 *.m3u.bak
+*.tmp.json
