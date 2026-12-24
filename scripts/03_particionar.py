@@ -46,7 +46,6 @@ def gravar_m3u(caminho: Path, lista: list[dict], grupo_padrao: str) -> None:
 
 
 def carregar_snapshot_anterior() -> dict:
-    # Mantém compatibilidade caso o workflow restaure cache/snapshot_anterior.json
     prev = Path("cache/snapshot_anterior.json")
     if prev.exists():
         try:
@@ -57,9 +56,7 @@ def carregar_snapshot_anterior() -> dict:
 
 
 def main() -> None:
-    cfg_path = Path("config/config.json")
-    cfg = json.loads(cfg_path.read_text(encoding="utf-8")) if cfg_path.exists() else {}
-
+    cfg = json.loads(Path("config/config.json").read_text(encoding="utf-8")) if Path("config/config.json").exists() else {}
     repo_owner = cfg.get("repo_owner", "aandradem")
     repo_nome = cfg.get("catalogo_nome") or cfg.get("fonte_nome") or "catalogo"
     base_url = (cfg.get("base_url_pages") or f"https://{repo_owner}.github.io/{repo_nome}").rstrip("/")
@@ -71,13 +68,10 @@ def main() -> None:
 
     if OUT_DIR.exists():
         shutil.rmtree(OUT_DIR)
-    (SSIPTV_DIR / "filmes").mkdir(parents=True, exist_ok=True)
-    (SSIPTV_DIR / "series").mkdir(parents=True, exist_ok=True)
-    (SSIPTV_DIR / "streams").mkdir(parents=True, exist_ok=True)
-    (SSIPTV_DIR / "adultos").mkdir(parents=True, exist_ok=True)
+    for sub in ("filmes", "series", "streams", "adultos"):
+        (SSIPTV_DIR / sub).mkdir(parents=True, exist_ok=True)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-    # Preserva _headers e logos/ se existirem na raiz do repo
     if Path("_headers").exists():
         shutil.copy2("_headers", OUT_DIR / "_headers")
     if LOGOS_DIR.exists():
@@ -172,7 +166,7 @@ def main() -> None:
     (SSIPTV_DIR / "filmes/index.m3u").write_text("\n".join(idx_filmes) + "\n", encoding="utf-8")
     raiz_ssiptv += ['#EXTINF:-1 group-title="Catalogo",Filmes', f"{base_url}/ssiptv/filmes/index.m3u"]
 
-    # 3. SERIES: categoria -> nome -> temporada + index.json
+    # 3. SERIES
     idx_series = ["#EXTM3U"]
     total_series_titulos = 0
     for cat in sorted(series.keys(), key=str.lower):
@@ -207,7 +201,7 @@ def main() -> None:
     (SSIPTV_DIR / "series/index.m3u").write_text("\n".join(idx_series) + "\n", encoding="utf-8")
     raiz_ssiptv += ['#EXTINF:-1 group-title="Catalogo",Series', f"{base_url}/ssiptv/series/index.m3u"]
 
-    # 4. ADULTOS: categoria intacta em pasta própria
+    # 4. ADULTOS
     idx_adultos = ["#EXTM3U"]
     for cat in sorted(adultos.keys(), key=str.lower):
         lista = sorted(adultos[cat], key=lambda x: x["nome"].lower())
@@ -220,12 +214,10 @@ def main() -> None:
     if incluir_adultos_raiz:
         raiz_ssiptv += ['#EXTINF:-1 group-title="Adultos",Adultos', f"{base_url}/ssiptv/adultos/index.m3u"]
 
-    # Arquivos principais
     (SSIPTV_DIR / "raiz.m3u").write_text("\n".join(raiz_ssiptv) + "\n", encoding="utf-8")
     (SSIPTV_DIR / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT_DIR / "lista_geral.m3u").write_text("\n".join(lista_geral) + "\n", encoding="utf-8")
 
-    # snapshot_catalogo.json
     snapshot = {
         "repositorio": f"{repo_owner}/{repo_nome}",
         "atualizado_em": agora_iso,
@@ -245,13 +237,14 @@ def main() -> None:
             "snapshot_json": f"{base_url}/data/snapshot_catalogo.json",
             "saude_vod_json": f"{base_url}/data/saude_vod.json",
             "capas_cache_json": f"{base_url}/data/capas_cache.json",
+            "colecoes_txt": f"{base_url}/colecoes.txt",
+            "colecoes_json": f"{base_url}/data/colecoes.json",
             "atualizacoes_txt": f"{base_url}/atualizacoes.txt",
             "guia_txt": f"{base_url}/guia.txt",
         },
     }
     (DATA_DIR / "snapshot_catalogo.json").write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # saude_vod.json
     saude_vod = {
         "atualizado_em": agora_iso,
         "total_filmes_categorias": len(manifest["filmes"]),
@@ -262,40 +255,58 @@ def main() -> None:
         "duplicatas_removidas": duplicatas,
     }
     (DATA_DIR / "saude_vod.json").write_text(json.dumps(saude_vod, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    # capas_cache.json
     (DATA_DIR / "capas_cache.json").write_text(json.dumps(capas_cache, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # atualizacoes.txt (comparativo com snapshot anterior, se existir)
+    arquivos_atuais = sorted(
+        str(p.relative_to(OUT_DIR)).replace("\\", "/")
+        for p in OUT_DIR.rglob("*")
+        if p.is_file()
+    )
+    estado_prev_path = Path("cache/estado_arquivos.json")
+    arquivos_anteriores = json.loads(estado_prev_path.read_text(encoding="utf-8")) if estado_prev_path.exists() else []
+    set_atual, set_ant = set(arquivos_atuais), set(arquivos_anteriores)
+    adicionados = sorted(set_atual - set_ant)
+    removidos = sorted(set_ant - set_atual)
+    mantidos = len(set_atual & set_ant)
+
     anterior = carregar_snapshot_anterior()
     prev_totais = anterior.get("totais", {})
     delta_itens = len(urls_vistas) - int(prev_totais.get("itens_unicos", len(urls_vistas)))
-    atualizacoes_txt = "\n".join([
+
+    atualizacoes_linhas = [
         f"[{agora_iso}] repositorio={repo_owner}/{repo_nome}",
         f"itens_unicos={len(urls_vistas)} (delta={delta_itens:+d})",
         f"streams={len(manifest['streams'])} | filmes={len(manifest['filmes'])} | series={total_series_titulos} | adultos={len(manifest['adultos'])}",
         f"vod_sem_sinopse={sem_sinopse_vod} | avulsos={series_avulsas} | duplicatas={duplicatas}",
-    ]) + "\n"
-    (OUT_DIR / "atualizacoes.txt").write_text(atualizacoes_txt, encoding="utf-8")
+        "",
+        "ALTERACOES_COMPLETAS:",
+        f"total_arquivos={len(arquivos_atuais)} | adicionados={len(adicionados)} | removidos={len(removidos)} | mantidos={mantidos}",
+    ]
+    for arq in adicionados[:200]:
+        atualizacoes_linhas.append(f"+ {arq}")
+    for arq in removidos[:200]:
+        atualizacoes_linhas.append(f"- {arq}")
+    (OUT_DIR / "atualizacoes.txt").write_text("\n".join(atualizacoes_linhas) + "\n", encoding="utf-8")
 
-    # guia.txt
     guia_txt = "\n".join([
         f"CATALOGO: {repo_owner}/{repo_nome}",
         f"ATUALIZADO: {agora_iso}",
         "",
-        f"RAIZ SS IPTV: {base_url}/ssiptv/raiz.m3u",
-        f"MANIFEST:     {base_url}/ssiptv/manifest.json",
-        f"LISTA GERAL:  {base_url}/lista_geral.m3u",
-        f"SNAPSHOT:     {base_url}/data/snapshot_catalogo.json",
-        f"SAUDE VOD:    {base_url}/data/saude_vod.json",
-        f"CAPAS CACHE:  {base_url}/data/capas_cache.json",
-        f"ATUALIZACOES: {base_url}/atualizacoes.txt",
+        f"RAIZ SS IPTV:   {base_url}/ssiptv/raiz.m3u",
+        f"MANIFEST:       {base_url}/ssiptv/manifest.json",
+        f"LISTA GERAL:    {base_url}/lista_geral.m3u",
+        f"SNAPSHOT:       {base_url}/data/snapshot_catalogo.json",
+        f"SAUDE VOD:      {base_url}/data/saude_vod.json",
+        f"CAPAS CACHE:    {base_url}/data/capas_cache.json",
+        f"COLECOES (TSV): {base_url}/colecoes.txt",
+        f"COLECOES (JSON):{base_url}/data/colecoes.json",
+        f"ATUALIZACOES:   {base_url}/atualizacoes.txt",
     ]) + "\n"
     (OUT_DIR / "guia.txt").write_text(guia_txt, encoding="utf-8")
 
-    # Salva snapshot leve para o próximo delta no cache/
     Path("cache").mkdir(parents=True, exist_ok=True)
     Path("cache/snapshot_anterior.json").write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
+    estado_prev_path.write_text(json.dumps(arquivos_atuais, ensure_ascii=False), encoding="utf-8")
     print(f"OK: {len(urls_vistas)} itens únicos em {base_url}")
 
 
