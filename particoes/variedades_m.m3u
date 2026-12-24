@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png" group-title="VARIEDADES",MODO VIAGEM SD
+http://zzzip.lat:80/65689527/29278256/235766
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png" group-title="VARIEDADES",MODO VIAGEM HD
+http://zzzip.lat:80/65689527/29278256/235767
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png" group-title="VARIEDADES",MODO VIAGEM FHD
+http://zzzip.lat:80/65689527/29278256/235768
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/MULTISHOW_HD.png" group-title="VARIEDADES",MULTISHOW SD
+http://zzzip.lat:80/65689527/29278256/235698
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/MULTISHOW_HD.png" group-title="VARIEDADES",MULTISHOW HD
+http://zzzip.lat:80/65689527/29278256/235699
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/MULTISHOW_HD.png" group-title="VARIEDADES",MULTISHOW FHD
+http://zzzip.lat:80/65689527/29278256/235700

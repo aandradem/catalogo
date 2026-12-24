@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" group-title="CANAIS LEGENDADOS",CANAL SONY FHD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235853
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" group-title="CANAIS LEGENDADOS",CANAL SONY HD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235852
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" group-title="CANAIS LEGENDADOS",CANAL SONY SD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235851
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s105609_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",CINE CANAL FHD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235850
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s105609_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",CINE CANAL HD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235849
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s105609_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",CINE CANAL SD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235848
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" group-title="CANAIS LEGENDADOS",CINEMAX FHD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235847
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" group-title="CANAIS LEGENDADOS",CINEMAX HD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235846
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" group-title="CANAIS LEGENDADOS",CINEMAX SD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235845

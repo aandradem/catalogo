@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" group-title="FILMES E SÉRIES",SPACE SD
+http://zzzip.lat:80/65689527/29278256/438191
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" group-title="FILMES E SÉRIES",SPACE HD
+http://zzzip.lat:80/65689527/29278256/438190
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SPACE_HD.png" group-title="FILMES E SÉRIES",SPACE FHD
+http://zzzip.lat:80/65689527/29278256/438188
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" group-title="FILMES E SÉRIES",STUDIO UNIVERSAL SD
+http://zzzip.lat:80/65689527/29278256/438198
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" group-title="FILMES E SÉRIES",STUDIO UNIVERSAL HD
+http://zzzip.lat:80/65689527/29278256/438196
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" group-title="FILMES E SÉRIES",STUDIO UNIVERSAL FHD
+http://zzzip.lat:80/65689527/29278256/438194
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" group-title="FILMES E SÉRIES",SYFY SD
+http://zzzip.lat:80/65689527/29278256/438204
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" group-title="FILMES E SÉRIES",SYFY HD
+http://zzzip.lat:80/65689527/29278256/438202
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/PAO1zdi5-ZWaGxsxARO14s66fAZ201ufG0qDdyFk0TMID7cs_s3xEmTxTWEgI2wKJd5d85N3l3I=s900-c-k-c0x00ffffff-no-rj" group-title="FILMES E SÉRIES",SYFY FHD
+http://zzzip.lat:80/65689527/29278256/438200

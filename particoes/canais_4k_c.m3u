@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="CANAIS 4K",CARTOON NETWORK 4K
+http://zzzip.lat:80/65689527/29278256/231451
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CNN_brasil_HD.png" group-title="CANAIS 4K",CNN BRASIL 4K
+http://zzzip.lat:80/65689527/29278256/231452
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png" group-title="CANAIS 4K",COMBATE 4K
+http://zzzip.lat:80/65689527/29278256/231453

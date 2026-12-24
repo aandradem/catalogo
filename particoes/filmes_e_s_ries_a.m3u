@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" group-title="FILMES E SÉRIES",A&E SD
+http://zzzip.lat:80/65689527/29278256/438133
+#EXTINF:-1 tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" group-title="FILMES E SÉRIES",A&E HD
+http://zzzip.lat:80/65689527/29278256/438131
+#EXTINF:-1 tvg-logo="https://iconape.com/wp-content/files/xr/285585/png/285585.png" group-title="FILMES E SÉRIES",A&E FHD
+http://zzzip.lat:80/65689527/29278256/438129
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" group-title="FILMES E SÉRIES",AMC SD
+http://zzzip.lat:80/65689527/29278256/438139
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" group-title="FILMES E SÉRIES",AMC HD
+http://zzzip.lat:80/65689527/29278256/438137
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/AMC_HD.png" group-title="FILMES E SÉRIES",AMC FHD
+http://zzzip.lat:80/65689527/29278256/438135
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" group-title="FILMES E SÉRIES",AXN SD
+http://zzzip.lat:80/65689527/29278256/438145
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" group-title="FILMES E SÉRIES",AXN HD
+http://zzzip.lat:80/65689527/29278256/438143
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" group-title="FILMES E SÉRIES",AXN FHD
+http://zzzip.lat:80/65689527/29278256/438141

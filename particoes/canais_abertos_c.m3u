@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Canal_do_Boi_HD.png" group-title="CANAIS ABERTOS",CANAL DO BOI HD
+http://zzzip.lat:80/65689527/29278256/674203
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Canal_do_Boi_HD.png" group-title="CANAIS ABERTOS",CANAL DO BOI FHD
+http://zzzip.lat:80/65689527/29278256/674202
+#EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/br_futura-hd_m.png" group-title="CANAIS ABERTOS",CANAL FUTURA SD
+http://zzzip.lat:80/65689527/29278256/1773698
+#EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/br_futura-hd_m.png" group-title="CANAIS ABERTOS",CANAL FUTURA HD
+http://zzzip.lat:80/65689527/29278256/1773697
+#EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/br_futura-hd_m.png" group-title="CANAIS ABERTOS",CANAL FUTURA FHD
+http://zzzip.lat:80/65689527/29278256/1773696
+#EXTINF:-1 tvg-logo="https://1.bp.blogspot.com/-gBtPX2dQgI8/XPUp4Ve3-VI/AAAAAAAACkM/z5MRB4216tQNecer404Bm9DjajL4cUZMwCLcBGAs/s1600/download%2B%25288%2529.jpg" group-title="CANAIS ABERTOS",CANAL TV A CRÍTICA HD
+http://zzzip.lat:80/65689527/29278256/235939
+#EXTINF:-1 tvg-logo="https://1.bp.blogspot.com/-gBtPX2dQgI8/XPUp4Ve3-VI/AAAAAAAACkM/z5MRB4216tQNecer404Bm9DjajL4cUZMwCLcBGAs/s1600/download%2B%25288%2529.jpg" group-title="CANAIS ABERTOS",CANAL TV A CRÍTICA FHD
+http://zzzip.lat:80/65689527/29278256/235938
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_brasil_2.png" group-title="CANAIS ABERTOS",CANAL TV BRASIL HD
+http://zzzip.lat:80/65689527/29278256/235941
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_brasil_2.png" group-title="CANAIS ABERTOS",CANAL TV BRASIL FHD
+http://zzzip.lat:80/65689527/29278256/235940
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_Cultura.png" group-title="CANAIS ABERTOS",CANAL TV CULTURA HD
+http://zzzip.lat:80/65689527/29278256/235943
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_Cultura.png" group-title="CANAIS ABERTOS",CANAL TV CULTURA FHD
+http://zzzip.lat:80/65689527/29278256/235942
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_Diario_HD.png" group-title="CANAIS ABERTOS",CANAL TV DIARIO HD
+http://zzzip.lat:80/65689527/29278256/235945
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_Diario_HD.png" group-title="CANAIS ABERTOS",CANAL TV DIARIO FHD
+http://zzzip.lat:80/65689527/29278256/235944
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_Justica.png" group-title="CANAIS ABERTOS",CANAL TV JUSTIÇA HD
+http://zzzip.lat:80/65689527/29278256/235949
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_Justica.png" group-title="CANAIS ABERTOS",CANAL TV JUSTIÇA FHD
+http://zzzip.lat:80/65689527/29278256/235948
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_Senado.png" group-title="CANAIS ABERTOS",CANAL TV SENADO HD
+http://zzzip.lat:80/65689527/29278256/235951
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_Senado.png" group-title="CANAIS ABERTOS",CANAL TV SENADO FHD
+http://zzzip.lat:80/65689527/29278256/235950
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s36928_ll_h3_aa.png" group-title="CANAIS ABERTOS",CNT SD
+http://zzzip.lat:80/65689527/29278256/1601664
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s36928_ll_h3_aa.png" group-title="CANAIS ABERTOS",CNT HD
+http://zzzip.lat:80/65689527/29278256/1601663
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Canal_Rural.png" group-title="CANAIS ABERTOS",CANAL RURAL HD 1
+http://zzzip.lat:80/65689527/29278256/1770178
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Canal_Rural.png" group-title="CANAIS ABERTOS",CANAL RURAL HD 2
+http://zzzip.lat:80/65689527/29278256/1770179
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Canal_Rural.png" group-title="CANAIS ABERTOS",CANAL RURAL HD 3
+http://zzzip.lat:80/65689527/29278256/1770180

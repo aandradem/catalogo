@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_Rede_Gospel.png" group-title="RELIGIOSOS",REDE GOSPEL HD
+http://zzzip.lat:80/65689527/29278256/236034
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_Rede_Gospel.png" group-title="RELIGIOSOS",REDE GOSPEL FHD
+http://zzzip.lat:80/65689527/29278256/236033
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToB0g3fRdiCki1yzoeEvSzUgk1wNy0i9SGqA&s" group-title="RELIGIOSOS",REDE SECULO 21 HD
+http://zzzip.lat:80/65689527/29278256/236036
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToB0g3fRdiCki1yzoeEvSzUgk1wNy0i9SGqA&s" group-title="RELIGIOSOS",REDE SECULO 21 FHD
+http://zzzip.lat:80/65689527/29278256/236035
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_Super.png" group-title="RELIGIOSOS",REDE SUPER HD
+http://zzzip.lat:80/65689527/29278256/676759
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_Super.png" group-title="RELIGIOSOS",REDE SUPER FHD
+http://zzzip.lat:80/65689527/29278256/676758
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_Vida_hd.png" group-title="RELIGIOSOS",REDE VIDA HD
+http://zzzip.lat:80/65689527/29278256/236041
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_Vida_hd.png" group-title="RELIGIOSOS",REDE VIDA FHD
+http://zzzip.lat:80/65689527/29278256/236042
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/RITTV.png" group-title="RELIGIOSOS",RIT TV HD
+http://zzzip.lat:80/65689527/29278256/236039
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/RITTV.png" group-title="RELIGIOSOS",RIT TV FHD
+http://zzzip.lat:80/65689527/29278256/236040

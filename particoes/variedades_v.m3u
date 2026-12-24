@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s94120_ll_h3_aa.png" group-title="VARIEDADES",VIVA SD
+http://zzzip.lat:80/65689527/29278256/235773
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s94120_ll_h3_aa.png" group-title="VARIEDADES",VIVA HD
+http://zzzip.lat:80/65689527/29278256/235774
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s94120_ll_h3_aa.png" group-title="VARIEDADES",VIVA FHD
+http://zzzip.lat:80/65689527/29278256/235775

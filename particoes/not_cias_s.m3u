@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/6180UWchcYL.png" group-title="NOTÍCIAS",SBT NEWS SD
+http://zzzip.lat:80/65689527/29278256/1643582
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/6180UWchcYL.png" group-title="NOTÍCIAS",SBT NEWS HD
+http://zzzip.lat:80/65689527/29278256/1643583
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/6180UWchcYL.png" group-title="NOTÍCIAS",SBT NEWS FHD
+http://zzzip.lat:80/65689527/29278256/1643584

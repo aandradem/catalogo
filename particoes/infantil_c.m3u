@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="INFANTIL",CARTOON NETWORK SD
+http://zzzip.lat:80/65689527/29278256/438315
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="INFANTIL",CARTOON NETWORK HD
+http://zzzip.lat:80/65689527/29278256/438313
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="INFANTIL",CARTOON NETWORK FHD
+http://zzzip.lat:80/65689527/29278256/438311
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Cartoonito.png" group-title="INFANTIL",CARTOONITO SD
+http://zzzip.lat:80/65689527/29278256/438321
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Cartoonito.png" group-title="INFANTIL",CARTOONITO HD
+http://zzzip.lat:80/65689527/29278256/438319
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Cartoonito.png" group-title="INFANTIL",CARTOONITO FHD
+http://zzzip.lat:80/65689527/29278256/438317

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://mais.sbt.com.br/_next/image?url=https%3A%2F%2Fcdn.one.accedo.tv%2Ffiles%2F67ebe560a6f5470017708753&w=384&q=75" group-title="SBT",+NOVELAS HD
+http://zzzip.lat:80/65689527/29278256/235990
+#EXTINF:-1 tvg-logo="https://mais.sbt.com.br/_next/image?url=https%3A%2F%2Fcdn.one.accedo.tv%2Ffiles%2F67ebe560a6f5470017708753&w=384&q=75" group-title="SBT",+NOVELAS FHD
+http://zzzip.lat:80/65689527/29278256/235989

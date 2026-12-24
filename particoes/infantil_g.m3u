@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOB_HD.png" group-title="INFANTIL",GLOOB SD
+http://zzzip.lat:80/65689527/29278256/438333
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOB_HD.png" group-title="INFANTIL",GLOOB HD
+http://zzzip.lat:80/65689527/29278256/438331
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOB_HD.png" group-title="INFANTIL",GLOOB FHD
+http://zzzip.lat:80/65689527/29278256/438329
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOBINHO.png" group-title="INFANTIL",GLOOBINHO SD
+http://zzzip.lat:80/65689527/29278256/438338
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOBINHO.png" group-title="INFANTIL",GLOOBINHO HD
+http://zzzip.lat:80/65689527/29278256/438337
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOBINHO.png" group-title="INFANTIL",GLOOBINHO FHD
+http://zzzip.lat:80/65689527/29278256/438335

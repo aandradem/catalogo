@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" group-title="CANAIS LEGENDADOS",UNIVERSAL FHD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235784
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" group-title="CANAIS LEGENDADOS",UNIVERSAL HD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235783
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" group-title="CANAIS LEGENDADOS",UNIVERSAL SD LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235782

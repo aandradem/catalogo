@@ -1,7 +1,0 @@
-__pycache__/
-*.py[cod]
-.venv/
-*.log
-.tmp/
-dist-pages/
-*.m3u.bak

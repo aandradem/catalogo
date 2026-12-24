@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s38310_ll_h3_aa.png" group-title="CANAIS 4K",GLOBO NEWS 4K
+http://zzzip.lat:80/65689527/29278256/231460
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="CANAIS 4K",GLOBO SP 4K
+http://zzzip.lat:80/65689527/29278256/231461
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GNT_HD.png" group-title="CANAIS 4K",GNT 4K
+http://zzzip.lat:80/65689527/29278256/231462
