@@ -25,7 +25,8 @@ def bate_categoria_adulta(grupo: str, termos: tuple[str, ...]) -> bool:
 
 
 def limpar_titulo_tmdb(nome: str) -> str:
-    t = re.sub(r"\b(4K|UHD|FHD|HD|SD|CAM|DUB|DUBLADO|LEG|LEGENDADO|NAC)\b", "", nome, flags=re.I)
+    t = re.sub(r"(?i)(tvg-logo|group-title|tvg-id|tvg-name)=[\"']?[^\"']*[\"']?", " ", nome or "")
+    t = re.sub(r"\b(4K|UHD|FHD|HD|SD|CAM|DUB|DUBLADO|LEG|LEGENDADO|NAC)\b", "", t, flags=re.I)
     t = re.sub(r"\[[^\]]*\]|\([^)]*\)", "", t)
     return re.sub(r"\s+", " ", t).strip()
 
@@ -37,17 +38,19 @@ def extrair_serie_e_temporada(nome: str) -> tuple[str, str]:
     if m:
         temp = f"Temporada {int(m.group(1)):02d}"
         serie = re.sub(r"(?i)\b(?:s|t|temporada)\s*0?\d{1,2}.*$", "", base)
-        serie = re.sub(r"[-–:|]+$", "", serie).strip() or "Sem Nome"
+        serie = re.sub(r"[-–:|]+$", "", serie).strip()
+        serie = serie[:80].strip() or "Sem Nome"
         return serie, temp
 
     m2 = re.search(r"(?i)\b(\d{1,2})x\d{1,3}\b", base)
     if m2:
         temp = f"Temporada {int(m2.group(1)):02d}"
         serie = re.sub(r"(?i)\b\d{1,2}x\d{1,3}.*$", "", base)
-        serie = re.sub(r"[-–:|]+$", "", serie).strip() or "Sem Nome"
+        serie = re.sub(r"[-–:|]+$", "", serie).strip()
+        serie = serie[:80].strip() or "Sem Nome"
         return serie, temp
 
-    return base or "Sem Nome", "Avulsos"
+    return (base[:80].strip() or "Sem Nome"), "Avulsos"
 
 
 def detectar_macro(
