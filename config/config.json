@@ -14,6 +14,7 @@
   "particionamento": {
     "modo": "ssiptv_hibrido_v2",
     "limite_por_categoria": 500,
+    "max_segmento_chars": 64,
     "incluir_adultos_no_raiz": false
   },
   "filtros": {
