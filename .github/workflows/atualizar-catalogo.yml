@@ -1,0 +1,76 @@
+name: Atualizar Catalogo IPTV
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      novas_listas:
+        description: "URLs extras separadas por espaço ou vírgula (opcional)"
+        required: false
+        default: ""
+      tmdb_max:
+        description: "Limite de consultas TMDB nesta execução"
+        required: false
+        default: "80"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalogo-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Pipeline
+        env:
+          M3U_FONTE_URL: ${{ secrets.M3U_FONTE_URL }}
+          M3U_RESERVA_URL: ${{ secrets.M3U_RESERVA_URL }}
+          NOVAS_LISTAS: ${{ github.event.inputs.novas_listas || secrets.NOVAS_LISTAS }}
+          M3U_USER_AGENT: ${{ secrets.M3U_USER_AGENT }}
+          M3U_REFERER: ${{ secrets.M3U_REFERER }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          TMDB_MAX_PER_RUN: ${{ github.event.inputs.tmdb_max || '80' }}
+          HTTP_TIMEOUT: "15"
+          MAX_RETRIES: "1"
+        run: |
+          python scripts/01_coletar.py
+          python scripts/02_normalizar.py
+          python scripts/03_particionar.py
+          python scripts/04_validar.py
+
+      - name: Commit cache de sinopses no main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cache/sinopses.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(cache): atualiza sinopses $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase --autostash origin main
+            git push origin main
+          fi
+
+      - name: Publicar dist-pages em gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist-pages
+          publish_branch: gh-pages
+          keep_files: false
