@@ -9,16 +9,7 @@ import requests
 TMP_DIR = Path(".tmp")
 CACHE_PATH = Path("cache/sinopses.json")
 TMDB_API_KEY = os.getenv("TMDB_API_KEY", "").strip()
-TMDB_MAX = int(os.getenv("TMDB_MAX_PER_RUN", "80"))
-
-FORCAR_STREAMS = (
-    "ao vivo",
-    "24h",
-    "canais",
-    "filmes e series",
-    "filmes e séries",
-)
-TERMOS_ADULTOS = ("xxx", "adulto", "adultos", "porn", "hentai", "+18", "sexy")
+TMDB_MAX_ENV = os.getenv("TMDB_MAX_PER_RUN", "").strip()
 
 
 def norm(txt: str) -> str:
@@ -27,18 +18,10 @@ def norm(txt: str) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
-def nome_arquivo_seguro(nome: str) -> str:
-    t = unicodedata.normalize("NFKD", nome or "")
-    t = "".join(c for c in t if not unicodedata.combining(c))
-    s = re.sub(r'[\\/:*?"<>|]+', "_", t)
-    s = re.sub(r"\s+", " ", s).strip(" .")
-    return s or "Geral"
-
-
-def bate_categoria_adulta(grupo: str) -> bool:
+def bate_categoria_adulta(grupo: str, termos: tuple[str, ...]) -> bool:
     g = norm(grupo)
     tokens = {tok for tok in re.split(r"[^a-z0-9+]+", g) if tok}
-    return any(t == g or t in tokens for t in TERMOS_ADULTOS)
+    return any(t == g or t in tokens for t in termos if t)
 
 
 def limpar_titulo_tmdb(nome: str) -> str:
@@ -67,13 +50,18 @@ def extrair_serie_e_temporada(nome: str) -> tuple[str, str]:
     return base or "Sem Nome", "Avulsos"
 
 
-def detectar_macro(grupo: str, url: str) -> str:
+def detectar_macro(
+    grupo: str,
+    url: str,
+    forcar_streams: tuple[str, ...],
+    categorias_adultas: tuple[str, ...],
+) -> str:
     g = norm(grupo)
     u = (url or "").lower()
 
-    if bate_categoria_adulta(grupo):
+    if categorias_adultas and bate_categoria_adulta(grupo, categorias_adultas):
         return "adultos"
-    if any(k in g for k in FORCAR_STREAMS) or ".m3u8" in u or "/live/" in u:
+    if any(k in g for k in forcar_streams) or ".m3u8" in u or "/live/" in u:
         return "streams"
     if any(k in g for k in ("serie", "series", "série", "séries", "temporada", "novela", "novelas", "anime", "dorama")) or "/series/" in u:
         return "series"
@@ -85,8 +73,17 @@ def detectar_macro(grupo: str, url: str) -> str:
 def carregar_cache() -> dict:
     if not CACHE_PATH.exists():
         return {}
-    data = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
-    return data if isinstance(data, dict) else {}
+    raw = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
+    if not isinstance(raw, dict):
+        return {}
+    agora = int(time.time())
+    migrado = {}
+    for k, v in raw.items():
+        if isinstance(v, str):
+            migrado[k] = {"texto": v, "ts": agora, "miss": v == ""}
+        elif isinstance(v, dict):
+            migrado[k] = v
+    return migrado
 
 
 def buscar_tmdb(titulo: str, tipo: str) -> str:
@@ -101,15 +98,25 @@ def buscar_tmdb(titulo: str, tipo: str) -> str:
         if r.status_code != 200:
             return ""
         res = r.json().get("results") or []
-        return re.sub(r"\s+", " ", (res[0].get("overview") or "").strip())[:120] if res else ""
+        return re.sub(r"\s+", " ", (res[0].get("overview") or "").strip())[:240] if res else ""
     except Exception:
         return ""
 
 
 def main() -> None:
     cfg = json.loads(Path("config/config.json").read_text(encoding="utf-8")) if Path("config/config.json").exists() else {}
-    max_chars = int(cfg.get("sinopse", {}).get("max_chars", 120))
-    ttl = int(cfg.get("sinopse", {}).get("negativo_ttl_dias", 7)) * 86400
+    sin_cfg = cfg.get("sinopse", {})
+    hab_sinopse = bool(sin_cfg.get("habilitado", True))
+    max_chars = int(sin_cfg.get("max_chars", 120))
+    ttl = int(sin_cfg.get("negativo_ttl_dias", 7)) * 86400
+    tmdb_max = int(TMDB_MAX_ENV or sin_cfg.get("tmdb_max_por_execucao", 80))
+
+    filtros = cfg.get("filtros", {})
+    bloqueados = tuple(norm(b) for b in filtros.get("bloquear_grupos", []))
+    categorias_adultas = tuple(
+        norm(a) for a in (filtros.get("categorias_adultas") or filtros.get("grupos_adultos") or [])
+    )
+    forcar_streams = tuple(norm(g) for g in filtros.get("grupos_forcar_streams", []))
 
     itens = json.loads((TMP_DIR / "coletado.json").read_text(encoding="utf-8"))
     cache = carregar_cache()
@@ -122,11 +129,15 @@ def main() -> None:
         url = (it.get("url") or "").strip()
         if not url or url in vistos:
             continue
-        vistos.add(url)
 
         grupo_original = re.sub(r"\s+", " ", (it.get("grupo") or "Geral").strip()) or "Geral"
+        g_norm = norm(grupo_original)
+        if bloqueados and any(b in g_norm for b in bloqueados):
+            continue
+
+        vistos.add(url)
         nome = re.sub(r"\s+", " ", (it.get("nome") or "Sem Nome").strip())
-        macro = detectar_macro(grupo_original, url)
+        macro = detectar_macro(grupo_original, url, forcar_streams, categorias_adultas)
 
         serie_nome = ""
         temporada = ""
@@ -134,17 +145,20 @@ def main() -> None:
             serie_nome, temporada = extrair_serie_e_temporada(nome)
 
         sinopse = ""
-        if macro in ("filmes", "series") and TMDB_API_KEY:
+        if hab_sinopse and macro in ("filmes", "series") and TMDB_API_KEY:
             titulo = serie_nome if macro == "series" else limpar_titulo_tmdb(nome)
             chave = f"{macro}:{norm(titulo)}"
             entry = cache.get(chave)
-            if titulo and (entry is None or (entry.get("miss") and agora - entry.get("ts", 0) > ttl)) and consultas < TMDB_MAX:
+            expirado = entry and entry.get("miss") and (agora - int(entry.get("ts", 0)) > ttl)
+            if titulo and (entry is None or expirado) and consultas < tmdb_max:
                 texto = buscar_tmdb(titulo, "tv" if macro == "series" else "movie")
                 entry = {"texto": texto, "ts": agora, "miss": not bool(texto)}
                 cache[chave] = entry
                 consultas += 1
             if entry:
-                sinopse = (entry.get("texto") or "")[:max_chars]
+                sinopse = (entry.get("texto") or "").strip()
+                if max_chars > 0 and len(sinopse) > max_chars:
+                    sinopse = sinopse[: max_chars - 1].rstrip() + "…"
 
         saida.append({
             "macro": macro,
