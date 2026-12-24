@@ -48,21 +48,23 @@ jobs:
           M3U_REFERER: ${{ secrets.M3U_REFERER }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           TMDB_MAX_PER_RUN: ${{ github.event.inputs.tmdb_max || '80' }}
+          TMDB_COLECOES_MAX: "40"
           HTTP_TIMEOUT: "15"
           MAX_RETRIES: "1"
         run: |
           python scripts/01_coletar.py
           python scripts/02_normalizar.py
           python scripts/03_particionar.py
+          python scripts/gerar_colecoes.py
           python scripts/04_validar.py
 
-      - name: Commit cache de sinopses no main
+      - name: Commit caches leves no main
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f cache/sinopses.json 2>/dev/null || true
+          git add -f cache/sinopses.json cache/snapshot_anterior.json cache/estado_arquivos.json cache/colecoes_tmdb.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
-            git commit -m "chore(cache): atualiza sinopses $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git commit -m "chore(cache): atualiza caches $(date -u +'%Y-%m-%d %H:%M UTC')"
             git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}"
             git push origin "HEAD:${GITHUB_REF_NAME:-main}"
           fi
