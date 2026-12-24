@@ -6,6 +6,8 @@ OUT_DIR = Path("dist-pages")
 
 def main() -> None:
     obrigatorios = [
+        OUT_DIR / "index.html",
+        OUT_DIR / ".nojekyll",
         OUT_DIR / "ssiptv/raiz.m3u",
         OUT_DIR / "ssiptv/manifest.json",
         OUT_DIR / "lista_geral.m3u",
@@ -18,6 +20,10 @@ def main() -> None:
         OUT_DIR / "guia.txt",
     ]
     for arq in obrigatorios:
+        if arq.name == ".nojekyll":
+            if not arq.exists():
+                raise SystemExit("Falha: .nojekyll ausente.")
+            continue
         if not arq.exists() or arq.stat().st_size == 0:
             raise SystemExit(f"Falha: ficheiro obrigatório ausente ou vazio: {arq}")
 
