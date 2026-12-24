@@ -1,5 +1,0 @@
-# Coleções manuais (exceções preservadas pelo gerar_colecoes.py)
-# filtro<TAB>id<TAB>grupo<TAB>rótulo
-# tipo<TAB>título<TAB>ids
-franquia	marvel	estudios	Universo Cinematográfico Marvel
-tema	natal	temas	Especial de Natal
