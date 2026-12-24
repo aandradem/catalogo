@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BIS_HD.png" group-title="MÚSICA",BIS SD
+http://zzzip.lat:80/65689527/29278256/235681
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BIS_HD.png" group-title="MÚSICA",BIS HD
+http://zzzip.lat:80/65689527/29278256/235682
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BIS_HD.png" group-title="MÚSICA",BIS FHD
+http://zzzip.lat:80/65689527/29278256/235683

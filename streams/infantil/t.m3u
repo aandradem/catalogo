@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.nnl.pw/draco/tooncast.png" group-title="INFANTIL",TOONCAST SD
+http://zzzip.lat:80/65689527/29278256/1774628
+#EXTINF:-1 tvg-logo="https://img.nnl.pw/draco/tooncast.png" group-title="INFANTIL",TOONCAST HD
+http://zzzip.lat:80/65689527/29278256/1774629
+#EXTINF:-1 tvg-logo="https://img.nnl.pw/draco/tooncast.png" group-title="INFANTIL",TOONCAST FHD
+http://zzzip.lat:80/65689527/29278256/1774630
+#EXTINF:-1 tvg-logo="https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png" group-title="INFANTIL",TV RATIMBUM SD
+http://zzzip.lat:80/65689527/29278256/438363
+#EXTINF:-1 tvg-logo="https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png" group-title="INFANTIL",TV RATIMBUM HD
+http://zzzip.lat:80/65689527/29278256/438361
+#EXTINF:-1 tvg-logo="https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png" group-title="INFANTIL",TV RATIMBUM FHD
+http://zzzip.lat:80/65689527/29278256/438359

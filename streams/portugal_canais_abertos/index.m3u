@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 group-title="portugal_canais_abertos",0-9 (1)
+https://aandradem.github.io/catalogo/streams/portugal_canais_abertos/0-9.m3u
+#EXTINF:-1 group-title="portugal_canais_abertos",OUTROS (4)
+https://aandradem.github.io/catalogo/streams/portugal_canais_abertos/outros.m3u
+#EXTINF:-1 group-title="portugal_canais_abertos",R (8)
+https://aandradem.github.io/catalogo/streams/portugal_canais_abertos/r.m3u
+#EXTINF:-1 group-title="portugal_canais_abertos",S (10)
+https://aandradem.github.io/catalogo/streams/portugal_canais_abertos/s.m3u

@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/REDE_FAMILIA.png" group-title="CANAIS ABERTOS",REDE FAMILIA RFTV FHD
+http://zzzip.lat:80/65689527/29278256/1773703
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/REDE_MINAS.png" group-title="CANAIS ABERTOS",REDE MINAS SD
+http://zzzip.lat:80/65689527/29278256/1774443
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/REDE_MINAS.png" group-title="CANAIS ABERTOS",REDE MINAS HD
+http://zzzip.lat:80/65689527/29278256/1773702
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/REDE_MINAS.png" group-title="CANAIS ABERTOS",REDE MINAS FHD
+http://zzzip.lat:80/65689527/29278256/235954
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV SD
+http://zzzip.lat:80/65689527/29278256/671621
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV HD
+http://zzzip.lat:80/65689527/29278256/235937
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV FHD
+http://zzzip.lat:80/65689527/29278256/235936
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV ESPÍRITO SANTO
+http://zzzip.lat:80/65689527/29278256/671614
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV PAMPA HD
+http://zzzip.lat:80/65689527/29278256/671616
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV PAMPA FHD
+http://zzzip.lat:80/65689527/29278256/671615
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV PANTANAL
+http://zzzip.lat:80/65689527/29278256/671619
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV TOCANTINS HD
+http://zzzip.lat:80/65689527/29278256/671617
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV TOCANTINS FHD
+http://zzzip.lat:80/65689527/29278256/2052534

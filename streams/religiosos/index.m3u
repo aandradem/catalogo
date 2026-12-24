@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="religiosos",OUTROS (10)
+https://aandradem.github.io/catalogo/streams/religiosos/outros.m3u
+#EXTINF:-1 group-title="religiosos",R (10)
+https://aandradem.github.io/catalogo/streams/religiosos/r.m3u
+#EXTINF:-1 group-title="religiosos",T (9)
+https://aandradem.github.io/catalogo/streams/religiosos/t.m3u

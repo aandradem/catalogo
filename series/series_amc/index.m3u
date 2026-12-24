@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 group-title="series_amc",A (6)
+https://aandradem.github.io/catalogo/series/series_amc/a.m3u
+#EXTINF:-1 group-title="series_amc",C (43)
+https://aandradem.github.io/catalogo/series/series_amc/c.m3u
+#EXTINF:-1 group-title="series_amc",D (10)
+https://aandradem.github.io/catalogo/series/series_amc/d.m3u
+#EXTINF:-1 group-title="series_amc",G (17)
+https://aandradem.github.io/catalogo/series/series_amc/g.m3u
+#EXTINF:-1 group-title="series_amc",I (32)
+https://aandradem.github.io/catalogo/series/series_amc/i.m3u
+#EXTINF:-1 group-title="series_amc",L (20)
+https://aandradem.github.io/catalogo/series/series_amc/l.m3u
+#EXTINF:-1 group-title="series_amc",M (6)
+https://aandradem.github.io/catalogo/series/series_amc/m.m3u
+#EXTINF:-1 group-title="series_amc",N (19)
+https://aandradem.github.io/catalogo/series/series_amc/n.m3u
+#EXTINF:-1 group-title="series_amc",O (7)
+https://aandradem.github.io/catalogo/series/series_amc/o.m3u
+#EXTINF:-1 group-title="series_amc",R (28)
+https://aandradem.github.io/catalogo/series/series_amc/r.m3u
+#EXTINF:-1 group-title="series_amc",S (23)
+https://aandradem.github.io/catalogo/series/series_amc/s.m3u
+#EXTINF:-1 group-title="series_amc",T (67)
+https://aandradem.github.io/catalogo/series/series_amc/t.m3u
+#EXTINF:-1 group-title="series_amc",V (5)
+https://aandradem.github.io/catalogo/series/series_amc/v.m3u
+#EXTINF:-1 group-title="series_amc",Z (68)
+https://aandradem.github.io/catalogo/series/series_amc/z.m3u

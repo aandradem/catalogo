@@ -1,0 +1,53 @@
+#EXTM3U
+#EXTINF:-1 group-title="series_netflix",0-9 (186)
+https://aandradem.github.io/catalogo/series/series_netflix/0-9.m3u
+#EXTINF:-1 group-title="series_netflix",A (500)
+https://aandradem.github.io/catalogo/series/series_netflix/a.m3u
+#EXTINF:-1 group-title="series_netflix",B (500)
+https://aandradem.github.io/catalogo/series/series_netflix/b.m3u
+#EXTINF:-1 group-title="series_netflix",C (500)
+https://aandradem.github.io/catalogo/series/series_netflix/c.m3u
+#EXTINF:-1 group-title="series_netflix",D (500)
+https://aandradem.github.io/catalogo/series/series_netflix/d.m3u
+#EXTINF:-1 group-title="series_netflix",E (500)
+https://aandradem.github.io/catalogo/series/series_netflix/e.m3u
+#EXTINF:-1 group-title="series_netflix",F (500)
+https://aandradem.github.io/catalogo/series/series_netflix/f.m3u
+#EXTINF:-1 group-title="series_netflix",G (500)
+https://aandradem.github.io/catalogo/series/series_netflix/g.m3u
+#EXTINF:-1 group-title="series_netflix",H (500)
+https://aandradem.github.io/catalogo/series/series_netflix/h.m3u
+#EXTINF:-1 group-title="series_netflix",I (500)
+https://aandradem.github.io/catalogo/series/series_netflix/i.m3u
+#EXTINF:-1 group-title="series_netflix",J (500)
+https://aandradem.github.io/catalogo/series/series_netflix/j.m3u
+#EXTINF:-1 group-title="series_netflix",K (141)
+https://aandradem.github.io/catalogo/series/series_netflix/k.m3u
+#EXTINF:-1 group-title="series_netflix",L (372)
+https://aandradem.github.io/catalogo/series/series_netflix/l.m3u
+#EXTINF:-1 group-title="series_netflix",M (500)
+https://aandradem.github.io/catalogo/series/series_netflix/m.m3u
+#EXTINF:-1 group-title="series_netflix",N (500)
+https://aandradem.github.io/catalogo/series/series_netflix/n.m3u
+#EXTINF:-1 group-title="series_netflix",O (500)
+https://aandradem.github.io/catalogo/series/series_netflix/o.m3u
+#EXTINF:-1 group-title="series_netflix",P (500)
+https://aandradem.github.io/catalogo/series/series_netflix/p.m3u
+#EXTINF:-1 group-title="series_netflix",Q (218)
+https://aandradem.github.io/catalogo/series/series_netflix/q.m3u
+#EXTINF:-1 group-title="series_netflix",R (500)
+https://aandradem.github.io/catalogo/series/series_netflix/r.m3u
+#EXTINF:-1 group-title="series_netflix",S (500)
+https://aandradem.github.io/catalogo/series/series_netflix/s.m3u
+#EXTINF:-1 group-title="series_netflix",T (500)
+https://aandradem.github.io/catalogo/series/series_netflix/t.m3u
+#EXTINF:-1 group-title="series_netflix",U (259)
+https://aandradem.github.io/catalogo/series/series_netflix/u.m3u
+#EXTINF:-1 group-title="series_netflix",V (479)
+https://aandradem.github.io/catalogo/series/series_netflix/v.m3u
+#EXTINF:-1 group-title="series_netflix",W (179)
+https://aandradem.github.io/catalogo/series/series_netflix/w.m3u
+#EXTINF:-1 group-title="series_netflix",Y (141)
+https://aandradem.github.io/catalogo/series/series_netflix/y.m3u
+#EXTINF:-1 group-title="series_netflix",Z (71)
+https://aandradem.github.io/catalogo/series/series_netflix/z.m3u

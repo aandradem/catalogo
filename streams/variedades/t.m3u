@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" group-title="VARIEDADES",TNT NOVELAS SD
+http://zzzip.lat:80/65689527/29278256/236047
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" group-title="VARIEDADES",TNT NOVELAS HD
+http://zzzip.lat:80/65689527/29278256/236048
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" group-title="VARIEDADES",TNT NOVELAS FHD
+http://zzzip.lat:80/65689527/29278256/236049
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1IjvWOk_dpNtwYmj9EYtLdyPpUK-_8h2wQ&s" group-title="VARIEDADES",TRACE BRAZUCA SD
+http://zzzip.lat:80/65689527/29278256/1773706
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1IjvWOk_dpNtwYmj9EYtLdyPpUK-_8h2wQ&s" group-title="VARIEDADES",TRACE BRAZUCA HD
+http://zzzip.lat:80/65689527/29278256/1773705
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1IjvWOk_dpNtwYmj9EYtLdyPpUK-_8h2wQ&s" group-title="VARIEDADES",TRACE BRAZUCA FHD
+http://zzzip.lat:80/65689527/29278256/1773704
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Travel_Box_Brazil_HD.png" group-title="VARIEDADES",TRAVEL BOX BRAZIL SD
+http://zzzip.lat:80/65689527/29278256/809291
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Travel_Box_Brazil_HD.png" group-title="VARIEDADES",TRAVEL BOX BRAZIL HD
+http://zzzip.lat:80/65689527/29278256/676766
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Travel_Box_Brazil_HD.png" group-title="VARIEDADES",TRAVEL BOX BRAZIL FHD
+http://zzzip.lat:80/65689527/29278256/676765

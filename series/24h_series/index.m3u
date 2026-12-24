@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 group-title="24h_series",A (5)
+https://aandradem.github.io/catalogo/series/24h_series/a.m3u
+#EXTINF:-1 group-title="24h_series",B (5)
+https://aandradem.github.io/catalogo/series/24h_series/b.m3u
+#EXTINF:-1 group-title="24h_series",D (4)
+https://aandradem.github.io/catalogo/series/24h_series/d.m3u
+#EXTINF:-1 group-title="24h_series",L (3)
+https://aandradem.github.io/catalogo/series/24h_series/l.m3u
+#EXTINF:-1 group-title="24h_series",M (4)
+https://aandradem.github.io/catalogo/series/24h_series/m.m3u
+#EXTINF:-1 group-title="24h_series",O (6)
+https://aandradem.github.io/catalogo/series/24h_series/o.m3u
+#EXTINF:-1 group-title="24h_series",OUTROS (12)
+https://aandradem.github.io/catalogo/series/24h_series/outros.m3u
+#EXTINF:-1 group-title="24h_series",P (5)
+https://aandradem.github.io/catalogo/series/24h_series/p.m3u
+#EXTINF:-1 group-title="24h_series",S (5)
+https://aandradem.github.io/catalogo/series/24h_series/s.m3u
+#EXTINF:-1 group-title="24h_series",T (8)
+https://aandradem.github.io/catalogo/series/24h_series/t.m3u

@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 group-title="filmes_e_series",A (9)
+https://aandradem.github.io/catalogo/streams/filmes_e_series/a.m3u
+#EXTINF:-1 group-title="filmes_e_series",C (18)
+https://aandradem.github.io/catalogo/streams/filmes_e_series/c.m3u
+#EXTINF:-1 group-title="filmes_e_series",F (3)
+https://aandradem.github.io/catalogo/streams/filmes_e_series/f.m3u
+#EXTINF:-1 group-title="filmes_e_series",M (3)
+https://aandradem.github.io/catalogo/streams/filmes_e_series/m.m3u
+#EXTINF:-1 group-title="filmes_e_series",P (3)
+https://aandradem.github.io/catalogo/streams/filmes_e_series/p.m3u
+#EXTINF:-1 group-title="filmes_e_series",R (7)
+https://aandradem.github.io/catalogo/streams/filmes_e_series/r.m3u
+#EXTINF:-1 group-title="filmes_e_series",S (9)
+https://aandradem.github.io/catalogo/streams/filmes_e_series/s.m3u
+#EXTINF:-1 group-title="filmes_e_series",T (9)
+https://aandradem.github.io/catalogo/streams/filmes_e_series/t.m3u
+#EXTINF:-1 group-title="filmes_e_series",U (6)
+https://aandradem.github.io/catalogo/streams/filmes_e_series/u.m3u
+#EXTINF:-1 group-title="filmes_e_series",W (3)
+https://aandradem.github.io/catalogo/streams/filmes_e_series/w.m3u

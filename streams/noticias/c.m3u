@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Canal_UOL.png" group-title="NOTÍCIAS",CANAL UOL SD
+http://zzzip.lat:80/65689527/29278256/1773688
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Canal_UOL.png" group-title="NOTÍCIAS",CANAL UOL HD
+http://zzzip.lat:80/65689527/29278256/1773687
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Canal_UOL.png" group-title="NOTÍCIAS",CANAL UOL FHD
+http://zzzip.lat:80/65689527/29278256/1773686
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/31wgHL2U4fL.png" group-title="NOTÍCIAS",CGTN SD
+http://zzzip.lat:80/65689527/29278256/2053401
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/31wgHL2U4fL.png" group-title="NOTÍCIAS",CGTN HD
+http://zzzip.lat:80/65689527/29278256/2053437
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/31wgHL2U4fL.png" group-title="NOTÍCIAS",CGTN FHD
+http://zzzip.lat:80/65689527/29278256/2053438
+#EXTINF:-1 tvg-logo="https://telaviva.com.br/wp-content/uploads/2024/03/CNBC.png" group-title="NOTÍCIAS",CNBC BRASIL SD
+http://zzzip.lat:80/65689527/29278256/676777
+#EXTINF:-1 tvg-logo="https://telaviva.com.br/wp-content/uploads/2024/03/CNBC.png" group-title="NOTÍCIAS",CNBC BRASIL HD
+http://zzzip.lat:80/65689527/29278256/234146
+#EXTINF:-1 tvg-logo="https://telaviva.com.br/wp-content/uploads/2024/03/CNBC.png" group-title="NOTÍCIAS",CNBC BRASIL FHD
+http://zzzip.lat:80/65689527/29278256/234147
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CNN_brasil_HD.png" group-title="NOTÍCIAS",CNN BRASIL SD
+http://zzzip.lat:80/65689527/29278256/234156
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CNN_brasil_HD.png" group-title="NOTÍCIAS",CNN BRASIL HD
+http://zzzip.lat:80/65689527/29278256/234155
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CNN_brasil_HD.png" group-title="NOTÍCIAS",CNN BRASIL FHD
+http://zzzip.lat:80/65689527/29278256/234154
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/pPyDHsYpdECHazLgGgZUofzNXIG08ixreVNca8L8sBTFouzHnWYE3IxIR_7NbLahMaEK4B3c04U=s900-c-k-c0x00ffffff-no-rj" group-title="NOTÍCIAS",CNN BRASIL MONEY SD
+http://zzzip.lat:80/65689527/29278256/676774
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/pPyDHsYpdECHazLgGgZUofzNXIG08ixreVNca8L8sBTFouzHnWYE3IxIR_7NbLahMaEK4B3c04U=s900-c-k-c0x00ffffff-no-rj" group-title="NOTÍCIAS",CNN BRASIL MONEY HD
+http://zzzip.lat:80/65689527/29278256/234158
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/pPyDHsYpdECHazLgGgZUofzNXIG08ixreVNca8L8sBTFouzHnWYE3IxIR_7NbLahMaEK4B3c04U=s900-c-k-c0x00ffffff-no-rj" group-title="NOTÍCIAS",CNN BRASIL MONEY FHD
+http://zzzip.lat:80/65689527/29278256/234160
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CNN_INTERNATIONAL.png" group-title="NOTÍCIAS",CNN INTERNACIONAL SD
+http://zzzip.lat:80/65689527/29278256/234167
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CNN_INTERNATIONAL.png" group-title="NOTÍCIAS",CNN INTERNACIONAL HD
+http://zzzip.lat:80/65689527/29278256/234166
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CNN_INTERNATIONAL.png" group-title="NOTÍCIAS",CNN INTERNACIONAL FHD
+http://zzzip.lat:80/65689527/29278256/234165

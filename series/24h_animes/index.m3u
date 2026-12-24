@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 group-title="24h_animes",0-9 (1)
+https://aandradem.github.io/catalogo/series/24h_animes/0-9.m3u
+#EXTINF:-1 group-title="24h_animes",B (5)
+https://aandradem.github.io/catalogo/series/24h_animes/b.m3u
+#EXTINF:-1 group-title="24h_animes",D (14)
+https://aandradem.github.io/catalogo/series/24h_animes/d.m3u
+#EXTINF:-1 group-title="24h_animes",F (4)
+https://aandradem.github.io/catalogo/series/24h_animes/f.m3u
+#EXTINF:-1 group-title="24h_animes",H (3)
+https://aandradem.github.io/catalogo/series/24h_animes/h.m3u
+#EXTINF:-1 group-title="24h_animes",K (3)
+https://aandradem.github.io/catalogo/series/24h_animes/k.m3u
+#EXTINF:-1 group-title="24h_animes",M (3)
+https://aandradem.github.io/catalogo/series/24h_animes/m.m3u
+#EXTINF:-1 group-title="24h_animes",N (3)
+https://aandradem.github.io/catalogo/series/24h_animes/n.m3u
+#EXTINF:-1 group-title="24h_animes",O (4)
+https://aandradem.github.io/catalogo/series/24h_animes/o.m3u
+#EXTINF:-1 group-title="24h_animes",OUTROS (15)
+https://aandradem.github.io/catalogo/series/24h_animes/outros.m3u
+#EXTINF:-1 group-title="24h_animes",P (4)
+https://aandradem.github.io/catalogo/series/24h_animes/p.m3u
+#EXTINF:-1 group-title="24h_animes",S (15)
+https://aandradem.github.io/catalogo/series/24h_animes/s.m3u
+#EXTINF:-1 group-title="24h_animes",T (5)
+https://aandradem.github.io/catalogo/series/24h_animes/t.m3u

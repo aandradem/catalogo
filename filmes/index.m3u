@@ -1,0 +1,49 @@
+#EXTM3U
+#EXTINF:-1 group-title="filmes",24h_cinema
+https://aandradem.github.io/catalogo/filmes/24h_cinema/index.m3u
+#EXTINF:-1 group-title="filmes",acao
+https://aandradem.github.io/catalogo/filmes/acao/index.m3u
+#EXTINF:-1 group-title="filmes",animacao
+https://aandradem.github.io/catalogo/filmes/animacao/index.m3u
+#EXTINF:-1 group-title="filmes",aventura
+https://aandradem.github.io/catalogo/filmes/aventura/index.m3u
+#EXTINF:-1 group-title="filmes",cinema_tv
+https://aandradem.github.io/catalogo/filmes/cinema_tv/index.m3u
+#EXTINF:-1 group-title="filmes",comedia
+https://aandradem.github.io/catalogo/filmes/comedia/index.m3u
+#EXTINF:-1 group-title="filmes",crime
+https://aandradem.github.io/catalogo/filmes/crime/index.m3u
+#EXTINF:-1 group-title="filmes",documentario
+https://aandradem.github.io/catalogo/filmes/documentario/index.m3u
+#EXTINF:-1 group-title="filmes",drama
+https://aandradem.github.io/catalogo/filmes/drama/index.m3u
+#EXTINF:-1 group-title="filmes",familia
+https://aandradem.github.io/catalogo/filmes/familia/index.m3u
+#EXTINF:-1 group-title="filmes",fantasia
+https://aandradem.github.io/catalogo/filmes/fantasia/index.m3u
+#EXTINF:-1 group-title="filmes",faroeste
+https://aandradem.github.io/catalogo/filmes/faroeste/index.m3u
+#EXTINF:-1 group-title="filmes",ficcao_cientifica
+https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/index.m3u
+#EXTINF:-1 group-title="filmes",filmes
+https://aandradem.github.io/catalogo/filmes/filmes/index.m3u
+#EXTINF:-1 group-title="filmes",guerra
+https://aandradem.github.io/catalogo/filmes/guerra/index.m3u
+#EXTINF:-1 group-title="filmes",historia
+https://aandradem.github.io/catalogo/filmes/historia/index.m3u
+#EXTINF:-1 group-title="filmes",lancamento
+https://aandradem.github.io/catalogo/filmes/lancamento/index.m3u
+#EXTINF:-1 group-title="filmes",legendado
+https://aandradem.github.io/catalogo/filmes/legendado/index.m3u
+#EXTINF:-1 group-title="filmes",misterio
+https://aandradem.github.io/catalogo/filmes/misterio/index.m3u
+#EXTINF:-1 group-title="filmes",musica
+https://aandradem.github.io/catalogo/filmes/musica/index.m3u
+#EXTINF:-1 group-title="filmes",romance
+https://aandradem.github.io/catalogo/filmes/romance/index.m3u
+#EXTINF:-1 group-title="filmes",terror
+https://aandradem.github.io/catalogo/filmes/terror/index.m3u
+#EXTINF:-1 group-title="filmes",thriller
+https://aandradem.github.io/catalogo/filmes/thriller/index.m3u
+#EXTINF:-1 group-title="filmes",variados
+https://aandradem.github.io/catalogo/filmes/variados/index.m3u

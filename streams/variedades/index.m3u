@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 group-title="variedades",A (3)
+https://aandradem.github.io/catalogo/streams/variedades/a.m3u
+#EXTINF:-1 group-title="variedades",C (6)
+https://aandradem.github.io/catalogo/streams/variedades/c.m3u
+#EXTINF:-1 group-title="variedades",F (11)
+https://aandradem.github.io/catalogo/streams/variedades/f.m3u
+#EXTINF:-1 group-title="variedades",G (3)
+https://aandradem.github.io/catalogo/streams/variedades/g.m3u
+#EXTINF:-1 group-title="variedades",L (6)
+https://aandradem.github.io/catalogo/streams/variedades/l.m3u
+#EXTINF:-1 group-title="variedades",M (6)
+https://aandradem.github.io/catalogo/streams/variedades/m.m3u
+#EXTINF:-1 group-title="variedades",OUTROS (3)
+https://aandradem.github.io/catalogo/streams/variedades/outros.m3u
+#EXTINF:-1 group-title="variedades",P (3)
+https://aandradem.github.io/catalogo/streams/variedades/p.m3u
+#EXTINF:-1 group-title="variedades",S (3)
+https://aandradem.github.io/catalogo/streams/variedades/s.m3u
+#EXTINF:-1 group-title="variedades",T (9)
+https://aandradem.github.io/catalogo/streams/variedades/t.m3u
+#EXTINF:-1 group-title="variedades",U (3)
+https://aandradem.github.io/catalogo/streams/variedades/u.m3u
+#EXTINF:-1 group-title="variedades",V (3)
+https://aandradem.github.io/catalogo/streams/variedades/v.m3u
+#EXTINF:-1 group-title="variedades",W (3)
+https://aandradem.github.io/catalogo/streams/variedades/w.m3u
