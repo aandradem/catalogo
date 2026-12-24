@@ -9,57 +9,75 @@ import requests
 TMP_DIR = Path(".tmp")
 CACHE_PATH = Path("cache/sinopses.json")
 TMDB_API_KEY = os.getenv("TMDB_API_KEY", "").strip()
-TMDB_MAX_ENV = os.getenv("TMDB_MAX_PER_RUN", "").strip()
+TMDB_MAX = int(os.getenv("TMDB_MAX_PER_RUN", "80"))
+
+FORCAR_STREAMS = (
+    "ao vivo",
+    "24h",
+    "canais",
+    "filmes e series",
+    "filmes e séries",
+)
+TERMOS_ADULTOS = ("xxx", "adulto", "adultos", "porn", "hentai", "+18", "sexy")
 
 
-def remover_acentos(texto: str) -> str:
-    txt = unicodedata.normalize("NFKD", texto or "")
-    return "".join(c for c in txt if not unicodedata.combining(c))
+def norm(txt: str) -> str:
+    t = unicodedata.normalize("NFKD", txt or "")
+    t = "".join(c for c in t if not unicodedata.combining(c)).lower()
+    return re.sub(r"\s+", " ", t).strip()
 
 
-def slug(texto: str) -> str:
-    base = remover_acentos(texto).lower()
-    s = re.sub(r"[^a-z0-9]+", "_", base).strip("_")
-    return s or "geral"
+def nome_arquivo_seguro(nome: str) -> str:
+    t = unicodedata.normalize("NFKD", nome or "")
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    s = re.sub(r'[\\/:*?"<>|]+', "_", t)
+    s = re.sub(r"\s+", " ", s).strip(" .")
+    return s or "Geral"
 
 
-def slug_letra(nome: str) -> str:
-    limpo = re.sub(r"^[^a-zA-Z0-9]+", "", remover_acentos(nome or "")).upper()
-    ch = limpo[:1]
-    return ch.lower() if "A" <= ch <= "Z" else "0-9"
+def bate_categoria_adulta(grupo: str) -> bool:
+    g = norm(grupo)
+    tokens = {tok for tok in re.split(r"[^a-z0-9+]+", g) if tok}
+    return any(t == g or t in tokens for t in TERMOS_ADULTOS)
 
 
-def limpar_titulo(nome: str) -> str:
-    nome = re.sub(r"\b(4K|UHD|FHD|HD|SD|CAM|LEG|DUB|DUBLADO|LEGENDADO|CAMRIP|TS)\b", "", nome, flags=re.I)
-    nome = re.sub(r"\[[^\]]*\]|\([^\)]*\)", "", nome)
-    return re.sub(r"\s+", " ", nome).strip()
+def limpar_titulo_tmdb(nome: str) -> str:
+    t = re.sub(r"\b(4K|UHD|FHD|HD|SD|CAM|DUB|DUBLADO|LEG|LEGENDADO|NAC)\b", "", nome, flags=re.I)
+    t = re.sub(r"\[[^\]]*\]|\([^)]*\)", "", t)
+    return re.sub(r"\s+", " ", t).strip()
 
 
-def extrair_nome_serie(nome: str) -> str:
-    base = limpar_titulo(nome)
-    base = re.sub(r"(?i)\b(s\d{1,2}\s*e\d{1,3}|temporada\s*\d+|ep\.?\s*\d+|\d+x\d+)\b.*$", "", base)
-    base = re.sub(r"[-–:|]+$", "", base).strip()
-    return base or "Serie Sem Nome"
+def extrair_serie_e_temporada(nome: str) -> tuple[str, str]:
+    base = limpar_titulo_tmdb(nome)
+
+    m = re.search(r"(?i)\b(?:s|t|temporada)\s*0?(\d{1,2})\s*(?:e|ep|episodio|episódio)?\b", base)
+    if m:
+        temp = f"Temporada {int(m.group(1)):02d}"
+        serie = re.sub(r"(?i)\b(?:s|t|temporada)\s*0?\d{1,2}.*$", "", base)
+        serie = re.sub(r"[-–:|]+$", "", serie).strip() or "Sem Nome"
+        return serie, temp
+
+    m2 = re.search(r"(?i)\b(\d{1,2})x\d{1,3}\b", base)
+    if m2:
+        temp = f"Temporada {int(m2.group(1)):02d}"
+        serie = re.sub(r"(?i)\b\d{1,2}x\d{1,3}.*$", "", base)
+        serie = re.sub(r"[-–:|]+$", "", serie).strip() or "Sem Nome"
+        return serie, temp
+
+    return base or "Sem Nome", "Avulsos"
 
 
-def classificar_macro(
-    nome: str,
-    grupo: str,
-    url: str,
-    forcar_streams: set[str],
-    grupos_adultos: tuple[str, ...],
-) -> str:
-    g_low = remover_acentos(grupo).lower().strip()
-    n_low = remover_acentos(nome).lower().strip()
-    u_low = (url or "").lower()
+def detectar_macro(grupo: str, url: str) -> str:
+    g = norm(grupo)
+    u = (url or "").lower()
 
-    if grupos_adultos and any(a in g_low or a in n_low for a in grupos_adultos):
+    if bate_categoria_adulta(grupo):
         return "adultos"
-    if g_low in forcar_streams or any(f in g_low for f in forcar_streams) or ".m3u8" in u_low or "/live/" in u_low:
+    if any(k in g for k in FORCAR_STREAMS) or ".m3u8" in u or "/live/" in u:
         return "streams"
-    if any(k in g_low for k in ("serie", "série", "temporada", "episodio", "episódio", "novela", "dorama", "anime")):
+    if any(k in g for k in ("serie", "series", "série", "séries", "temporada", "novela", "novelas", "anime", "dorama")) or "/series/" in u:
         return "series"
-    if any(k in g_low for k in ("filme", "movie", "vod", "cinema", "lancamento", "lançamento")) or "/movie/" in u_low:
+    if any(k in g for k in ("filme", "filmes", "vod", "cinema")) or "/movie/" in u:
         return "filmes"
     return "streams"
 
@@ -67,119 +85,84 @@ def classificar_macro(
 def carregar_cache() -> dict:
     if not CACHE_PATH.exists():
         return {}
-    raw = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
-    migrado = {}
-    agora = int(time.time())
-    for k, v in raw.items():
-        if isinstance(v, str):
-            migrado[k] = {"texto": v, "ts": agora, "miss": v == ""}
-        elif isinstance(v, dict):
-            migrado[k] = v
-    return migrado
+    data = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
 
 
-def salvar_cache(cache: dict) -> None:
-    CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    CACHE_PATH.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
-
-
-def buscar_tmdb(titulo: str, macro: str) -> str:
+def buscar_tmdb(titulo: str, tipo: str) -> str:
     if not TMDB_API_KEY:
         return ""
-    endpoint = "tv" if macro == "series" else "movie"
     try:
         r = requests.get(
-            f"https://api.themoviedb.org/3/search/{endpoint}",
+            f"https://api.themoviedb.org/3/search/{tipo}",
             params={"api_key": TMDB_API_KEY, "language": "pt-BR", "query": titulo},
-            timeout=8,
+            timeout=6,
         )
         if r.status_code != 200:
             return ""
-        results = r.json().get("results") or []
-        if not results:
-            return ""
-        return re.sub(r"\s+", " ", (results[0].get("overview") or "").strip())[:240]
+        res = r.json().get("results") or []
+        return re.sub(r"\s+", " ", (res[0].get("overview") or "").strip())[:120] if res else ""
     except Exception:
         return ""
 
 
 def main() -> None:
-    cfg_path = Path("config/config.json")
-    cfg = json.loads(cfg_path.read_text(encoding="utf-8")) if cfg_path.exists() else {}
-
-    sin_cfg = cfg.get("sinopse", {})
-    hab_sinopse = bool(sin_cfg.get("habilitado", True))
-    max_chars = int(sin_cfg.get("max_chars", 120))
-    ttl_seg = int(sin_cfg.get("negativo_ttl_dias", 7)) * 86400
-    tmdb_max = int(TMDB_MAX_ENV or sin_cfg.get("tmdb_max_por_execucao", 80))
-
-    filtros = cfg.get("filtros", {})
-    bloqueados = tuple(remover_acentos(b).lower() for b in filtros.get("bloquear_grupos", []))
-    grupos_adultos = tuple(remover_acentos(a).lower() for a in filtros.get("grupos_adultos", []))
-    forcar_streams = {remover_acentos(g).lower() for g in filtros.get("grupos_forcar_streams", [])}
-    aliases = {slug(k): slug(v) for k, v in cfg.get("departamentos_alias", {}).items()}
+    cfg = json.loads(Path("config/config.json").read_text(encoding="utf-8")) if Path("config/config.json").exists() else {}
+    max_chars = int(cfg.get("sinopse", {}).get("max_chars", 120))
+    ttl = int(cfg.get("sinopse", {}).get("negativo_ttl_dias", 7)) * 86400
 
     itens = json.loads((TMP_DIR / "coletado.json").read_text(encoding="utf-8"))
     cache = carregar_cache()
     agora = int(time.time())
     consultas = 0
     vistos = set()
-    normalizados = []
+    saida = []
 
-    for item in itens:
-        url = (item.get("url") or "").strip()
-        grupo = (item.get("grupo") or "Geral").strip()
+    for it in itens:
+        url = (it.get("url") or "").strip()
         if not url or url in vistos:
             continue
-
-        g_norm = remover_acentos(grupo).lower()
-        if bloqueados and any(b in g_norm for b in bloqueados):
-            continue
-
         vistos.add(url)
-        nome = re.sub(r"\s+", " ", (item.get("nome") or "Sem Nome").strip())
-        macro = classificar_macro(nome, grupo, url, forcar_streams, grupos_adultos)
 
-        dept_slug = slug(grupo)
-        dept_slug = aliases.get(dept_slug, dept_slug)
+        grupo_original = re.sub(r"\s+", " ", (it.get("grupo") or "Geral").strip()) or "Geral"
+        nome = re.sub(r"\s+", " ", (it.get("nome") or "Sem Nome").strip())
+        macro = detectar_macro(grupo_original, url)
+
+        serie_nome = ""
+        temporada = ""
+        if macro == "series":
+            serie_nome, temporada = extrair_serie_e_temporada(nome)
 
         sinopse = ""
-        if hab_sinopse and macro in ("filmes", "series"):
-            titulo_limpo = limpar_titulo(nome)
-            chave = f"{macro}:{titulo_limpo.lower()}"
-            if titulo_limpo:
-                entrada = cache.get(chave)
-                expirado = entrada and entrada.get("miss") and (agora - int(entrada.get("ts", 0)) > ttl_seg)
-                if (entrada is None or expirado) and consultas < tmdb_max:
-                    texto = buscar_tmdb(titulo_limpo, macro)
-                    cache[chave] = {"texto": texto, "ts": agora, "miss": not bool(texto)}
-                    entrada = cache[chave]
-                    consultas += 1
-                if entrada:
-                    sinopse = (entrada.get("texto") or "").strip()
-                    if max_chars > 0 and len(sinopse) > max_chars:
-                        sinopse = sinopse[: max_chars - 1].rstrip() + "…"
+        if macro in ("filmes", "series") and TMDB_API_KEY:
+            titulo = serie_nome if macro == "series" else limpar_titulo_tmdb(nome)
+            chave = f"{macro}:{norm(titulo)}"
+            entry = cache.get(chave)
+            if titulo and (entry is None or (entry.get("miss") and agora - entry.get("ts", 0) > ttl)) and consultas < TMDB_MAX:
+                texto = buscar_tmdb(titulo, "tv" if macro == "series" else "movie")
+                entry = {"texto": texto, "ts": agora, "miss": not bool(texto)}
+                cache[chave] = entry
+                consultas += 1
+            if entry:
+                sinopse = (entry.get("texto") or "")[:max_chars]
 
-        normalizados.append({
-            "nome": nome,
+        saida.append({
             "macro": macro,
-            "grupo": grupo,
-            "departamento": dept_slug,
-            "serie_nome": extrair_nome_serie(nome) if macro == "series" else "",
-            "letra": slug_letra(nome),
-            "logo": item.get("logo", ""),
+            "categoria": grupo_original,
+            "serie": serie_nome,
+            "temporada": temporada,
+            "nome": nome,
+            "logo": it.get("logo", ""),
             "sinopse": sinopse,
             "url": url,
         })
 
-    if consultas > 0:
-        salvar_cache(cache)
+    if consultas:
+        CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        CACHE_PATH.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    (TMP_DIR / "normalizado.json").write_text(
-        json.dumps(normalizados, ensure_ascii=False),
-        encoding="utf-8",
-    )
-    print(f"Normalizados: {len(normalizados)} (novas consultas TMDB: {consultas}).")
+    (TMP_DIR / "normalizado.json").write_text(json.dumps(saida, ensure_ascii=False), encoding="utf-8")
+    print(f"OK: {len(saida)} itens | novas sinopses: {consultas}")
 
 
 if __name__ == "__main__":
