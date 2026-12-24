@@ -14,6 +14,7 @@
     "modo": "macro_agrupado_v2",
     "limite_por_categoria": 500,
     "min_itens_letra": 2,
+    "max_series_arquivos_por_letra": 200,
     "incluir_adultos_no_raiz": false
   },
   "filtros": {
@@ -29,5 +30,13 @@
       "filmes e series",
       "filmes e séries"
     ]
+  },
+  "departamentos_alias": {
+    "filmes_lancamentos": "lancamentos",
+    "filmes_4k": "filmes",
+    "filmes_fhd": "filmes",
+    "filmes_dublados": "filmes",
+    "series_novelas": "novelas",
+    "canais_abertos": "abertos"
   }
 }
