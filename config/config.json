@@ -1,6 +1,6 @@
 {
-  "fonte_nome": "fonte-principal",
-  "base_url_pages": "https://aandradem.github.io/iptv-fonte-principal",
+  "catalogo_nome": "catalogo",
+  "base_url_pages": "https://aandradem.github.io/catalogo",
   "sinopse": {
     "habilitado": true,
     "tmdb_max_por_execucao": 80,
@@ -11,5 +11,8 @@
   "particionamento": {
     "modo": "categoria_letra",
     "limite_por_categoria": 500
+  },
+  "filtros": {
+    "bloquear_grupos": ["xxx", "adult", "porn", "sex", "+18", "hentai"]
   }
 }
