@@ -1,162 +1,1202 @@
 {
-  "series:sportv 1": "",
-  "series:sportv 2": "",
-  "series:sportv 3": "",
-  "series:caze tv 1 hd¹": "",
-  "series:caze tv 1 hd²": "",
-  "series:caze tv 1 hd³": "",
-  "series:caze tv 1 hd⁴": "",
-  "series:caze tv 2 hd¹": "",
-  "series:caze tv 2 hd²": "",
-  "series:caze tv 2 hd³": "",
-  "series:caze tv 2 hd⁴": "",
-  "series:caze tv 3 hd¹": "",
-  "series:caze tv 3 hd²": "",
-  "series:caze tv 3 hd³": "",
-  "series:caze tv 3 hd⁴": "",
-  "series:caze tv 4 hd¹": "",
-  "series:caze tv 4 hd³": "",
-  "series:caze tv 5 hd¹": "",
-  "series:caze tv 6 hd¹": "",
-  "series:caze tv 7 hd¹": "",
-  "series:caze tv 8 hd¹": "",
-  "movie:a&e": "",
-  "movie:amc": "",
-  "movie:axn": "",
-  "movie:canal brasil": "",
-  "movie:canal sony": "",
-  "movie:cinemax": "",
-  "movie:film&arts": "",
-  "movie:megapix": "",
-  "movie:space": "",
-  "movie:studio universal": "",
-  "movie:syfy": "",
-  "movie:tcm": "",
-  "movie:tnt": "",
-  "movie:tnt séries": "",
-  "movie:universal channel": "",
-  "movie:universal premiere": "",
-  "movie:warner channel": "",
-  "movie:paramount channel": "",
-  "movie:cine 01": "",
-  "movie:cine 02": "",
-  "movie:cine 03": "",
-  "movie:cine 04": "",
-  "movie:cine 05": "",
-  "movie:cine 06": "",
-  "movie:cine 07": "",
-  "movie:cine 08": "",
-  "movie:cine 09": "",
-  "movie:runtime ação": "",
-  "movie:runtime cine espanto": "",
-  "movie:runtime comédia": "",
-  "movie:runtime crime": "",
-  "movie:runtime família": "",
-  "movie:runtime romance": "",
-  "movie:runtime tv & filmes": "",
-  "series:caze tv 5 hd³": "",
-  "series:sport tv +": "",
-  "series:sport tv 01": "",
-  "series:sport tv 02": "",
-  "series:sport tv 03": "",
-  "series:sport tv 04": "",
-  "series:sport tv 05": "",
-  "series:sport tv 06": "",
-  "series:a grande conquista": "",
-  "series:a grande familia": "",
-  "series:amor na selva": "",
-  "series:aquela doenca com c": "",
-  "series:babylon 5": "",
-  "series:chapolin colorado": "",
-  "series:me salva dessa": "",
-  "series:os trapalhoes": "",
-  "series:sai de baixo": "",
-  "series:sitio do picapau amarelo": "",
-  "series:tv colosso": "",
-  "series:the voice brasil": "",
-  "series:troca de esposas": "",
-  "series:um maluco no pedaco": "",
-  "series:vai que cola": "",
-  "series:vidrados": "",
-  "series:a tormenta": "",
-  "series:agentes da s h i e l d da marvel": "",
-  "series:alef l": "",
-  "series:arcanjo renegado": "",
-  "series:ate onde ela vai": "",
-  "series:battlestar galactica": "",
-  "series:batwheels": "",
-  "series:better call saul": "",
-  "series:black mirror": "",
-  "series:briarpatch": "",
-  "series:chuck norris o homem da lei": "",
-  "series:darkwing duck": "",
-  "series:debris": "",
-  "series:defiance": "",
-  "series:devs": "",
-  "series:everwood uma segunda chance": "",
-  "series:fire country": "",
-  "series:furia no transito": "",
-  "series:game of thrones": "",
-  "series:hitori no shita the outcast l": "",
-  "series:kenan e kel": "",
-  "series:la casa de papel": "",
-  "series:lost": "",
-  "series:louco por voce": "",
-  "series:marasli o protetor": "",
-  "series:marvel - demolidor": "",
-  "series:meu nome e farah": "",
-  "series:mindhunter": "",
-  "series:narcos": "",
-  "series:o domo de vidro": "",
-  "series:o jogo da piramide": "",
-  "series:o negociador": "",
-  "series:o rastreador": "",
-  "series:origem": "",
-  "series:ozark": "",
-  "series:pacificador l": "",
-  "series:please put them on takamine san l": "",
-  "series:preacher": "",
-  "series:prison break": "",
-  "series:projeto lazaro": "",
-  "series:roma ascensao e queda de um imperio": "",
-  "series:shadowhunters instrumentos mortais": "",
-  "series:sherlock": "",
-  "series:sintonia": "",
-  "series:somos os que tiveram sorte": "",
-  "series:stranger things": "",
-  "series:ted a serie": "",
-  "series:teen wolf": "",
-  "series:the crown": "",
-  "series:the son": "",
-  "series:the walking dead daryl dixon": "",
-  "series:the winter king l": "",
-  "series:the witcher": "",
-  "series:those about to die l": "",
-  "series:um espiao infiltrado": "",
-  "series:umamusume cinderella gray l": "",
-  "series:vis a vis": "",
-  "movie:cinema drama": "",
-  "movie:cinema lacamentos": "",
-  "movie:cinema acao": "",
-  "movie:cinema comedia": "",
-  "movie:cinema epicos": "",
-  "movie:cinema ficcao": "",
-  "movie:cinema misterio investigacao": "",
-  "movie:quando os homens são maus": "",
-  "movie:mulher maravilha": "",
-  "movie:chumbo quente": "",
-  "movie:nos": "",
-  "movie:o cavaleiro de azul": "",
-  "movie:glória e derrota": "",
-  "movie:what's a nice girl like you...?": "",
-  "movie:missão beverly hills": "",
-  "movie:na escola da vida": "",
-  "movie:drogas nunca mais": "",
-  "movie:the blue lightning": "",
-  "movie:eu vi o que você fez e sei quem você é": "",
-  "movie:assassinato no mississipi": "",
-  "movie:the caine mutiny court-martial": "",
-  "movie:os pássaros 2: o ataque final": "",
-  "movie:pulso zero": "",
-  "movie:a próxima vítima": ""
+  "series:sportv 1": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sportv 2": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sportv 3": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 1 hd¹": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 1 hd²": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 1 hd³": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 1 hd⁴": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 2 hd¹": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 2 hd²": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 2 hd³": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 2 hd⁴": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 3 hd¹": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 3 hd²": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 3 hd³": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 3 hd⁴": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 4 hd¹": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 4 hd³": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 5 hd¹": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 6 hd¹": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 7 hd¹": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 8 hd¹": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:a&e": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:amc": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:axn": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:canal brasil": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:canal sony": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cinemax": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:film&arts": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:megapix": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:space": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:studio universal": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:syfy": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:tcm": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:tnt": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:tnt séries": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:universal channel": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:universal premiere": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:warner channel": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:paramount channel": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cine 01": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cine 02": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cine 03": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cine 04": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cine 05": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cine 06": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cine 07": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cine 08": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cine 09": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:runtime ação": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:runtime cine espanto": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:runtime comédia": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:runtime crime": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:runtime família": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:runtime romance": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:runtime tv & filmes": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:caze tv 5 hd³": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sport tv +": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sport tv 01": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sport tv 02": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sport tv 03": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sport tv 04": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sport tv 05": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sport tv 06": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:a grande conquista": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:a grande familia": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:amor na selva": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:aquela doenca com c": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:babylon 5": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:chapolin colorado": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:me salva dessa": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:os trapalhoes": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sai de baixo": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sitio do picapau amarelo": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:tv colosso": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:the voice brasil": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:troca de esposas": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:um maluco no pedaco": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:vai que cola": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:vidrados": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:a tormenta": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:agentes da s h i e l d da marvel": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:alef l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:arcanjo renegado": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:ate onde ela vai": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:battlestar galactica": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:batwheels": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:better call saul": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:black mirror": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:briarpatch": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:chuck norris o homem da lei": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:darkwing duck": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:debris": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:defiance": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:devs": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:everwood uma segunda chance": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:fire country": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:furia no transito": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:game of thrones": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:hitori no shita the outcast l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:kenan e kel": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:la casa de papel": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:lost": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:louco por voce": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:marasli o protetor": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:marvel - demolidor": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:meu nome e farah": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:mindhunter": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:narcos": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:o domo de vidro": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:o jogo da piramide": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:o negociador": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:o rastreador": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:origem": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:ozark": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:pacificador l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:please put them on takamine san l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:preacher": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:prison break": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:projeto lazaro": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:roma ascensao e queda de um imperio": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:shadowhunters instrumentos mortais": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sherlock": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sintonia": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:somos os que tiveram sorte": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:stranger things": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:ted a serie": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:teen wolf": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:the crown": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:the son": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:the walking dead daryl dixon": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:the winter king l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:the witcher": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:those about to die l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:um espiao infiltrado": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:umamusume cinderella gray l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:vis a vis": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cinema drama": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cinema lacamentos": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cinema acao": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cinema comedia": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cinema epicos": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cinema ficcao": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:cinema misterio investigacao": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:quando os homens são maus": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:mulher maravilha": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:chumbo quente": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:nos": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:o cavaleiro de azul": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:glória e derrota": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:what's a nice girl like you...?": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:missão beverly hills": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:na escola da vida": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:drogas nunca mais": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:the blue lightning": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:eu vi o que você fez e sei quem você é": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:assassinato no mississipi": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:the caine mutiny court-martial": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:os pássaros 2: o ataque final": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:pulso zero": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "movie:a próxima vítima": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:100 coisas para fazer antes de virar zumbi": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:ataque dos titas": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:baki hanma": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:beyblade x": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:black clover": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:bleach": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:blue lock": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:chainsaw man": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:cowboy bebop": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:dan da dan": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:death note": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:demon lord retry l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:demon slayer kimetsu no yaiba l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:digimon adventure": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:digimon savers": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:digimon tamers": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:dororo l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:dr stone": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:dragon ball daima": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:dragon ball gt": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:dragon ball super": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:dragon ball z": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:dragon quest the adventure of dai l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:edens zero": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:fairy tail": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:fire force": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:frieren e a jornada para o alem l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:fumetsu no anata e": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:goblin slayer": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:haikyu": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:hells paradise l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:hunter x hunter": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:inuyasha": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:jojos bizarre adventure": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:jujutsu kaisen": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:kaiju no 8": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:kakegurui twin": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:kotaro vai morar sozinho": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:level e": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:lord of mysteries l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:mf ghost l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:mob psycho 100": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:my hero academia vigilantes": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:naruto classico": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:naruto shippuden": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:neon genesis evangelion 1995": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:one piece l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:one punch man": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:os cavaleiros do zodiaco saint seiya": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:overlord": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:parasyte the maxim l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:platinum end": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:pluto 2024 l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:pokemon horizontes a serie": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:rezero starting life in another world l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:record of ragnarok": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sakamoto days": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sailor moon": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sandy e junior": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:scott pilgrim a serie": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:shaman king": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:shurato": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sin nanatsu no taizai": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:solo leveling l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:soul eater": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:spy x family l": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:super crooks": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:super cubo": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:super dragon ball heroes": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:super onze ares no tenbin": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:sword art online": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:to be hero x": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:the rising of the shield hero": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:the seven deadly sins os quatro cavaleiros do apocalipse": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:tokyo ghoul": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:tokyo revengers": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:vinland saga": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:yu-gi-oh": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "series:yu yu hakusho": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  },
+  "filmes:cinema drama": {
+    "texto": "",
+    "ts": 1798124331,
+    "miss": true
+  }
 }
