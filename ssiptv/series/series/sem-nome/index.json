@@ -1,0 +1,10 @@
+{
+  "serie": "Sem Nome",
+  "categoria": "Séries",
+  "temporadas": {
+    "Temporada 04": {
+      "quantidade": 4,
+      "url": "https://aandradem.github.io/catalogo/ssiptv/series/series/sem-nome/t04.m3u"
+    }
+  }
+}

@@ -1,7 +1,0 @@
-#EXTM3U
-#EXTINF:-1 group-title="filmes_acao",filmes_acao (2)
-https://aandradem.github.io/catalogo/streams/k/filmes_acao.m3u
-#EXTINF:-1 group-title="filmes_ficcao_cientifica",filmes_ficcao_cientifica (1)
-https://aandradem.github.io/catalogo/streams/k/filmes_ficcao_cientifica.m3u
-#EXTINF:-1 group-title="series",series (49)
-https://aandradem.github.io/catalogo/streams/k/series.m3u

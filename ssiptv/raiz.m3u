@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="Catalogo",Streams
+https://aandradem.github.io/catalogo/ssiptv/streams/index.m3u
+#EXTINF:-1 group-title="Catalogo",Filmes
+https://aandradem.github.io/catalogo/ssiptv/filmes/index.m3u
+#EXTINF:-1 group-title="Catalogo",Series
+https://aandradem.github.io/catalogo/ssiptv/series/index.m3u

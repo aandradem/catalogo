@@ -1,0 +1,10 @@
+{
+  "serie": "Doraemon",
+  "categoria": "Séries",
+  "temporadas": {
+    "Temporada 02": {
+      "quantidade": 50,
+      "url": "https://aandradem.github.io/catalogo/ssiptv/series/series/doraemon/t02.m3u"
+    }
+  }
+}

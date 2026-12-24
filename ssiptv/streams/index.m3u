@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 group-title="streams",Filmes (1)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes.m3u
+#EXTINF:-1 group-title="streams",Filmes - Animação (2)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-animacao.m3u
+#EXTINF:-1 group-title="streams",Filmes - Aventura (2)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-aventura.m3u
+#EXTINF:-1 group-title="streams",Filmes - Ação (7)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-acao.m3u
+#EXTINF:-1 group-title="streams",Filmes - Comédia (6)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-comedia.m3u
+#EXTINF:-1 group-title="streams",Filmes - Crime (1)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-crime.m3u
+#EXTINF:-1 group-title="streams",Filmes - Documentário (2)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-documentario.m3u
+#EXTINF:-1 group-title="streams",Filmes - Drama (5)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-drama.m3u
+#EXTINF:-1 group-title="streams",Filmes - Fantasia (4)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-fantasia.m3u
+#EXTINF:-1 group-title="streams",Filmes - Ficção científica (2)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-ficcao-cientifica.m3u
+#EXTINF:-1 group-title="streams",Filmes - Guerra (1)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-guerra.m3u
+#EXTINF:-1 group-title="streams",Filmes - Música (1)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-musica.m3u
+#EXTINF:-1 group-title="streams",Filmes - Romance (1)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-romance.m3u
+#EXTINF:-1 group-title="streams",Filmes - Terror (5)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-terror.m3u
+#EXTINF:-1 group-title="streams",Filmes - Thriller (1)
+https://aandradem.github.io/catalogo/ssiptv/streams/filmes-thriller.m3u
+#EXTINF:-1 group-title="streams",Séries (500)
+https://aandradem.github.io/catalogo/ssiptv/streams/series.m3u

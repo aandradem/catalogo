@@ -1,0 +1,25 @@
+{
+  "repositorio": "aandradem/catalogo",
+  "atualizado_em": "2026-12-24 17:55 UTC",
+  "totais": {
+    "itens_unicos": 274514,
+    "duplicatas_ignoradas": 0,
+    "categorias_streams": 16,
+    "categorias_filmes": 20,
+    "categorias_series": 1,
+    "series_titulos": 219923,
+    "categorias_adultos": 0
+  },
+  "urls": {
+    "raiz_m3u": "https://aandradem.github.io/catalogo/ssiptv/raiz.m3u",
+    "manifest_json": "https://aandradem.github.io/catalogo/ssiptv/manifest.json",
+    "lista_geral_m3u": "https://aandradem.github.io/catalogo/lista_geral.m3u",
+    "snapshot_json": "https://aandradem.github.io/catalogo/data/snapshot_catalogo.json",
+    "saude_vod_json": "https://aandradem.github.io/catalogo/data/saude_vod.json",
+    "capas_cache_json": "https://aandradem.github.io/catalogo/data/capas_cache.json",
+    "colecoes_txt": "https://aandradem.github.io/catalogo/colecoes.txt",
+    "colecoes_json": "https://aandradem.github.io/catalogo/data/colecoes.json",
+    "atualizacoes_txt": "https://aandradem.github.io/catalogo/atualizacoes.txt",
+    "guia_txt": "https://aandradem.github.io/catalogo/guia.txt"
+  }
+}

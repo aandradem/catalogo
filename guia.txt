@@ -1,0 +1,12 @@
+CATALOGO: aandradem/catalogo
+ATUALIZADO: 2026-12-24 17:55 UTC
+
+RAIZ SS IPTV:   https://aandradem.github.io/catalogo/ssiptv/raiz.m3u
+MANIFEST:       https://aandradem.github.io/catalogo/ssiptv/manifest.json
+LISTA GERAL:    https://aandradem.github.io/catalogo/lista_geral.m3u
+SNAPSHOT:       https://aandradem.github.io/catalogo/data/snapshot_catalogo.json
+SAUDE VOD:      https://aandradem.github.io/catalogo/data/saude_vod.json
+CAPAS CACHE:    https://aandradem.github.io/catalogo/data/capas_cache.json
+COLECOES (TSV): https://aandradem.github.io/catalogo/colecoes.txt
+COLECOES (JSON):https://aandradem.github.io/catalogo/data/colecoes.json
+ATUALIZACOES:   https://aandradem.github.io/catalogo/atualizacoes.txt

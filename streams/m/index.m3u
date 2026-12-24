@@ -1,9 +1,0 @@
-#EXTM3U
-#EXTINF:-1 group-title="filmes_comedia",filmes_comedia (1)
-https://aandradem.github.io/catalogo/streams/m/filmes_comedia.m3u
-#EXTINF:-1 group-title="filmes_terror",filmes_terror (1)
-https://aandradem.github.io/catalogo/streams/m/filmes_terror.m3u
-#EXTINF:-1 group-title="filmes_thriller",filmes_thriller (1)
-https://aandradem.github.io/catalogo/streams/m/filmes_thriller.m3u
-#EXTINF:-1 group-title="series",series (126)
-https://aandradem.github.io/catalogo/streams/m/series.m3u

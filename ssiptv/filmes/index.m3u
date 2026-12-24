@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 group-title="filmes",Filmes (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Animação (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-animacao.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Aventura (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-aventura.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Ação (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-acao.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Cinema TV (331)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-cinema-tv.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Comédia (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-comedia.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Crime (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-crime.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Documentário (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-documentario.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Drama (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-drama.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Família (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-familia.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Fantasia (406)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-fantasia.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Faroeste (242)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-faroeste.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Ficção científica (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-ficcao-cientifica.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Guerra (200)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-guerra.m3u
+#EXTINF:-1 group-title="filmes",Filmes - História (172)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-historia.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Mistério (280)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-misterio.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Música (271)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-musica.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Romance (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-romance.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Terror (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-terror.m3u
+#EXTINF:-1 group-title="filmes",Filmes - Thriller (500)
+https://aandradem.github.io/catalogo/ssiptv/filmes/filmes-thriller.m3u
