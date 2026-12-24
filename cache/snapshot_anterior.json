@@ -1,14 +1,14 @@
 {
   "repositorio": "aandradem/catalogo",
-  "atualizado_em": "2026-12-24 17:55 UTC",
+  "atualizado_em": "2026-12-24 18:42 UTC",
   "totais": {
-    "itens_unicos": 274514,
+    "itens_unicos": 620662,
     "duplicatas_ignoradas": 0,
-    "categorias_streams": 16,
-    "categorias_filmes": 20,
-    "categorias_series": 1,
-    "series_titulos": 219923,
-    "categorias_adultos": 0
+    "categorias_streams": 70,
+    "categorias_filmes": 43,
+    "categorias_series": 21,
+    "series_titulos": 512286,
+    "categorias_adultos": 4
   },
   "urls": {
     "raiz_m3u": "https://aandradem.github.io/catalogo/ssiptv/raiz.m3u",
