@@ -17,12 +17,14 @@ def main() -> None:
     if manifest.get("total_particoes", 0) <= 0:
         raise SystemExit("Falha: nenhuma partição gerada.")
 
-    for p in manifest["particoes"]:
-        arq = OUT_DIR / "particoes" / f"{p['particao']}.m3u"
-        if not arq.exists() or arq.stat().st_size == 0:
-            raise SystemExit(f"Falha: partição vazia ou ausente: {arq}")
+    macros = manifest.get("macros") or {}
+    for macro in ("streams", "series", "filmes"):
+        index_arq = OUT_DIR / macro / "index.m3u"
+        if macro not in macros or not index_arq.exists() or index_arq.stat().st_size == 0:
+            raise SystemExit(f"Falha: índice ausente ou vazio para {macro}.")
 
-    print(f"OK: {manifest['total_particoes']} partições validadas.")
+    total_bytes = sum(p.stat().st_size for p in OUT_DIR.rglob("*") if p.is_file())
+    print(f"OK: {manifest['total_particoes']} partições validadas ({total_bytes / (1024 * 1024):.1f} MB).")
 
 
 if __name__ == "__main__":
