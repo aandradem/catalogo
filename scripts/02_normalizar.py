@@ -35,11 +35,21 @@ def limpar_titulo(nome: str) -> str:
     return re.sub(r"\s+", " ", nome).strip()
 
 
-def classificar_macro(nome: str, grupo: str, url: str, forcar_streams: set[str]) -> str:
+def extrair_nome_serie(nome: str) -> str:
+    base = limpar_titulo(nome)
+    base = re.sub(r"(?i)\b(s\d{1,2}\s*e\d{1,3}|temporada\s*\d+|ep\.?\s*\d+|\d+x\d+)\b.*$", "", base)
+    base = re.sub(r"[-–:|]+$", "", base).strip()
+    return base or "Serie Sem Nome"
+
+
+def classificar_macro(nome: str, grupo: str, url: str, forcar_streams: set[str], grupos_adultos: tuple[str, ...]) -> str:
     g_low = remover_acentos(grupo).lower().strip()
+    n_low = remover_acentos(nome).lower().strip()
     u_low = (url or "").lower()
 
-    if g_low in forcar_streams or ".m3u8" in u_low or "/live/" in u_low:
+    if grupos_adultos and any(a in g_low or a in n_low for a in grupos_adultos):
+        return "adultos"
+    if g_low in forcar_streams or any(f in g_low for f in forcar_streams) or ".m3u8" in u_low or "/live/" in u_low:
         return "streams"
     if any(k in g_low for k in ("serie", "série", "temporada", "episodio", "episódio", "novela", "dorama", "anime")):
         return "series"
