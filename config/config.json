@@ -1,5 +1,6 @@
 {
   "catalogo_nome": "catalogo",
+  "fonte_nome": "catalogo",
   "base_url_pages": "https://aandradem.github.io/catalogo",
   "sinopse": {
     "habilitado": true,
