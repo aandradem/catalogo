@@ -3,212 +3,300 @@ import re
 import shutil
 import unicodedata
 from collections import defaultdict
+from datetime import datetime, timezone
 from pathlib import Path
 
 TMP_DIR = Path(".tmp")
 OUT_DIR = Path("dist-pages")
+SSIPTV_DIR = OUT_DIR / "ssiptv"
+DATA_DIR = OUT_DIR / "data"
+LOGOS_DIR = Path("logos")
 
 
 def slug(texto: str) -> str:
     txt = unicodedata.normalize("NFKD", texto or "")
     txt = "".join(c for c in txt if not unicodedata.combining(c)).lower()
-    s = re.sub(r"[^a-z0-9]+", "_", txt).strip("_")
+    s = re.sub(r"[^a-z0-9]+", "-", txt).strip("-")
     return s or "geral"
 
 
-def chave_ordenacao(nome: str) -> str:
-    txt = unicodedata.normalize("NFKD", nome or "")
-    txt = "".join(c for c in txt if not unicodedata.combining(c)).lower()
-    txt = re.sub(r"\b(4k|uhd|fhd|hd|sd|dub|dublado|leg|legendado)\b", "", txt)
-    return re.sub(r"\s+", " ", txt).strip()
+def chave_logo_local(nome: str, grupo: str) -> str:
+    if not LOGOS_DIR.exists():
+        return ""
+    candidatos = [slug(nome).replace("-", "_"), slug(grupo).replace("-", "_")]
+    for base in candidatos:
+        for ext in (".png", ".jpg", ".jpeg", ".webp"):
+            arq = LOGOS_DIR / f"{base}{ext}"
+            if arq.exists():
+                return f"logos/{arq.name}"
+    return ""
 
 
-def escrever_m3u(caminho: Path, lista: list[dict], inc_desc: bool) -> None:
+def gravar_m3u(caminho: Path, lista: list[dict], grupo_padrao: str) -> None:
     caminho.parent.mkdir(parents=True, exist_ok=True)
     linhas = ["#EXTM3U"]
     for it in lista:
         nome = it.get("nome", "Sem Nome")
         sinopse = (it.get("sinopse") or "").strip()
-        titulo_exibido = f"{nome} — {sinopse}" if sinopse else nome
-        linhas.append(
-            f'#EXTINF:-1 tvg-logo="{it.get("logo", "")}" group-title="{it.get("grupo", "Geral")}",{titulo_exibido}'
-        )
-        if inc_desc and sinopse:
-            linhas.append(f"#EXTVLCOPT:program-title={nome}")
+        titulo = f"{nome} — {sinopse}" if sinopse else nome
+        logo = it.get("logo_resolvida") or it.get("logo") or ""
+        linhas.append(f'#EXTINF:-1 tvg-logo="{logo}" group-title="{grupo_padrao}",{titulo}')
         linhas.append(it["url"])
     caminho.write_text("\n".join(linhas) + "\n", encoding="utf-8")
+
+
+def carregar_snapshot_anterior() -> dict:
+    # Mantém compatibilidade caso o workflow restaure cache/snapshot_anterior.json
+    prev = Path("cache/snapshot_anterior.json")
+    if prev.exists():
+        try:
+            return json.loads(prev.read_text(encoding="utf-8"))
+        except Exception:
+            return {}
+    return {}
 
 
 def main() -> None:
     cfg_path = Path("config/config.json")
     cfg = json.loads(cfg_path.read_text(encoding="utf-8")) if cfg_path.exists() else {}
 
-    catalogo_nome = cfg.get("catalogo_nome") or cfg.get("fonte_nome") or "catalogo"
-    base_url = (cfg.get("base_url_pages") or "https://aandradem.github.io/catalogo").rstrip("/")
-    part_cfg = cfg.get("particionamento", {})
-    limite = int(part_cfg.get("limite_por_categoria", 500))
-    max_series_files = int(part_cfg.get("max_series_arquivos_por_letra", 200))
-    incluir_adultos_raiz = bool(part_cfg.get("incluir_adultos_no_raiz", False))
-    inc_desc = bool(cfg.get("sinopse", {}).get("incluir_description", False))
+    repo_owner = cfg.get("repo_owner", "aandradem")
+    repo_nome = cfg.get("catalogo_nome") or cfg.get("fonte_nome") or "catalogo"
+    base_url = (cfg.get("base_url_pages") or f"https://{repo_owner}.github.io/{repo_nome}").rstrip("/")
+    limite = int(cfg.get("particionamento", {}).get("limite_por_categoria", 500))
+    incluir_adultos_raiz = bool(cfg.get("particionamento", {}).get("incluir_adultos_no_raiz", False))
 
     itens = json.loads((TMP_DIR / "normalizado.json").read_text(encoding="utf-8"))
+    agora_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
     if OUT_DIR.exists():
         shutil.rmtree(OUT_DIR)
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    (SSIPTV_DIR / "filmes").mkdir(parents=True, exist_ok=True)
+    (SSIPTV_DIR / "series").mkdir(parents=True, exist_ok=True)
+    (SSIPTV_DIR / "streams").mkdir(parents=True, exist_ok=True)
+    (SSIPTV_DIR / "adultos").mkdir(parents=True, exist_ok=True)
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-    streams_tree = defaultdict(lambda: defaultdict(list))
-    filmes_tree = defaultdict(lambda: defaultdict(list))
-    series_tree = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
-    adultos_tree = defaultdict(lambda: defaultdict(list))
+    # Preserva _headers e logos/ se existirem na raiz do repo
+    if Path("_headers").exists():
+        shutil.copy2("_headers", OUT_DIR / "_headers")
+    if LOGOS_DIR.exists():
+        shutil.copytree(LOGOS_DIR, OUT_DIR / "logos", dirs_exist_ok=True)
+
+    capas_cache = {}
+    streams = defaultdict(list)
+    filmes = defaultdict(list)
+    adultos = defaultdict(list)
+    series = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
+
+    sem_sinopse_vod = 0
+    series_avulsas = 0
+    urls_vistas = set()
+    duplicatas = 0
 
     for it in itens:
+        url = (it.get("url") or "").strip()
+        if url in urls_vistas:
+            duplicatas += 1
+            continue
+        urls_vistas.add(url)
+
         macro = it.get("macro", "streams")
-        cat = it.get("departamento", "geral")
-        letra = it.get("letra", "0-9")
+        cat = it.get("categoria") or "Geral"
+        nome = it.get("nome") or "Sem Nome"
 
-        if macro == "adultos":
-            if len(adultos_tree[cat][letra]) < limite:
-                adultos_tree[cat][letra].append(it)
+        logo_local = chave_logo_local(nome, cat)
+        logo_ext = (it.get("logo") or "").strip()
+        logo_final = f"{base_url}/{logo_local}" if logo_local else logo_ext
+        it["logo_resolvida"] = logo_final
+
+        chave_capa = slug(nome)
+        if logo_final and chave_capa not in capas_cache:
+            capas_cache[chave_capa] = logo_final
+
+        if macro in ("filmes", "series") and not (it.get("sinopse") or "").strip():
+            sem_sinopse_vod += 1
+
+        if macro == "streams":
+            if len(streams[cat]) < limite:
+                streams[cat].append(it)
         elif macro == "filmes":
-            if len(filmes_tree[cat][letra]) < limite:
-                filmes_tree[cat][letra].append(it)
+            if len(filmes[cat]) < limite:
+                filmes[cat].append(it)
+        elif macro == "adultos":
+            if len(adultos[cat]) < limite:
+                adultos[cat].append(it)
         elif macro == "series":
-            serie_nome = it.get("serie_nome") or "Serie Sem Nome"
-            if len(series_tree[cat][letra][serie_nome]) < limite:
-                series_tree[cat][letra][serie_nome].append(it)
-        else:
-            if len(streams_tree[letra][cat]) < limite:
-                streams_tree[letra][cat].append(it)
+            serie = it.get("serie") or "Sem Nome"
+            temp = it.get("temporada") or "Avulsos"
+            if temp == "Avulsos":
+                series_avulsas += 1
+            if len(series[cat][serie][temp]) < limite:
+                series[cat][serie][temp].append(it)
 
-    manifest_estrutura = {"streams": {}, "filmes": {}, "series": {}, "adultos": {}}
-    raiz_linhas = ["#EXTM3U"]
-    total_particoes = 0
-
-    # 1. STREAMS: letra -> categoria
-    streams_idx = ["#EXTM3U"]
-    for letra in sorted(streams_tree.keys()):
-        letra_idx = ["#EXTM3U"]
-        manifest_estrutura["streams"][letra] = {}
-        for cat in sorted(streams_tree[letra].keys()):
-            lista = sorted(streams_tree[letra][cat], key=lambda x: chave_ordenacao(x.get("nome", "")))
-            rel = f"streams/{letra}/{cat}.m3u"
-            escrever_m3u(OUT_DIR / rel, lista, inc_desc)
-            url = f"{base_url}/{rel}"
-            letra_idx.append(f'#EXTINF:-1 group-title="{cat}",{cat} ({len(lista)})')
-            letra_idx.append(url)
-            manifest_estrutura["streams"][letra][cat] = {"quantidade": len(lista), "url": url}
-            total_particoes += 1
-        rel_idx = f"streams/{letra}/index.m3u"
-        (OUT_DIR / rel_idx).write_text("\n".join(letra_idx) + "\n", encoding="utf-8")
-        streams_idx.append(f'#EXTINF:-1 group-title="streams",{letra.upper()}')
-        streams_idx.append(f"{base_url}/{rel_idx}")
-    (OUT_DIR / "streams/index.m3u").write_text("\n".join(streams_idx) + "\n", encoding="utf-8")
-    raiz_linhas += ['#EXTINF:-1 group-title="Catalogo",STREAMS', f"{base_url}/streams/index.m3u"]
-
-    # 2. FILMES: categoria -> letra
-    filmes_idx = ["#EXTM3U"]
-    for cat in sorted(filmes_tree.keys()):
-        cat_idx = ["#EXTM3U"]
-        manifest_estrutura["filmes"][cat] = {}
-        for letra in sorted(filmes_tree[cat].keys()):
-            lista = sorted(filmes_tree[cat][letra], key=lambda x: chave_ordenacao(x.get("nome", "")))
-            rel = f"filmes/{cat}/{letra}.m3u"
-            escrever_m3u(OUT_DIR / rel, lista, inc_desc)
-            url = f"{base_url}/{rel}"
-            cat_idx.append(f'#EXTINF:-1 group-title="{cat}",{letra.upper()} ({len(lista)})')
-            cat_idx.append(url)
-            manifest_estrutura["filmes"][cat][letra] = {"quantidade": len(lista), "url": url}
-            total_particoes += 1
-        rel_idx = f"filmes/{cat}/index.m3u"
-        (OUT_DIR / rel_idx).write_text("\n".join(cat_idx) + "\n", encoding="utf-8")
-        filmes_idx.append(f'#EXTINF:-1 group-title="filmes",{cat}')
-        filmes_idx.append(f"{base_url}/{rel_idx}")
-    (OUT_DIR / "filmes/index.m3u").write_text("\n".join(filmes_idx) + "\n", encoding="utf-8")
-    raiz_linhas += ['#EXTINF:-1 group-title="Catalogo",FILMES', f"{base_url}/filmes/index.m3u"]
-
-    # 3. SERIES: categoria -> letra -> serie (com avulsos.m3u se exceder teto)
-    series_idx = ["#EXTM3U"]
-    for cat in sorted(series_tree.keys()):
-        cat_idx = ["#EXTM3U"]
-        manifest_estrutura["series"][cat] = {}
-        for letra in sorted(series_tree[cat].keys()):
-            letra_idx = ["#EXTM3U"]
-            manifest_estrutura["series"][cat][letra] = {}
-            series_ordenadas = sorted(series_tree[cat][letra].keys(), key=chave_ordenacao)
-            avulsos = []
-
-            for idx_s, serie_nome in enumerate(series_ordenadas):
-                lista = sorted(series_tree[cat][letra][serie_nome], key=lambda x: chave_ordenacao(x.get("nome", "")))
-                if idx_s >= max_series_files:
-                    avulsos.extend(lista)
-                    continue
-                s_slug = slug(serie_nome)
-                rel = f"series/{cat}/{letra}/{s_slug}.m3u"
-                escrever_m3u(OUT_DIR / rel, lista, inc_desc)
-                url = f"{base_url}/{rel}"
-                letra_idx.append(f'#EXTINF:-1 group-title="{serie_nome}",{serie_nome} ({len(lista)})')
-                letra_idx.append(url)
-                manifest_estrutura["series"][cat][letra][serie_nome] = {"quantidade": len(lista), "url": url}
-                total_particoes += 1
-
-            if avulsos:
-                rel_av = f"series/{cat}/{letra}/avulsos.m3u"
-                escrever_m3u(OUT_DIR / rel_av, avulsos[:limite], inc_desc)
-                url_av = f"{base_url}/{rel_av}"
-                letra_idx.append(f'#EXTINF:-1 group-title="avulsos",AVULSOS ({len(avulsos[:limite])})')
-                letra_idx.append(url_av)
-                manifest_estrutura["series"][cat][letra]["avulsos"] = {"quantidade": len(avulsos[:limite]), "url": url_av}
-                total_particoes += 1
-
-            rel_letra_idx = f"series/{cat}/{letra}/index.m3u"
-            (OUT_DIR / rel_letra_idx).write_text("\n".join(letra_idx) + "\n", encoding="utf-8")
-            cat_idx.append(f'#EXTINF:-1 group-title="{cat}",{letra.upper()}')
-            cat_idx.append(f"{base_url}/{rel_letra_idx}")
-        rel_cat_idx = f"series/{cat}/index.m3u"
-        (OUT_DIR / rel_cat_idx).write_text("\n".join(cat_idx) + "\n", encoding="utf-8")
-        series_idx.append(f'#EXTINF:-1 group-title="series",{cat}')
-        series_idx.append(f"{base_url}/{rel_cat_idx}")
-    (OUT_DIR / "series/index.m3u").write_text("\n".join(series_idx) + "\n", encoding="utf-8")
-    raiz_linhas += ['#EXTINF:-1 group-title="Catalogo",SERIES', f"{base_url}/series/index.m3u"]
-
-    # 4. ADULTOS: pasta separada
-    adultos_idx = ["#EXTM3U"]
-    for cat in sorted(adultos_tree.keys()):
-        cat_idx = ["#EXTM3U"]
-        manifest_estrutura["adultos"][cat] = {}
-        for letra in sorted(adultos_tree[cat].keys()):
-            lista = sorted(adultos_tree[cat][letra], key=lambda x: chave_ordenacao(x.get("nome", "")))
-            rel = f"adultos/{cat}/{letra}.m3u"
-            escrever_m3u(OUT_DIR / rel, lista, inc_desc)
-            url = f"{base_url}/{rel}"
-            cat_idx.append(f'#EXTINF:-1 group-title="{cat}",{letra.upper()} ({len(lista)})')
-            cat_idx.append(url)
-            manifest_estrutura["adultos"][cat][letra] = {"quantidade": len(lista), "url": url}
-            total_particoes += 1
-        rel_idx = f"adultos/{cat}/index.m3u"
-        (OUT_DIR / rel_idx).write_text("\n".join(cat_idx) + "\n", encoding="utf-8")
-        adultos_idx.append(f'#EXTINF:-1 group-title="adultos",{cat}')
-        adultos_idx.append(f"{base_url}/{rel_idx}")
-    (OUT_DIR / "adultos/index.m3u").write_text("\n".join(adultos_idx) + "\n", encoding="utf-8")
-    if incluir_adultos_raiz:
-        raiz_linhas += ['#EXTINF:-1 group-title="Adultos",ADULTOS', f"{base_url}/adultos/index.m3u"]
-
-    (OUT_DIR / "raiz.m3u").write_text("\n".join(raiz_linhas) + "\n", encoding="utf-8")
     manifest = {
-        "catalogo": catalogo_nome,
-        "total_itens": len(itens),
-        "total_particoes": total_particoes,
-        "macros": {
-            "streams": f"{base_url}/streams/index.m3u",
-            "filmes": f"{base_url}/filmes/index.m3u",
-            "series": f"{base_url}/series/index.m3u",
-            "adultos": f"{base_url}/adultos/index.m3u",
-        },
-        "estrutura": manifest_estrutura,
+        "repositorio": f"{repo_owner}/{repo_nome}",
+        "atualizado_em": agora_iso,
+        "base_url": base_url,
+        "streams": {},
+        "filmes": {},
+        "series": {},
+        "adultos": {},
     }
-    (OUT_DIR / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Geradas {total_particoes} partições (streams, filmes, series, adultos).")
+    lista_geral = ["#EXTM3U"]
+    raiz_ssiptv = ["#EXTM3U"]
+
+    # 1. STREAMS
+    idx_streams = ["#EXTM3U"]
+    for cat in sorted(streams.keys(), key=str.lower):
+        lista = sorted(streams[cat], key=lambda x: x["nome"].lower())
+        rel = f"ssiptv/streams/{slug(cat)}.m3u"
+        gravar_m3u(OUT_DIR / rel, lista, cat)
+        url = f"{base_url}/{rel}"
+        manifest["streams"][cat] = {"quantidade": len(lista), "url": url}
+        idx_streams += [f'#EXTINF:-1 group-title="streams",{cat} ({len(lista)})', url]
+        lista_geral += [f'#EXTINF:-1 group-title="Streams",{cat} ({len(lista)})', url]
+    (SSIPTV_DIR / "streams/index.m3u").write_text("\n".join(idx_streams) + "\n", encoding="utf-8")
+    raiz_ssiptv += ['#EXTINF:-1 group-title="Catalogo",Streams', f"{base_url}/ssiptv/streams/index.m3u"]
+
+    # 2. FILMES
+    idx_filmes = ["#EXTM3U"]
+    for cat in sorted(filmes.keys(), key=str.lower):
+        lista = sorted(filmes[cat], key=lambda x: x["nome"].lower())
+        rel = f"ssiptv/filmes/{slug(cat)}.m3u"
+        gravar_m3u(OUT_DIR / rel, lista, cat)
+        url = f"{base_url}/{rel}"
+        manifest["filmes"][cat] = {"quantidade": len(lista), "url": url}
+        idx_filmes += [f'#EXTINF:-1 group-title="filmes",{cat} ({len(lista)})', url]
+        lista_geral += [f'#EXTINF:-1 group-title="Filmes",{cat} ({len(lista)})', url]
+    (SSIPTV_DIR / "filmes/index.m3u").write_text("\n".join(idx_filmes) + "\n", encoding="utf-8")
+    raiz_ssiptv += ['#EXTINF:-1 group-title="Catalogo",Filmes', f"{base_url}/ssiptv/filmes/index.m3u"]
+
+    # 3. SERIES: categoria -> nome -> temporada + index.json
+    idx_series = ["#EXTM3U"]
+    total_series_titulos = 0
+    for cat in sorted(series.keys(), key=str.lower):
+        cat_slug = slug(cat)
+        manifest["series"][cat] = {}
+        idx_cat = ["#EXTM3U"]
+        for serie in sorted(series[cat].keys(), key=str.lower):
+            total_series_titulos += 1
+            serie_slug = slug(serie)
+            manifest["series"][cat][serie] = {}
+            idx_serie = ["#EXTM3U"]
+            serie_json = {"serie": serie, "categoria": cat, "temporadas": {}}
+
+            for temp in sorted(series[cat][serie].keys(), key=str.lower):
+                lista = sorted(series[cat][serie][temp], key=lambda x: x["nome"].lower())
+                temp_slug = slug(temp).replace("temporada-", "t")
+                rel = f"ssiptv/series/{cat_slug}/{serie_slug}/{temp_slug}.m3u"
+                gravar_m3u(OUT_DIR / rel, lista, f"{serie} - {temp}")
+                url = f"{base_url}/{rel}"
+                manifest["series"][cat][serie][temp] = {"quantidade": len(lista), "url": url}
+                serie_json["temporadas"][temp] = {"quantidade": len(lista), "url": url}
+                idx_serie += [f'#EXTINF:-1 group-title="{serie}",{temp} ({len(lista)})', url]
+
+            serie_dir = SSIPTV_DIR / "series" / cat_slug / serie_slug
+            (serie_dir / "index.json").write_text(json.dumps(serie_json, ensure_ascii=False, indent=2), encoding="utf-8")
+            (serie_dir / "index.m3u").write_text("\n".join(idx_serie) + "\n", encoding="utf-8")
+            idx_cat += [f'#EXTINF:-1 group-title="{cat}",{serie}', f"{base_url}/ssiptv/series/{cat_slug}/{serie_slug}/index.m3u"]
+
+        cat_dir = SSIPTV_DIR / "series" / cat_slug
+        (cat_dir / "index.m3u").write_text("\n".join(idx_cat) + "\n", encoding="utf-8")
+        idx_series += [f'#EXTINF:-1 group-title="series",{cat}', f"{base_url}/ssiptv/series/{cat_slug}/index.m3u"]
+    (SSIPTV_DIR / "series/index.m3u").write_text("\n".join(idx_series) + "\n", encoding="utf-8")
+    raiz_ssiptv += ['#EXTINF:-1 group-title="Catalogo",Series', f"{base_url}/ssiptv/series/index.m3u"]
+
+    # 4. ADULTOS: categoria intacta em pasta própria
+    idx_adultos = ["#EXTM3U"]
+    for cat in sorted(adultos.keys(), key=str.lower):
+        lista = sorted(adultos[cat], key=lambda x: x["nome"].lower())
+        rel = f"ssiptv/adultos/{slug(cat)}.m3u"
+        gravar_m3u(OUT_DIR / rel, lista, cat)
+        url = f"{base_url}/{rel}"
+        manifest["adultos"][cat] = {"quantidade": len(lista), "url": url}
+        idx_adultos += [f'#EXTINF:-1 group-title="adultos",{cat} ({len(lista)})', url]
+    (SSIPTV_DIR / "adultos/index.m3u").write_text("\n".join(idx_adultos) + "\n", encoding="utf-8")
+    if incluir_adultos_raiz:
+        raiz_ssiptv += ['#EXTINF:-1 group-title="Adultos",Adultos', f"{base_url}/ssiptv/adultos/index.m3u"]
+
+    # Arquivos principais
+    (SSIPTV_DIR / "raiz.m3u").write_text("\n".join(raiz_ssiptv) + "\n", encoding="utf-8")
+    (SSIPTV_DIR / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    (OUT_DIR / "lista_geral.m3u").write_text("\n".join(lista_geral) + "\n", encoding="utf-8")
+
+    # snapshot_catalogo.json
+    snapshot = {
+        "repositorio": f"{repo_owner}/{repo_nome}",
+        "atualizado_em": agora_iso,
+        "totais": {
+            "itens_unicos": len(urls_vistas),
+            "duplicatas_ignoradas": duplicatas,
+            "categorias_streams": len(manifest["streams"]),
+            "categorias_filmes": len(manifest["filmes"]),
+            "categorias_series": len(manifest["series"]),
+            "series_titulos": total_series_titulos,
+            "categorias_adultos": len(manifest["adultos"]),
+        },
+        "urls": {
+            "raiz_m3u": f"{base_url}/ssiptv/raiz.m3u",
+            "manifest_json": f"{base_url}/ssiptv/manifest.json",
+            "lista_geral_m3u": f"{base_url}/lista_geral.m3u",
+            "snapshot_json": f"{base_url}/data/snapshot_catalogo.json",
+            "saude_vod_json": f"{base_url}/data/saude_vod.json",
+            "capas_cache_json": f"{base_url}/data/capas_cache.json",
+            "atualizacoes_txt": f"{base_url}/atualizacoes.txt",
+            "guia_txt": f"{base_url}/guia.txt",
+        },
+    }
+    (DATA_DIR / "snapshot_catalogo.json").write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # saude_vod.json
+    saude_vod = {
+        "atualizado_em": agora_iso,
+        "total_filmes_categorias": len(manifest["filmes"]),
+        "total_series_categorias": len(manifest["series"]),
+        "total_series_titulos": total_series_titulos,
+        "itens_vod_sem_sinopse": sem_sinopse_vod,
+        "episodios_sem_temporada_avulsos": series_avulsas,
+        "duplicatas_removidas": duplicatas,
+    }
+    (DATA_DIR / "saude_vod.json").write_text(json.dumps(saude_vod, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # capas_cache.json
+    (DATA_DIR / "capas_cache.json").write_text(json.dumps(capas_cache, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # atualizacoes.txt (comparativo com snapshot anterior, se existir)
+    anterior = carregar_snapshot_anterior()
+    prev_totais = anterior.get("totais", {})
+    delta_itens = len(urls_vistas) - int(prev_totais.get("itens_unicos", len(urls_vistas)))
+    atualizacoes_txt = "\n".join([
+        f"[{agora_iso}] repositorio={repo_owner}/{repo_nome}",
+        f"itens_unicos={len(urls_vistas)} (delta={delta_itens:+d})",
+        f"streams={len(manifest['streams'])} | filmes={len(manifest['filmes'])} | series={total_series_titulos} | adultos={len(manifest['adultos'])}",
+        f"vod_sem_sinopse={sem_sinopse_vod} | avulsos={series_avulsas} | duplicatas={duplicatas}",
+    ]) + "\n"
+    (OUT_DIR / "atualizacoes.txt").write_text(atualizacoes_txt, encoding="utf-8")
+
+    # guia.txt
+    guia_txt = "\n".join([
+        f"CATALOGO: {repo_owner}/{repo_nome}",
+        f"ATUALIZADO: {agora_iso}",
+        "",
+        f"RAIZ SS IPTV: {base_url}/ssiptv/raiz.m3u",
+        f"MANIFEST:     {base_url}/ssiptv/manifest.json",
+        f"LISTA GERAL:  {base_url}/lista_geral.m3u",
+        f"SNAPSHOT:     {base_url}/data/snapshot_catalogo.json",
+        f"SAUDE VOD:    {base_url}/data/saude_vod.json",
+        f"CAPAS CACHE:  {base_url}/data/capas_cache.json",
+        f"ATUALIZACOES: {base_url}/atualizacoes.txt",
+    ]) + "\n"
+    (OUT_DIR / "guia.txt").write_text(guia_txt, encoding="utf-8")
+
+    # Salva snapshot leve para o próximo delta no cache/
+    Path("cache").mkdir(parents=True, exist_ok=True)
+    Path("cache/snapshot_anterior.json").write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"OK: {len(urls_vistas)} itens únicos em {base_url}")
 
 
 if __name__ == "__main__":
