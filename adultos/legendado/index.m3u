@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 group-title="legendado",A (5)
+https://aandradem.github.io/catalogo/adultos/legendado/a.m3u
+#EXTINF:-1 group-title="legendado",H (2)
+https://aandradem.github.io/catalogo/adultos/legendado/h.m3u
+#EXTINF:-1 group-title="legendado",O (4)
+https://aandradem.github.io/catalogo/adultos/legendado/o.m3u
+#EXTINF:-1 group-title="legendado",P (1)
+https://aandradem.github.io/catalogo/adultos/legendado/p.m3u
+#EXTINF:-1 group-title="legendado",S (6)
+https://aandradem.github.io/catalogo/adultos/legendado/s.m3u
+#EXTINF:-1 group-title="legendado",T (3)
+https://aandradem.github.io/catalogo/adultos/legendado/t.m3u
+#EXTINF:-1 group-title="legendado",U (1)
+https://aandradem.github.io/catalogo/adultos/legendado/u.m3u
+#EXTINF:-1 group-title="legendado",V (1)
+https://aandradem.github.io/catalogo/adultos/legendado/v.m3u

@@ -1,0 +1,35 @@
+#EXTM3U
+#EXTINF:-1 group-title="24h_animes",24h_animes (1)
+https://aandradem.github.io/catalogo/streams/g/24h_animes.m3u
+#EXTINF:-1 group-title="24h_comedia",24h_comedia (1)
+https://aandradem.github.io/catalogo/streams/g/24h_comedia.m3u
+#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (4)
+https://aandradem.github.io/catalogo/streams/g/24h_desenhos.m3u
+#EXTINF:-1 group-title="24h_series",24h_series (1)
+https://aandradem.github.io/catalogo/streams/g/24h_series.m3u
+#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (500)
+https://aandradem.github.io/catalogo/streams/g/animacao_animacao.m3u
+#EXTINF:-1 group-title="canais_4k",canais_4k (3)
+https://aandradem.github.io/catalogo/streams/g/canais_4k.m3u
+#EXTINF:-1 group-title="esportes",esportes (2)
+https://aandradem.github.io/catalogo/streams/g/esportes.m3u
+#EXTINF:-1 group-title="globo_capitais",globo_capitais (71)
+https://aandradem.github.io/catalogo/streams/g/globo_capitais.m3u
+#EXTINF:-1 group-title="globo_centro_oeste",globo_centro_oeste (36)
+https://aandradem.github.io/catalogo/streams/g/globo_centro_oeste.m3u
+#EXTINF:-1 group-title="globo_nordeste",globo_nordeste (36)
+https://aandradem.github.io/catalogo/streams/g/globo_nordeste.m3u
+#EXTINF:-1 group-title="globo_norte",globo_norte (36)
+https://aandradem.github.io/catalogo/streams/g/globo_norte.m3u
+#EXTINF:-1 group-title="globo_sudeste",globo_sudeste (61)
+https://aandradem.github.io/catalogo/streams/g/globo_sudeste.m3u
+#EXTINF:-1 group-title="globo_sul",globo_sul (66)
+https://aandradem.github.io/catalogo/streams/g/globo_sul.m3u
+#EXTINF:-1 group-title="infantil",infantil (6)
+https://aandradem.github.io/catalogo/streams/g/infantil.m3u
+#EXTINF:-1 group-title="noticias",noticias (3)
+https://aandradem.github.io/catalogo/streams/g/noticias.m3u
+#EXTINF:-1 group-title="portugal_canais_abertos",portugal_canais_abertos (1)
+https://aandradem.github.io/catalogo/streams/g/portugal_canais_abertos.m3u
+#EXTINF:-1 group-title="variedades",variedades (3)
+https://aandradem.github.io/catalogo/streams/g/variedades.m3u

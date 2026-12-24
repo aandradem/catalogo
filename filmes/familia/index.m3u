@@ -31,8 +31,6 @@ https://aandradem.github.io/catalogo/filmes/familia/m.m3u
 https://aandradem.github.io/catalogo/filmes/familia/n.m3u
 #EXTINF:-1 group-title="familia",O (180)
 https://aandradem.github.io/catalogo/filmes/familia/o.m3u
-#EXTINF:-1 group-title="familia",OUTROS (2)
-https://aandradem.github.io/catalogo/filmes/familia/outros.m3u
 #EXTINF:-1 group-title="familia",P (75)
 https://aandradem.github.io/catalogo/filmes/familia/p.m3u
 #EXTINF:-1 group-title="familia",Q (12)
@@ -47,5 +45,7 @@ https://aandradem.github.io/catalogo/filmes/familia/t.m3u
 https://aandradem.github.io/catalogo/filmes/familia/u.m3u
 #EXTINF:-1 group-title="familia",V (15)
 https://aandradem.github.io/catalogo/filmes/familia/v.m3u
+#EXTINF:-1 group-title="familia",X (2)
+https://aandradem.github.io/catalogo/filmes/familia/x.m3u
 #EXTINF:-1 group-title="familia",Z (7)
 https://aandradem.github.io/catalogo/filmes/familia/z.m3u

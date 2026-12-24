@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="24h_animes",24h_animes (2)
+https://aandradem.github.io/catalogo/streams/y/24h_animes.m3u
+#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (1)
+https://aandradem.github.io/catalogo/streams/y/24h_desenhos.m3u
+#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (59)
+https://aandradem.github.io/catalogo/streams/y/animacao_animacao.m3u

@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 group-title="24h_animes",24h_animes (2)
+https://aandradem.github.io/catalogo/streams/r/24h_animes.m3u
+#EXTINF:-1 group-title="24h_dc_comics",24h_dc_comics (1)
+https://aandradem.github.io/catalogo/streams/r/24h_dc_comics.m3u
+#EXTINF:-1 group-title="24h_discovery",24h_discovery (1)
+https://aandradem.github.io/catalogo/streams/r/24h_discovery.m3u
+#EXTINF:-1 group-title="24h_series",24h_series (1)
+https://aandradem.github.io/catalogo/streams/r/24h_series.m3u
+#EXTINF:-1 group-title="abertos",abertos (13)
+https://aandradem.github.io/catalogo/streams/r/abertos.m3u
+#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (461)
+https://aandradem.github.io/catalogo/streams/r/animacao_animacao.m3u
+#EXTINF:-1 group-title="canais_4k",canais_4k (1)
+https://aandradem.github.io/catalogo/streams/r/canais_4k.m3u
+#EXTINF:-1 group-title="filmes_e_series",filmes_e_series (7)
+https://aandradem.github.io/catalogo/streams/r/filmes_e_series.m3u
+#EXTINF:-1 group-title="noticias",noticias (3)
+https://aandradem.github.io/catalogo/streams/r/noticias.m3u
+#EXTINF:-1 group-title="portugal_canais_abertos",portugal_canais_abertos (8)
+https://aandradem.github.io/catalogo/streams/r/portugal_canais_abertos.m3u
+#EXTINF:-1 group-title="portugal_esportes",portugal_esportes (3)
+https://aandradem.github.io/catalogo/streams/r/portugal_esportes.m3u
+#EXTINF:-1 group-title="portugal_noticias",portugal_noticias (2)
+https://aandradem.github.io/catalogo/streams/r/portugal_noticias.m3u
+#EXTINF:-1 group-title="radios",radios (6)
+https://aandradem.github.io/catalogo/streams/r/radios.m3u
+#EXTINF:-1 group-title="record",record (83)
+https://aandradem.github.io/catalogo/streams/r/record.m3u
+#EXTINF:-1 group-title="religiosos",religiosos (10)
+https://aandradem.github.io/catalogo/streams/r/religiosos.m3u
+#EXTINF:-1 group-title="variedades",variedades (1)
+https://aandradem.github.io/catalogo/streams/r/variedades.m3u

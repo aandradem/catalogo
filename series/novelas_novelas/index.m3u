@@ -1,33 +1,33 @@
 #EXTM3U
-#EXTINF:-1 group-title="novelas_novelas",A (500)
-https://aandradem.github.io/catalogo/series/novelas_novelas/a.m3u
-#EXTINF:-1 group-title="novelas_novelas",B (20)
-https://aandradem.github.io/catalogo/series/novelas_novelas/b.m3u
-#EXTINF:-1 group-title="novelas_novelas",C (344)
-https://aandradem.github.io/catalogo/series/novelas_novelas/c.m3u
-#EXTINF:-1 group-title="novelas_novelas",D (326)
-https://aandradem.github.io/catalogo/series/novelas_novelas/d.m3u
-#EXTINF:-1 group-title="novelas_novelas",E (262)
-https://aandradem.github.io/catalogo/series/novelas_novelas/e.m3u
-#EXTINF:-1 group-title="novelas_novelas",F (84)
-https://aandradem.github.io/catalogo/series/novelas_novelas/f.m3u
-#EXTINF:-1 group-title="novelas_novelas",G (194)
-https://aandradem.github.io/catalogo/series/novelas_novelas/g.m3u
-#EXTINF:-1 group-title="novelas_novelas",K (80)
-https://aandradem.github.io/catalogo/series/novelas_novelas/k.m3u
-#EXTINF:-1 group-title="novelas_novelas",M (26)
-https://aandradem.github.io/catalogo/series/novelas_novelas/m.m3u
-#EXTINF:-1 group-title="novelas_novelas",N (13)
-https://aandradem.github.io/catalogo/series/novelas_novelas/n.m3u
-#EXTINF:-1 group-title="novelas_novelas",O (280)
-https://aandradem.github.io/catalogo/series/novelas_novelas/o.m3u
-#EXTINF:-1 group-title="novelas_novelas",P (100)
-https://aandradem.github.io/catalogo/series/novelas_novelas/p.m3u
-#EXTINF:-1 group-title="novelas_novelas",Q (13)
-https://aandradem.github.io/catalogo/series/novelas_novelas/q.m3u
-#EXTINF:-1 group-title="novelas_novelas",R (91)
-https://aandradem.github.io/catalogo/series/novelas_novelas/r.m3u
-#EXTINF:-1 group-title="novelas_novelas",S (500)
-https://aandradem.github.io/catalogo/series/novelas_novelas/s.m3u
-#EXTINF:-1 group-title="novelas_novelas",V (163)
-https://aandradem.github.io/catalogo/series/novelas_novelas/v.m3u
+#EXTINF:-1 group-title="novelas_novelas",A
+https://aandradem.github.io/catalogo/series/novelas_novelas/a/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",B
+https://aandradem.github.io/catalogo/series/novelas_novelas/b/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",C
+https://aandradem.github.io/catalogo/series/novelas_novelas/c/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",D
+https://aandradem.github.io/catalogo/series/novelas_novelas/d/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",E
+https://aandradem.github.io/catalogo/series/novelas_novelas/e/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",F
+https://aandradem.github.io/catalogo/series/novelas_novelas/f/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",G
+https://aandradem.github.io/catalogo/series/novelas_novelas/g/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",K
+https://aandradem.github.io/catalogo/series/novelas_novelas/k/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",M
+https://aandradem.github.io/catalogo/series/novelas_novelas/m/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",N
+https://aandradem.github.io/catalogo/series/novelas_novelas/n/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",O
+https://aandradem.github.io/catalogo/series/novelas_novelas/o/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",P
+https://aandradem.github.io/catalogo/series/novelas_novelas/p/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",Q
+https://aandradem.github.io/catalogo/series/novelas_novelas/q/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",R
+https://aandradem.github.io/catalogo/series/novelas_novelas/r/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",S
+https://aandradem.github.io/catalogo/series/novelas_novelas/s/index.m3u
+#EXTINF:-1 group-title="novelas_novelas",V
+https://aandradem.github.io/catalogo/series/novelas_novelas/v/index.m3u

@@ -15,7 +15,7 @@ https://aandradem.github.io/catalogo/filmes/drama/e.m3u
 https://aandradem.github.io/catalogo/filmes/drama/f.m3u
 #EXTINF:-1 group-title="drama",G (31)
 https://aandradem.github.io/catalogo/filmes/drama/g.m3u
-#EXTINF:-1 group-title="drama",H (33)
+#EXTINF:-1 group-title="drama",H (32)
 https://aandradem.github.io/catalogo/filmes/drama/h.m3u
 #EXTINF:-1 group-title="drama",I (21)
 https://aandradem.github.io/catalogo/filmes/drama/i.m3u
@@ -31,15 +31,13 @@ https://aandradem.github.io/catalogo/filmes/drama/m.m3u
 https://aandradem.github.io/catalogo/filmes/drama/n.m3u
 #EXTINF:-1 group-title="drama",O (249)
 https://aandradem.github.io/catalogo/filmes/drama/o.m3u
-#EXTINF:-1 group-title="drama",OUTROS (4)
-https://aandradem.github.io/catalogo/filmes/drama/outros.m3u
 #EXTINF:-1 group-title="drama",P (85)
 https://aandradem.github.io/catalogo/filmes/drama/p.m3u
 #EXTINF:-1 group-title="drama",Q (30)
 https://aandradem.github.io/catalogo/filmes/drama/q.m3u
 #EXTINF:-1 group-title="drama",R (54)
 https://aandradem.github.io/catalogo/filmes/drama/r.m3u
-#EXTINF:-1 group-title="drama",S (97)
+#EXTINF:-1 group-title="drama",S (95)
 https://aandradem.github.io/catalogo/filmes/drama/s.m3u
 #EXTINF:-1 group-title="drama",T (84)
 https://aandradem.github.io/catalogo/filmes/drama/t.m3u
@@ -49,3 +47,7 @@ https://aandradem.github.io/catalogo/filmes/drama/u.m3u
 https://aandradem.github.io/catalogo/filmes/drama/v.m3u
 #EXTINF:-1 group-title="drama",W (6)
 https://aandradem.github.io/catalogo/filmes/drama/w.m3u
+#EXTINF:-1 group-title="drama",Y (2)
+https://aandradem.github.io/catalogo/filmes/drama/y.m3u
+#EXTINF:-1 group-title="drama",Z (2)
+https://aandradem.github.io/catalogo/filmes/drama/z.m3u

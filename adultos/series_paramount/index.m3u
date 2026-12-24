@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="series_paramount",R (1)
+https://aandradem.github.io/catalogo/adultos/series_paramount/r.m3u
+#EXTINF:-1 group-title="series_paramount",S (8)
+https://aandradem.github.io/catalogo/adultos/series_paramount/s.m3u

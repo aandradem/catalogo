@@ -1,23 +1,23 @@
 #EXTM3U
-#EXTINF:-1 group-title="series_brasil_paralelo",A (23)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/a.m3u
-#EXTINF:-1 group-title="series_brasil_paralelo",B (10)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/b.m3u
-#EXTINF:-1 group-title="series_brasil_paralelo",C (6)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/c.m3u
-#EXTINF:-1 group-title="series_brasil_paralelo",E (3)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/e.m3u
-#EXTINF:-1 group-title="series_brasil_paralelo",F (3)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/f.m3u
-#EXTINF:-1 group-title="series_brasil_paralelo",H (9)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/h.m3u
-#EXTINF:-1 group-title="series_brasil_paralelo",I (46)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/i.m3u
-#EXTINF:-1 group-title="series_brasil_paralelo",L (3)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/l.m3u
-#EXTINF:-1 group-title="series_brasil_paralelo",O (16)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/o.m3u
-#EXTINF:-1 group-title="series_brasil_paralelo",OUTROS (2)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/outros.m3u
-#EXTINF:-1 group-title="series_brasil_paralelo",P (3)
-https://aandradem.github.io/catalogo/series/series_brasil_paralelo/p.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",A
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/a/index.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",B
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/b/index.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",C
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/c/index.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",E
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/e/index.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",F
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/f/index.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",H
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/h/index.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",I
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/i/index.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",L
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/l/index.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",O
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/o/index.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",P
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/p/index.m3u
+#EXTINF:-1 group-title="series_brasil_paralelo",U
+https://aandradem.github.io/catalogo/series/series_brasil_paralelo/u/index.m3u

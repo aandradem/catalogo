@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 group-title="24h_animes",24h_animes (1)
+https://aandradem.github.io/catalogo/streams/a/24h_animes.m3u
+#EXTINF:-1 group-title="24h_comedia",24h_comedia (3)
+https://aandradem.github.io/catalogo/streams/a/24h_comedia.m3u
+#EXTINF:-1 group-title="24h_dc_comics",24h_dc_comics (1)
+https://aandradem.github.io/catalogo/streams/a/24h_dc_comics.m3u
+#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (17)
+https://aandradem.github.io/catalogo/streams/a/24h_desenhos.m3u
+#EXTINF:-1 group-title="24h_discovery",24h_discovery (3)
+https://aandradem.github.io/catalogo/streams/a/24h_discovery.m3u
+#EXTINF:-1 group-title="24h_programas_de_tv",24h_programas_de_tv (4)
+https://aandradem.github.io/catalogo/streams/a/24h_programas_de_tv.m3u
+#EXTINF:-1 group-title="24h_series",24h_series (5)
+https://aandradem.github.io/catalogo/streams/a/24h_series.m3u
+#EXTINF:-1 group-title="24h_shows",24h_shows (1)
+https://aandradem.github.io/catalogo/streams/a/24h_shows.m3u
+#EXTINF:-1 group-title="a_fazenda_18",a_fazenda_18 (14)
+https://aandradem.github.io/catalogo/streams/a/a_fazenda_18.m3u
+#EXTINF:-1 group-title="abertos",abertos (2)
+https://aandradem.github.io/catalogo/streams/a/abertos.m3u
+#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (500)
+https://aandradem.github.io/catalogo/streams/a/animacao_animacao.m3u
+#EXTINF:-1 group-title="canais_4k",canais_4k (2)
+https://aandradem.github.io/catalogo/streams/a/canais_4k.m3u
+#EXTINF:-1 group-title="canais_legendados",canais_legendados (3)
+https://aandradem.github.io/catalogo/streams/a/canais_legendados.m3u
+#EXTINF:-1 group-title="documentarios",documentarios (6)
+https://aandradem.github.io/catalogo/streams/a/documentarios.m3u
+#EXTINF:-1 group-title="esportes",esportes (2)
+https://aandradem.github.io/catalogo/streams/a/esportes.m3u
+#EXTINF:-1 group-title="filmes_e_series",filmes_e_series (9)
+https://aandradem.github.io/catalogo/streams/a/filmes_e_series.m3u
+#EXTINF:-1 group-title="portugal_variedades",portugal_variedades (4)
+https://aandradem.github.io/catalogo/streams/a/portugal_variedades.m3u
+#EXTINF:-1 group-title="radios",radios (2)
+https://aandradem.github.io/catalogo/streams/a/radios.m3u

@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 group-title="24h_animes",24h_animes (3)
+https://aandradem.github.io/catalogo/streams/k/24h_animes.m3u
+#EXTINF:-1 group-title="24h_comedia",24h_comedia (1)
+https://aandradem.github.io/catalogo/streams/k/24h_comedia.m3u
+#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (1)
+https://aandradem.github.io/catalogo/streams/k/24h_desenhos.m3u
+#EXTINF:-1 group-title="24h_series",24h_series (1)
+https://aandradem.github.io/catalogo/streams/k/24h_series.m3u
+#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (500)
+https://aandradem.github.io/catalogo/streams/k/animacao_animacao.m3u
+#EXTINF:-1 group-title="portugal_esportes",portugal_esportes (1)
+https://aandradem.github.io/catalogo/streams/k/portugal_esportes.m3u
+#EXTINF:-1 group-title="radios",radios (1)
+https://aandradem.github.io/catalogo/streams/k/radios.m3u

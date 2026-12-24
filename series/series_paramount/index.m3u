@@ -1,51 +1,51 @@
 #EXTM3U
-#EXTINF:-1 group-title="series_paramount",A (500)
-https://aandradem.github.io/catalogo/series/series_paramount/a.m3u
-#EXTINF:-1 group-title="series_paramount",B (234)
-https://aandradem.github.io/catalogo/series/series_paramount/b.m3u
-#EXTINF:-1 group-title="series_paramount",C (500)
-https://aandradem.github.io/catalogo/series/series_paramount/c.m3u
-#EXTINF:-1 group-title="series_paramount",D (384)
-https://aandradem.github.io/catalogo/series/series_paramount/d.m3u
-#EXTINF:-1 group-title="series_paramount",E (69)
-https://aandradem.github.io/catalogo/series/series_paramount/e.m3u
-#EXTINF:-1 group-title="series_paramount",F (458)
-https://aandradem.github.io/catalogo/series/series_paramount/f.m3u
-#EXTINF:-1 group-title="series_paramount",G (75)
-https://aandradem.github.io/catalogo/series/series_paramount/g.m3u
-#EXTINF:-1 group-title="series_paramount",H (256)
-https://aandradem.github.io/catalogo/series/series_paramount/h.m3u
-#EXTINF:-1 group-title="series_paramount",I (232)
-https://aandradem.github.io/catalogo/series/series_paramount/i.m3u
-#EXTINF:-1 group-title="series_paramount",J (150)
-https://aandradem.github.io/catalogo/series/series_paramount/j.m3u
-#EXTINF:-1 group-title="series_paramount",K (60)
-https://aandradem.github.io/catalogo/series/series_paramount/k.m3u
-#EXTINF:-1 group-title="series_paramount",L (89)
-https://aandradem.github.io/catalogo/series/series_paramount/l.m3u
-#EXTINF:-1 group-title="series_paramount",M (421)
-https://aandradem.github.io/catalogo/series/series_paramount/m.m3u
-#EXTINF:-1 group-title="series_paramount",N (500)
-https://aandradem.github.io/catalogo/series/series_paramount/n.m3u
-#EXTINF:-1 group-title="series_paramount",O (393)
-https://aandradem.github.io/catalogo/series/series_paramount/o.m3u
-#EXTINF:-1 group-title="series_paramount",P (61)
-https://aandradem.github.io/catalogo/series/series_paramount/p.m3u
-#EXTINF:-1 group-title="series_paramount",Q (6)
-https://aandradem.github.io/catalogo/series/series_paramount/q.m3u
-#EXTINF:-1 group-title="series_paramount",R (328)
-https://aandradem.github.io/catalogo/series/series_paramount/r.m3u
-#EXTINF:-1 group-title="series_paramount",S (500)
-https://aandradem.github.io/catalogo/series/series_paramount/s.m3u
-#EXTINF:-1 group-title="series_paramount",T (492)
-https://aandradem.github.io/catalogo/series/series_paramount/t.m3u
-#EXTINF:-1 group-title="series_paramount",U (57)
-https://aandradem.github.io/catalogo/series/series_paramount/u.m3u
-#EXTINF:-1 group-title="series_paramount",V (13)
-https://aandradem.github.io/catalogo/series/series_paramount/v.m3u
-#EXTINF:-1 group-title="series_paramount",W (6)
-https://aandradem.github.io/catalogo/series/series_paramount/w.m3u
-#EXTINF:-1 group-title="series_paramount",Y (4)
-https://aandradem.github.io/catalogo/series/series_paramount/y.m3u
-#EXTINF:-1 group-title="series_paramount",Z (10)
-https://aandradem.github.io/catalogo/series/series_paramount/z.m3u
+#EXTINF:-1 group-title="series_paramount",A
+https://aandradem.github.io/catalogo/series/series_paramount/a/index.m3u
+#EXTINF:-1 group-title="series_paramount",B
+https://aandradem.github.io/catalogo/series/series_paramount/b/index.m3u
+#EXTINF:-1 group-title="series_paramount",C
+https://aandradem.github.io/catalogo/series/series_paramount/c/index.m3u
+#EXTINF:-1 group-title="series_paramount",D
+https://aandradem.github.io/catalogo/series/series_paramount/d/index.m3u
+#EXTINF:-1 group-title="series_paramount",E
+https://aandradem.github.io/catalogo/series/series_paramount/e/index.m3u
+#EXTINF:-1 group-title="series_paramount",F
+https://aandradem.github.io/catalogo/series/series_paramount/f/index.m3u
+#EXTINF:-1 group-title="series_paramount",G
+https://aandradem.github.io/catalogo/series/series_paramount/g/index.m3u
+#EXTINF:-1 group-title="series_paramount",H
+https://aandradem.github.io/catalogo/series/series_paramount/h/index.m3u
+#EXTINF:-1 group-title="series_paramount",I
+https://aandradem.github.io/catalogo/series/series_paramount/i/index.m3u
+#EXTINF:-1 group-title="series_paramount",J
+https://aandradem.github.io/catalogo/series/series_paramount/j/index.m3u
+#EXTINF:-1 group-title="series_paramount",K
+https://aandradem.github.io/catalogo/series/series_paramount/k/index.m3u
+#EXTINF:-1 group-title="series_paramount",L
+https://aandradem.github.io/catalogo/series/series_paramount/l/index.m3u
+#EXTINF:-1 group-title="series_paramount",M
+https://aandradem.github.io/catalogo/series/series_paramount/m/index.m3u
+#EXTINF:-1 group-title="series_paramount",N
+https://aandradem.github.io/catalogo/series/series_paramount/n/index.m3u
+#EXTINF:-1 group-title="series_paramount",O
+https://aandradem.github.io/catalogo/series/series_paramount/o/index.m3u
+#EXTINF:-1 group-title="series_paramount",P
+https://aandradem.github.io/catalogo/series/series_paramount/p/index.m3u
+#EXTINF:-1 group-title="series_paramount",Q
+https://aandradem.github.io/catalogo/series/series_paramount/q/index.m3u
+#EXTINF:-1 group-title="series_paramount",R
+https://aandradem.github.io/catalogo/series/series_paramount/r/index.m3u
+#EXTINF:-1 group-title="series_paramount",S
+https://aandradem.github.io/catalogo/series/series_paramount/s/index.m3u
+#EXTINF:-1 group-title="series_paramount",T
+https://aandradem.github.io/catalogo/series/series_paramount/t/index.m3u
+#EXTINF:-1 group-title="series_paramount",U
+https://aandradem.github.io/catalogo/series/series_paramount/u/index.m3u
+#EXTINF:-1 group-title="series_paramount",V
+https://aandradem.github.io/catalogo/series/series_paramount/v/index.m3u
+#EXTINF:-1 group-title="series_paramount",W
+https://aandradem.github.io/catalogo/series/series_paramount/w/index.m3u
+#EXTINF:-1 group-title="series_paramount",Y
+https://aandradem.github.io/catalogo/series/series_paramount/y/index.m3u
+#EXTINF:-1 group-title="series_paramount",Z
+https://aandradem.github.io/catalogo/series/series_paramount/z/index.m3u

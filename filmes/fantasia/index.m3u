@@ -29,21 +29,19 @@ https://aandradem.github.io/catalogo/filmes/fantasia/l.m3u
 https://aandradem.github.io/catalogo/filmes/fantasia/m.m3u
 #EXTINF:-1 group-title="fantasia",N (28)
 https://aandradem.github.io/catalogo/filmes/fantasia/n.m3u
-#EXTINF:-1 group-title="fantasia",O (183)
+#EXTINF:-1 group-title="fantasia",O (182)
 https://aandradem.github.io/catalogo/filmes/fantasia/o.m3u
-#EXTINF:-1 group-title="fantasia",OUTROS (2)
-https://aandradem.github.io/catalogo/filmes/fantasia/outros.m3u
 #EXTINF:-1 group-title="fantasia",P (49)
 https://aandradem.github.io/catalogo/filmes/fantasia/p.m3u
 #EXTINF:-1 group-title="fantasia",Q (9)
 https://aandradem.github.io/catalogo/filmes/fantasia/q.m3u
 #EXTINF:-1 group-title="fantasia",R (14)
 https://aandradem.github.io/catalogo/filmes/fantasia/r.m3u
-#EXTINF:-1 group-title="fantasia",S (63)
+#EXTINF:-1 group-title="fantasia",S (62)
 https://aandradem.github.io/catalogo/filmes/fantasia/s.m3u
 #EXTINF:-1 group-title="fantasia",T (42)
 https://aandradem.github.io/catalogo/filmes/fantasia/t.m3u
-#EXTINF:-1 group-title="fantasia",U (28)
+#EXTINF:-1 group-title="fantasia",U (27)
 https://aandradem.github.io/catalogo/filmes/fantasia/u.m3u
 #EXTINF:-1 group-title="fantasia",V (19)
 https://aandradem.github.io/catalogo/filmes/fantasia/v.m3u
@@ -51,3 +49,7 @@ https://aandradem.github.io/catalogo/filmes/fantasia/v.m3u
 https://aandradem.github.io/catalogo/filmes/fantasia/w.m3u
 #EXTINF:-1 group-title="fantasia",X (3)
 https://aandradem.github.io/catalogo/filmes/fantasia/x.m3u
+#EXTINF:-1 group-title="fantasia",Y (1)
+https://aandradem.github.io/catalogo/filmes/fantasia/y.m3u
+#EXTINF:-1 group-title="fantasia",Z (1)
+https://aandradem.github.io/catalogo/filmes/fantasia/z.m3u

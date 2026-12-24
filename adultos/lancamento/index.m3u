@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="lancamento",I (1)
+https://aandradem.github.io/catalogo/adultos/lancamento/i.m3u
+#EXTINF:-1 group-title="lancamento",S (3)
+https://aandradem.github.io/catalogo/adultos/lancamento/s.m3u

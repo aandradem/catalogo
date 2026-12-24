@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 group-title="comedia",A (3)
+https://aandradem.github.io/catalogo/adultos/comedia/a.m3u
+#EXTINF:-1 group-title="comedia",L (1)
+https://aandradem.github.io/catalogo/adultos/comedia/l.m3u
+#EXTINF:-1 group-title="comedia",M (1)
+https://aandradem.github.io/catalogo/adultos/comedia/m.m3u
+#EXTINF:-1 group-title="comedia",O (2)
+https://aandradem.github.io/catalogo/adultos/comedia/o.m3u
+#EXTINF:-1 group-title="comedia",P (1)
+https://aandradem.github.io/catalogo/adultos/comedia/p.m3u
+#EXTINF:-1 group-title="comedia",R (1)
+https://aandradem.github.io/catalogo/adultos/comedia/r.m3u
+#EXTINF:-1 group-title="comedia",S (3)
+https://aandradem.github.io/catalogo/adultos/comedia/s.m3u
+#EXTINF:-1 group-title="comedia",T (3)
+https://aandradem.github.io/catalogo/adultos/comedia/t.m3u
+#EXTINF:-1 group-title="comedia",W (1)
+https://aandradem.github.io/catalogo/adultos/comedia/w.m3u

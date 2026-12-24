@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 group-title="24h_animes",24h_animes (14)
+https://aandradem.github.io/catalogo/streams/d/24h_animes.m3u
+#EXTINF:-1 group-title="24h_comedia",24h_comedia (1)
+https://aandradem.github.io/catalogo/streams/d/24h_comedia.m3u
+#EXTINF:-1 group-title="24h_dc_comics",24h_dc_comics (1)
+https://aandradem.github.io/catalogo/streams/d/24h_dc_comics.m3u
+#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (6)
+https://aandradem.github.io/catalogo/streams/d/24h_desenhos.m3u
+#EXTINF:-1 group-title="24h_discovery",24h_discovery (1)
+https://aandradem.github.io/catalogo/streams/d/24h_discovery.m3u
+#EXTINF:-1 group-title="24h_series",24h_series (4)
+https://aandradem.github.io/catalogo/streams/d/24h_series.m3u
+#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (500)
+https://aandradem.github.io/catalogo/streams/d/animacao_animacao.m3u
+#EXTINF:-1 group-title="canais_4k",canais_4k (3)
+https://aandradem.github.io/catalogo/streams/d/canais_4k.m3u
+#EXTINF:-1 group-title="discovery",discovery (24)
+https://aandradem.github.io/catalogo/streams/d/discovery.m3u
+#EXTINF:-1 group-title="disney",disney (37)
+https://aandradem.github.io/catalogo/streams/d/disney.m3u
+#EXTINF:-1 group-title="esportes",esportes (5)
+https://aandradem.github.io/catalogo/streams/d/esportes.m3u
+#EXTINF:-1 group-title="infantil",infantil (3)
+https://aandradem.github.io/catalogo/streams/d/infantil.m3u
+#EXTINF:-1 group-title="portugal_esportes",portugal_esportes (5)
+https://aandradem.github.io/catalogo/streams/d/portugal_esportes.m3u
+#EXTINF:-1 group-title="portugal_variedades",portugal_variedades (2)
+https://aandradem.github.io/catalogo/streams/d/portugal_variedades.m3u

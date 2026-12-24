@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 group-title="crime",0-9 (25)
 https://aandradem.github.io/catalogo/filmes/crime/0-9.m3u
-#EXTINF:-1 group-title="crime",A (182)
+#EXTINF:-1 group-title="crime",A (181)
 https://aandradem.github.io/catalogo/filmes/crime/a.m3u
 #EXTINF:-1 group-title="crime",B (37)
 https://aandradem.github.io/catalogo/filmes/crime/b.m3u
@@ -31,17 +31,15 @@ https://aandradem.github.io/catalogo/filmes/crime/m.m3u
 https://aandradem.github.io/catalogo/filmes/crime/n.m3u
 #EXTINF:-1 group-title="crime",O (204)
 https://aandradem.github.io/catalogo/filmes/crime/o.m3u
-#EXTINF:-1 group-title="crime",OUTROS (2)
-https://aandradem.github.io/catalogo/filmes/crime/outros.m3u
 #EXTINF:-1 group-title="crime",P (54)
 https://aandradem.github.io/catalogo/filmes/crime/p.m3u
 #EXTINF:-1 group-title="crime",Q (14)
 https://aandradem.github.io/catalogo/filmes/crime/q.m3u
 #EXTINF:-1 group-title="crime",R (39)
 https://aandradem.github.io/catalogo/filmes/crime/r.m3u
-#EXTINF:-1 group-title="crime",S (74)
+#EXTINF:-1 group-title="crime",S (73)
 https://aandradem.github.io/catalogo/filmes/crime/s.m3u
-#EXTINF:-1 group-title="crime",T (57)
+#EXTINF:-1 group-title="crime",T (56)
 https://aandradem.github.io/catalogo/filmes/crime/t.m3u
 #EXTINF:-1 group-title="crime",U (49)
 https://aandradem.github.io/catalogo/filmes/crime/u.m3u
@@ -49,3 +47,5 @@ https://aandradem.github.io/catalogo/filmes/crime/u.m3u
 https://aandradem.github.io/catalogo/filmes/crime/v.m3u
 #EXTINF:-1 group-title="crime",W (4)
 https://aandradem.github.io/catalogo/filmes/crime/w.m3u
+#EXTINF:-1 group-title="crime",Z (2)
+https://aandradem.github.io/catalogo/filmes/crime/z.m3u

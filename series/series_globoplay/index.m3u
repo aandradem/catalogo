@@ -1,47 +1,47 @@
 #EXTM3U
-#EXTINF:-1 group-title="series_globoplay",0-9 (6)
-https://aandradem.github.io/catalogo/series/series_globoplay/0-9.m3u
-#EXTINF:-1 group-title="series_globoplay",A (500)
-https://aandradem.github.io/catalogo/series/series_globoplay/a.m3u
-#EXTINF:-1 group-title="series_globoplay",B (500)
-https://aandradem.github.io/catalogo/series/series_globoplay/b.m3u
-#EXTINF:-1 group-title="series_globoplay",C (500)
-https://aandradem.github.io/catalogo/series/series_globoplay/c.m3u
-#EXTINF:-1 group-title="series_globoplay",D (193)
-https://aandradem.github.io/catalogo/series/series_globoplay/d.m3u
-#EXTINF:-1 group-title="series_globoplay",E (235)
-https://aandradem.github.io/catalogo/series/series_globoplay/e.m3u
-#EXTINF:-1 group-title="series_globoplay",F (170)
-https://aandradem.github.io/catalogo/series/series_globoplay/f.m3u
-#EXTINF:-1 group-title="series_globoplay",G (14)
-https://aandradem.github.io/catalogo/series/series_globoplay/g.m3u
-#EXTINF:-1 group-title="series_globoplay",H (135)
-https://aandradem.github.io/catalogo/series/series_globoplay/h.m3u
-#EXTINF:-1 group-title="series_globoplay",I (22)
-https://aandradem.github.io/catalogo/series/series_globoplay/i.m3u
-#EXTINF:-1 group-title="series_globoplay",J (131)
-https://aandradem.github.io/catalogo/series/series_globoplay/j.m3u
-#EXTINF:-1 group-title="series_globoplay",L (500)
-https://aandradem.github.io/catalogo/series/series_globoplay/l.m3u
-#EXTINF:-1 group-title="series_globoplay",M (325)
-https://aandradem.github.io/catalogo/series/series_globoplay/m.m3u
-#EXTINF:-1 group-title="series_globoplay",N (67)
-https://aandradem.github.io/catalogo/series/series_globoplay/n.m3u
-#EXTINF:-1 group-title="series_globoplay",O (500)
-https://aandradem.github.io/catalogo/series/series_globoplay/o.m3u
-#EXTINF:-1 group-title="series_globoplay",P (203)
-https://aandradem.github.io/catalogo/series/series_globoplay/p.m3u
-#EXTINF:-1 group-title="series_globoplay",Q (25)
-https://aandradem.github.io/catalogo/series/series_globoplay/q.m3u
-#EXTINF:-1 group-title="series_globoplay",R (122)
-https://aandradem.github.io/catalogo/series/series_globoplay/r.m3u
-#EXTINF:-1 group-title="series_globoplay",S (500)
-https://aandradem.github.io/catalogo/series/series_globoplay/s.m3u
-#EXTINF:-1 group-title="series_globoplay",T (500)
-https://aandradem.github.io/catalogo/series/series_globoplay/t.m3u
-#EXTINF:-1 group-title="series_globoplay",U (53)
-https://aandradem.github.io/catalogo/series/series_globoplay/u.m3u
-#EXTINF:-1 group-title="series_globoplay",V (131)
-https://aandradem.github.io/catalogo/series/series_globoplay/v.m3u
-#EXTINF:-1 group-title="series_globoplay",W (106)
-https://aandradem.github.io/catalogo/series/series_globoplay/w.m3u
+#EXTINF:-1 group-title="series_globoplay",0-9
+https://aandradem.github.io/catalogo/series/series_globoplay/0-9/index.m3u
+#EXTINF:-1 group-title="series_globoplay",A
+https://aandradem.github.io/catalogo/series/series_globoplay/a/index.m3u
+#EXTINF:-1 group-title="series_globoplay",B
+https://aandradem.github.io/catalogo/series/series_globoplay/b/index.m3u
+#EXTINF:-1 group-title="series_globoplay",C
+https://aandradem.github.io/catalogo/series/series_globoplay/c/index.m3u
+#EXTINF:-1 group-title="series_globoplay",D
+https://aandradem.github.io/catalogo/series/series_globoplay/d/index.m3u
+#EXTINF:-1 group-title="series_globoplay",E
+https://aandradem.github.io/catalogo/series/series_globoplay/e/index.m3u
+#EXTINF:-1 group-title="series_globoplay",F
+https://aandradem.github.io/catalogo/series/series_globoplay/f/index.m3u
+#EXTINF:-1 group-title="series_globoplay",G
+https://aandradem.github.io/catalogo/series/series_globoplay/g/index.m3u
+#EXTINF:-1 group-title="series_globoplay",H
+https://aandradem.github.io/catalogo/series/series_globoplay/h/index.m3u
+#EXTINF:-1 group-title="series_globoplay",I
+https://aandradem.github.io/catalogo/series/series_globoplay/i/index.m3u
+#EXTINF:-1 group-title="series_globoplay",J
+https://aandradem.github.io/catalogo/series/series_globoplay/j/index.m3u
+#EXTINF:-1 group-title="series_globoplay",L
+https://aandradem.github.io/catalogo/series/series_globoplay/l/index.m3u
+#EXTINF:-1 group-title="series_globoplay",M
+https://aandradem.github.io/catalogo/series/series_globoplay/m/index.m3u
+#EXTINF:-1 group-title="series_globoplay",N
+https://aandradem.github.io/catalogo/series/series_globoplay/n/index.m3u
+#EXTINF:-1 group-title="series_globoplay",O
+https://aandradem.github.io/catalogo/series/series_globoplay/o/index.m3u
+#EXTINF:-1 group-title="series_globoplay",P
+https://aandradem.github.io/catalogo/series/series_globoplay/p/index.m3u
+#EXTINF:-1 group-title="series_globoplay",Q
+https://aandradem.github.io/catalogo/series/series_globoplay/q/index.m3u
+#EXTINF:-1 group-title="series_globoplay",R
+https://aandradem.github.io/catalogo/series/series_globoplay/r/index.m3u
+#EXTINF:-1 group-title="series_globoplay",S
+https://aandradem.github.io/catalogo/series/series_globoplay/s/index.m3u
+#EXTINF:-1 group-title="series_globoplay",T
+https://aandradem.github.io/catalogo/series/series_globoplay/t/index.m3u
+#EXTINF:-1 group-title="series_globoplay",U
+https://aandradem.github.io/catalogo/series/series_globoplay/u/index.m3u
+#EXTINF:-1 group-title="series_globoplay",V
+https://aandradem.github.io/catalogo/series/series_globoplay/v/index.m3u
+#EXTINF:-1 group-title="series_globoplay",W
+https://aandradem.github.io/catalogo/series/series_globoplay/w/index.m3u

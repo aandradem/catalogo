@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 group-title="series_netflix",A (9)
+https://aandradem.github.io/catalogo/adultos/series_netflix/a.m3u
+#EXTINF:-1 group-title="series_netflix",E (5)
+https://aandradem.github.io/catalogo/adultos/series_netflix/e.m3u
+#EXTINF:-1 group-title="series_netflix",F (13)
+https://aandradem.github.io/catalogo/adultos/series_netflix/f.m3u
+#EXTINF:-1 group-title="series_netflix",P (30)
+https://aandradem.github.io/catalogo/adultos/series_netflix/p.m3u
+#EXTINF:-1 group-title="series_netflix",S (166)
+https://aandradem.github.io/catalogo/adultos/series_netflix/s.m3u
+#EXTINF:-1 group-title="series_netflix",T (1)
+https://aandradem.github.io/catalogo/adultos/series_netflix/t.m3u

@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 group-title="documentario",0-9 (17)
 https://aandradem.github.io/catalogo/filmes/documentario/0-9.m3u
-#EXTINF:-1 group-title="documentario",A (177)
+#EXTINF:-1 group-title="documentario",A (176)
 https://aandradem.github.io/catalogo/filmes/documentario/a.m3u
 #EXTINF:-1 group-title="documentario",B (57)
 https://aandradem.github.io/catalogo/filmes/documentario/b.m3u
@@ -29,9 +29,9 @@ https://aandradem.github.io/catalogo/filmes/documentario/l.m3u
 https://aandradem.github.io/catalogo/filmes/documentario/m.m3u
 #EXTINF:-1 group-title="documentario",N (38)
 https://aandradem.github.io/catalogo/filmes/documentario/n.m3u
-#EXTINF:-1 group-title="documentario",O (174)
+#EXTINF:-1 group-title="documentario",O (173)
 https://aandradem.github.io/catalogo/filmes/documentario/o.m3u
-#EXTINF:-1 group-title="documentario",P (60)
+#EXTINF:-1 group-title="documentario",P (59)
 https://aandradem.github.io/catalogo/filmes/documentario/p.m3u
 #EXTINF:-1 group-title="documentario",Q (16)
 https://aandradem.github.io/catalogo/filmes/documentario/q.m3u
@@ -39,7 +39,7 @@ https://aandradem.github.io/catalogo/filmes/documentario/q.m3u
 https://aandradem.github.io/catalogo/filmes/documentario/r.m3u
 #EXTINF:-1 group-title="documentario",S (78)
 https://aandradem.github.io/catalogo/filmes/documentario/s.m3u
-#EXTINF:-1 group-title="documentario",T (96)
+#EXTINF:-1 group-title="documentario",T (95)
 https://aandradem.github.io/catalogo/filmes/documentario/t.m3u
 #EXTINF:-1 group-title="documentario",U (39)
 https://aandradem.github.io/catalogo/filmes/documentario/u.m3u

@@ -19,6 +19,8 @@ https://aandradem.github.io/catalogo/filmes/variados/g.m3u
 https://aandradem.github.io/catalogo/filmes/variados/h.m3u
 #EXTINF:-1 group-title="variados",I (4)
 https://aandradem.github.io/catalogo/filmes/variados/i.m3u
+#EXTINF:-1 group-title="variados",J (2)
+https://aandradem.github.io/catalogo/filmes/variados/j.m3u
 #EXTINF:-1 group-title="variados",L (7)
 https://aandradem.github.io/catalogo/filmes/variados/l.m3u
 #EXTINF:-1 group-title="variados",M (18)
@@ -27,10 +29,10 @@ https://aandradem.github.io/catalogo/filmes/variados/m.m3u
 https://aandradem.github.io/catalogo/filmes/variados/n.m3u
 #EXTINF:-1 group-title="variados",O (32)
 https://aandradem.github.io/catalogo/filmes/variados/o.m3u
-#EXTINF:-1 group-title="variados",OUTROS (7)
-https://aandradem.github.io/catalogo/filmes/variados/outros.m3u
 #EXTINF:-1 group-title="variados",P (11)
 https://aandradem.github.io/catalogo/filmes/variados/p.m3u
+#EXTINF:-1 group-title="variados",Q (1)
+https://aandradem.github.io/catalogo/filmes/variados/q.m3u
 #EXTINF:-1 group-title="variados",R (10)
 https://aandradem.github.io/catalogo/filmes/variados/r.m3u
 #EXTINF:-1 group-title="variados",S (12)
@@ -43,3 +45,7 @@ https://aandradem.github.io/catalogo/filmes/variados/u.m3u
 https://aandradem.github.io/catalogo/filmes/variados/v.m3u
 #EXTINF:-1 group-title="variados",W (5)
 https://aandradem.github.io/catalogo/filmes/variados/w.m3u
+#EXTINF:-1 group-title="variados",Y (2)
+https://aandradem.github.io/catalogo/filmes/variados/y.m3u
+#EXTINF:-1 group-title="variados",Z (2)
+https://aandradem.github.io/catalogo/filmes/variados/z.m3u

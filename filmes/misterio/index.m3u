@@ -15,7 +15,7 @@ https://aandradem.github.io/catalogo/filmes/misterio/e.m3u
 https://aandradem.github.io/catalogo/filmes/misterio/f.m3u
 #EXTINF:-1 group-title="misterio",G (13)
 https://aandradem.github.io/catalogo/filmes/misterio/g.m3u
-#EXTINF:-1 group-title="misterio",H (21)
+#EXTINF:-1 group-title="misterio",H (20)
 https://aandradem.github.io/catalogo/filmes/misterio/h.m3u
 #EXTINF:-1 group-title="misterio",I (32)
 https://aandradem.github.io/catalogo/filmes/misterio/i.m3u
@@ -29,10 +29,8 @@ https://aandradem.github.io/catalogo/filmes/misterio/l.m3u
 https://aandradem.github.io/catalogo/filmes/misterio/m.m3u
 #EXTINF:-1 group-title="misterio",N (34)
 https://aandradem.github.io/catalogo/filmes/misterio/n.m3u
-#EXTINF:-1 group-title="misterio",O (184)
+#EXTINF:-1 group-title="misterio",O (183)
 https://aandradem.github.io/catalogo/filmes/misterio/o.m3u
-#EXTINF:-1 group-title="misterio",OUTROS (3)
-https://aandradem.github.io/catalogo/filmes/misterio/outros.m3u
 #EXTINF:-1 group-title="misterio",P (59)
 https://aandradem.github.io/catalogo/filmes/misterio/p.m3u
 #EXTINF:-1 group-title="misterio",Q (7)
@@ -45,7 +43,11 @@ https://aandradem.github.io/catalogo/filmes/misterio/s.m3u
 https://aandradem.github.io/catalogo/filmes/misterio/t.m3u
 #EXTINF:-1 group-title="misterio",U (25)
 https://aandradem.github.io/catalogo/filmes/misterio/u.m3u
-#EXTINF:-1 group-title="misterio",V (28)
+#EXTINF:-1 group-title="misterio",V (27)
 https://aandradem.github.io/catalogo/filmes/misterio/v.m3u
+#EXTINF:-1 group-title="misterio",W (2)
+https://aandradem.github.io/catalogo/filmes/misterio/w.m3u
+#EXTINF:-1 group-title="misterio",X (1)
+https://aandradem.github.io/catalogo/filmes/misterio/x.m3u
 #EXTINF:-1 group-title="misterio",Z (4)
 https://aandradem.github.io/catalogo/filmes/misterio/z.m3u

@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 group-title="24h_animes",24h_animes (4)
+https://aandradem.github.io/catalogo/streams/f/24h_animes.m3u
+#EXTINF:-1 group-title="24h_comedia",24h_comedia (1)
+https://aandradem.github.io/catalogo/streams/f/24h_comedia.m3u
+#EXTINF:-1 group-title="24h_desenhos",24h_desenhos (1)
+https://aandradem.github.io/catalogo/streams/f/24h_desenhos.m3u
+#EXTINF:-1 group-title="24h_discovery",24h_discovery (2)
+https://aandradem.github.io/catalogo/streams/f/24h_discovery.m3u
+#EXTINF:-1 group-title="24h_series",24h_series (2)
+https://aandradem.github.io/catalogo/streams/f/24h_series.m3u
+#EXTINF:-1 group-title="animacao_animacao",animacao_animacao (500)
+https://aandradem.github.io/catalogo/streams/f/animacao_animacao.m3u
+#EXTINF:-1 group-title="canais_legendados",canais_legendados (6)
+https://aandradem.github.io/catalogo/streams/f/canais_legendados.m3u
+#EXTINF:-1 group-title="esportes",esportes (3)
+https://aandradem.github.io/catalogo/streams/f/esportes.m3u
+#EXTINF:-1 group-title="filmes_e_series",filmes_e_series (3)
+https://aandradem.github.io/catalogo/streams/f/filmes_e_series.m3u
+#EXTINF:-1 group-title="portugal_esportes",portugal_esportes (1)
+https://aandradem.github.io/catalogo/streams/f/portugal_esportes.m3u
+#EXTINF:-1 group-title="portugal_variedades",portugal_variedades (1)
+https://aandradem.github.io/catalogo/streams/f/portugal_variedades.m3u
+#EXTINF:-1 group-title="radios",radios (2)
+https://aandradem.github.io/catalogo/streams/f/radios.m3u
+#EXTINF:-1 group-title="variedades",variedades (11)
+https://aandradem.github.io/catalogo/streams/f/variedades.m3u

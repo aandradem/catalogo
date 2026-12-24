@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 group-title="historia",0-9 (11)
 https://aandradem.github.io/catalogo/filmes/historia/0-9.m3u
-#EXTINF:-1 group-title="historia",A (119)
+#EXTINF:-1 group-title="historia",A (118)
 https://aandradem.github.io/catalogo/filmes/historia/a.m3u
 #EXTINF:-1 group-title="historia",B (19)
 https://aandradem.github.io/catalogo/filmes/historia/b.m3u
@@ -31,8 +31,6 @@ https://aandradem.github.io/catalogo/filmes/historia/m.m3u
 https://aandradem.github.io/catalogo/filmes/historia/n.m3u
 #EXTINF:-1 group-title="historia",O (137)
 https://aandradem.github.io/catalogo/filmes/historia/o.m3u
-#EXTINF:-1 group-title="historia",OUTROS (4)
-https://aandradem.github.io/catalogo/filmes/historia/outros.m3u
 #EXTINF:-1 group-title="historia",P (15)
 https://aandradem.github.io/catalogo/filmes/historia/p.m3u
 #EXTINF:-1 group-title="historia",Q (8)
@@ -49,3 +47,7 @@ https://aandradem.github.io/catalogo/filmes/historia/u.m3u
 https://aandradem.github.io/catalogo/filmes/historia/v.m3u
 #EXTINF:-1 group-title="historia",W (5)
 https://aandradem.github.io/catalogo/filmes/historia/w.m3u
+#EXTINF:-1 group-title="historia",X (2)
+https://aandradem.github.io/catalogo/filmes/historia/x.m3u
+#EXTINF:-1 group-title="historia",Z (2)
+https://aandradem.github.io/catalogo/filmes/historia/z.m3u

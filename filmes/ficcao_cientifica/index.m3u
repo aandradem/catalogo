@@ -29,10 +29,8 @@ https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/l.m3u
 https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/m.m3u
 #EXTINF:-1 group-title="ficcao_cientifica",N (25)
 https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/n.m3u
-#EXTINF:-1 group-title="ficcao_cientifica",O (137)
+#EXTINF:-1 group-title="ficcao_cientifica",O (136)
 https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/o.m3u
-#EXTINF:-1 group-title="ficcao_cientifica",OUTROS (1)
-https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/outros.m3u
 #EXTINF:-1 group-title="ficcao_cientifica",P (58)
 https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/p.m3u
 #EXTINF:-1 group-title="ficcao_cientifica",Q (7)
@@ -51,5 +49,7 @@ https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/v.m3u
 https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/w.m3u
 #EXTINF:-1 group-title="ficcao_cientifica",X (5)
 https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/x.m3u
+#EXTINF:-1 group-title="ficcao_cientifica",Y (1)
+https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/y.m3u
 #EXTINF:-1 group-title="ficcao_cientifica",Z (8)
 https://aandradem.github.io/catalogo/filmes/ficcao_cientifica/z.m3u

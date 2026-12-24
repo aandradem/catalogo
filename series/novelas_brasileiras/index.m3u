@@ -1,47 +1,47 @@
 #EXTM3U
-#EXTINF:-1 group-title="novelas_brasileiras",A (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/a.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",B (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/b.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",C (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/c.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",D (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/d.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",E (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/e.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",F (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/f.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",G (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/g.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",H (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/h.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",I (356)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/i.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",J (80)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/j.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",K (227)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/k.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",L (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/l.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",M (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/m.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",N (494)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/n.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",O (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/o.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",P (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/p.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",Q (418)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/q.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",R (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/r.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",S (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/s.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",T (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/t.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",U (485)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/u.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",V (500)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/v.m3u
-#EXTINF:-1 group-title="novelas_brasileiras",X (187)
-https://aandradem.github.io/catalogo/series/novelas_brasileiras/x.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",A
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/a/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",B
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/b/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",C
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/c/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",D
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/d/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",E
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/e/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",F
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/f/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",G
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/g/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",H
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/h/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",I
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/i/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",J
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/j/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",K
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/k/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",L
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/l/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",M
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/m/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",N
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/n/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",O
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/o/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",P
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/p/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",Q
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/q/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",R
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/r/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",S
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/s/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",T
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/t/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",U
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/u/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",V
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/v/index.m3u
+#EXTINF:-1 group-title="novelas_brasileiras",X
+https://aandradem.github.io/catalogo/series/novelas_brasileiras/x/index.m3u

@@ -31,8 +31,6 @@ https://aandradem.github.io/catalogo/filmes/acao/m.m3u
 https://aandradem.github.io/catalogo/filmes/acao/n.m3u
 #EXTINF:-1 group-title="acao",O (187)
 https://aandradem.github.io/catalogo/filmes/acao/o.m3u
-#EXTINF:-1 group-title="acao",OUTROS (3)
-https://aandradem.github.io/catalogo/filmes/acao/outros.m3u
 #EXTINF:-1 group-title="acao",P (56)
 https://aandradem.github.io/catalogo/filmes/acao/p.m3u
 #EXTINF:-1 group-title="acao",Q (8)
@@ -49,5 +47,9 @@ https://aandradem.github.io/catalogo/filmes/acao/u.m3u
 https://aandradem.github.io/catalogo/filmes/acao/v.m3u
 #EXTINF:-1 group-title="acao",W (6)
 https://aandradem.github.io/catalogo/filmes/acao/w.m3u
+#EXTINF:-1 group-title="acao",X (1)
+https://aandradem.github.io/catalogo/filmes/acao/x.m3u
+#EXTINF:-1 group-title="acao",Y (2)
+https://aandradem.github.io/catalogo/filmes/acao/y.m3u
 #EXTINF:-1 group-title="acao",Z (4)
 https://aandradem.github.io/catalogo/filmes/acao/z.m3u

@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="series",24h_animes
-https://aandradem.github.io/catalogo/series/24h_animes/index.m3u
-#EXTINF:-1 group-title="series",24h_series
-https://aandradem.github.io/catalogo/series/24h_series/index.m3u
 #EXTINF:-1 group-title="series",animes_animes
 https://aandradem.github.io/catalogo/series/animes_animes/index.m3u
 #EXTINF:-1 group-title="series",doramas_doramas

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="adultos_ao_vivo",A (180)
+https://aandradem.github.io/catalogo/adultos/adultos_ao_vivo/a.m3u
+#EXTINF:-1 group-title="adultos_ao_vivo",X (19)
+https://aandradem.github.io/catalogo/adultos/adultos_ao_vivo/x.m3u

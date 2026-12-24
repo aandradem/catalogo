@@ -9,7 +9,7 @@ https://aandradem.github.io/catalogo/filmes/terror/b.m3u
 https://aandradem.github.io/catalogo/filmes/terror/c.m3u
 #EXTINF:-1 group-title="terror",D (47)
 https://aandradem.github.io/catalogo/filmes/terror/d.m3u
-#EXTINF:-1 group-title="terror",E (42)
+#EXTINF:-1 group-title="terror",E (41)
 https://aandradem.github.io/catalogo/filmes/terror/e.m3u
 #EXTINF:-1 group-title="terror",F (35)
 https://aandradem.github.io/catalogo/filmes/terror/f.m3u
@@ -31,15 +31,13 @@ https://aandradem.github.io/catalogo/filmes/terror/m.m3u
 https://aandradem.github.io/catalogo/filmes/terror/n.m3u
 #EXTINF:-1 group-title="terror",O (209)
 https://aandradem.github.io/catalogo/filmes/terror/o.m3u
-#EXTINF:-1 group-title="terror",OUTROS (3)
-https://aandradem.github.io/catalogo/filmes/terror/outros.m3u
-#EXTINF:-1 group-title="terror",P (75)
+#EXTINF:-1 group-title="terror",P (74)
 https://aandradem.github.io/catalogo/filmes/terror/p.m3u
 #EXTINF:-1 group-title="terror",Q (8)
 https://aandradem.github.io/catalogo/filmes/terror/q.m3u
 #EXTINF:-1 group-title="terror",R (30)
 https://aandradem.github.io/catalogo/filmes/terror/r.m3u
-#EXTINF:-1 group-title="terror",S (67)
+#EXTINF:-1 group-title="terror",S (59)
 https://aandradem.github.io/catalogo/filmes/terror/s.m3u
 #EXTINF:-1 group-title="terror",T (73)
 https://aandradem.github.io/catalogo/filmes/terror/t.m3u
@@ -49,5 +47,9 @@ https://aandradem.github.io/catalogo/filmes/terror/u.m3u
 https://aandradem.github.io/catalogo/filmes/terror/v.m3u
 #EXTINF:-1 group-title="terror",W (5)
 https://aandradem.github.io/catalogo/filmes/terror/w.m3u
+#EXTINF:-1 group-title="terror",X (2)
+https://aandradem.github.io/catalogo/filmes/terror/x.m3u
+#EXTINF:-1 group-title="terror",Y (1)
+https://aandradem.github.io/catalogo/filmes/terror/y.m3u
 #EXTINF:-1 group-title="terror",Z (3)
 https://aandradem.github.io/catalogo/filmes/terror/z.m3u

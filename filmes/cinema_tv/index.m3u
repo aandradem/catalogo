@@ -25,14 +25,12 @@ https://aandradem.github.io/catalogo/filmes/cinema_tv/j.m3u
 https://aandradem.github.io/catalogo/filmes/cinema_tv/k.m3u
 #EXTINF:-1 group-title="cinema_tv",L (16)
 https://aandradem.github.io/catalogo/filmes/cinema_tv/l.m3u
-#EXTINF:-1 group-title="cinema_tv",M (54)
+#EXTINF:-1 group-title="cinema_tv",M (53)
 https://aandradem.github.io/catalogo/filmes/cinema_tv/m.m3u
 #EXTINF:-1 group-title="cinema_tv",N (53)
 https://aandradem.github.io/catalogo/filmes/cinema_tv/n.m3u
 #EXTINF:-1 group-title="cinema_tv",O (111)
 https://aandradem.github.io/catalogo/filmes/cinema_tv/o.m3u
-#EXTINF:-1 group-title="cinema_tv",OUTROS (1)
-https://aandradem.github.io/catalogo/filmes/cinema_tv/outros.m3u
 #EXTINF:-1 group-title="cinema_tv",P (37)
 https://aandradem.github.io/catalogo/filmes/cinema_tv/p.m3u
 #EXTINF:-1 group-title="cinema_tv",Q (5)
@@ -49,5 +47,7 @@ https://aandradem.github.io/catalogo/filmes/cinema_tv/u.m3u
 https://aandradem.github.io/catalogo/filmes/cinema_tv/v.m3u
 #EXTINF:-1 group-title="cinema_tv",W (8)
 https://aandradem.github.io/catalogo/filmes/cinema_tv/w.m3u
+#EXTINF:-1 group-title="cinema_tv",Y (1)
+https://aandradem.github.io/catalogo/filmes/cinema_tv/y.m3u
 #EXTINF:-1 group-title="cinema_tv",Z (7)
 https://aandradem.github.io/catalogo/filmes/cinema_tv/z.m3u

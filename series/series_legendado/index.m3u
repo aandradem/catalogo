@@ -1,55 +1,55 @@
 #EXTM3U
-#EXTINF:-1 group-title="series_legendado",0-9 (353)
-https://aandradem.github.io/catalogo/series/series_legendado/0-9.m3u
-#EXTINF:-1 group-title="series_legendado",A (500)
-https://aandradem.github.io/catalogo/series/series_legendado/a.m3u
-#EXTINF:-1 group-title="series_legendado",B (500)
-https://aandradem.github.io/catalogo/series/series_legendado/b.m3u
-#EXTINF:-1 group-title="series_legendado",C (500)
-https://aandradem.github.io/catalogo/series/series_legendado/c.m3u
-#EXTINF:-1 group-title="series_legendado",D (500)
-https://aandradem.github.io/catalogo/series/series_legendado/d.m3u
-#EXTINF:-1 group-title="series_legendado",E (500)
-https://aandradem.github.io/catalogo/series/series_legendado/e.m3u
-#EXTINF:-1 group-title="series_legendado",F (500)
-https://aandradem.github.io/catalogo/series/series_legendado/f.m3u
-#EXTINF:-1 group-title="series_legendado",G (500)
-https://aandradem.github.io/catalogo/series/series_legendado/g.m3u
-#EXTINF:-1 group-title="series_legendado",H (500)
-https://aandradem.github.io/catalogo/series/series_legendado/h.m3u
-#EXTINF:-1 group-title="series_legendado",I (500)
-https://aandradem.github.io/catalogo/series/series_legendado/i.m3u
-#EXTINF:-1 group-title="series_legendado",J (500)
-https://aandradem.github.io/catalogo/series/series_legendado/j.m3u
-#EXTINF:-1 group-title="series_legendado",K (500)
-https://aandradem.github.io/catalogo/series/series_legendado/k.m3u
-#EXTINF:-1 group-title="series_legendado",L (500)
-https://aandradem.github.io/catalogo/series/series_legendado/l.m3u
-#EXTINF:-1 group-title="series_legendado",M (500)
-https://aandradem.github.io/catalogo/series/series_legendado/m.m3u
-#EXTINF:-1 group-title="series_legendado",N (500)
-https://aandradem.github.io/catalogo/series/series_legendado/n.m3u
-#EXTINF:-1 group-title="series_legendado",O (500)
-https://aandradem.github.io/catalogo/series/series_legendado/o.m3u
-#EXTINF:-1 group-title="series_legendado",P (500)
-https://aandradem.github.io/catalogo/series/series_legendado/p.m3u
-#EXTINF:-1 group-title="series_legendado",Q (204)
-https://aandradem.github.io/catalogo/series/series_legendado/q.m3u
-#EXTINF:-1 group-title="series_legendado",R (500)
-https://aandradem.github.io/catalogo/series/series_legendado/r.m3u
-#EXTINF:-1 group-title="series_legendado",S (500)
-https://aandradem.github.io/catalogo/series/series_legendado/s.m3u
-#EXTINF:-1 group-title="series_legendado",T (500)
-https://aandradem.github.io/catalogo/series/series_legendado/t.m3u
-#EXTINF:-1 group-title="series_legendado",U (500)
-https://aandradem.github.io/catalogo/series/series_legendado/u.m3u
-#EXTINF:-1 group-title="series_legendado",V (500)
-https://aandradem.github.io/catalogo/series/series_legendado/v.m3u
-#EXTINF:-1 group-title="series_legendado",W (500)
-https://aandradem.github.io/catalogo/series/series_legendado/w.m3u
-#EXTINF:-1 group-title="series_legendado",X (49)
-https://aandradem.github.io/catalogo/series/series_legendado/x.m3u
-#EXTINF:-1 group-title="series_legendado",Y (500)
-https://aandradem.github.io/catalogo/series/series_legendado/y.m3u
-#EXTINF:-1 group-title="series_legendado",Z (32)
-https://aandradem.github.io/catalogo/series/series_legendado/z.m3u
+#EXTINF:-1 group-title="series_legendado",0-9
+https://aandradem.github.io/catalogo/series/series_legendado/0-9/index.m3u
+#EXTINF:-1 group-title="series_legendado",A
+https://aandradem.github.io/catalogo/series/series_legendado/a/index.m3u
+#EXTINF:-1 group-title="series_legendado",B
+https://aandradem.github.io/catalogo/series/series_legendado/b/index.m3u
+#EXTINF:-1 group-title="series_legendado",C
+https://aandradem.github.io/catalogo/series/series_legendado/c/index.m3u
+#EXTINF:-1 group-title="series_legendado",D
+https://aandradem.github.io/catalogo/series/series_legendado/d/index.m3u
+#EXTINF:-1 group-title="series_legendado",E
+https://aandradem.github.io/catalogo/series/series_legendado/e/index.m3u
+#EXTINF:-1 group-title="series_legendado",F
+https://aandradem.github.io/catalogo/series/series_legendado/f/index.m3u
+#EXTINF:-1 group-title="series_legendado",G
+https://aandradem.github.io/catalogo/series/series_legendado/g/index.m3u
+#EXTINF:-1 group-title="series_legendado",H
+https://aandradem.github.io/catalogo/series/series_legendado/h/index.m3u
+#EXTINF:-1 group-title="series_legendado",I
+https://aandradem.github.io/catalogo/series/series_legendado/i/index.m3u
+#EXTINF:-1 group-title="series_legendado",J
+https://aandradem.github.io/catalogo/series/series_legendado/j/index.m3u
+#EXTINF:-1 group-title="series_legendado",K
+https://aandradem.github.io/catalogo/series/series_legendado/k/index.m3u
+#EXTINF:-1 group-title="series_legendado",L
+https://aandradem.github.io/catalogo/series/series_legendado/l/index.m3u
+#EXTINF:-1 group-title="series_legendado",M
+https://aandradem.github.io/catalogo/series/series_legendado/m/index.m3u
+#EXTINF:-1 group-title="series_legendado",N
+https://aandradem.github.io/catalogo/series/series_legendado/n/index.m3u
+#EXTINF:-1 group-title="series_legendado",O
+https://aandradem.github.io/catalogo/series/series_legendado/o/index.m3u
+#EXTINF:-1 group-title="series_legendado",P
+https://aandradem.github.io/catalogo/series/series_legendado/p/index.m3u
+#EXTINF:-1 group-title="series_legendado",Q
+https://aandradem.github.io/catalogo/series/series_legendado/q/index.m3u
+#EXTINF:-1 group-title="series_legendado",R
+https://aandradem.github.io/catalogo/series/series_legendado/r/index.m3u
+#EXTINF:-1 group-title="series_legendado",S
+https://aandradem.github.io/catalogo/series/series_legendado/s/index.m3u
+#EXTINF:-1 group-title="series_legendado",T
+https://aandradem.github.io/catalogo/series/series_legendado/t/index.m3u
+#EXTINF:-1 group-title="series_legendado",U
+https://aandradem.github.io/catalogo/series/series_legendado/u/index.m3u
+#EXTINF:-1 group-title="series_legendado",V
+https://aandradem.github.io/catalogo/series/series_legendado/v/index.m3u
+#EXTINF:-1 group-title="series_legendado",W
+https://aandradem.github.io/catalogo/series/series_legendado/w/index.m3u
+#EXTINF:-1 group-title="series_legendado",X
+https://aandradem.github.io/catalogo/series/series_legendado/x/index.m3u
+#EXTINF:-1 group-title="series_legendado",Y
+https://aandradem.github.io/catalogo/series/series_legendado/y/index.m3u
+#EXTINF:-1 group-title="series_legendado",Z
+https://aandradem.github.io/catalogo/series/series_legendado/z/index.m3u

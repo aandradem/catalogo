@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="filmes",24h_cinema
-https://aandradem.github.io/catalogo/filmes/24h_cinema/index.m3u
 #EXTINF:-1 group-title="filmes",acao
 https://aandradem.github.io/catalogo/filmes/acao/index.m3u
 #EXTINF:-1 group-title="filmes",animacao

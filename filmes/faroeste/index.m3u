@@ -21,6 +21,8 @@ https://aandradem.github.io/catalogo/filmes/faroeste/h.m3u
 https://aandradem.github.io/catalogo/filmes/faroeste/i.m3u
 #EXTINF:-1 group-title="faroeste",J (16)
 https://aandradem.github.io/catalogo/filmes/faroeste/j.m3u
+#EXTINF:-1 group-title="faroeste",K (2)
+https://aandradem.github.io/catalogo/filmes/faroeste/k.m3u
 #EXTINF:-1 group-title="faroeste",L (5)
 https://aandradem.github.io/catalogo/filmes/faroeste/l.m3u
 #EXTINF:-1 group-title="faroeste",M (15)
@@ -29,8 +31,6 @@ https://aandradem.github.io/catalogo/filmes/faroeste/m.m3u
 https://aandradem.github.io/catalogo/filmes/faroeste/n.m3u
 #EXTINF:-1 group-title="faroeste",O (75)
 https://aandradem.github.io/catalogo/filmes/faroeste/o.m3u
-#EXTINF:-1 group-title="faroeste",OUTROS (4)
-https://aandradem.github.io/catalogo/filmes/faroeste/outros.m3u
 #EXTINF:-1 group-title="faroeste",P (16)
 https://aandradem.github.io/catalogo/filmes/faroeste/p.m3u
 #EXTINF:-1 group-title="faroeste",Q (3)
@@ -47,3 +47,7 @@ https://aandradem.github.io/catalogo/filmes/faroeste/u.m3u
 https://aandradem.github.io/catalogo/filmes/faroeste/v.m3u
 #EXTINF:-1 group-title="faroeste",W (5)
 https://aandradem.github.io/catalogo/filmes/faroeste/w.m3u
+#EXTINF:-1 group-title="faroeste",X (1)
+https://aandradem.github.io/catalogo/filmes/faroeste/x.m3u
+#EXTINF:-1 group-title="faroeste",Z (1)
+https://aandradem.github.io/catalogo/filmes/faroeste/z.m3u

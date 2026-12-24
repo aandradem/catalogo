@@ -1,51 +1,51 @@
 #EXTM3U
-#EXTINF:-1 group-title="series_lancamento",0-9 (52)
-https://aandradem.github.io/catalogo/series/series_lancamento/0-9.m3u
-#EXTINF:-1 group-title="series_lancamento",A (500)
-https://aandradem.github.io/catalogo/series/series_lancamento/a.m3u
-#EXTINF:-1 group-title="series_lancamento",B (156)
-https://aandradem.github.io/catalogo/series/series_lancamento/b.m3u
-#EXTINF:-1 group-title="series_lancamento",C (500)
-https://aandradem.github.io/catalogo/series/series_lancamento/c.m3u
-#EXTINF:-1 group-title="series_lancamento",D (348)
-https://aandradem.github.io/catalogo/series/series_lancamento/d.m3u
-#EXTINF:-1 group-title="series_lancamento",E (296)
-https://aandradem.github.io/catalogo/series/series_lancamento/e.m3u
-#EXTINF:-1 group-title="series_lancamento",F (82)
-https://aandradem.github.io/catalogo/series/series_lancamento/f.m3u
-#EXTINF:-1 group-title="series_lancamento",G (113)
-https://aandradem.github.io/catalogo/series/series_lancamento/g.m3u
-#EXTINF:-1 group-title="series_lancamento",H (198)
-https://aandradem.github.io/catalogo/series/series_lancamento/h.m3u
-#EXTINF:-1 group-title="series_lancamento",I (194)
-https://aandradem.github.io/catalogo/series/series_lancamento/i.m3u
-#EXTINF:-1 group-title="series_lancamento",J (257)
-https://aandradem.github.io/catalogo/series/series_lancamento/j.m3u
-#EXTINF:-1 group-title="series_lancamento",K (98)
-https://aandradem.github.io/catalogo/series/series_lancamento/k.m3u
-#EXTINF:-1 group-title="series_lancamento",L (128)
-https://aandradem.github.io/catalogo/series/series_lancamento/l.m3u
-#EXTINF:-1 group-title="series_lancamento",M (262)
-https://aandradem.github.io/catalogo/series/series_lancamento/m.m3u
-#EXTINF:-1 group-title="series_lancamento",N (141)
-https://aandradem.github.io/catalogo/series/series_lancamento/n.m3u
-#EXTINF:-1 group-title="series_lancamento",O (445)
-https://aandradem.github.io/catalogo/series/series_lancamento/o.m3u
-#EXTINF:-1 group-title="series_lancamento",P (362)
-https://aandradem.github.io/catalogo/series/series_lancamento/p.m3u
-#EXTINF:-1 group-title="series_lancamento",Q (193)
-https://aandradem.github.io/catalogo/series/series_lancamento/q.m3u
-#EXTINF:-1 group-title="series_lancamento",R (191)
-https://aandradem.github.io/catalogo/series/series_lancamento/r.m3u
-#EXTINF:-1 group-title="series_lancamento",S (481)
-https://aandradem.github.io/catalogo/series/series_lancamento/s.m3u
-#EXTINF:-1 group-title="series_lancamento",T (456)
-https://aandradem.github.io/catalogo/series/series_lancamento/t.m3u
-#EXTINF:-1 group-title="series_lancamento",U (124)
-https://aandradem.github.io/catalogo/series/series_lancamento/u.m3u
-#EXTINF:-1 group-title="series_lancamento",V (101)
-https://aandradem.github.io/catalogo/series/series_lancamento/v.m3u
-#EXTINF:-1 group-title="series_lancamento",W (50)
-https://aandradem.github.io/catalogo/series/series_lancamento/w.m3u
-#EXTINF:-1 group-title="series_lancamento",Y (86)
-https://aandradem.github.io/catalogo/series/series_lancamento/y.m3u
+#EXTINF:-1 group-title="series_lancamento",0-9
+https://aandradem.github.io/catalogo/series/series_lancamento/0-9/index.m3u
+#EXTINF:-1 group-title="series_lancamento",A
+https://aandradem.github.io/catalogo/series/series_lancamento/a/index.m3u
+#EXTINF:-1 group-title="series_lancamento",B
+https://aandradem.github.io/catalogo/series/series_lancamento/b/index.m3u
+#EXTINF:-1 group-title="series_lancamento",C
+https://aandradem.github.io/catalogo/series/series_lancamento/c/index.m3u
+#EXTINF:-1 group-title="series_lancamento",D
+https://aandradem.github.io/catalogo/series/series_lancamento/d/index.m3u
+#EXTINF:-1 group-title="series_lancamento",E
+https://aandradem.github.io/catalogo/series/series_lancamento/e/index.m3u
+#EXTINF:-1 group-title="series_lancamento",F
+https://aandradem.github.io/catalogo/series/series_lancamento/f/index.m3u
+#EXTINF:-1 group-title="series_lancamento",G
+https://aandradem.github.io/catalogo/series/series_lancamento/g/index.m3u
+#EXTINF:-1 group-title="series_lancamento",H
+https://aandradem.github.io/catalogo/series/series_lancamento/h/index.m3u
+#EXTINF:-1 group-title="series_lancamento",I
+https://aandradem.github.io/catalogo/series/series_lancamento/i/index.m3u
+#EXTINF:-1 group-title="series_lancamento",J
+https://aandradem.github.io/catalogo/series/series_lancamento/j/index.m3u
+#EXTINF:-1 group-title="series_lancamento",K
+https://aandradem.github.io/catalogo/series/series_lancamento/k/index.m3u
+#EXTINF:-1 group-title="series_lancamento",L
+https://aandradem.github.io/catalogo/series/series_lancamento/l/index.m3u
+#EXTINF:-1 group-title="series_lancamento",M
+https://aandradem.github.io/catalogo/series/series_lancamento/m/index.m3u
+#EXTINF:-1 group-title="series_lancamento",N
+https://aandradem.github.io/catalogo/series/series_lancamento/n/index.m3u
+#EXTINF:-1 group-title="series_lancamento",O
+https://aandradem.github.io/catalogo/series/series_lancamento/o/index.m3u
+#EXTINF:-1 group-title="series_lancamento",P
+https://aandradem.github.io/catalogo/series/series_lancamento/p/index.m3u
+#EXTINF:-1 group-title="series_lancamento",Q
+https://aandradem.github.io/catalogo/series/series_lancamento/q/index.m3u
+#EXTINF:-1 group-title="series_lancamento",R
+https://aandradem.github.io/catalogo/series/series_lancamento/r/index.m3u
+#EXTINF:-1 group-title="series_lancamento",S
+https://aandradem.github.io/catalogo/series/series_lancamento/s/index.m3u
+#EXTINF:-1 group-title="series_lancamento",T
+https://aandradem.github.io/catalogo/series/series_lancamento/t/index.m3u
+#EXTINF:-1 group-title="series_lancamento",U
+https://aandradem.github.io/catalogo/series/series_lancamento/u/index.m3u
+#EXTINF:-1 group-title="series_lancamento",V
+https://aandradem.github.io/catalogo/series/series_lancamento/v/index.m3u
+#EXTINF:-1 group-title="series_lancamento",W
+https://aandradem.github.io/catalogo/series/series_lancamento/w/index.m3u
+#EXTINF:-1 group-title="series_lancamento",Y
+https://aandradem.github.io/catalogo/series/series_lancamento/y/index.m3u

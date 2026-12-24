@@ -1,105 +1,55 @@
 #EXTM3U
-#EXTINF:-1 group-title="streams",24h_comedia
-https://aandradem.github.io/catalogo/streams/24h_comedia/index.m3u
-#EXTINF:-1 group-title="streams",24h_dc_comics
-https://aandradem.github.io/catalogo/streams/24h_dc_comics/index.m3u
-#EXTINF:-1 group-title="streams",24h_desenhos
-https://aandradem.github.io/catalogo/streams/24h_desenhos/index.m3u
-#EXTINF:-1 group-title="streams",24h_discovery
-https://aandradem.github.io/catalogo/streams/24h_discovery/index.m3u
-#EXTINF:-1 group-title="streams",24h_marvel
-https://aandradem.github.io/catalogo/streams/24h_marvel/index.m3u
-#EXTINF:-1 group-title="streams",24h_programas_de_tv
-https://aandradem.github.io/catalogo/streams/24h_programas_de_tv/index.m3u
-#EXTINF:-1 group-title="streams",24h_shows
-https://aandradem.github.io/catalogo/streams/24h_shows/index.m3u
-#EXTINF:-1 group-title="streams",a_fazenda_18
-https://aandradem.github.io/catalogo/streams/a_fazenda_18/index.m3u
-#EXTINF:-1 group-title="streams",abertos
-https://aandradem.github.io/catalogo/streams/abertos/index.m3u
-#EXTINF:-1 group-title="streams",animacao_animacao
-https://aandradem.github.io/catalogo/streams/animacao_animacao/index.m3u
-#EXTINF:-1 group-title="streams",band
-https://aandradem.github.io/catalogo/streams/band/index.m3u
-#EXTINF:-1 group-title="streams",canais_4k
-https://aandradem.github.io/catalogo/streams/canais_4k/index.m3u
-#EXTINF:-1 group-title="streams",canais_legendados
-https://aandradem.github.io/catalogo/streams/canais_legendados/index.m3u
-#EXTINF:-1 group-title="streams",canal_goat
-https://aandradem.github.io/catalogo/streams/canal_goat/index.m3u
-#EXTINF:-1 group-title="streams",cazetv
-https://aandradem.github.io/catalogo/streams/cazetv/index.m3u
-#EXTINF:-1 group-title="streams",combate_ufc
-https://aandradem.github.io/catalogo/streams/combate_ufc/index.m3u
-#EXTINF:-1 group-title="streams",discovery
-https://aandradem.github.io/catalogo/streams/discovery/index.m3u
-#EXTINF:-1 group-title="streams",disney
-https://aandradem.github.io/catalogo/streams/disney/index.m3u
-#EXTINF:-1 group-title="streams",documentarios
-https://aandradem.github.io/catalogo/streams/documentarios/index.m3u
-#EXTINF:-1 group-title="streams",espn
-https://aandradem.github.io/catalogo/streams/espn/index.m3u
-#EXTINF:-1 group-title="streams",esportes
-https://aandradem.github.io/catalogo/streams/esportes/index.m3u
-#EXTINF:-1 group-title="streams",eventos_do_dia
-https://aandradem.github.io/catalogo/streams/eventos_do_dia/index.m3u
-#EXTINF:-1 group-title="streams",filmes_e_series
-https://aandradem.github.io/catalogo/streams/filmes_e_series/index.m3u
-#EXTINF:-1 group-title="streams",globo_capitais
-https://aandradem.github.io/catalogo/streams/globo_capitais/index.m3u
-#EXTINF:-1 group-title="streams",globo_centro_oeste
-https://aandradem.github.io/catalogo/streams/globo_centro_oeste/index.m3u
-#EXTINF:-1 group-title="streams",globo_nordeste
-https://aandradem.github.io/catalogo/streams/globo_nordeste/index.m3u
-#EXTINF:-1 group-title="streams",globo_norte
-https://aandradem.github.io/catalogo/streams/globo_norte/index.m3u
-#EXTINF:-1 group-title="streams",globo_sudeste
-https://aandradem.github.io/catalogo/streams/globo_sudeste/index.m3u
-#EXTINF:-1 group-title="streams",globo_sul
-https://aandradem.github.io/catalogo/streams/globo_sul/index.m3u
-#EXTINF:-1 group-title="streams",hbo
-https://aandradem.github.io/catalogo/streams/hbo/index.m3u
-#EXTINF:-1 group-title="streams",infantil
-https://aandradem.github.io/catalogo/streams/infantil/index.m3u
-#EXTINF:-1 group-title="streams",max_tnt_sports
-https://aandradem.github.io/catalogo/streams/max_tnt_sports/index.m3u
-#EXTINF:-1 group-title="streams",musica
-https://aandradem.github.io/catalogo/streams/musica/index.m3u
-#EXTINF:-1 group-title="streams",nba_league_pass
-https://aandradem.github.io/catalogo/streams/nba_league_pass/index.m3u
-#EXTINF:-1 group-title="streams",noticias
-https://aandradem.github.io/catalogo/streams/noticias/index.m3u
-#EXTINF:-1 group-title="streams",paramount
-https://aandradem.github.io/catalogo/streams/paramount/index.m3u
-#EXTINF:-1 group-title="streams",portugal_canais_abertos
-https://aandradem.github.io/catalogo/streams/portugal_canais_abertos/index.m3u
-#EXTINF:-1 group-title="streams",portugal_esportes
-https://aandradem.github.io/catalogo/streams/portugal_esportes/index.m3u
-#EXTINF:-1 group-title="streams",portugal_noticias
-https://aandradem.github.io/catalogo/streams/portugal_noticias/index.m3u
-#EXTINF:-1 group-title="streams",portugal_reality_shows
-https://aandradem.github.io/catalogo/streams/portugal_reality_shows/index.m3u
-#EXTINF:-1 group-title="streams",portugal_sport_tv
-https://aandradem.github.io/catalogo/streams/portugal_sport_tv/index.m3u
-#EXTINF:-1 group-title="streams",portugal_variedades
-https://aandradem.github.io/catalogo/streams/portugal_variedades/index.m3u
-#EXTINF:-1 group-title="streams",premiere
-https://aandradem.github.io/catalogo/streams/premiere/index.m3u
-#EXTINF:-1 group-title="streams",prime_video
-https://aandradem.github.io/catalogo/streams/prime_video/index.m3u
-#EXTINF:-1 group-title="streams",radios
-https://aandradem.github.io/catalogo/streams/radios/index.m3u
-#EXTINF:-1 group-title="streams",record
-https://aandradem.github.io/catalogo/streams/record/index.m3u
-#EXTINF:-1 group-title="streams",religiosos
-https://aandradem.github.io/catalogo/streams/religiosos/index.m3u
-#EXTINF:-1 group-title="streams",sbt
-https://aandradem.github.io/catalogo/streams/sbt/index.m3u
-#EXTINF:-1 group-title="streams",sportv
-https://aandradem.github.io/catalogo/streams/sportv/index.m3u
-#EXTINF:-1 group-title="streams",sportynet
-https://aandradem.github.io/catalogo/streams/sportynet/index.m3u
-#EXTINF:-1 group-title="streams",telecine
-https://aandradem.github.io/catalogo/streams/telecine/index.m3u
-#EXTINF:-1 group-title="streams",variedades
-https://aandradem.github.io/catalogo/streams/variedades/index.m3u
+#EXTINF:-1 group-title="streams",0-9
+https://aandradem.github.io/catalogo/streams/0-9/index.m3u
+#EXTINF:-1 group-title="streams",A
+https://aandradem.github.io/catalogo/streams/a/index.m3u
+#EXTINF:-1 group-title="streams",B
+https://aandradem.github.io/catalogo/streams/b/index.m3u
+#EXTINF:-1 group-title="streams",C
+https://aandradem.github.io/catalogo/streams/c/index.m3u
+#EXTINF:-1 group-title="streams",D
+https://aandradem.github.io/catalogo/streams/d/index.m3u
+#EXTINF:-1 group-title="streams",E
+https://aandradem.github.io/catalogo/streams/e/index.m3u
+#EXTINF:-1 group-title="streams",F
+https://aandradem.github.io/catalogo/streams/f/index.m3u
+#EXTINF:-1 group-title="streams",G
+https://aandradem.github.io/catalogo/streams/g/index.m3u
+#EXTINF:-1 group-title="streams",H
+https://aandradem.github.io/catalogo/streams/h/index.m3u
+#EXTINF:-1 group-title="streams",I
+https://aandradem.github.io/catalogo/streams/i/index.m3u
+#EXTINF:-1 group-title="streams",J
+https://aandradem.github.io/catalogo/streams/j/index.m3u
+#EXTINF:-1 group-title="streams",K
+https://aandradem.github.io/catalogo/streams/k/index.m3u
+#EXTINF:-1 group-title="streams",L
+https://aandradem.github.io/catalogo/streams/l/index.m3u
+#EXTINF:-1 group-title="streams",M
+https://aandradem.github.io/catalogo/streams/m/index.m3u
+#EXTINF:-1 group-title="streams",N
+https://aandradem.github.io/catalogo/streams/n/index.m3u
+#EXTINF:-1 group-title="streams",O
+https://aandradem.github.io/catalogo/streams/o/index.m3u
+#EXTINF:-1 group-title="streams",P
+https://aandradem.github.io/catalogo/streams/p/index.m3u
+#EXTINF:-1 group-title="streams",Q
+https://aandradem.github.io/catalogo/streams/q/index.m3u
+#EXTINF:-1 group-title="streams",R
+https://aandradem.github.io/catalogo/streams/r/index.m3u
+#EXTINF:-1 group-title="streams",S
+https://aandradem.github.io/catalogo/streams/s/index.m3u
+#EXTINF:-1 group-title="streams",T
+https://aandradem.github.io/catalogo/streams/t/index.m3u
+#EXTINF:-1 group-title="streams",U
+https://aandradem.github.io/catalogo/streams/u/index.m3u
+#EXTINF:-1 group-title="streams",V
+https://aandradem.github.io/catalogo/streams/v/index.m3u
+#EXTINF:-1 group-title="streams",W
+https://aandradem.github.io/catalogo/streams/w/index.m3u
+#EXTINF:-1 group-title="streams",X
+https://aandradem.github.io/catalogo/streams/x/index.m3u
+#EXTINF:-1 group-title="streams",Y
+https://aandradem.github.io/catalogo/streams/y/index.m3u
+#EXTINF:-1 group-title="streams",Z
+https://aandradem.github.io/catalogo/streams/z/index.m3u

@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 group-title="series_legendado",A (8)
+https://aandradem.github.io/catalogo/adultos/series_legendado/a.m3u
+#EXTINF:-1 group-title="series_legendado",F (2)
+https://aandradem.github.io/catalogo/adultos/series_legendado/f.m3u
+#EXTINF:-1 group-title="series_legendado",H (4)
+https://aandradem.github.io/catalogo/adultos/series_legendado/h.m3u
+#EXTINF:-1 group-title="series_legendado",R (6)
+https://aandradem.github.io/catalogo/adultos/series_legendado/r.m3u
+#EXTINF:-1 group-title="series_legendado",T (7)
+https://aandradem.github.io/catalogo/adultos/series_legendado/t.m3u
