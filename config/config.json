@@ -1,4 +1,5 @@
 {
+  "repo_owner": "aandradem",
   "catalogo_nome": "catalogo",
   "fonte_nome": "catalogo",
   "base_url_pages": "https://aandradem.github.io/catalogo",
@@ -11,15 +12,13 @@
     "incluir_vlc_opts": false
   },
   "particionamento": {
-    "modo": "macro_agrupado_v2",
+    "modo": "ssiptv_hibrido_v2",
     "limite_por_categoria": 500,
-    "min_itens_letra": 2,
-    "max_series_arquivos_por_letra": 200,
     "incluir_adultos_no_raiz": false
   },
   "filtros": {
     "bloquear_grupos": [],
-    "grupos_adultos": ["xxx", "adult", "porn", "sex", "+18", "hentai"],
+    "categorias_adultas": ["xxx", "adulto", "adultos", "adult", "porn", "sex", "+18", "hentai"],
     "grupos_forcar_streams": [
       "ao vivo",
       "24h",
@@ -30,13 +29,5 @@
       "filmes e series",
       "filmes e séries"
     ]
-  },
-  "departamentos_alias": {
-    "filmes_lancamentos": "lancamentos",
-    "filmes_4k": "filmes",
-    "filmes_fhd": "filmes",
-    "filmes_dublados": "filmes",
-    "series_novelas": "novelas",
-    "canais_abertos": "abertos"
   }
 }
