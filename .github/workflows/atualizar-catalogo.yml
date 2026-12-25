@@ -1,3 +1,4 @@
+
 name: Atualizar Catalogo IPTV
 
 on:
@@ -24,17 +25,29 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: "pip"
+
+      - name: Cache de JSONs pesados (TMDB e snapshot)
+        uses: actions/cache@v4
+        with:
+          path: |
+            cache/sinopses.json
+            cache/colecoes_tmdb.json
+            cache/snapshot_anterior.json
+          key: catalogo-cache-${{ github.run_id }}
+          restore-keys: |
+            catalogo-cache-
 
       - name: Instalar dependências
         run: pip install -r requirements.txt
@@ -49,24 +62,34 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           TMDB_MAX_PER_RUN: ${{ github.event.inputs.tmdb_max || '80' }}
           TMDB_COLECOES_MAX: "40"
-          HTTP_TIMEOUT: "15"
-          MAX_RETRIES: "1"
+          HTTP_TIMEOUT: "30"
+          MAX_RETRIES: "3"
+          OUTPUT_DIR: "dist-pages"
         run: |
+          set -euo pipefail
           python scripts/01_coletar.py
           python scripts/02_normalizar.py
           python scripts/03_particionar.py
           python scripts/gerar_colecoes.py
           python scripts/04_validar.py
 
-      - name: Commit caches leves no main
+      - name: Commit estado leve no main
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f cache/sinopses.json cache/snapshot_anterior.json cache/estado_arquivos.json cache/colecoes_tmdb.json 2>/dev/null || true
-          if ! git diff --cached --quiet; then
-            git commit -m "chore(cache): atualiza caches $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}"
-            git push origin "HEAD:${GITHUB_REF_NAME:-main}"
+          mkdir -p cache
+          files=()
+          for f in cache/estado_arquivos.json atualizacoes.txt; do
+            [ -f "$f" ] && files+=("$f")
+          done
+          if [ "${#files[@]}" -gt 0 ]; then
+            git add -f "${files[@]}"
+            if ! git diff --cached --quiet; then
+              git commit -m "chore(cache): atualiza estado $(date -u +'%Y-%m-%d %H:%M UTC')"
+              git pull --rebase --autostash origin main
+              git push origin HEAD:main
+            fi
           fi
 
       - name: Publicar dist-pages em gh-pages
