@@ -749,7 +749,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1867275.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1867396.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3aS8KSf4FGszQaUPmJHCFxOYWrQ.jpg" group-title="DOCUMENTÁRIO",Desastre Total: A Seita da American Apparel
 http://zzzip.lat:80/movie/65689527/29278256/1864551.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vfFtFjilnMD2wHllClPzyBfictX.jpg" group-title="DOCUMENTÁRIO",Desastre Total: Cruzeiro do Cocô
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vfFtFjilnMD2wHllClPzyBfictX.jpg" group-title="DOCUMENTÁRIO" tvg-description="Um incêndio na casa de máquinas de um navio deixa 4.000 passageiros à deriva, sem energia e nem encanamento, neste documentário sobre o 'cruzeiro do cocô' de 2013.",Desastre Total: Cruzeiro do Cocô
 http://zzzip.lat:80/movie/65689527/29278256/1864322.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eB2me2wvhjETJd3imaAnSi5VPpH.jpg" group-title="DOCUMENTÁRIO",Desastre Total: Garoto do Balão
 http://zzzip.lat:80/movie/65689527/29278256/1864666.mp4
@@ -1413,7 +1413,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1867173.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2328620.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6K9xoKuc7nbsy73vCWAagnL0XX7.jpg" group-title="DOCUMENTÁRIO",Milionário
 http://zzzip.lat:80/movie/65689527/29278256/1864492.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yaGsULhCdfltH8Oqp7iRjau3fxt.jpg" group-title="DOCUMENTÁRIO",Miller & Fried: As Origens do País do Futebol
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yaGsULhCdfltH8Oqp7iRjau3fxt.jpg" group-title="DOCUMENTÁRIO" tvg-description="No final do século XIX o Brasil estava em ebulição. O fim da escravidão, a chegada de imigrantes e a urbanização movimentavam o país. Neste cenário, o futebol chega da Inglaterra com o jovem Charles Miller e sofre uma revolução nos pés mágicos de Arthur Friedenreich.",Miller & Fried: As Origens do País do Futebol
 http://zzzip.lat:80/movie/65689527/29278256/2393692.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bqIE9k9G0CLLwax9p70INVOP6ML.jpg" group-title="DOCUMENTÁRIO",Minha Vida ' tvg-logo='https://image.tmdb.org/t/p/w500//bqIE9k9G0CLLwax9p70INVOP6ML.jpg' group-title='DOCUMENTÁRIO',Meu Corpo, Minha Vida
 http://zzzip.lat:80/movie/65689527/29278256/1865342.mp4
@@ -1971,7 +1971,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387105.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865767.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qetxfefLP93JFa01WqkPYL2ysbC.jpg" group-title="DOCUMENTÁRIO",Pray Away
 http://zzzip.lat:80/movie/65689527/29278256/1865903.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lVuwUTS9xXHteFsZemPDDFdd8MY.jpg" group-title="DOCUMENTÁRIO",Prazer em Conhecer
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lVuwUTS9xXHteFsZemPDDFdd8MY.jpg" group-title="DOCUMENTÁRIO" tvg-description="Documentário que lança um olhar sobre a sexualidade LGBTQIA+ contemporânea. A recente chegada ao Brasil de novas formas de prevenção – a PrEP (profilaxia de pré-exposição) e a PEP (profilaxia de pós-exposição), medicamentos que prometem maior eficácia contra a transmissão e o contágio por HIV/Aids – possibilitou um intenso exercício de práticas sexuais, trazendo novas formas de cuidado para além do uso do preservativo. Através de um registro íntimo e observacional, o filme se despe de qualquer julgamento moral para mergulhar no cotidiano de usuários de PrEP, trazendo à tona reflexões sobre desejo, sexo e proteção.",Prazer em Conhecer
 http://zzzip.lat:80/movie/65689527/29278256/2393751.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5gWPr60X4WxDSkhVGgkoNgDSSE7.jpg" group-title="DOCUMENTÁRIO",Praça Tiradentes
 http://zzzip.lat:80/movie/65689527/29278256/1864831.mp4
@@ -2431,7 +2431,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2393762.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386783.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//g28CIouphBock6ghvyee9bDiWmn.jpg" group-title="DOCUMENTÁRIO",Tubarao Por Tras de um Classico
 http://zzzip.lat:80/movie/65689527/29278256/1867384.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1mo8kGc1XSAhdzlqf226gONxuRd.jpg" group-title="DOCUMENTÁRIO",Tubarão
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1mo8kGc1XSAhdzlqf226gONxuRd.jpg" group-title="DOCUMENTÁRIO" tvg-description="Um terrível ataque a banhistas é o sinal de que a praia da pequena cidade de Amity virou refeitório de um gigantesco tubarão branco, que começa a se alimentar dos turistas. Embora o prefeito queira esconder os fatos da mídia, o xerife local pede ajuda a um ictiologista e a um pescador veterano para caçar o animal. Mas a missão vai ser mais complicada do que eles imaginavam.",Tubarão
 http://zzzip.lat:80/movie/65689527/29278256/2393766.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ogslu6CAggSHIC4dX0qccvdxjm7.jpg" group-title="DOCUMENTÁRIO",Tubarões do Triângulo das Bermudas
 http://zzzip.lat:80/movie/65689527/29278256/1866156.mp4
@@ -2533,7 +2533,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1867509.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864244.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5UiCtxfU4jTKpNrwSObWp8hvwdw.jpg" group-title="DOCUMENTÁRIO",Verde-Esperanza: Aborto Legal na América Latina
 http://zzzip.lat:80/movie/65689527/29278256/2344922.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8IPKvFntVEwuzAJfH6VYzDZDwJF.jpg" group-title="DOCUMENTÁRIO",Verão da Lata
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8IPKvFntVEwuzAJfH6VYzDZDwJF.jpg" group-title="DOCUMENTÁRIO" tvg-description="Em 1987, dois policiais que possuem personalidades extremamente opostas precisam se unir no maior caso de suas vidas quando milhares de latas cheias de maconha surgem nas margens das praias brasileiras, prestes a transformar o país em um completo caos.",Verão da Lata
 http://zzzip.lat:80/movie/65689527/29278256/2393655.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hWEBcEZ727GHQiajzzPk6MP7vIF.jpg" group-title="DOCUMENTÁRIO",Vice Is Broke
 http://zzzip.lat:80/movie/65689527/29278256/1867333.mp4

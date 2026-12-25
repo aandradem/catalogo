@@ -1,3 +1,5 @@
 #EXTM3U x-tvg-url="" playlist-name="24H | CINEMA"
 #EXTINF:-1 tvg-logo="http://69.162.119.170:8790/logos/24hs.png" group-title="24H | CINEMA",Cinema Lacamentos
 http://zzzip.lat:80/65689527/29278256/2343156
+#EXTINF:-1 tvg-logo="http://69.162.119.170:8790/logos/24hs.png" group-title="24H | CINEMA",Cinema Lacamentos
+http://zzzip.lat:80/65689527/29278256/2343156.m3u8

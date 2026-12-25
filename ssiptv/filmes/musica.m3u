@@ -271,7 +271,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1888043.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1886800.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tZudRpsCVjHkfdUgd7H9wmV0h08.jpg" group-title="MÚSICA",Bom Dia Sem Companhia
 http://zzzip.lat:80/movie/65689527/29278256/1887607.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//opD9tSnbTJXwYfjtFYhiB0sdo35.jpg" group-title="MÚSICA",Bom Mesmo E Carnaval
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//opD9tSnbTJXwYfjtFYhiB0sdo35.jpg" group-title="MÚSICA" tvg-description="O Coronel Polidoro (Zé Trindade) é o chefe político da pequena cidade de Passaroca. Perto das eleições para a prefeitura, ele resolve ajudar seu candidato através da criação de um curso de alfabetização para adultos. Para isso, ele precisa encontrar uma professora competente e resolve ir ao Rio de Janeiro com essa função. Falso moralista que é, acaba caindo na farra carioca, conhece uma linda vedete e convida a moça para passar o carnaval em sua fazenda. Bêbado, ele confunde os endereços e faz seu motorista levar a vedete no lugar da professora para Passaroca, o que vai causar muita confusão.",Bom Mesmo E Carnaval
 http://zzzip.lat:80/movie/65689527/29278256/2393724.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1Hnkb4UnCNqvAr1TGe8YO39L3c3.jpg" group-title="MÚSICA",Bon Jovi: Live At Madison Square Garden
 http://zzzip.lat:80/movie/65689527/29278256/1888574.mp4
@@ -283,7 +283,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1887206.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1888400.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zk2PzO3aCW4uSpNNjST2tioduj.jpg" group-title="MÚSICA",Brasil
 http://zzzip.lat:80/movie/65689527/29278256/2055969.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9LJUOZgpiCs6r8uKj6bWY2Ja9uq.jpg" group-title="MÚSICA",Bratz - Rock Angelz
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9LJUOZgpiCs6r8uKj6bWY2Ja9uq.jpg" group-title="MÚSICA" tvg-description="As garotas apaixonadas por moda! Yasmin, Cloe, Sasha e Jade, levam a história de estilo próprio a um novo patamar quando decidem lançar sua própria revista de moda para adolescentes! Sua primeira tarefa: voar para a emocionante cidade de Londres e fazer a cobertura de um incrível concerto de rock! Mas quando Burdine Maxwell, a decididamente mal-intencionada editora da revista rival Your Thing e suas duas malignas estagiárias Kirstee e Kaycee aparecem, os ingressos das garotas Bratz para o concerto desaparecem misteriosamente. As Bratz percebem que o único modo de entrar no concerto é formando sua própria banda de rock! Será que as garotas conseguirão se preparar, se apresentar e salvar sua revista? Junte-se a elas nesta emocionante aventura no mundo do rock e descubra tudo em detalhes!",Bratz - Rock Angelz
 http://zzzip.lat:80/movie/65689527/29278256/2393711.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aU2a1O7JGURpRKLWd06RIpQiTd5.jpg" group-title="MÚSICA",Bratz: Babyz - The Movie
 http://zzzip.lat:80/movie/65689527/29278256/1887257.mp4
@@ -711,7 +711,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1886927.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1888736.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wEUlxyFHZ838xnjWk1MrWeumVWw.jpg" group-title="MÚSICA",Luccas Neto em: O Hotel Mágico 2
 http://zzzip.lat:80/movie/65689527/29278256/1887184.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oWDTUo7kmzn5nsxWw7RW8zSFz7c.jpg" group-title="MÚSICA",Ludmilla Numanice Ao Vivo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oWDTUo7kmzn5nsxWw7RW8zSFz7c.jpg" group-title="MÚSICA" tvg-description="Gravado no Mirante Dona Marta - Rio de Janeiro/RJ",Ludmilla Numanice Ao Vivo
 http://zzzip.lat:80/movie/65689527/29278256/2393753.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ulB90TRNPO4IgEi64LhQvrkppRi.jpg" group-title="MÚSICA",Lulu Live
 http://zzzip.lat:80/movie/65689527/29278256/1886972.mp4
@@ -895,7 +895,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1888227.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1886887.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5hOyBgsmSApFl10ZfaYxUTQu5Ze.jpg" group-title="MÚSICA" tvg-description="Tom (Fred Astaire) e Ellen Bowen (Jane Powell) são dois irmãos que apresentam um ato musical e de dança na cidade de NY. Quando sua temporada de shows se encerra, seu agente marca apresentações em Londres no período do Casamento Real. Eles embarcam em um cruzeiro para chegar à Inglaterra, onde a aparência de inocente de Ellen ( que na verdade é a versão feminina de Don Juan )encanta o Lorde John Brindale (Peter Lawford) e os dois acabam se envolvendo. O affair de Ellen e John faz com que ela perca ensaios com o irmão Tom, que percebe que a garota não leva a vida de dançarina tão a sério. Chegando a Londres, além de participar de diversas audições, Tom acaba conhecendo Ann (Sarah Churchill), por quem acaba se apaixonando.Agora os irmãos encontram-se completamente indecisos entre suas paixões e a vida de dançarinos.",Núpcias Reais
 http://zzzip.lat:80/movie/65689527/29278256/2425852.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eWjGauqY2NIdZOCi7KW9ZNpHBxV.jpg" group-title="MÚSICA",O Bacana do Volante
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eWjGauqY2NIdZOCi7KW9ZNpHBxV.jpg" group-title="MÚSICA" tvg-description="Ele corre. Ela persegue. Ainda assim, de alguma maneira, o amor e o riso encontram um caminho quando um piloto da categoria 'World 600' (Elvis) conhece uma agente da Receita Federal (Nancy Sinatra) em O Bacana do Volante. Pela primeira vez desde que fez par com Ann-Margret em Viva Las Vegas, Presley tem como parceira uma cantora e dançarina de grande octanagem. Bill Bixby é o gerente que acaba forçando Elvis a, sem querer, dar um golpe de $145,000 na Receita Federal. O tanque de risadas e ainda abastecido pelo comediante veterano da TV Gale Gordon (The Lucy Show) e Carl Ballantine. A lista de canções supersônica inclui Let Yourself Go, Your Time Hasn’t Come Yet, Baby e Your Groovy Self.",O Bacana do Volante
 http://zzzip.lat:80/movie/65689527/29278256/2393709.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eDKKaAb0arASTho1JMW4PHGJtJi.jpg" group-title="MÚSICA",O Barato de Iacanga
 http://zzzip.lat:80/movie/65689527/29278256/1887777.mp4
@@ -909,7 +909,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1887648.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1887068.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iM05GpFxEgqP2vEpkmV1qSYfP0n.jpg" group-title="MÚSICA",O Despertar da Primavera Velhos Conhecidos
 http://zzzip.lat:80/movie/65689527/29278256/1888411.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1ULNeBmJV3Omjl24xZkXd9bsrpz.jpg" group-title="MÚSICA",O Despertar de Um Mestre
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1ULNeBmJV3Omjl24xZkXd9bsrpz.jpg" group-title="MÚSICA" tvg-description="Um jovem estuda artes marciais para se vingar de seus valentões, mas aprende uma lição mais profunda e descobre em seu interior o que é preciso para ser um verdadeiro mestre de Kung Fu.",O Despertar de Um Mestre
 http://zzzip.lat:80/movie/65689527/29278256/2393729.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//e7QE1i9evx4xiafS5RbD3Bdpxt3.jpg" group-title="MÚSICA",O Feriado Perfeito da Moranguinho
 http://zzzip.lat:80/movie/65689527/29278256/1888131.mp4

@@ -1,51 +1,101 @@
 #EXTM3U x-tvg-url="" playlist-name="Streams - INFANTIL"
 #EXTINF:-1 tvg-logo="https://boxkids.club/wp-content/uploads/2020/03/Box-Kids-Club-Logo-Selo-300x300.png" group-title="INFANTIL",BOX KIDS TV
 http://zzzip.lat:80/65689527/29278256/438374
+#EXTINF:-1 tvg-logo="https://boxkids.club/wp-content/uploads/2020/03/Box-Kids-Club-Logo-Selo-300x300.png" group-title="INFANTIL",BOX KIDS TV
+http://zzzip.lat:80/65689527/29278256/438374.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="INFANTIL",CARTOON NETWORK
 http://zzzip.lat:80/65689527/29278256/438315
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="INFANTIL",CARTOON NETWORK
 http://zzzip.lat:80/65689527/29278256/438313
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="INFANTIL",CARTOON NETWORK
 http://zzzip.lat:80/65689527/29278256/438311
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="INFANTIL",CARTOON NETWORK
+http://zzzip.lat:80/65689527/29278256/438315.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="INFANTIL",CARTOON NETWORK
+http://zzzip.lat:80/65689527/29278256/438313.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="INFANTIL",CARTOON NETWORK
+http://zzzip.lat:80/65689527/29278256/438311.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Cartoonito.png" group-title="INFANTIL",CARTOONITO
 http://zzzip.lat:80/65689527/29278256/438321
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Cartoonito.png" group-title="INFANTIL",CARTOONITO
 http://zzzip.lat:80/65689527/29278256/438319
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Cartoonito.png" group-title="INFANTIL",CARTOONITO
 http://zzzip.lat:80/65689527/29278256/438317
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Cartoonito.png" group-title="INFANTIL",CARTOONITO
+http://zzzip.lat:80/65689527/29278256/438321.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Cartoonito.png" group-title="INFANTIL",CARTOONITO
+http://zzzip.lat:80/65689527/29278256/438319.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Cartoonito.png" group-title="INFANTIL",CARTOONITO
+http://zzzip.lat:80/65689527/29278256/438317.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png" group-title="INFANTIL",DISCOVERY KIDS
 http://zzzip.lat:80/65689527/29278256/438327
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png" group-title="INFANTIL",DISCOVERY KIDS
 http://zzzip.lat:80/65689527/29278256/438325
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png" group-title="INFANTIL",DISCOVERY KIDS
 http://zzzip.lat:80/65689527/29278256/438323
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png" group-title="INFANTIL",DISCOVERY KIDS
+http://zzzip.lat:80/65689527/29278256/438327.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png" group-title="INFANTIL",DISCOVERY KIDS
+http://zzzip.lat:80/65689527/29278256/438325.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png" group-title="INFANTIL",DISCOVERY KIDS
+http://zzzip.lat:80/65689527/29278256/438323.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOB_HD.png" group-title="INFANTIL",GLOOB
 http://zzzip.lat:80/65689527/29278256/438333
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOB_HD.png" group-title="INFANTIL",GLOOB
 http://zzzip.lat:80/65689527/29278256/438331
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOB_HD.png" group-title="INFANTIL",GLOOB
 http://zzzip.lat:80/65689527/29278256/438329
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOB_HD.png" group-title="INFANTIL",GLOOB
+http://zzzip.lat:80/65689527/29278256/438333.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOB_HD.png" group-title="INFANTIL",GLOOB
+http://zzzip.lat:80/65689527/29278256/438331.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOB_HD.png" group-title="INFANTIL",GLOOB
+http://zzzip.lat:80/65689527/29278256/438329.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOBINHO.png" group-title="INFANTIL",GLOOBINHO
 http://zzzip.lat:80/65689527/29278256/438338
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOBINHO.png" group-title="INFANTIL",GLOOBINHO
 http://zzzip.lat:80/65689527/29278256/438337
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOBINHO.png" group-title="INFANTIL",GLOOBINHO
 http://zzzip.lat:80/65689527/29278256/438335
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOBINHO.png" group-title="INFANTIL",GLOOBINHO
+http://zzzip.lat:80/65689527/29278256/438338.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOBINHO.png" group-title="INFANTIL",GLOOBINHO
+http://zzzip.lat:80/65689527/29278256/438337.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOOBINHO.png" group-title="INFANTIL",GLOOBINHO
+http://zzzip.lat:80/65689527/29278256/438335.m3u8
 #EXTINF:-1 tvg-logo="https://img.nnl.pw/draco/tooncast.png" group-title="INFANTIL",TOONCAST
 http://zzzip.lat:80/65689527/29278256/1774628
 #EXTINF:-1 tvg-logo="https://img.nnl.pw/draco/tooncast.png" group-title="INFANTIL",TOONCAST
 http://zzzip.lat:80/65689527/29278256/1774629
 #EXTINF:-1 tvg-logo="https://img.nnl.pw/draco/tooncast.png" group-title="INFANTIL",TOONCAST
 http://zzzip.lat:80/65689527/29278256/1774630
+#EXTINF:-1 tvg-logo="https://img.nnl.pw/draco/tooncast.png" group-title="INFANTIL",TOONCAST
+http://zzzip.lat:80/65689527/29278256/1774628.m3u8
+#EXTINF:-1 tvg-logo="https://img.nnl.pw/draco/tooncast.png" group-title="INFANTIL",TOONCAST
+http://zzzip.lat:80/65689527/29278256/1774629.m3u8
+#EXTINF:-1 tvg-logo="https://img.nnl.pw/draco/tooncast.png" group-title="INFANTIL",TOONCAST
+http://zzzip.lat:80/65689527/29278256/1774630.m3u8
 #EXTINF:-1 tvg-logo="https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png" group-title="INFANTIL",TV RATIMBUM
 http://zzzip.lat:80/65689527/29278256/438363
 #EXTINF:-1 tvg-logo="https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png" group-title="INFANTIL",TV RATIMBUM
 http://zzzip.lat:80/65689527/29278256/438361
 #EXTINF:-1 tvg-logo="https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png" group-title="INFANTIL",TV RATIMBUM
 http://zzzip.lat:80/65689527/29278256/438359
+#EXTINF:-1 tvg-logo="https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png" group-title="INFANTIL",TV RATIMBUM
+http://zzzip.lat:80/65689527/29278256/438363.m3u8
+#EXTINF:-1 tvg-logo="https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png" group-title="INFANTIL",TV RATIMBUM
+http://zzzip.lat:80/65689527/29278256/438361.m3u8
+#EXTINF:-1 tvg-logo="https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png" group-title="INFANTIL",TV RATIMBUM
+http://zzzip.lat:80/65689527/29278256/438359.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s" group-title="INFANTIL",ZOOMOO
 http://zzzip.lat:80/65689527/29278256/438369
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s" group-title="INFANTIL",ZOOMOO
 http://zzzip.lat:80/65689527/29278256/438367
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s" group-title="INFANTIL",ZOOMOO
 http://zzzip.lat:80/65689527/29278256/438365
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s" group-title="INFANTIL",ZOOMOO
+http://zzzip.lat:80/65689527/29278256/438369.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s" group-title="INFANTIL",ZOOMOO
+http://zzzip.lat:80/65689527/29278256/438367.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s" group-title="INFANTIL",ZOOMOO
+http://zzzip.lat:80/65689527/29278256/438365.m3u8

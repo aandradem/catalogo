@@ -1,37 +1,73 @@
 #EXTM3U x-tvg-url="" playlist-name="Streams - 24H | COMÉDIA"
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/j926s3OuZLRNEMoeBobDP9vsNxP.png" group-title="24H | COMÉDIA",A Grande Familia
 http://zzzip.lat:80/65689527/29278256/2342510
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/j926s3OuZLRNEMoeBobDP9vsNxP.png" group-title="24H | COMÉDIA",A Grande Familia
+http://zzzip.lat:80/65689527/29278256/2342510.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/38qP4JZGvfjnOQVWLOTV1y8TMHb.png" group-title="24H | COMÉDIA",Agente K C
 http://zzzip.lat:80/65689527/29278256/2342511
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/38qP4JZGvfjnOQVWLOTV1y8TMHb.png" group-title="24H | COMÉDIA",Agente K C
+http://zzzip.lat:80/65689527/29278256/2342511.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/u8PDIHdgm0s2Bfs15oJxdswBpip.png" group-title="24H | COMÉDIA",As Visoes da Raven
 http://zzzip.lat:80/65689527/29278256/2342512
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/u8PDIHdgm0s2Bfs15oJxdswBpip.png" group-title="24H | COMÉDIA",As Visoes da Raven
+http://zzzip.lat:80/65689527/29278256/2342512.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iafrnQkRGkrsnZhl6gEgavhcgb5.png" group-title="24H | COMÉDIA",Big Bang A Teoria L
 http://zzzip.lat:80/65689527/29278256/2342513
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iafrnQkRGkrsnZhl6gEgavhcgb5.png" group-title="24H | COMÉDIA",Big Bang A Teoria L
+http://zzzip.lat:80/65689527/29278256/2342513.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/c4B02LhSKL6xLrI8vJ5IbLHL0Ue.png" group-title="24H | COMÉDIA",Brooklyn Nine Nine
 http://zzzip.lat:80/65689527/29278256/2342514
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/c4B02LhSKL6xLrI8vJ5IbLHL0Ue.png" group-title="24H | COMÉDIA",Brooklyn Nine Nine
+http://zzzip.lat:80/65689527/29278256/2342514.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sqOcIJ11pQP5McD3SXcMuRwKtSf.png" group-title="24H | COMÉDIA",Chapolin Colorado
 http://zzzip.lat:80/65689527/29278256/2342515
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sqOcIJ11pQP5McD3SXcMuRwKtSf.png" group-title="24H | COMÉDIA",Chapolin Colorado
+http://zzzip.lat:80/65689527/29278256/2342515.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dvyxVOiJb3AExM3ZVRYR4HgV1ew.png" group-title="24H | COMÉDIA",Chaves
 http://zzzip.lat:80/65689527/29278256/2342516
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dvyxVOiJb3AExM3ZVRYR4HgV1ew.png" group-title="24H | COMÉDIA",Chaves
+http://zzzip.lat:80/65689527/29278256/2342516.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2eSEPBwlrmytTbR399bfxrvCbj4.png" group-title="24H | COMÉDIA",Dois Homens e Meio
 http://zzzip.lat:80/65689527/29278256/2342517
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2eSEPBwlrmytTbR399bfxrvCbj4.png" group-title="24H | COMÉDIA",Dois Homens e Meio
+http://zzzip.lat:80/65689527/29278256/2342517.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vPvvQcjgzpLsTowXKBxVt3A8iLM.png" group-title="24H | COMÉDIA",Friends
 http://zzzip.lat:80/65689527/29278256/2342518
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vPvvQcjgzpLsTowXKBxVt3A8iLM.png" group-title="24H | COMÉDIA",Friends
+http://zzzip.lat:80/65689527/29278256/2342518.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/p21S0BLFMCjncSbyb3LKu7lxgC2.png" group-title="24H | COMÉDIA",Game Shakers
 http://zzzip.lat:80/65689527/29278256/2342519
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/p21S0BLFMCjncSbyb3LKu7lxgC2.png" group-title="24H | COMÉDIA",Game Shakers
+http://zzzip.lat:80/65689527/29278256/2342519.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dzM6ciclOCE58D9cEMJBTU7yOq.png" group-title="24H | COMÉDIA",iCarly
 http://zzzip.lat:80/65689527/29278256/2342527
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dzM6ciclOCE58D9cEMJBTU7yOq.png" group-title="24H | COMÉDIA",iCarly
+http://zzzip.lat:80/65689527/29278256/2342527.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hr2i30SDXvJ7LyVDCH4WdsBXAui.png" group-title="24H | COMÉDIA",Kenan e Kel
 http://zzzip.lat:80/65689527/29278256/2342520
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hr2i30SDXvJ7LyVDCH4WdsBXAui.png" group-title="24H | COMÉDIA",Kenan e Kel
+http://zzzip.lat:80/65689527/29278256/2342520.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xk57EjLcxHR05pTmz9wPl5KEQNb.png" group-title="24H | COMÉDIA",Os Feiticeiros de Waverly Place
 http://zzzip.lat:80/65689527/29278256/2342521
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xk57EjLcxHR05pTmz9wPl5KEQNb.png" group-title="24H | COMÉDIA",Os Feiticeiros de Waverly Place
+http://zzzip.lat:80/65689527/29278256/2342521.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iNudegFbTBAGBB529k7wGVivqE4.png" group-title="24H | COMÉDIA",Ted Lasso
 http://zzzip.lat:80/65689527/29278256/2342522
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iNudegFbTBAGBB529k7wGVivqE4.png" group-title="24H | COMÉDIA",Ted Lasso
+http://zzzip.lat:80/65689527/29278256/2342522.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3fBmXDy5B0wXUCgYKH7hdviHLgJ.png" group-title="24H | COMÉDIA",Tratamento de Choque
 http://zzzip.lat:80/65689527/29278256/2342523
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3fBmXDy5B0wXUCgYKH7hdviHLgJ.png" group-title="24H | COMÉDIA",Tratamento de Choque
+http://zzzip.lat:80/65689527/29278256/2342523.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nIyxfGAeuUOuDwARWSuuDoKHrny.png" group-title="24H | COMÉDIA",Um Maluco no Pedaco
 http://zzzip.lat:80/65689527/29278256/2342524
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nIyxfGAeuUOuDwARWSuuDoKHrny.png" group-title="24H | COMÉDIA",Um Maluco no Pedaco
+http://zzzip.lat:80/65689527/29278256/2342524.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9A9xgpR9jVTQ26CMPtCoe8CFkZs.png" group-title="24H | COMÉDIA",Vai Que Cola
 http://zzzip.lat:80/65689527/29278256/2342525
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9A9xgpR9jVTQ26CMPtCoe8CFkZs.png" group-title="24H | COMÉDIA",Vai Que Cola
+http://zzzip.lat:80/65689527/29278256/2342525.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yzAdHUsQAwb95BVXFRCuSm0P5cg.png" group-title="24H | COMÉDIA",Vampirina Uma Vampirinha Adolescente
 http://zzzip.lat:80/65689527/29278256/2342526
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yzAdHUsQAwb95BVXFRCuSm0P5cg.png" group-title="24H | COMÉDIA",Vampirina Uma Vampirinha Adolescente
+http://zzzip.lat:80/65689527/29278256/2342526.m3u8

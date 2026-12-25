@@ -33,7 +33,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1814514.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1813978.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lFXCqrtAGO5w41cYxoDaJR9gzXJ.jpg" group-title="DRAMA" tvg-description="Capiapó, Chile. Um desmoronamento faz com que a única entrada e saída de uma mina seja lacrada, prendendo 33 mineradores a mais de 700 metros abaixo do nível do mar. Eles ficam em um lugar chamado refúgio e, liderados por Mario Sepúlveda, precisam racionar o alimento disponível. Paralelamente, o Ministro da Energia Laurence Golborne faz o possível para conseguir que os mineiros sejam resgatados, enfrentando dificuldades técnicas e o próprio tempo.",33
 http://zzzip.lat:80/movie/65689527/29278256/2412872.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//im8VaD4tu7lChxF9tUOG1H9sFzp.jpg" group-title="DRAMA",37
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//im8VaD4tu7lChxF9tUOG1H9sFzp.jpg" group-title="DRAMA" tvg-description="Yuma Takada (Mei Kayama) é uma jovem japonesa que possui o sonho de ser uma artista consagrada de mangás, mas vê em sua paralisia cerebral um obstáculo extremamente difícil de ultrapassar. Dividida entre as suas obrigações com a família e as suas aspirações cotidianas, ela se esforça o máximo para se manter sem a ajuda dos outros.",37
 http://zzzip.lat:80/movie/65689527/29278256/2393754.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kyoSXlgV8OMGyAfBHwyDECp1m5f.jpg" group-title="DRAMA",40 Dias O Milagre Da Vida
 http://zzzip.lat:80/movie/65689527/29278256/2070740.mp4
@@ -135,7 +135,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1813829.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1812934.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zlOtXvCo9ZDXKyWQT59o4GtwqmY.jpg" group-title="DRAMA",A Escolha
 http://zzzip.lat:80/movie/65689527/29278256/1814141.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mojsnlsjaxsBAElNsFBFw7ev247.jpg" group-title="DRAMA",A Escolha de Amanda
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mojsnlsjaxsBAElNsFBFw7ev247.jpg" group-title="DRAMA" tvg-description="Amanda não tem uma vida fácil. Ela tem que lidar com uma chefe que ameaça demiti-la do trabalho, um namorado que rouba o seu dinheiro e um proprietário que se recusa a consertar sua casa.",A Escolha de Amanda
 http://zzzip.lat:80/movie/65689527/29278256/2393718.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//trAGoCXjkCpZUNHxzrFtMqLj8sN.jpg" group-title="DRAMA",A Espera de Liz
 http://zzzip.lat:80/movie/65689527/29278256/1815224.mp4
@@ -197,7 +197,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1812659.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2070735.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ByVd20fR13VjncHS5ZpPrTZT0Y.jpg" group-title="DRAMA",A Herdeira
 http://zzzip.lat:80/movie/65689527/29278256/2387700.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zhQ0qZZN5Y8pbA38g0crOMJC5cF.jpg" group-title="DRAMA",A Hora da Estrela
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zhQ0qZZN5Y8pbA38g0crOMJC5cF.jpg" group-title="DRAMA" tvg-description="Uma jovem nordestina datilógrafa encontra um namorado em São Paulo e sonha com a felicidade.",A Hora da Estrela
 http://zzzip.lat:80/movie/65689527/29278256/2393759.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6w2c7gdPucFCMDtX8REjrputVcb.jpg" group-title="DRAMA",A Ilha da Boa Esperança
 http://zzzip.lat:80/movie/65689527/29278256/1812791.mp4
@@ -279,7 +279,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386913.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2328459.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7fhJmL6WL4mtI7JcqC4BpSqIxkV.jpg" group-title="DRAMA",A Ordem do Tempo
 http://zzzip.lat:80/movie/65689527/29278256/1816006.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zqs5uRBqD1v8VX52Hin2Gt08mN9.jpg" group-title="DRAMA",A Outra
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zqs5uRBqD1v8VX52Hin2Gt08mN9.jpg" group-title="DRAMA" tvg-description="Obcecado em trazer o terrorista Castor Troy à justiça, o agente do FBI Sean Archer rastreia Troy, que embarcou em um avião em Los Angeles. Depois que o avião cai e Troy fica gravemente ferido, Archer passa por uma cirurgia para remover seu rosto e substituí-lo pelo do criminoso. Quando Archer tenta usar seu disfarce para obter informações do irmão de Troy sobre uma bomba, Troy acorda de um coma e obriga o médico que realizou a cirurgia a dar-lhe o rosto de Archer.",A Outra
 http://zzzip.lat:80/movie/65689527/29278256/2393769.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nFou7IjLzU0cGC3iVwm2vYWZtGx.jpg" group-title="DRAMA",A Outra Historia Americana
 http://zzzip.lat:80/movie/65689527/29278256/1813853.mp4
@@ -715,7 +715,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387265.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1815556.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9C6ps8FHoaY2MrzPm0Qwp37SFIR.jpg" group-title="DRAMA",Boa Sorte
 http://zzzip.lat:80/movie/65689527/29278256/1815024.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7w94FteEPPW5QiaYDMDy74NJ9vz.jpg" group-title="DRAMA",Boa Viagem
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7w94FteEPPW5QiaYDMDy74NJ9vz.jpg" group-title="DRAMA" tvg-description="Um ex-capitão do exército viaja a Daylan para impedir um casamento. Mas o luto e o trauma de uma tragédia de guerra podem atrapalhar essa missão.",Boa Viagem
 http://zzzip.lat:80/movie/65689527/29278256/1812207.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xtxu0UuJZ4aGzsrP9rg0kv5ejdh.jpg" group-title="DRAMA",Boca de Ouro
 http://zzzip.lat:80/movie/65689527/29278256/2387317.mp4
@@ -1057,7 +1057,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1815504.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1815638.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vKyGnQz0hcvYaVABLM2ByDWcFAI.jpg" group-title="DRAMA",Direito à Vida
 http://zzzip.lat:80/movie/65689527/29278256/1812356.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//SmbCDYvQEJTWaGcwCUOxHAph39.jpg" group-title="DRAMA",Dirty: O Poder da Corrupção
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//SmbCDYvQEJTWaGcwCUOxHAph39.jpg" group-title="DRAMA" tvg-description="Afetado por uma poderoso rede de corrupção, o departamento de polícia da cidade de Los Angeles está sendo investigado. O policial corrupto Armando Sancho está dividido entre a lealdade ao parceiro Salim Adel e o sentimento de culpa por seus crimes. Sabendo que os cabeças da operação vão fazer de tudo para manter seus nomes em segredo, Sancho teme que esteja sendo incriminado.",Dirty: O Poder da Corrupção
 http://zzzip.lat:80/movie/65689527/29278256/2393758.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vDgtkfcyG1Om7QFajtyEAfNxC5m.jpg" group-title="DRAMA",Disclosure
 http://zzzip.lat:80/movie/65689527/29278256/1816164.mp4
@@ -1143,7 +1143,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1812899.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053228.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2A7xvsyhofE0gPKzi4WYVo5507h.jpg" group-title="DRAMA",Em Busca De Um Lar
 http://zzzip.lat:80/movie/65689527/29278256/1815245.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tV4RPHjdpR5Yfe4e6gpGjp13kW4.jpg" group-title="DRAMA",Em Busca de um Milagre
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tV4RPHjdpR5Yfe4e6gpGjp13kW4.jpg" group-title="DRAMA" tvg-description="O mundo de Luke vira de cabeça pra baixo quando perde sua esposa na mesma noite em que se torna pai. Com a ajuda da nova babá, Sage, ele vai aprender que nunca é tarde para amar de novo.",Em Busca de um Milagre
 http://zzzip.lat:80/movie/65689527/29278256/1815242.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yy7PrgFbLO94HoPEzEGzQ0ZoGte.jpg" group-title="DRAMA",Em Busca do Amor
 http://zzzip.lat:80/movie/65689527/29278256/1813542.mp4
@@ -1213,7 +1213,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1813027.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1814663.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//knIWMlk0Vpaxe41v4jp5WodNodw.jpg" group-title="DRAMA",Estrada para a Loucura
 http://zzzip.lat:80/movie/65689527/29278256/1814209.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//inXPm6lN6VPJrkyOksygWJahSqL.jpg" group-title="DRAMA",Está Tudo Bem
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//inXPm6lN6VPJrkyOksygWJahSqL.jpg" group-title="DRAMA" tvg-description="Em Está Tudo Bem, um senhor com a saúde cada vez mais debilitada, decide que não quer mais continuar a viver. A partir dessa decisão, ele inicia uma mobilização para conseguir o direito à uma morte assistida numa clínica na Suíça, e precisará enfrentar suas duas filhas relutantes. O filme, além de abordar a questão da eutanásia, conta a história de uma família em busca de entendimento acerca da vida e da morte.",Está Tudo Bem
 http://zzzip.lat:80/movie/65689527/29278256/2393777.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8XpcQ5DmJ2YrhV0I9HfGcOlEahT.jpg" group-title="DRAMA",Eu Receberia as Piores Notícias dos Seus Lindos Lábios
 http://zzzip.lat:80/movie/65689527/29278256/1815201.mp4
@@ -1235,9 +1235,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2407544.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1814206.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ex3Hxe9IWusilmAE8Z0I6RtOzxp.jpg" group-title="DRAMA",Eu Vou à Luta ' tvg-logo='https://image.tmdb.org/t/p/w500//ex3Hxe9IWusilmAE8Z0I6RtOzxp.jpg' group-title='DRAMA',Com Licença, Eu Vou à Luta
 http://zzzip.lat:80/movie/65689527/29278256/2387760.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fZIjXaJSNYazV3jLT6ZZULRIXh2.jpg" group-title="DRAMA",Euforia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fZIjXaJSNYazV3jLT6ZZULRIXh2.jpg" group-title="DRAMA" tvg-description="Duas irmãs que não se dão nada bem reencontram-se após anos de afastamento para uma viagem em dupla pela Europa. Seguindo para um misterioso destino, elas experimentam uma jornada que expõe muita dor e sofrimento, mas também rende belos momentos.",Euforia
 http://zzzip.lat:80/movie/65689527/29278256/2393702.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cxLoUACfFMrM8EE6hDyYvXJZcnX.jpg" group-title="DRAMA",Euforia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cxLoUACfFMrM8EE6hDyYvXJZcnX.jpg" group-title="DRAMA" tvg-description="Duas irmãs que não se dão nada bem reencontram-se após anos de afastamento para uma viagem em dupla pela Europa. Seguindo para um misterioso destino, elas experimentam uma jornada que expõe muita dor e sofrimento, mas também rende belos momentos.",Euforia
 http://zzzip.lat:80/movie/65689527/29278256/1812703.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vk09bOU0CM0FIzQZhnjURlQmcxs.jpg" group-title="DRAMA",Eulália
 http://zzzip.lat:80/movie/65689527/29278256/1815298.mp4
@@ -1705,9 +1705,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1812187.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2425857.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lKCZQEJGzUf7lIGQuRhyOYxh2jp.jpg" group-title="DRAMA" tvg-description="Uma mulher casada numa familia rica é comprometida pela morte acidental de um homem que a perseguia romanticamente, e é forçada pela sogra a assumir uma nova identidade para salvar a reputação do marido e do filho pequeno. Ela vagueia pelo mundo, tentando esquecer seu desgosto com a ajuda de álcool e homens desagradáveis, eventualmente retornando para a cidade de sua queda, onde ela mata um chantagista que ameaça expor seu passado. Surpreendentemente, ela é acusada em seu julgamento por assassinato por seu filho agora adulto, que é um defensor público. Na esperança de continuar a proteger seu filho, ela se recusa a dar seu nome verdadeiro e é conhecida na corte como a ré 'Madame X'.",Madame X
 http://zzzip.lat:80/movie/65689527/29278256/2425786.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oE7Sy2OU8lI1gFcIg4lCueqj5vt.jpg" group-title="DRAMA",Mae
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oE7Sy2OU8lI1gFcIg4lCueqj5vt.jpg" group-title="DRAMA" tvg-description="Após a morte de sua esposa, muçulmano devoto, pai de três filhos e matador de aluguel guiado por um rígido código decide abandonar o crime e se dedicar à família. Mas o antigo patrão e uma guerra entre grupos religiosos de Houston frustram seus planos.",Mae
 http://zzzip.lat:80/movie/65689527/29278256/2393770.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jPLNkniLLLsnvqRDncIyFyTcXsN.jpg" group-title="DRAMA",Mae
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jPLNkniLLLsnvqRDncIyFyTcXsN.jpg" group-title="DRAMA" tvg-description="Após a morte de sua esposa, muçulmano devoto, pai de três filhos e matador de aluguel guiado por um rígido código decide abandonar o crime e se dedicar à família. Mas o antigo patrão e uma guerra entre grupos religiosos de Houston frustram seus planos.",Mae
 http://zzzip.lat:80/movie/65689527/29278256/1815747.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vSidx9NHKuQIPEQ4yI9b9zkTeh3.jpg" group-title="DRAMA",Magazine Dreams
 http://zzzip.lat:80/movie/65689527/29278256/1816053.mp4
@@ -2071,7 +2071,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387327.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1815803.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ixFj58Fy2kMkRmp2SqXq2Zr3r5C.jpg" group-title="DRAMA",O Bom Professor
 http://zzzip.lat:80/movie/65689527/29278256/2053227.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jG1ze8wLP3XJwUoKQSmSnzJBxAQ.jpg" group-title="DRAMA",O Brilho do Mar
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jG1ze8wLP3XJwUoKQSmSnzJBxAQ.jpg" group-title="DRAMA" tvg-description="Lena é uma adolescente que perdeu seu pai em um naufrágio e está determinada a provar que o desastre foi causado por uma misteriosa criatura vagando nas profundezas do oceano.",O Brilho do Mar
 http://zzzip.lat:80/movie/65689527/29278256/2393672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zpeJyyX6panT3IiKFrEFwJ6oxRL.jpg" group-title="DRAMA",O Buscador
 http://zzzip.lat:80/movie/65689527/29278256/1815437.mp4
@@ -2105,7 +2105,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2328463.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1812589.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2pyT6Gc0tNBgi2dOH7dyt31BdAX.jpg" group-title="DRAMA",O Cisne -2023
 http://zzzip.lat:80/movie/65689527/29278256/1813314.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tXKGN0UhsA782vN5MQgNx4JgnMe.jpg" group-title="DRAMA",O Clube do Imperador
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tXKGN0UhsA782vN5MQgNx4JgnMe.jpg" group-title="DRAMA" tvg-description="William Hundert (Kevin Kline) é um professor da St. Benedict's, uma escola preparatória para rapazes muito exclusiva que recebe como alunos a nata da sociedade americana. Lá Hundert dá lições de moral para serem aprendidas, através do estudo de filósofos gregos e romanos. Hundert está apaixonado por falar para os seus alunos que 'o caráter de um homem é o seu destino' e se esforça para impressioná-los sobre a importância de uma atitude correta.",O Clube do Imperador
 http://zzzip.lat:80/movie/65689527/29278256/2393688.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7u9mXB449pNrjp592Twpzs10cCW.jpg" group-title="DRAMA",O Clube dos Anjos
 http://zzzip.lat:80/movie/65689527/29278256/1814418.mp4
@@ -2223,15 +2223,15 @@ http://zzzip.lat:80/movie/65689527/29278256/1814089.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2399189.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//62hZk5rAc1BB4LBDpajmr0URA7c.jpg" group-title="DRAMA",O Jardim Secreto de Mariana
 http://zzzip.lat:80/movie/65689527/29278256/1812085.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ijJ1QEVN8aRwrVQEdjMKEgfZjFs.jpg" group-title="DRAMA",O Jogo da Vida
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ijJ1QEVN8aRwrVQEdjMKEgfZjFs.jpg" group-title="DRAMA" tvg-description="Os sonhos e problemas de três amigos: Malagueta, apostador inveterado; Perus, ex-operário fabril que abandonou a linha de produção para ganhar a vida no bilhar; e Bacanaço, trapaceiro de ares chiques, sempre sonhando em dar um golpe final.",O Jogo da Vida
 http://zzzip.lat:80/movie/65689527/29278256/2393682.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ce06TOOHFnxnwashZnJKyvvpbIw.jpg" group-title="DRAMA",O Jogo da Vida
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ce06TOOHFnxnwashZnJKyvvpbIw.jpg" group-title="DRAMA" tvg-description="Os sonhos e problemas de três amigos: Malagueta, apostador inveterado; Perus, ex-operário fabril que abandonou a linha de produção para ganhar a vida no bilhar; e Bacanaço, trapaceiro de ares chiques, sempre sonhando em dar um golpe final.",O Jogo da Vida
 http://zzzip.lat:80/movie/65689527/29278256/2367646.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//YRbIclm6OhqzegE4JqNkPtDfJk.jpg" group-title="DRAMA",O Jovem Messias
 http://zzzip.lat:80/movie/65689527/29278256/1812003.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//g1NBG5CmYFAuLfOAoFQHzZhG1X.jpg" group-title="DRAMA",O Juiz
 http://zzzip.lat:80/movie/65689527/29278256/1813408.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aXgpstj3AVcaz5toeBeEQVGCC2l.jpg" group-title="DRAMA",O Legado
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aXgpstj3AVcaz5toeBeEQVGCC2l.jpg" group-title="DRAMA" tvg-description="Quando Flynn, o maior criador de videogames do planeta, envia uma mensagem de um incrível mundo digital, seu filho descobre o caminho e embarca numa jornada pessoal para salvar seu pai desaparecido há anos. Com a ajuda da destemida guerreira Quorra, pai e filho se aventuram num universo cibernético incrível e travam a batalha definitiva do bem x mal.",O Legado
 http://zzzip.lat:80/movie/65689527/29278256/2393771.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vhTJqpZbr3AmuqTRjLpux62JgRI.jpg" group-title="DRAMA",O Livro dos Sonhos
 http://zzzip.lat:80/movie/65689527/29278256/1812782.mp4
@@ -2239,7 +2239,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1812782.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1812729.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uH9T418GHQk12ESdvxHy3JZwdEv.jpg" group-title="DRAMA",O Maestro
 http://zzzip.lat:80/movie/65689527/29278256/1814526.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//spfHymhCUZxVL2AABJlBus3KyOU.jpg" group-title="DRAMA",O Maior Amor do Mundo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//spfHymhCUZxVL2AABJlBus3KyOU.jpg" group-title="DRAMA" tvg-description="Antônio (José Wilker) é um famoso astrofísico brasileiro, que trabalha também como professor em uma universidade americana. Pouco antes de retornar ao Brasil, onde receberá uma homenagem do governo, Antônio recebe a notícia de sofre de um tumor fatal no cérebro. Já no Rio de Janeiro, ele descobre a verdadeira identidade de seus pais biológicos e a surpreendente história de amor entre eles, o que faz com que entre em uma jornada pessoal pela cidade.",O Maior Amor do Mundo
 http://zzzip.lat:80/movie/65689527/29278256/2387575.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cfEsxQUoJTAk9rwg6A58s7m7bjn.jpg" group-title="DRAMA",O Mal Nao Existe
 http://zzzip.lat:80/movie/65689527/29278256/1813217.mp4
@@ -2429,7 +2429,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1815156.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1814660.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hFsMLr9fAhZ1buWZTumeK3JHUlr.jpg" group-title="DRAMA",O Veredicto
 http://zzzip.lat:80/movie/65689527/29278256/1815348.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6Aut3iie9LDaZgtlLfaR04K08im.jpg" group-title="DRAMA",O Veterano
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6Aut3iie9LDaZgtlLfaR04K08im.jpg" group-title="DRAMA" tvg-description="Jo Tae-Oh (Ah-in Yoo) é um jovem mimado de família rica, que comanda uma enorme corporação de criminosos e comete quase todos os crimes que se pode pensar. Um dia, ele tenta comprar uma saída dessa vida, o que quase sempre funciona, mas o detetive Seo Do-Cheol (Jung-min Hwang) está disposto a não deixar isso acontecer e se dedica na captura de Jo Tae-Oh.",O Veterano
 http://zzzip.lat:80/movie/65689527/29278256/1813132.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iZa2asHRn6gIkc1kXH70kbNiZQX.jpg" group-title="DRAMA",O Viajante
 http://zzzip.lat:80/movie/65689527/29278256/2387310.mp4
@@ -2691,7 +2691,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1813806.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2365304.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yjhyXwf9sFnttNBNln9e3ugmFlQ.jpg" group-title="DRAMA",Quando a Vida Acontece
 http://zzzip.lat:80/movie/65689527/29278256/1813042.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nuWuyVOPjttUBgUAth8MI1KcJrR.jpg" group-title="DRAMA",Quando Eu Me Encontrar
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nuWuyVOPjttUBgUAth8MI1KcJrR.jpg" group-title="DRAMA" tvg-description="A partida de Dayane se desenrola na vida daqueles que ela deixou para trás. Sua mãe, Marluce, faz de tudo para não demonstrar o choque que a partida da filha lhe causou. A irmã mais nova de Dayane, Mariana, enfrenta alguns problemas na nova escola onde está estudando. Antônio, noivo de Dayane, se vê num vazio diante da partida dela e busca obsessivamente por respostas.",Quando Eu Me Encontrar
 http://zzzip.lat:80/movie/65689527/29278256/2393690.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xN7PSkntdjadMAJFjRHzOOGKEON.jpg" group-title="DRAMA",Quando Hitler Roubou o Coelho Cor-de-Rosa
 http://zzzip.lat:80/movie/65689527/29278256/1813663.mp4
@@ -2943,7 +2943,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2420165.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1812896.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//itKbsuAbqnXfh5ZrN9wRbNhJEtc.jpg" group-title="DRAMA",Showgirls
 http://zzzip.lat:80/movie/65689527/29278256/1815964.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eHUvXiKauOGGROpxdLwyYH2fdLG.jpg" group-title="DRAMA",Silencio
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eHUvXiKauOGGROpxdLwyYH2fdLG.jpg" group-title="DRAMA" tvg-description="Um cientista famoso (John Noble) e sua neta são afetados por eventos na casa onde moram na Zona do Silêncio no México, um dos lugares mais misteriosos do mundo. É aí que começam a acontecer coisas que transformam as suas vidas..",Silencio
 http://zzzip.lat:80/movie/65689527/29278256/2393768.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sGB81v70nnZqPMKFasvCpOmPcfq.jpg" group-title="DRAMA" tvg-description="Como a maioria das pessoas em sua cidade, Karen Silkwood trabalha na usina nuclear local, que produz plutônio altamente radioativo. Exposta a uma dose letal de radiação, Karen se depara com a indiferença e a negação das grandes corporações. À medida que sua doença se agrava, seus protestos se intensificam e ela se torna uma ameaça evidente para os poderosos.",Silkwood - O Retrato de uma Coragem
 http://zzzip.lat:80/movie/65689527/29278256/2421554.mp4
@@ -2963,7 +2963,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1811765.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387863.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sTHB4UH9dOOJ9oRHbI9GaXNL7cD.jpg" group-title="DRAMA",Sira
 http://zzzip.lat:80/movie/65689527/29278256/1814183.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//h4uvgNH99FwREoBllzx2Rrsldah.jpg" group-title="DRAMA",Sisu
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//h4uvgNH99FwREoBllzx2Rrsldah.jpg" group-title="DRAMA" tvg-description="Nas profundezas do deserto da Lapônia, Aatami Korpi está em busca de ouro. De vez em quando, o sobrevoo de bombardeiros e os sons distantes da guerra podem ser ouvidos na noite de outono. Finalmente, o trabalho árduo é recompensado e o pó de ouro na panela se transforma em pedaços de ouro, e Aatami sai para levar seu tesouro de ouro para a cidade mais próxima. Depois que ele se depara com a patrulha nazista liderada pelo SS Obersturmführer Bruno Helldorf, começa uma perseguição de tirar o fôlego e faminta por ouro através do deserto destruído e minado da Lapônia.",Sisu
 http://zzzip.lat:80/movie/65689527/29278256/2393764.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6eNu5Bg1MIcUPPeyM6rQHn2jzYD.jpg" group-title="DRAMA",Sitting in Limbo
 http://zzzip.lat:80/movie/65689527/29278256/1815776.mp4
@@ -3463,7 +3463,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1813692.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387050.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fdLJ4f9PjWgOJw309FN8LEzmfZ0.jpg" group-title="DRAMA",Vidas Cruzadas
 http://zzzip.lat:80/movie/65689527/29278256/1812882.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ijad5dv6oZhlGpU1qxwIzUNwm1D.jpg" group-title="DRAMA",Vidas Inventadas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ijad5dv6oZhlGpU1qxwIzUNwm1D.jpg" group-title="DRAMA" tvg-description="Amelia Aragão não vive, ela espera. Espera o alarme parar, a fila andar, o elevador subir, a propaganda do Spotify passar. E no dia seguinte, ela faz tudo de novo, para grande desgosto de seu narrador, que está condenado a relatar uma vida sem sentido. Mas o que acontece quando o narrador decide mudar o roteiro?",Vidas Inventadas
 http://zzzip.lat:80/movie/65689527/29278256/2393715.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wOKfG9dm2TVYKNeq7EDK4mXUmEF.jpg" group-title="DRAMA",Vidas Negras Importam
 http://zzzip.lat:80/movie/65689527/29278256/1812926.mp4

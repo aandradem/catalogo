@@ -1,29 +1,15 @@
-#EXTM3U x-tvg-url="" playlist-name="Streams - A FAZENDA 18"
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - MOSAICO²
-http://zzzip.lat:80/65689527/29278256/2406727
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - MOSAICO¹
-http://zzzip.lat:80/65689527/29278256/2406726
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 01²
-http://zzzip.lat:80/65689527/29278256/2366305
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 01¹
-http://zzzip.lat:80/65689527/29278256/2366304
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 02²
-http://zzzip.lat:80/65689527/29278256/2366307
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 02¹
-http://zzzip.lat:80/65689527/29278256/2366306
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 03²
-http://zzzip.lat:80/65689527/29278256/2366309
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 03¹
-http://zzzip.lat:80/65689527/29278256/2366308
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 04²
-http://zzzip.lat:80/65689527/29278256/2366311
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 04¹
-http://zzzip.lat:80/65689527/29278256/2366310
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 05²
-http://zzzip.lat:80/65689527/29278256/2366313
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 05¹
-http://zzzip.lat:80/65689527/29278256/2366312
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 06²
-http://zzzip.lat:80/65689527/29278256/2366315
-#EXTINF:-1 tvg-logo="https://www.areavip.com.br/wp-content/uploads/2018/09/a-fazenda-logo.jpg" group-title="A FAZENDA 18",A FAZENDA - SINAL 06¹
-http://zzzip.lat:80/65689527/29278256/2366314
+#EXTM3U x-tvg-url="" playlist-name="Streams - A FAZENDA 18 ☀️"
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="A FAZENDA 18 ☀️",A FAZENDA 18 01
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2470061.ts
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="A FAZENDA 18 ☀️",A FAZENDA 18 02
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2470062.ts
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="A FAZENDA 18 ☀️",A FAZENDA 18 03
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2470063.ts
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="A FAZENDA 18 ☀️",A FAZENDA 18 04
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2470064.ts
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="A FAZENDA 18 ☀️",A FAZENDA 18 05
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2470065.ts
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="A FAZENDA 18 ☀️",A FAZENDA 18 06
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2470066.ts
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Logo_A_Fazenda_-_Atual.png" group-title="A FAZENDA 18 ☀️",A FAZENDA 18 MOSAICO
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2470067.ts

@@ -75,7 +75,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2425799.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1890604.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qZOWoWHH8Ukwtxl6MASFtXfy84c.jpg" group-title="FAROESTE",Amaldiçoada
 http://zzzip.lat:80/movie/65689527/29278256/1890479.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//83Gis9pOKCvAdaKXCNChey4IZyL.jpg" group-title="FAROESTE",Americana
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//83Gis9pOKCvAdaKXCNChey4IZyL.jpg" group-title="FAROESTE" tvg-description="Quando uma rara Camisa Fantasma Lakota cai no mercado negro em uma pequena cidade da Dakota do Sul, as vidas de forasteiros e excluídos locais se entrelaçam de forma violenta.",Americana
 http://zzzip.lat:80/movie/65689527/29278256/2393673.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//o5qpPwlaAbOH2teRowl9ThzEF2r.jpg" group-title="FAROESTE",Amor de Redenção
 http://zzzip.lat:80/movie/65689527/29278256/1890869.mp4
@@ -293,7 +293,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1890627.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2325258.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5GAQl0T3aanQBCKmU94Y6yrcWD.jpg" group-title="FAROESTE",Joe O Pistoleiro Implacavel
 http://zzzip.lat:80/movie/65689527/29278256/1890762.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4PT6wldzvuQacyqPsybWHTz3nf3.jpg" group-title="FAROESTE",John Escandaloso
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4PT6wldzvuQacyqPsybWHTz3nf3.jpg" group-title="FAROESTE" tvg-description="John é um velho rancheiro que, em dias passados, atuava como pistoleiro. Homens da lei querem desapropriar suas terras para construir uma represa, mas John se mantém resistente.",John Escandaloso
 http://zzzip.lat:80/movie/65689527/29278256/2393752.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tYkmMi46uuRd7tv9wHiH5U2OBMN.jpg" group-title="FAROESTE",Johnny Yuma O Vingador
 http://zzzip.lat:80/movie/65689527/29278256/1890663.mp4

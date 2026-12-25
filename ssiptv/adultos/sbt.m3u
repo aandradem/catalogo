@@ -3,3 +3,7 @@
 http://zzzip.lat:80/65689527/29278256/671526
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SBT_Campinas.png" group-title="SBT",SBT SP - VTV CAMPINAS FHD
 http://zzzip.lat:80/65689527/29278256/676714
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SBT_Campinas.png" group-title="SBT",SBT SP - VTV CAMPINAS HD
+http://zzzip.lat:80/65689527/29278256/671526.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SBT_Campinas.png" group-title="SBT",SBT SP - VTV CAMPINAS FHD
+http://zzzip.lat:80/65689527/29278256/676714.m3u8

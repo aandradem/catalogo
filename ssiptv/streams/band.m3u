@@ -1,61 +1,121 @@
 #EXTM3U x-tvg-url="" playlist-name="Streams - BAND"
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND ALAGOAS
 http://zzzip.lat:80/65689527/29278256/2335099
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND ALAGOAS
+http://zzzip.lat:80/65689527/29278256/2335099.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND BA - BAHIA
 http://zzzip.lat:80/65689527/29278256/235998
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND BA - BAHIA
 http://zzzip.lat:80/65689527/29278256/235997
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND BA - BAHIA
+http://zzzip.lat:80/65689527/29278256/235998.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND BA - BAHIA
+http://zzzip.lat:80/65689527/29278256/235997.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND BARRIGA VERDE SC
 http://zzzip.lat:80/65689527/29278256/2335101
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND BARRIGA VERDE SC
+http://zzzip.lat:80/65689527/29278256/2335101.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND CE - CEARÁ
 http://zzzip.lat:80/65689527/29278256/236000
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND CE - CEARÁ
 http://zzzip.lat:80/65689527/29278256/235999
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND CE - CEARÁ
+http://zzzip.lat:80/65689527/29278256/236000.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND CE - CEARÁ
+http://zzzip.lat:80/65689527/29278256/235999.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND ES – BAND ESPÍRITO SANTO
 http://zzzip.lat:80/65689527/29278256/2335102
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND ES – BAND ESPÍRITO SANTO
+http://zzzip.lat:80/65689527/29278256/2335102.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND GOIÂNIA
 http://zzzip.lat:80/65689527/29278256/2335103
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND GOIÂNIA
 http://zzzip.lat:80/65689527/29278256/2335104
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND GOIÂNIA
+http://zzzip.lat:80/65689527/29278256/2335103.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND GOIÂNIA
+http://zzzip.lat:80/65689527/29278256/2335104.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND MG - MINAS GERAIS
 http://zzzip.lat:80/65689527/29278256/236007
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND MG - MINAS GERAIS
 http://zzzip.lat:80/65689527/29278256/236006
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND MG - MINAS GERAIS
+http://zzzip.lat:80/65689527/29278256/236007.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND MG - MINAS GERAIS
+http://zzzip.lat:80/65689527/29278256/236006.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND NORDESTE
 http://zzzip.lat:80/65689527/29278256/2335105
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND NORDESTE
+http://zzzip.lat:80/65689527/29278256/2335105.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND PA - RBA TV
 http://zzzip.lat:80/65689527/29278256/236009
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND PA - RBA TV
 http://zzzip.lat:80/65689527/29278256/236008
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND PA - RBA TV
+http://zzzip.lat:80/65689527/29278256/236009.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND PA - RBA TV
+http://zzzip.lat:80/65689527/29278256/236008.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND PAULISTA
 http://zzzip.lat:80/65689527/29278256/2335106
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND PAULISTA
+http://zzzip.lat:80/65689527/29278256/2335106.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND PR
 http://zzzip.lat:80/65689527/29278256/2335107
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND PR
+http://zzzip.lat:80/65689527/29278256/2335107.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND PR - CASCAVEL
 http://zzzip.lat:80/65689527/29278256/676638
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND PR - CASCAVEL
+http://zzzip.lat:80/65689527/29278256/676638.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RJ - RIO
 http://zzzip.lat:80/65689527/29278256/236013
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RJ - RIO
 http://zzzip.lat:80/65689527/29278256/236012
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RJ - RIO
+http://zzzip.lat:80/65689527/29278256/236013.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RJ - RIO
+http://zzzip.lat:80/65689527/29278256/236012.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RN - NATAL
 http://zzzip.lat:80/65689527/29278256/236015
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RN - NATAL
 http://zzzip.lat:80/65689527/29278256/236014
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RN - NATAL
+http://zzzip.lat:80/65689527/29278256/236015.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RN - NATAL
+http://zzzip.lat:80/65689527/29278256/236014.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RS - RIO GRANDE DO SUL
 http://zzzip.lat:80/65689527/29278256/236017
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RS - RIO GRANDE DO SUL
 http://zzzip.lat:80/65689527/29278256/236016
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RS - RIO GRANDE DO SUL
+http://zzzip.lat:80/65689527/29278256/236017.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND RS - RIO GRANDE DO SUL
+http://zzzip.lat:80/65689527/29278256/236016.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND SE - BAND SERGIPE
 http://zzzip.lat:80/65689527/29278256/2335108
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND SE - BAND SERGIPE
+http://zzzip.lat:80/65689527/29278256/2335108.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND SJC
 http://zzzip.lat:80/65689527/29278256/2335109
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND SJC
+http://zzzip.lat:80/65689527/29278256/2335109.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND SP - SAO PAULO
 http://zzzip.lat:80/65689527/29278256/236022
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND SP - SAO PAULO
 http://zzzip.lat:80/65689527/29278256/236021
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND SP - SAO PAULO
+http://zzzip.lat:80/65689527/29278256/236022.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND SP - SAO PAULO
+http://zzzip.lat:80/65689527/29278256/236021.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND TO
 http://zzzip.lat:80/65689527/29278256/2335111
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND TO
+http://zzzip.lat:80/65689527/29278256/2335111.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND TRIBUNA RECIFE
 http://zzzip.lat:80/65689527/29278256/2335112
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND TRIBUNA RECIFE
 http://zzzip.lat:80/65689527/29278256/2335113
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND TRIBUNA RECIFE
+http://zzzip.lat:80/65689527/29278256/2335112.m3u8
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/BAND_HDTV.png" group-title="BAND",BAND TRIBUNA RECIFE
+http://zzzip.lat:80/65689527/29278256/2335113.m3u8

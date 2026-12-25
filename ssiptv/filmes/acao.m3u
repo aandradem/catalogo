@@ -57,9 +57,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1858487.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858562.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m1XRnhxv2VLFUY1PDa0RlVJOasX.jpg" group-title="AÇÃO",A Cruz 3
 http://zzzip.lat:80/movie/65689527/29278256/1860386.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3cl6oytCYbWYZY3pOD7zpmYy6AT.jpg" group-title="AÇÃO",A Dupla Explosiva
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3cl6oytCYbWYZY3pOD7zpmYy6AT.jpg" group-title="AÇÃO" tvg-description="Depois de um empate em 1º lugar em uma corrida de acrobacias local, dois pilotos iniciam uma disputa para decidir quem será o dono do prêmio, um buggy. Mas quando um mafioso destrói o carro, eles estão determinados a recuperá-lo.",A Dupla Explosiva
 http://zzzip.lat:80/movie/65689527/29278256/2393654.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//a3w9A9k7KSzLffT23dMdL0R7oMJ.jpg" group-title="AÇÃO",A Dupla Explosiva
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//a3w9A9k7KSzLffT23dMdL0R7oMJ.jpg" group-title="AÇÃO" tvg-description="Depois de um empate em 1º lugar em uma corrida de acrobacias local, dois pilotos iniciam uma disputa para decidir quem será o dono do prêmio, um buggy. Mas quando um mafioso destrói o carro, eles estão determinados a recuperá-lo.",A Dupla Explosiva
 http://zzzip.lat:80/movie/65689527/29278256/1859658.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zz1wnnIS22JI10NU7cT9r4YP7DQ.jpg" group-title="AÇÃO",A Entrevista
 http://zzzip.lat:80/movie/65689527/29278256/1860805.mp4
@@ -271,7 +271,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1859223.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860553.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nQRPSUmHGLrFRPK6v3BI1frAM1O.jpg" group-title="AÇÃO",American Sicario
 http://zzzip.lat:80/movie/65689527/29278256/1859371.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//doA2dKpvsEAfv6YBJnnq4fNZJae.jpg" group-title="AÇÃO",American Ultra: Armados e Alucinados
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//doA2dKpvsEAfv6YBJnnq4fNZJae.jpg" group-title="AÇÃO" tvg-description="Jesse vai interpretar um desmotivado drogado chamado Mike, que mora com sua namorada Phoebe (Stewart), em uma pequena cidade. Uma noite, suas vidas tomam um rumo inesperado quando o passado de Mike volta para assombrá-lo, e ele se torna o alvo de uma operação do governo feita para mata-lo.",American Ultra: Armados e Alucinados
 http://zzzip.lat:80/movie/65689527/29278256/2393737.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qGhTLAeIV5bVUpIOvx4qZ2ZYSMt.jpg" group-title="AÇÃO",Amigos Inseparáveis
 http://zzzip.lat:80/movie/65689527/29278256/1860379.mp4
@@ -415,7 +415,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1858136.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859682.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6k0O6ZabxSQsUxaK5aPihV6ZTfw.jpg" group-title="AÇÃO",Believer
 http://zzzip.lat:80/movie/65689527/29278256/2387864.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oWFPnj92XoZhlmgLlMpXMvLwxZs.jpg" group-title="AÇÃO",Believer 2
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oWFPnj92XoZhlmgLlMpXMvLwxZs.jpg" group-title="AÇÃO" tvg-description="Um detetive dedicado investiga a maior organização de tráfico de drogas da Ásia enquanto tenta encontrar o líder da operação com quem tem assuntos pendentes.",Believer 2
 http://zzzip.lat:80/movie/65689527/29278256/1872140.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zEH83sQE1aPk55wqCTLOlqYbvrB.jpg" group-title="AÇÃO",Bem-Vindo à Morte Súbita
 http://zzzip.lat:80/movie/65689527/29278256/1859546.mp4
@@ -559,7 +559,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1858675.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858126.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//63mTxkeY9hsb9nFIUEiR2yBopuz.jpg" group-title="AÇÃO",Ceu em Chamas
 http://zzzip.lat:80/movie/65689527/29278256/1860820.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bZi5yzID7oH1ethg2bTrIjeNPi4.jpg" group-title="AÇÃO",Chains: Terror em Chicago
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bZi5yzID7oH1ethg2bTrIjeNPi4.jpg" group-title="AÇÃO" tvg-description="Casal a caminho de um show de jazz decide pegar um atalho e acabam se perdendo,indo parar num bairro barra pesada onde estava acontecendo uma briga de gangues e acabam testemunhando um assassinato de um dos líderes de uma das gangues.Agora eles tem que lutar por suas vidas e tentarem sair do bairro com vida.",Chains: Terror em Chicago
 http://zzzip.lat:80/movie/65689527/29278256/2393731.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3yavtkwWRbq0bJ4fRIV4dEyQAC7.jpg" group-title="AÇÃO",Chamado Noturno
 http://zzzip.lat:80/movie/65689527/29278256/1859330.mp4
@@ -915,7 +915,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1877074.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2333849.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fd9cQmvXFfrIKDZYovFZQg0Q1x7.jpg" group-title="AÇÃO",Força Bruta: Punição
 http://zzzip.lat:80/movie/65689527/29278256/1858820.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2Bu1TW4feznSjEL2rQvh10jYXyP.jpg" group-title="AÇÃO",Força de Proteção
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2Bu1TW4feznSjEL2rQvh10jYXyP.jpg" group-title="AÇÃO" tvg-description="Um ex-soldado reúne um time de guarda-costas para proteger um ex-boxeador. De campeão a um empresário de sucesso, ele é alvo de um magnata do rap que foi recentemente liberto da prisão. O ex-prisioneiro acusa o boxeador de tê-lo colocado atrás das grades e nada vai impedi-lo de se vingar.",Força de Proteção
 http://zzzip.lat:80/movie/65689527/29278256/2393774.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lFZR3GOUBSuIB1EATHUpLRF9ZAb.jpg" group-title="AÇÃO",Força Letal
 http://zzzip.lat:80/movie/65689527/29278256/1858456.mp4
@@ -1571,7 +1571,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1858524.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2419359.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ymYOIoWu4bfHmU6XYInvpMDAevw.jpg" group-title="AÇÃO" tvg-description="Após ter sua esposa e filho assassinados, Frank Castle decidiu por dedicar sua vida a eliminar o crime das ruas da cidade em que vive. Para tanto, Castle não apenas persegue os bandidos como também os elimina, usando sua experiência como agente secreto do FBI. Seu novo alvo é Howard Saint, um homem ligado ao submundo do crime que decide se vingar da sociedade após ter seu filho morto.",O Justiceiro
 http://zzzip.lat:80/movie/65689527/29278256/2335191.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fhU40W8ryuDAPKTbUgxIwOCKJbZ.jpg" group-title="AÇÃO",O Legado
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fhU40W8ryuDAPKTbUgxIwOCKJbZ.jpg" group-title="AÇÃO" tvg-description="Quando Flynn, o maior criador de videogames do planeta, envia uma mensagem de um incrível mundo digital, seu filho descobre o caminho e embarca numa jornada pessoal para salvar seu pai desaparecido há anos. Com a ajuda da destemida guerreira Quorra, pai e filho se aventuram num universo cibernético incrível e travam a batalha definitiva do bem x mal.",O Legado
 http://zzzip.lat:80/movie/65689527/29278256/1859376.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7O6OtPHpTMGnu9PEyFjrxVTyOHT.jpg" group-title="AÇÃO",O Legado Bourne
 http://zzzip.lat:80/movie/65689527/29278256/1873960.mp4
@@ -1817,7 +1817,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1860663.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873830.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iEmwNY1s9BUJ2KguAkMuAhlq3cE.jpg" group-title="AÇÃO",Perseguição
 http://zzzip.lat:80/movie/65689527/29278256/1859730.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2sxG3eHSupQBhv7FN1NyRfguVaO.jpg" group-title="AÇÃO",Perseguição Explosiva
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2sxG3eHSupQBhv7FN1NyRfguVaO.jpg" group-title="AÇÃO" tvg-description="Dois detetives que estão até o pescoço com problemas enquanto tentam fechar um esquema de tráfico de drogas conectado ao crime organizado internacional.  Dois detetives que se metem em apuros até o pescoço e se enfrentam, enquanto tentam acabar com um esquema de narcotráfico que poderia estar ligado a laços internacionais com o crime organizado. Mas no meio de sua investigação, o trabalhador portuário imigrante inocente Luk Wan-Ting se envolve na confusão ao testemunhar o assassinato de um agente da inteligência e é acusado do crime.",Perseguição Explosiva
 http://zzzip.lat:80/movie/65689527/29278256/2393763.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7YVqp9ozp3SJP4rEm8Wn3gxqFVR.jpg" group-title="AÇÃO",Perseguição Mortal
 http://zzzip.lat:80/movie/65689527/29278256/1878884.mp4

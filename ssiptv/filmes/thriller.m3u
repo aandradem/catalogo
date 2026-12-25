@@ -35,7 +35,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1874205.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874337.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tbG7VEn5dZZQAjSNCPMAHzpf4GQ.jpg" group-title="THRILLER",30 Dias de Noite
 http://zzzip.lat:80/movie/65689527/29278256/1874766.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4lp3O1sSHT8l75dE4dbv2qxYEBK.jpg" group-title="THRILLER",31
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4lp3O1sSHT8l75dE4dbv2qxYEBK.jpg" group-title="THRILLER" tvg-description="Cinco pessoas são sequestradas cinco dias antes do Halloween e são mantidas reféns em um lugar chamado 'Murder World' para participar de um sangrento jogo chamando '31'. O desafio é sobreviver 12 horas dentro do local, cheio de palhaços assassinos e sanguinários.",31
 http://zzzip.lat:80/movie/65689527/29278256/2393756.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jHkIIkP4O0vUkSACcizOPZQIiF7.jpg" group-title="THRILLER",31 - A Morte e a Unica Saida
 http://zzzip.lat:80/movie/65689527/29278256/1871195.mp4
@@ -613,7 +613,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1877322.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2381101.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kSWYR3yqlbOIJdqRop970ce5mBS.jpg" group-title="THRILLER",Chefes de Estado
 http://zzzip.lat:80/movie/65689527/29278256/1857876.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cpekzlchtBOo2pAealTy2AF3jSf.jpg" group-title="THRILLER",Choke
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cpekzlchtBOo2pAealTy2AF3jSf.jpg" group-title="THRILLER" tvg-description="Victor Mancini trabalha como recreador em um parque temático colonial. Com sua mãe, Ida, internada por causa da demência, Victor completa sua renda fingindo engasgar em restaurantes e pedindo dinheiro emprestado de seus salvadores simpáticos. Um médico, nas instalações onde sua mãe está internada, lhe diz que a condição de Ida está se deteriorando.",Choke
 http://zzzip.lat:80/movie/65689527/29278256/2393782.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yCCP1hRErqRj66fszgWSYk2wy2P.jpg" group-title="THRILLER",Cidade da Aranha Dourada
 http://zzzip.lat:80/movie/65689527/29278256/1874605.mp4
@@ -1403,7 +1403,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1872714.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873209.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AlAIXbbusWSb9I4kAu1YDe97Y5O.jpg" group-title="THRILLER",Nas Sombras de Paris
 http://zzzip.lat:80/movie/65689527/29278256/1878569.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/f2zUWeu5VKp79O3w9LeS7McWeVW.jpg" group-title="THRILLER",Natal Sangrento
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/f2zUWeu5VKp79O3w9LeS7McWeVW.jpg" group-title="THRILLER" tvg-description="Quando criança, Billy testemunhou o assassinato de seus pais nas mãos de um homem disfarçado de Papai Noel. Anos depois, o trauma se transforma em obsessão quando ele próprio veste o icônico traje vermelho, transformando a época de alegria em uma temporada de terror... onde os 'maus' pagam com sangue.",Natal Sangrento
 http://zzzip.lat:80/movie/65689527/29278256/1891544.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7yE9Iz8EDKloNEsOdc2WvGm6ZtG.jpg" group-title="THRILLER",Natal Sob Fogo Cruzado
 http://zzzip.lat:80/movie/65689527/29278256/1877755.mp4
@@ -1465,7 +1465,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1872618.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873462.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7NjwRKKwTGQnBKAYnDBDKjLSzCP.jpg" group-title="THRILLER",O Aniversário
 http://zzzip.lat:80/movie/65689527/29278256/2340822.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//foaTPPv7HvsTOBaVASsNtPBp2BI.jpg" group-title="THRILLER",O Anjo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//foaTPPv7HvsTOBaVASsNtPBp2BI.jpg" group-title="THRILLER" tvg-description="Henry 'Fitz' Fitzgerald é um solitário de passado misterioso que vive tranquilo em sua cidade natal. Quando uma poderosa corporação estrangeira chega para tomar as terras da comunidade e lucrar alto, Fitz revela ser ex-soldado das Forças Especiais e desenvolvedor de armas. Ele se torna o que seus inimigos jamais previram: um exército de um homem só, impossível de derrotar.",O Anjo
 http://zzzip.lat:80/movie/65689527/29278256/2393727.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bWPPuRPWRM0gKHxINxKBr6EpH3O.jpg" group-title="THRILLER",O Anjo Malvado
 http://zzzip.lat:80/movie/65689527/29278256/1870253.mp4
@@ -2081,7 +2081,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1876799.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053469.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5VhCfbzYX0WTRoTBNs9ejSFLzwC.jpg" group-title="THRILLER",Retiro Mortal
 http://zzzip.lat:80/movie/65689527/29278256/1872023.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eOKoA0yoXoccOr7FPXu3QfJ6R8i.jpg" group-title="THRILLER",Retratos de Uma Obsessão
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eOKoA0yoXoccOr7FPXu3QfJ6R8i.jpg" group-title="THRILLER" tvg-description="O revelador de fotografias, Seymour 'Sy' Parrish (Williams), é completamente apaixonado por sua profissão. Muito solitário, Sy é obcecado pela família de uma de suas clientes, Nina Yorkin (Connie Nielsen). Sy sempre revelou os filmes mais importantes dos Yorkin - o casamento, o nascimento do primeiro filho, os aniversários, a primeira aula na escola, as férias... Sy se considera parte da família e tenta, cada vez mais, aproximar-se dos Yorkin, até uma crise inesperada impulsioná-lo a ultrapassar os limites, colocando a vida de todos em perigo.",Retratos de Uma Obsessão
 http://zzzip.lat:80/movie/65689527/29278256/2393705.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//b3FI9dfpWw9BHbm2wL5CzsnAMBT.jpg" group-title="THRILLER",Revelação Fatal
 http://zzzip.lat:80/movie/65689527/29278256/1871469.mp4
@@ -2207,7 +2207,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1874344.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874744.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xg3KFQFT47tbHPvSjDQ7zDKJM3D.jpg" group-title="THRILLER",Sob o Dominio do Medo
 http://zzzip.lat:80/movie/65689527/29278256/1874375.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qkLoMpS11px2A7wAm85aPnMac4Q.jpg" group-title="THRILLER",Sob o Domínio do Mal
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qkLoMpS11px2A7wAm85aPnMac4Q.jpg" group-title="THRILLER" tvg-description="Ben Marco é um soldado que, em meio a Guerra do Golfo, é sequestrado pelo inimigo, juntamente com sua tropa. Alguns anos depois, já em sua casa, Ben começa a se lembrar do processo de lavagem cerebral pelo qual passou enquanto esteve preso, que fazia com que obedecesse ordens sem contestá-las. Com um de seus companheiros de tropa, Raymond Shaw, agora concorrendo a um cargo na vida política do país, Ben tenta entrar em contato com ele, temendo que ele esteja sendo controlado neste exato momento.",Sob o Domínio do Mal
 http://zzzip.lat:80/movie/65689527/29278256/1874103.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k0V8QSE99ti8f5deS9vpAOHzhS8.jpg" group-title="THRILLER",Sob Suspeita
 http://zzzip.lat:80/movie/65689527/29278256/1878410.mp4
@@ -2515,9 +2515,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1872028.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873063.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sCbXlGHmonE3QEOeM7I2PRkG8y6.jpg" group-title="THRILLER",Vinganca Redentora
 http://zzzip.lat:80/movie/65689527/29278256/1877990.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6beErlF91ptFtraozlFDP8Bw4Ul.jpg" group-title="THRILLER",Vingança
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6beErlF91ptFtraozlFDP8Bw4Ul.jpg" group-title="THRILLER" tvg-description="Após testemunhar o assassinato de seu chefe bilionário e ser injustamente incriminado pelo crime, Cole Reed embarca em um navio cargueiro em uma cruzada solitária para vingar a morte do chefe. No entanto, à medida que avança em sua missão, ele descobre que está no centro de uma perigosa conspiração internacional.",Vingança
 http://zzzip.lat:80/movie/65689527/29278256/2393757.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dsGzK6zfvI4lAuejHewAAQ64iVC.jpg" group-title="THRILLER",Vingança
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dsGzK6zfvI4lAuejHewAAQ64iVC.jpg" group-title="THRILLER" tvg-description="Após testemunhar o assassinato de seu chefe bilionário e ser injustamente incriminado pelo crime, Cole Reed embarca em um navio cargueiro em uma cruzada solitária para vingar a morte do chefe. No entanto, à medida que avança em sua missão, ele descobre que está no centro de uma perigosa conspiração internacional.",Vingança
 http://zzzip.lat:80/movie/65689527/29278256/1872458.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2yIvl6ce4MA1lKmFWgNbIQ2QS0Y.jpg" group-title="THRILLER" tvg-description="Duas irmãs, que foram abusadas pelo seu falecido pai quando ainda eram crianças, decidem usar feitiçaria para trazer o seu espírito de volta a vida e conseguirem a vingança que elas merecem.",Vingança Maligna
 http://zzzip.lat:80/movie/65689527/29278256/2401571.mp4
