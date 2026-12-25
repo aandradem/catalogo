@@ -50,7 +50,7 @@ def main() -> None:
         print(f"[04_validar] ERRO: {faltando} playlists inválidas encontradas.", file=sys.stderr)
         sys.exit(1)
 
-    print(f"[04_validar] OK — totais={totais}")
+    print(f"[04_validar] OK — totais={totais}") 
 
 
 if __name__ == "__main__":
