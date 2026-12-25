@@ -381,7 +381,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1878528.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858112.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//b2V2hDzMSRG4MHCJRdFgfcmjf8C.jpg" group-title="CRIME",Atração Mortal
 http://zzzip.lat:80/movie/65689527/29278256/2328640.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9ZyJJpMsc3bF8gduDaxo0zo1gwK.jpg" group-title="CRIME",Atraídos Pelo Crime
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9ZyJJpMsc3bF8gduDaxo0zo1gwK.jpg" group-title="CRIME" tvg-description="Eddie Dugan é um policial que está apenas a sete dias de sua aposentadoria. Desanimado com a vida, ele precisa todo dia encontrar um bom motivo para não se suicidar. Tango é um policial que trabalha nas ruas há muito tempo e protege Caz, um chefe do tráfico de drogas. Sal trabalha no setor de narcóticos e está sob intensa pressão, pois precisa assegurar um lar seguro para sua esposa grávida e os dois filhos. Todos lidam com a pressão da profissão que exercem, além da contínua tentação do dinheiro vindo do tráfico de drogas.",Atraídos Pelo Crime
 http://zzzip.lat:80/movie/65689527/29278256/2394171.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mORyudXAaAlCWBkC8fSUScb7azZ.jpg" group-title="CRIME",Até a Morte
 http://zzzip.lat:80/movie/65689527/29278256/1860299.mp4
@@ -2147,7 +2147,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1877328.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859009.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zjzrYxwyxzWMcdeGQpKCutQP42o.jpg" group-title="CRIME",Sequestrando Chaplin
 http://zzzip.lat:80/movie/65689527/29278256/1877063.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nePQSG95aMm5WN2t3nEd5PzPPu1.jpg" group-title="CRIME",Sequestro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nePQSG95aMm5WN2t3nEd5PzPPu1.jpg" group-title="CRIME" tvg-description="Mergulhe no mundo cru da epidemia de seqüestro em São Paulo, seguindo uma equipe policial por 4 anos. Com acesso sem precedentes, Sequestro é uma intensa viagem com a polícia, localizando casas com reféns, espionando chamadas, liberando raptos petrificados e prendendo os sequestradores.",Sequestro
 http://zzzip.lat:80/movie/65689527/29278256/2387013.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//d5x6yP7mc5NNhJittysbb5bO0Sn.jpg" group-title="CRIME",Sequestro Relampago
 http://zzzip.lat:80/movie/65689527/29278256/1879703.mp4
