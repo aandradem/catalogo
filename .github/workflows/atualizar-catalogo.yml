@@ -42,7 +42,6 @@ jobs:
         with:
           path: |
             cache/sinopses.json
-            cache/colecoes_tmdb.json
             cache/snapshot_anterior.json
           key: catalogo-cache-${{ github.run_id }}
           restore-keys: |
@@ -60,7 +59,6 @@ jobs:
           M3U_REFERER: ${{ secrets.M3U_REFERER }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           TMDB_MAX_PER_RUN: ${{ github.event.inputs.tmdb_max || '80' }}
-          TMDB_COLECOES_MAX: "40"
           HTTP_TIMEOUT: "30"
           MAX_RETRIES: "3"
           OUTPUT_DIR: "dist-pages"
@@ -69,7 +67,6 @@ jobs:
           python scripts/01_coletar.py
           python scripts/02_normalizar.py
           python scripts/03_particionar.py
-          python scripts/gerar_colecoes.py
           python scripts/04_validar.py
 
       - name: Commit estado leve no main
