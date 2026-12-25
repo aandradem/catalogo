@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="A Bela e o Bester - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/w3hrcPHlynQxujZGLe3v0ls06UT.jpg" group-title="SERIES",A Bela e o Bester
+http://zzzip.lat:80/series/65689527/29278256/2008633.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/1wN32f7RhFbd3FZrwmS5hzguxqc.jpg" group-title="SERIES",A Bela e o Bester
+http://zzzip.lat:80/series/65689527/29278256/2008634.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/xutE3ByL381gy3eMQ0o5QT4F018.jpg" group-title="SERIES",A Bela e o Bester
+http://zzzip.lat:80/series/65689527/29278256/2008635.mp4

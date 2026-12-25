@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="" playlist-name="Coma - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/z3taCWhQThGW6gJsrv3cTaUV5cL.jpg" group-title="SERIES",Coma
+http://zzzip.lat:80/series/65689527/29278256/2041716.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oj9Hb0IHRESeemwagxuTuQxg7CH.jpg" group-title="SERIES",Coma
+http://zzzip.lat:80/series/65689527/29278256/2041717.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/fNO5yaVTnUiSOEFfiXSmvv77YsF.jpg" group-title="SERIES",Coma
+http://zzzip.lat:80/series/65689527/29278256/2041718.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/d4Lxo4tflmmULt8h11RDnMOYTtn.jpg" group-title="SERIES",Coma
+http://zzzip.lat:80/series/65689527/29278256/2041719.mp4

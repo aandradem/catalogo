@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Mebius Dust - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/kE3wLQB4gYtOAdC7wKL3rgsMGAJ.jpg" group-title="SERIES",Mebius Dust
+http://zzzip.lat:80/series/65689527/29278256/2339452.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/wQsPMebhmqg2eS7gilg4svgvNC9.jpg" group-title="SERIES",Mebius Dust
+http://zzzip.lat:80/series/65689527/29278256/2363830.mp4

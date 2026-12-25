@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Agatha Christies Poirot - T08"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/3KtVZjkp5FGTIrbsMNQKAqkBKnG.jpg" group-title="SERIES",Agatha Christies Poirot
+http://zzzip.lat:80/series/65689527/29278256/1991354.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/b39xdAgLnG52ZvTUgsK8IG95yFM.jpg" group-title="SERIES",Agatha Christies Poirot
+http://zzzip.lat:80/series/65689527/29278256/1991355.mp4

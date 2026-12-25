@@ -1,15 +1,17 @@
 #EXTM3U x-tvg-url="" playlist-name="Arknights - T02"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yvNkvdYNS8Pzyu4Rsiflvdg8ogh.jpg" group-title="Séries",Arknights
-https://nixplay.lat/series/saimo-vods/221097/137065/2/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yvNkvdYNS8Pzyu4Rsiflvdg8ogh.jpg" group-title="Séries",Arknights
-https://nixplay.lat/series/saimo-vods/221097/137065/2/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yvNkvdYNS8Pzyu4Rsiflvdg8ogh.jpg" group-title="Séries",Arknights
-https://nixplay.lat/series/saimo-vods/221097/137065/2/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yvNkvdYNS8Pzyu4Rsiflvdg8ogh.jpg" group-title="Séries",Arknights
-https://nixplay.lat/series/saimo-vods/221097/137065/2/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yvNkvdYNS8Pzyu4Rsiflvdg8ogh.jpg" group-title="Séries",Arknights
-https://nixplay.lat/series/saimo-vods/221097/137065/2/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yvNkvdYNS8Pzyu4Rsiflvdg8ogh.jpg" group-title="Séries",Arknights
-https://nixplay.lat/series/saimo-vods/221097/137065/2/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yvNkvdYNS8Pzyu4Rsiflvdg8ogh.jpg" group-title="Séries",Arknights
-https://nixplay.lat/series/saimo-vods/221097/137065/2/8.mp4?economy=1
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mFqt0RPHnohCPhYYJf4Ah0qNgwM.jpg" group-title="SERIES",Arknights
+http://zzzip.lat:80/series/65689527/29278256/1955768.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7TxlZxVbut3hTPXzg5bBoxZY47J.jpg" group-title="SERIES",Arknights
+http://zzzip.lat:80/series/65689527/29278256/1955769.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/xZQMz6POJO0R0aiPuK7KTfzDUy8.jpg" group-title="SERIES",Arknights
+http://zzzip.lat:80/series/65689527/29278256/1955770.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ccFSW1QU1xZx8TuwNlGZ9ETW5Ac.jpg" group-title="SERIES",Arknights
+http://zzzip.lat:80/series/65689527/29278256/1955771.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/t31ktYweVRppfiTqQj5wEOzrdQ1.jpg" group-title="SERIES",Arknights
+http://zzzip.lat:80/series/65689527/29278256/1955772.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/9hkuDr0R0rf5b0DPMMcBbaQOSAm.jpg" group-title="SERIES",Arknights
+http://zzzip.lat:80/series/65689527/29278256/1955773.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/1wyVHpRyfO0PquFe3PBrnKr0RID.jpg" group-title="SERIES",Arknights
+http://zzzip.lat:80/series/65689527/29278256/1955774.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/9aykLTTDaYHwWjAkVp4aGXlC1n8.jpg" group-title="SERIES",Arknights
+http://zzzip.lat:80/series/65689527/29278256/1955775.mp4

@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="Next Gen NYC - T02"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/3mAd30e5SC199NKOHRIVTRuBtCz.jpg" group-title="SERIES",Next Gen NYC
+http://zzzip.lat:80/series/65689527/29278256/2365893.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ptCZwp0ScZqgqMKkYEouV6JeQKQ.jpg" group-title="SERIES",Next Gen NYC
+http://zzzip.lat:80/series/65689527/29278256/2365894.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/k9Vxma0XylAUFzSYfJVnDnhzfNr.jpg" group-title="SERIES",Next Gen NYC
+http://zzzip.lat:80/series/65689527/29278256/2366826.mp4

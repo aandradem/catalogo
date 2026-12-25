@@ -1,23 +1,25 @@
-#EXTM3U x-tvg-url="" playlist-name="Un-Go - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/6.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/7.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/8.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/9.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/10.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="Séries",Un-Go
-https://nixplay.lat/series/saimo-vods/221097/42142/1/11.mp4?economy=1&lang=leg
+#EXTM3U x-tvg-url="" playlist-name="Un Go - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897181.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/agea6x2z9x3s8hbhonCvXluduYS.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897182.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/2nbmTR7sKR9M1G3KrpIG6SNziuy.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897183.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mgMruBbfV8HWQYg6b9dCAFrgKI.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897184.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/5h6Ce4JLlPO57mhbUF4yEwFogy.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897185.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/AndYBE4DOVEeQ7aCzTIcrDDJqNp.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897186.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/4rjvLFMxKmz9eTGQoVFyS6o6GjI.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897187.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/cEJkWOjEiWvx2RBgUkIar3fjFxQ.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897188.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ntmYOjrkUZCipyT6ftZt6jgURDA.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897189.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/sr9uulQGOfjceKt1bJJpEgdmQb5.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897190.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/c5VXwGuxLuIKPXqMgBnYRgQ7LdP.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897191.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7X2eydoCUsPngX3PuF6unazZzqK.jpg" group-title="SERIES",Un Go
+http://zzzip.lat:80/series/65689527/29278256/1897192.mp4

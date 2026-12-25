@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="" playlist-name="Finders Keepers - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/vAaWKcwnKvWkgeVJr75I7OMqj9d.jpg" group-title="SERIES",Finders Keepers
+http://zzzip.lat:80/series/65689527/29278256/1893546.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/o37CCVqz2ismNUMknDqOJSsO8qD.jpg" group-title="SERIES",Finders Keepers
+http://zzzip.lat:80/series/65689527/29278256/1893547.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/bi0lBDrQBIAghlJwhQMpZxGC6eD.jpg" group-title="SERIES",Finders Keepers
+http://zzzip.lat:80/series/65689527/29278256/1893548.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/wgauw3jAYBGi6dnT8t7Mt8CAZMv.jpg" group-title="SERIES",Finders Keepers
+http://zzzip.lat:80/series/65689527/29278256/1893549.mp4

@@ -1,21 +1,5 @@
 #EXTM3U x-tvg-url="" playlist-name="Best Medicine - T02"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q7SCSZfDaNDRPL3Xt4TiGSZQQht.jpg" group-title="Séries",Best Medicine
-https://nixplay.lat/series/saimo-vods/221097/291084/2/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q7SCSZfDaNDRPL3Xt4TiGSZQQht.jpg" group-title="Séries",Best Medicine
-https://nixplay.lat/series/saimo-vods/221097/291084/2/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q7SCSZfDaNDRPL3Xt4TiGSZQQht.jpg" group-title="Séries",Best Medicine
-https://nixplay.lat/series/saimo-vods/221097/291084/2/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q7SCSZfDaNDRPL3Xt4TiGSZQQht.jpg" group-title="Séries",Best Medicine
-https://nixplay.lat/series/saimo-vods/221097/291084/2/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q7SCSZfDaNDRPL3Xt4TiGSZQQht.jpg" group-title="Séries",Best Medicine
-https://nixplay.lat/series/saimo-vods/221097/291084/2/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q7SCSZfDaNDRPL3Xt4TiGSZQQht.jpg" group-title="Séries",Best Medicine
-https://nixplay.lat/series/saimo-vods/221097/291084/2/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q7SCSZfDaNDRPL3Xt4TiGSZQQht.jpg" group-title="Séries",Best Medicine
-https://nixplay.lat/series/saimo-vods/221097/291084/2/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q7SCSZfDaNDRPL3Xt4TiGSZQQht.jpg" group-title="Séries",Best Medicine
-https://nixplay.lat/series/saimo-vods/221097/291084/2/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q7SCSZfDaNDRPL3Xt4TiGSZQQht.jpg" group-title="Séries",Best Medicine
-https://nixplay.lat/series/saimo-vods/221097/291084/2/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q7SCSZfDaNDRPL3Xt4TiGSZQQht.jpg" group-title="Séries",Best Medicine
-https://nixplay.lat/series/saimo-vods/221097/291084/2/5.mp4?economy=1&lang=leg
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ywxq9KLB5oPBEy8Y9dbRyN5i7xR.jpg" group-title="SERIES",Best Medicine
+http://zzzip.lat:80/series/65689527/29278256/2367146.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/wObhtJbK2s2lTFr5MkdsJDVxy0T.jpg" group-title="SERIES",Best Medicine
+http://zzzip.lat:80/series/65689527/29278256/2370449.mp4

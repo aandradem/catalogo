@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="CLASS:y's World - T02"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9QMjXEhFtWiLIdwHeJRxmsgtUHn.jpg" group-title="SERIES | VARIADOS",CLASS:y's World
+http://zzzip.lat:80/series/65689527/29278256/2371841.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9QMjXEhFtWiLIdwHeJRxmsgtUHn.jpg" group-title="SERIES | VARIADOS",CLASS:y's World
+http://zzzip.lat:80/series/65689527/29278256/2371842.mp4

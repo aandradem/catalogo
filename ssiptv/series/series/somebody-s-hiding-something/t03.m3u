@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Somebody's Hiding Something - T03"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iqseGq3owzIK7bePJq9P5s0iATU.jpg" group-title="SERIES",Somebody's Hiding Something
+http://zzzip.lat:80/series/65689527/29278256/2365926.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iqseGq3owzIK7bePJq9P5s0iATU.jpg" group-title="SERIES",Somebody's Hiding Something
+http://zzzip.lat:80/series/65689527/29278256/2365927.mp4

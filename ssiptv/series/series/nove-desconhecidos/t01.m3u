@@ -1,33 +1,17 @@
 #EXTM3U x-tvg-url="" playlist-name="Nove Desconhecidos - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/6.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/7.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/7.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/8.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg" group-title="Séries",Nove Desconhecidos
-https://nixplay.lat/series/saimo-vods/221097/88989/1/8.mp4?economy=1&lang=leg
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8XT8w8N7eyKYuBqAAqrgv8taYG0.jpg" group-title="SERIES",Nove Desconhecidos
+http://zzzip.lat:80/series/65689527/29278256/1904634.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/3Q9TpiMSGYXEElElW8l3zxhsHyY.jpg" group-title="SERIES",Nove Desconhecidos
+http://zzzip.lat:80/series/65689527/29278256/1904635.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/YQh9MO8UMv5VL2IGpYDQaJTcFL.jpg" group-title="SERIES",Nove Desconhecidos
+http://zzzip.lat:80/series/65689527/29278256/1904636.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oOLyNkUTLgXnRLj58u75HrzdJk4.jpg" group-title="SERIES",Nove Desconhecidos
+http://zzzip.lat:80/series/65689527/29278256/1904637.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hTaAh5NHFCK3iFenSC1hXWzoxTC.jpg" group-title="SERIES",Nove Desconhecidos
+http://zzzip.lat:80/series/65689527/29278256/1904638.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hLrdjv93P1B9klCUvypwuRur9f6.jpg" group-title="SERIES",Nove Desconhecidos
+http://zzzip.lat:80/series/65689527/29278256/1904639.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qXy7FLYNfdW9sFHLuKohjldVxz3.jpg" group-title="SERIES",Nove Desconhecidos
+http://zzzip.lat:80/series/65689527/29278256/1904640.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/xLJJPhJJ0SK6XaiahVf0ZM5c3Ev.jpg" group-title="SERIES",Nove Desconhecidos
+http://zzzip.lat:80/series/65689527/29278256/1904641.mp4

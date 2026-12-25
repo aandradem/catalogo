@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="A Reinvencao da China - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/gIqxnGT0zzsMFKcZYQeUWljIFrC.jpg" group-title="SERIES",A Reinvencao da China
+http://zzzip.lat:80/series/65689527/29278256/1899634.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nzZPZGXycY4tk0n5ZsQSeamlj2r.jpg" group-title="SERIES",A Reinvencao da China
+http://zzzip.lat:80/series/65689527/29278256/1899635.mp4

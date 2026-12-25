@@ -1,0 +1,11 @@
+#EXTM3U x-tvg-url="" playlist-name="Patience - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/s05qSjR25Tmdqc706awQU5ihinL.jpg" group-title="SERIES",Patience
+http://zzzip.lat:80/series/65689527/29278256/1893879.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/29Oym3pMN0RSKUEmXHDHDSpRLnp.jpg" group-title="SERIES",Patience
+http://zzzip.lat:80/series/65689527/29278256/1893880.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/abD8bEGOAKfFjG1eZShnwzpa4AT.jpg" group-title="SERIES",Patience
+http://zzzip.lat:80/series/65689527/29278256/1893881.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qADX236FsSkKF36iWHkJVitsbwM.jpg" group-title="SERIES",Patience
+http://zzzip.lat:80/series/65689527/29278256/1893882.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/dsEBOPNM0Kznn2ENlUm72pooGLa.jpg" group-title="SERIES",Patience
+http://zzzip.lat:80/series/65689527/29278256/1893883.mp4

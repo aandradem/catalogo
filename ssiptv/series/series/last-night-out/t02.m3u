@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Last Night Out - T02"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nNyoP2J5jlfB8PI2YIjQiBK1Vev.jpg" group-title="SERIES",Last Night Out
+http://zzzip.lat:80/series/65689527/29278256/2367430.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nNyoP2J5jlfB8PI2YIjQiBK1Vev.jpg" group-title="SERIES",Last Night Out
+http://zzzip.lat:80/series/65689527/29278256/2371245.mp4

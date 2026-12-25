@@ -1,13 +1,17 @@
-#EXTM3U x-tvg-url="" playlist-name="Are You Sure?! - T02"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jfQaqFkohey3z3i7g2UR8Zk7m8X.jpg" group-title="Séries",Are You Sure?!
-https://nixplay.lat/series/saimo-vods/221097/254799/2/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jfQaqFkohey3z3i7g2UR8Zk7m8X.jpg" group-title="Séries",Are You Sure?!
-https://nixplay.lat/series/saimo-vods/221097/254799/2/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jfQaqFkohey3z3i7g2UR8Zk7m8X.jpg" group-title="Séries",Are You Sure?!
-https://nixplay.lat/series/saimo-vods/221097/254799/2/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jfQaqFkohey3z3i7g2UR8Zk7m8X.jpg" group-title="Séries",Are You Sure?!
-https://nixplay.lat/series/saimo-vods/221097/254799/2/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jfQaqFkohey3z3i7g2UR8Zk7m8X.jpg" group-title="Séries",Are You Sure?!
-https://nixplay.lat/series/saimo-vods/221097/254799/2/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jfQaqFkohey3z3i7g2UR8Zk7m8X.jpg" group-title="Séries",Are You Sure?!
-https://nixplay.lat/series/saimo-vods/221097/254799/2/6.mp4?economy=1&lang=leg
+#EXTM3U x-tvg-url="" playlist-name="Are You Sure - T02"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/acRRvajiflUC9dIlgAsgYB5McC4.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041757.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/aii5KMGuGRFYk5a9r94DbZ7MNY.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041758.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/aqcTVa1xqhQXS7VxginraYH1Orw.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041759.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hpL3wnubOXFRmKR2DMBVhbYXmhh.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041760.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/33yJAu0gxED8nQyB12UQMRr2TG6.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041761.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/yvQaYX7Eu3hqBoWzLwYpt1QyeGN.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041762.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/vHMFlvlwfqmDhT5sdeWSy7kKDEw.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041763.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/rVSsnLAyn8GG4xyhBQwQUQY0epN.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041764.mp4

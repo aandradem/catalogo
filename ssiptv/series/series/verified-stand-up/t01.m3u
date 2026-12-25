@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Verified Stand Up - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/lg6H327AMGdYvgbBTmt5SdIL6x3.jpg" group-title="SERIES",Verified Stand Up
+http://zzzip.lat:80/series/65689527/29278256/1901498.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/q6KltSye55ZqoYup3grU2lxFqk8.jpg" group-title="SERIES",Verified Stand Up
+http://zzzip.lat:80/series/65689527/29278256/1901499.mp4

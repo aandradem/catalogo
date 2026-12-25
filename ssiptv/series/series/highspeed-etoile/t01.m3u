@@ -1,23 +1,25 @@
-#EXTM3U x-tvg-url="" playlist-name="HIGHSPEED Étoile - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/6.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/8.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/9.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/10.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/11.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg" group-title="Séries",HIGHSPEED Étoile
-https://nixplay.lat/series/saimo-vods/221097/206033/1/12.mp4?economy=1&lang=leg
+#EXTM3U x-tvg-url="" playlist-name="HIGHSPEED Etoile - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/4SHwhk5BzaH2xTQbYwebFclof4H.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897498.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/aCn1wR4DMmVScLSOJ1fxHB3xLph.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897499.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/pcACo5MOiRQS8ALKtD2TexXMuEr.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897500.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/zVih5IAJ7ceoKr752zdlCFBmV20.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897501.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6XCXZMZxG4aieDBAKzjtNNq44eo.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897502.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/j580CZoRr3kwe8KHbbpQKMbHbZV.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897503.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/35ptQrmzKPCK00Z0jIGy6CqMgrg.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897504.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/5XObnQOHQcP0RrVwun077uO2gUM.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897505.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/zrJ6L1skyfWayObPyoB1G4ysSt7.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897506.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hJMy1RqQcxvK7KgNEWgT5vgbjGa.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897507.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/4HyL0fUnclAfnnGNbD2Bti8VYkR.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897508.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8ckdki6Thw9CpxO6wsFW28UZ83t.jpg" group-title="SERIES",HIGHSPEED Etoile
+http://zzzip.lat:80/series/65689527/29278256/1897509.mp4

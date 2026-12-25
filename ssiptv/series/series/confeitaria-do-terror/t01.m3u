@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Confeitaria do Terror - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oT8uexRoO6TqL0GC8iVFUQK0ziR.jpg" group-title="SERIES",Confeitaria do Terror
+http://zzzip.lat:80/series/65689527/29278256/1895712.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/haMYsTqZWY3VkcprlxZaQ9bR4J1.jpg" group-title="SERIES",Confeitaria do Terror
+http://zzzip.lat:80/series/65689527/29278256/1895713.mp4

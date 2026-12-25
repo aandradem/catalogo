@@ -1,25 +1,13 @@
-#EXTM3U x-tvg-url="" playlist-name="Só a Terra Permanece - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4aHbdm212YNgViwVsrpBF4RCTuw.jpg" group-title="Séries",Só a Terra Permanece
-https://nixplay.lat/series/saimo-vods/221097/250308/1/6.mp4?economy=1&lang=leg
+#EXTM3U x-tvg-url="" playlist-name="So a Terra Permanece - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/msPG2NdWAEfs37mlfz7NlNKPQdA.jpg" group-title="SERIES",So a Terra Permanece
+http://zzzip.lat:80/series/65689527/29278256/1894827.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/77APttVyVFQoFpaKcQyD7wJemad.jpg" group-title="SERIES",So a Terra Permanece
+http://zzzip.lat:80/series/65689527/29278256/1894828.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/i0RljVgbOVvuFvIeAXMOjKu1AR4.jpg" group-title="SERIES",So a Terra Permanece
+http://zzzip.lat:80/series/65689527/29278256/1894829.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/k6gqC5bwgUJfBt8E2U9rkhp2c6L.jpg" group-title="SERIES",So a Terra Permanece
+http://zzzip.lat:80/series/65689527/29278256/1894830.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/aa6EyA1XKUe4tQtYxflKBgGSb1d.jpg" group-title="SERIES",So a Terra Permanece
+http://zzzip.lat:80/series/65689527/29278256/1894831.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hfNpsUIBCCRgi5OuXtntMiFb7yZ.jpg" group-title="SERIES",So a Terra Permanece
+http://zzzip.lat:80/series/65689527/29278256/1894832.mp4

@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Murdertown - T03"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/lLOyPGNGYXe4mr0r4fuGWuU5j7w.jpg" group-title="SERIES",Murdertown
+http://zzzip.lat:80/series/65689527/29278256/2365871.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pYJnjXARIohVzcsBNPMLsrPlWjV.jpg" group-title="SERIES",Murdertown
+http://zzzip.lat:80/series/65689527/29278256/2365872.mp4

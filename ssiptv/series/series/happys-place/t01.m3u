@@ -1,0 +1,11 @@
+#EXTM3U x-tvg-url="" playlist-name="Happys Place - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/1FmAFvTwWEXLABX5IuvRnaD0eC3.jpg" group-title="SERIES",Happys Place
+http://zzzip.lat:80/series/65689527/29278256/1989329.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/eFwzrygC2ThrNwMFdigQ4QdKGSq.jpg" group-title="SERIES",Happys Place
+http://zzzip.lat:80/series/65689527/29278256/1989330.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/bvTOA6A4FOTMp9hYIdFrjxKqj2i.jpg" group-title="SERIES",Happys Place
+http://zzzip.lat:80/series/65689527/29278256/1989331.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/kD1l4mhB7empa0eI8qEzLpZVbdT.jpg" group-title="SERIES",Happys Place
+http://zzzip.lat:80/series/65689527/29278256/1989332.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/4eKci48zdsJiz2fZwz41kw1za12.jpg" group-title="SERIES",Happys Place
+http://zzzip.lat:80/series/65689527/29278256/1989333.mp4

@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="GLOBO | CAPITAIS"
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | CAPITAIS",GLOBO MS - MORENA CAMPO GRANDE SD
+http://zzzip.lat:80/65689527/29278256/234227
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | CAPITAIS",GLOBO MS - MORENA CAMPO GRANDE HD
+http://zzzip.lat:80/65689527/29278256/234226
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | CAPITAIS",GLOBO MS - MORENA CAMPO GRANDE FHD
+http://zzzip.lat:80/65689527/29278256/234225

@@ -1,21 +1,19 @@
 #EXTM3U x-tvg-url="" playlist-name="Primal - T03"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mf12pRakr3eYdJtv6klQtoznnbU.jpg" group-title="Séries",Primal
-https://nixplay.lat/series/saimo-vods/221097/89456/3/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mf12pRakr3eYdJtv6klQtoznnbU.jpg" group-title="Séries",Primal
-https://nixplay.lat/series/saimo-vods/221097/89456/3/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mf12pRakr3eYdJtv6klQtoznnbU.jpg" group-title="Séries",Primal
-https://nixplay.lat/series/saimo-vods/221097/89456/3/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mf12pRakr3eYdJtv6klQtoznnbU.jpg" group-title="Séries",Primal
-https://nixplay.lat/series/saimo-vods/221097/89456/3/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mf12pRakr3eYdJtv6klQtoznnbU.jpg" group-title="Séries",Primal
-https://nixplay.lat/series/saimo-vods/221097/89456/3/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mf12pRakr3eYdJtv6klQtoznnbU.jpg" group-title="Séries",Primal
-https://nixplay.lat/series/saimo-vods/221097/89456/3/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mf12pRakr3eYdJtv6klQtoznnbU.jpg" group-title="Séries",Primal
-https://nixplay.lat/series/saimo-vods/221097/89456/3/7.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mf12pRakr3eYdJtv6klQtoznnbU.jpg" group-title="Séries",Primal
-https://nixplay.lat/series/saimo-vods/221097/89456/3/8.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mf12pRakr3eYdJtv6klQtoznnbU.jpg" group-title="Séries",Primal
-https://nixplay.lat/series/saimo-vods/221097/89456/3/9.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mf12pRakr3eYdJtv6klQtoznnbU.jpg" group-title="Séries",Primal
-https://nixplay.lat/series/saimo-vods/221097/89456/3/10.mp4?economy=1
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/gDbj7WMnpfWZn78O5O0SSqvuwBO.jpg" group-title="SERIES",Primal
+http://zzzip.lat:80/series/65689527/29278256/2044504.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ut6vPgxvlmZbydtf3Dq0hycSoQ8.jpg" group-title="SERIES",Primal
+http://zzzip.lat:80/series/65689527/29278256/2044505.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oUHXdBrkUtGri0ZR0y3hDsNl65S.jpg" group-title="SERIES",Primal
+http://zzzip.lat:80/series/65689527/29278256/2044506.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/jCr4YoL6eoJ9Qv7L3T6UFFhMC3u.jpg" group-title="SERIES",Primal
+http://zzzip.lat:80/series/65689527/29278256/2044507.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/pD1F3l6McTA8zNgV7xbJeUGsTey.jpg" group-title="SERIES",Primal
+http://zzzip.lat:80/series/65689527/29278256/2044508.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/2sF4xw5bT3abVyYyM74KxVVOgL5.jpg" group-title="SERIES",Primal
+http://zzzip.lat:80/series/65689527/29278256/2044509.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/vGe29lp5MVmKhqgahQ8wXdh6d9Q.jpg" group-title="SERIES",Primal
+http://zzzip.lat:80/series/65689527/29278256/2044510.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oDBFbSg7Oznp73mM7KCCaeB40mp.jpg" group-title="SERIES",Primal
+http://zzzip.lat:80/series/65689527/29278256/2044511.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mOgsnN3pq3qPo3uoW07ZKKcPHMl.jpg" group-title="SERIES",Primal
+http://zzzip.lat:80/series/65689527/29278256/2044512.mp4

@@ -1,37 +1,19 @@
 #EXTM3U x-tvg-url="" playlist-name="Grow Up Show - T01"
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/6.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/7.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/7.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/8.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/8.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/9.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/4b9b51fb64bb5c45691cb280faddf10a.webp" group-title="Séries",Grow Up Show
-https://nixplay.lat/series/saimo-vods/221097/296101/1/9.mp4?economy=1&lang=leg
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/572YJCwRijjJrXjlK0DdYPuaTR4.jpg" group-title="SERIES",Grow Up Show
+http://zzzip.lat:80/series/65689527/29278256/2340989.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/jhM7ZXcBpdi2bvut4jX2GFefcAq.jpg" group-title="SERIES",Grow Up Show
+http://zzzip.lat:80/series/65689527/29278256/2340990.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/n3zVGCdDIzrr63TAFQYBaVjOsyT.jpg" group-title="SERIES",Grow Up Show
+http://zzzip.lat:80/series/65689527/29278256/2360382.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/sQX10DxRkwFI6XNN7FNJXSCYJve.jpg" group-title="SERIES",Grow Up Show
+http://zzzip.lat:80/series/65689527/29278256/2346514.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/2hqFBNQOB8rs4nmeIDup8FUQbvM.jpg" group-title="SERIES",Grow Up Show
+http://zzzip.lat:80/series/65689527/29278256/2346515.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/c8IlsCoG4A1eypZZrMrJltF0gy7.jpg" group-title="SERIES",Grow Up Show
+http://zzzip.lat:80/series/65689527/29278256/2360383.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/fCIAT65tJkMemkEc6LyuHkUuDUb.jpg" group-title="SERIES",Grow Up Show
+http://zzzip.lat:80/series/65689527/29278256/2360384.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/2aLzWj8VCdwUsH9FTDMGA3BmP8k.jpg" group-title="SERIES",Grow Up Show
+http://zzzip.lat:80/series/65689527/29278256/2360385.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/iqtahelxP4Y76JcGJkkWrPBR5QW.jpg" group-title="SERIES",Grow Up Show
+http://zzzip.lat:80/series/65689527/29278256/2364285.mp4

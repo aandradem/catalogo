@@ -1,15 +1,27 @@
 #EXTM3U x-tvg-url="" playlist-name="Tsurune - T02"
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/b0eb1ea8538d9e23a479212bd1d25914.webp" group-title="Séries",Tsurune
-https://nixplay.lat/series/saimo-vods/221097/83314/2/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/b0eb1ea8538d9e23a479212bd1d25914.webp" group-title="Séries",Tsurune
-https://nixplay.lat/series/saimo-vods/221097/83314/2/6.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/b0eb1ea8538d9e23a479212bd1d25914.webp" group-title="Séries",Tsurune
-https://nixplay.lat/series/saimo-vods/221097/83314/2/8.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/b0eb1ea8538d9e23a479212bd1d25914.webp" group-title="Séries",Tsurune
-https://nixplay.lat/series/saimo-vods/221097/83314/2/9.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/b0eb1ea8538d9e23a479212bd1d25914.webp" group-title="Séries",Tsurune
-https://nixplay.lat/series/saimo-vods/221097/83314/2/10.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/b0eb1ea8538d9e23a479212bd1d25914.webp" group-title="Séries",Tsurune
-https://nixplay.lat/series/saimo-vods/221097/83314/2/11.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://anizero.org/wp-content/uploads/animes/b0eb1ea8538d9e23a479212bd1d25914.webp" group-title="Séries",Tsurune
-https://nixplay.lat/series/saimo-vods/221097/83314/2/12.mp4?economy=1&lang=leg
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nkC2w6BTSVVu5L3EwPXb5xC8sEb.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956226.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/1kVMtHIIqzL976FW3SzMICx50DB.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956227.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/1lRywQQTBjhNRlkYmeNCeSL5KYL.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956228.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/lfcJX0TjpDqHCQeHMZigMAUR95q.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956229.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/bPtCee6dGNNuEi6NaObP6UZE3BK.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956230.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/f3d1gm2IdS1FHkn9RlCSrh1ZkkT.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956231.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qihBPRSkJ2OmUq5AyXgs4IQVLOK.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956232.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/lOHbOBoJ5Cp8jE5VIsVnWFkQyPt.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956233.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/skNI7KuZfpjEb4VY9b9TFIIC0Yr.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956234.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/fkY4EnsVQKOuiDtzR3fpa6scDBo.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956235.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/zkcwM2CAbhxyu01le5xeVETcLfJ.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956236.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/eo7mytLZYjuGyBLx7Dggef0nhfF.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956237.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ixvE01x00yQi0ukbPrMaILSyrsx.jpg" group-title="SERIES",Tsurune
+http://zzzip.lat:80/series/65689527/29278256/1956238.mp4

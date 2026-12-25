@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="Vienna Blood - T03"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/eJcyGkqpaIGki2hfexKUytB0vUu.jpg" group-title="SERIES",Vienna Blood
+http://zzzip.lat:80/series/65689527/29278256/1934002.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8tvupcFTN6TqyYoOFYwmlKVKKGZ.jpg" group-title="SERIES",Vienna Blood
+http://zzzip.lat:80/series/65689527/29278256/1934003.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/iUdhXbZ8OAJs6ThVLUkTCnrxPnX.jpg" group-title="SERIES",Vienna Blood
+http://zzzip.lat:80/series/65689527/29278256/1934004.mp4

@@ -1,25 +1,13 @@
 #EXTM3U x-tvg-url="" playlist-name="Por Trás da Névoa - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg" group-title="Séries",Por Trás da Névoa
-https://nixplay.lat/series/saimo-vods/221097/230034/1/6.mp4?economy=1&lang=leg
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/y4q1v3e5HQPiOeD9TnORROn4YVW.jpg" group-title="SERIES",Por Trás da Névoa
+http://zzzip.lat:80/series/65689527/29278256/1903487.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/btMhGJ04rjzNNDIN9XvMwTzCbJ5.jpg" group-title="SERIES",Por Trás da Névoa
+http://zzzip.lat:80/series/65689527/29278256/1903488.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/kjVtnFMvbM6O31yEHZ8DMUypd6X.jpg" group-title="SERIES",Por Trás da Névoa
+http://zzzip.lat:80/series/65689527/29278256/1903489.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/yiFNyhcKJOUCI9u9iA8uXbpAgQX.jpg" group-title="SERIES",Por Trás da Névoa
+http://zzzip.lat:80/series/65689527/29278256/1903490.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/4KdLOTAIIvK4qJ0Zz5rOMdKNccI.jpg" group-title="SERIES",Por Trás da Névoa
+http://zzzip.lat:80/series/65689527/29278256/1903491.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hAoP4NrKgyrxIkzZDwwvR0nOLhL.jpg" group-title="SERIES",Por Trás da Névoa
+http://zzzip.lat:80/series/65689527/29278256/1903492.mp4

@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="" playlist-name="Delicious - T03"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/2XPML6sBHhTuIMgGAN5HEF92Fga.jpg" group-title="SERIES | VARIADOS",Delicious
+http://zzzip.lat:80/series/65689527/29278256/2403166.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/umvIodXGPkbcyoGGnlTbBZ0kTtm.jpg" group-title="SERIES | VARIADOS",Delicious
+http://zzzip.lat:80/series/65689527/29278256/2403167.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/tSdiUVsFcptuYJNbhPre434CcS6.jpg" group-title="SERIES | VARIADOS",Delicious
+http://zzzip.lat:80/series/65689527/29278256/2403168.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/whtelCYEqeD23iRZ7LHq1K6Qmzd.jpg" group-title="SERIES | VARIADOS",Delicious
+http://zzzip.lat:80/series/65689527/29278256/2403169.mp4

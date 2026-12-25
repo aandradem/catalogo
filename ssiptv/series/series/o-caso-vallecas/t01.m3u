@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="O Caso Vallecas - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/bX2igLjLvhwCAs8FNpg3fJtN7c5.jpg" group-title="SERIES",O Caso Vallecas
+http://zzzip.lat:80/series/65689527/29278256/2051294.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/bLIFBj3YkajuvPu7qRXjKENgO3z.jpg" group-title="SERIES",O Caso Vallecas
+http://zzzip.lat:80/series/65689527/29278256/2051295.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nvwYHua5kU04OOu0J3LWpFa9iHq.jpg" group-title="SERIES",O Caso Vallecas
+http://zzzip.lat:80/series/65689527/29278256/2051296.mp4

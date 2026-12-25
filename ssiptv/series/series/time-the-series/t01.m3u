@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Time The Series - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nNVCZpQHv0HihQ3aDCtFyGwUbQ2.jpg" group-title="SERIES",Time The Series
+http://zzzip.lat:80/series/65689527/29278256/1874505.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/aT4B6bnSE6QnG7LbZZMifuwklfI.jpg" group-title="SERIES",Time The Series
+http://zzzip.lat:80/series/65689527/29278256/1874506.mp4

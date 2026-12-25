@@ -1,23 +1,17 @@
 #EXTM3U x-tvg-url="" playlist-name="Wisting - T03"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/7.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="Séries",Wisting
-https://nixplay.lat/series/saimo-vods/221097/88358/3/8.mp4?economy=1
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/uWyA6UawDxHuFSGZIhyQTwR7o2i.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940730.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hKj43pFg7wNX9xD4dFmkPrzIAZ6.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940731.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/9AI0wsWmZtHqj1GW1X7sRnlbCLN.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940732.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/p8Y9vbZ3KWTG9hn2kIGOpDm776V.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940733.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940734.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940735.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940736.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940737.mp4

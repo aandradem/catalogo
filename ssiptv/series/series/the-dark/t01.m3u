@@ -1,25 +1,9 @@
 #EXTM3U x-tvg-url="" playlist-name="The Dark - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg" group-title="Séries",The Dark
-https://nixplay.lat/series/saimo-vods/221097/298939/1/6.mp4?economy=1&lang=leg
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/cEwRkNoIZmKxJWiNVwuVSP33F7q.jpg" group-title="SERIES",The Dark
+http://zzzip.lat:80/series/65689527/29278256/2348984.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ipVLro0kqyLOQrhNXl3uEhiVXOF.jpg" group-title="SERIES",The Dark
+http://zzzip.lat:80/series/65689527/29278256/2348985.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qFO7iy1w4E8Q07lD7mqwBbKGELv.jpg" group-title="SERIES",The Dark
+http://zzzip.lat:80/series/65689527/29278256/2364305.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hF0sdFZjnggxEL14nSJlfA34bTO.jpg" group-title="SERIES",The Dark
+http://zzzip.lat:80/series/65689527/29278256/2363462.mp4

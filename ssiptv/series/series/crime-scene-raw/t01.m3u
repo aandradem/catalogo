@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Crime Scene Raw - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vEcyUgC8cZjMwhUfUxEac616w6J.jpg" group-title="SERIES",Crime Scene Raw
+http://zzzip.lat:80/series/65689527/29278256/2365879.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vEcyUgC8cZjMwhUfUxEac616w6J.jpg" group-title="SERIES",Crime Scene Raw
+http://zzzip.lat:80/series/65689527/29278256/2365880.mp4

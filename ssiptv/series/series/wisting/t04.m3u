@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="" playlist-name="Wisting - T04"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/uGLpm8rTxKEiFEuGcpHXPumZahO.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940738.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/yrLq7ZK5CWKVtz0ejZRQt776kKa.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940739.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/5UqzcRTphf6l7Tvpo4vZlt7GUGb.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940740.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/tiAyB8rruoG0fr5MKfUxhbvgKgM.jpg" group-title="SERIES",Wisting
+http://zzzip.lat:80/series/65689527/29278256/1940741.mp4

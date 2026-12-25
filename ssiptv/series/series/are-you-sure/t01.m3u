@@ -1,9 +1,15 @@
-#EXTM3U x-tvg-url="" playlist-name="Are You Sure?! - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jfQaqFkohey3z3i7g2UR8Zk7m8X.jpg" group-title="Séries",Are You Sure?!
-https://nixplay.lat/series/saimo-vods/221097/254799/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jfQaqFkohey3z3i7g2UR8Zk7m8X.jpg" group-title="Séries",Are You Sure?!
-https://nixplay.lat/series/saimo-vods/221097/254799/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jfQaqFkohey3z3i7g2UR8Zk7m8X.jpg" group-title="Séries",Are You Sure?!
-https://nixplay.lat/series/saimo-vods/221097/254799/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jfQaqFkohey3z3i7g2UR8Zk7m8X.jpg" group-title="Séries",Are You Sure?!
-https://nixplay.lat/series/saimo-vods/221097/254799/1/6.mp4?economy=1&lang=leg
+#EXTM3U x-tvg-url="" playlist-name="Are You Sure - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/2CZdtm3qfifoFcshE4ZpoXTOyjU.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041750.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/kDa2nRGWo9UJP3vpYhq2qkPjlsw.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041751.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7AwU4dNSVUBweJ2UJIe5WFZPMv2.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041752.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/wfi0131s6CXE7htPRYjfyEdUBYS.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041753.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/yh5ZDHhTO6qyGNnGCCluBaZYjE3.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041754.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/n8Jrke0X8yWGbCUhpj7wZI9MbjH.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041755.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/acZKddrh7v2FyoErj0Crs2KI0GJ.jpg" group-title="SERIES",Are You Sure
+http://zzzip.lat:80/series/65689527/29278256/2041756.mp4

@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Luther - T04"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/jYG9rQ0xQ6ADcmNhHK0SI6lR8DA.jpg" group-title="SERIES | AMC+",Luther
+http://zzzip.lat:80/series/65689527/29278256/2032906.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/835ke3zDL9HteezDuBJ5pq2SgQ6.jpg" group-title="SERIES | AMC+",Luther
+http://zzzip.lat:80/series/65689527/29278256/2032907.mp4

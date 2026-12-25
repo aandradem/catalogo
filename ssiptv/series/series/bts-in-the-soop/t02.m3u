@@ -1,11 +1,9 @@
 #EXTM3U x-tvg-url="" playlist-name="BTS In the SOOP - T02"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gkB6mHtF7g95N5j35D3GNeR9vOh.jpg" group-title="Séries",BTS In the SOOP
-https://nixplay.lat/series/saimo-vods/221097/106600/2/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gkB6mHtF7g95N5j35D3GNeR9vOh.jpg" group-title="Séries",BTS In the SOOP
-https://nixplay.lat/series/saimo-vods/221097/106600/2/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gkB6mHtF7g95N5j35D3GNeR9vOh.jpg" group-title="Séries",BTS In the SOOP
-https://nixplay.lat/series/saimo-vods/221097/106600/2/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gkB6mHtF7g95N5j35D3GNeR9vOh.jpg" group-title="Séries",BTS In the SOOP
-https://nixplay.lat/series/saimo-vods/221097/106600/2/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gkB6mHtF7g95N5j35D3GNeR9vOh.jpg" group-title="Séries",BTS In the SOOP
-https://nixplay.lat/series/saimo-vods/221097/106600/2/5.mp4?economy=1
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/gHwO5kYGdgMfg1kRCc2synX4KGr.jpg" group-title="SERIES",BTS In the SOOP
+http://zzzip.lat:80/series/65689527/29278256/1911797.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/e3rW8GycGlQ1k10JRSFxskvae9O.jpg" group-title="SERIES",BTS In the SOOP
+http://zzzip.lat:80/series/65689527/29278256/1911798.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/pAQ0uYOqYDgK4W2gBrfFKb9vOhx.jpg" group-title="SERIES",BTS In the SOOP
+http://zzzip.lat:80/series/65689527/29278256/1911799.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gkB6mHtF7g95N5j35D3GNeR9vOh.jpg" group-title="SERIES",BTS In the SOOP
+http://zzzip.lat:80/series/65689527/29278256/1911800.mp4

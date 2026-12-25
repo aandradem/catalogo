@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="" playlist-name="Pombo - T02"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/viW8TBlcYGse1zsmGkQKx3lyBlz.jpg" group-title="SERIES",Pombo
+http://zzzip.lat:80/series/65689527/29278256/1858131.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ldiRk9aqKSfHfpgrAQbnSMeGKOm.jpg" group-title="SERIES",Pombo
+http://zzzip.lat:80/series/65689527/29278256/1858132.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/pGLy9998LPpWBqU5lj0uCWef78f.jpg" group-title="SERIES",Pombo
+http://zzzip.lat:80/series/65689527/29278256/1858134.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/cTunL6ugpmG8gbOYIU91oVd4WpS.jpg" group-title="SERIES",Pombo
+http://zzzip.lat:80/series/65689527/29278256/1858135.mp4

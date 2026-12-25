@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="Washington - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1eJnvFWpw9QG1EjwufTprAoRDUu.jpg" group-title="SERIES | VARIADOS",Washington
+http://zzzip.lat:80/series/65689527/29278256/1945238.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1eJnvFWpw9QG1EjwufTprAoRDUu.jpg" group-title="SERIES | VARIADOS",Washington
+http://zzzip.lat:80/series/65689527/29278256/1945239.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1eJnvFWpw9QG1EjwufTprAoRDUu.jpg" group-title="SERIES | VARIADOS",Washington
+http://zzzip.lat:80/series/65689527/29278256/1945240.mp4

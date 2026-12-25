@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="60 Minutes - T59"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nFJvK4Z0q3dyFJUc3vJ1ht6YsfV.jpg" group-title="SERIES",60 Minutes
+http://zzzip.lat:80/series/65689527/29278256/2366812.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qFCde1ZfjikDazKxohv9Fl6zrp0.jpg" group-title="SERIES",60 Minutes
+http://zzzip.lat:80/series/65689527/29278256/2367311.mp4

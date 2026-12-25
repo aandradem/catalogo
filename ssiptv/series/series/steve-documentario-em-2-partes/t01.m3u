@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="STEVE documentario em 2 partes - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/2fZAVTPMnr4sRgA4AlEqBIp1sZ2.jpg" group-title="SERIES",STEVE documentario em 2 partes
+http://zzzip.lat:80/series/65689527/29278256/1898716.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/gPDygtBaRmm7Z76LPCGwntsG4MG.jpg" group-title="SERIES",STEVE documentario em 2 partes
+http://zzzip.lat:80/series/65689527/29278256/1898717.mp4

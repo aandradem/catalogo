@@ -1,0 +1,13 @@
+#EXTM3U x-tvg-url="" playlist-name="Food Samouraï - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6BwaTlQyf0CkMs517nY0FGaqOwt.jpg" group-title="SERIES",Food Samouraï
+http://zzzip.lat:80/series/65689527/29278256/2372251.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/dpqcR1yCfo0TRa3TyhZ5LQkJSP3.jpg" group-title="SERIES",Food Samouraï
+http://zzzip.lat:80/series/65689527/29278256/2372252.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/fnYkML7i98tXhrc7Zi4eG7wv8XT.jpg" group-title="SERIES",Food Samouraï
+http://zzzip.lat:80/series/65689527/29278256/2372254.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/sQIYzJetK18MCHkcSh20exe0ZUV.jpg" group-title="SERIES",Food Samouraï
+http://zzzip.lat:80/series/65689527/29278256/2372255.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6Kj9cbJrOjgqfbPLqt5kcgNKf3w.jpg" group-title="SERIES",Food Samouraï
+http://zzzip.lat:80/series/65689527/29278256/2372256.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nAJnFRTZsqgTFg0mKl5SIcYTAPq.jpg" group-title="SERIES",Food Samouraï
+http://zzzip.lat:80/series/65689527/29278256/2372258.mp4

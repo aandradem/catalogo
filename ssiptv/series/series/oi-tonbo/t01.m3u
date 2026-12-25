@@ -1,23 +1,27 @@
-#EXTM3U x-tvg-url="" playlist-name="Oi! Tonbo - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/6.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/7.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/8.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/9.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/10.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/11.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg" group-title="Séries",Oi! Tonbo
-https://nixplay.lat/series/saimo-vods/221097/243140/1/12.mp4?economy=1&lang=leg
+#EXTM3U x-tvg-url="" playlist-name="Oi Tonbo - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/h7uWqBlw8FuV6wxUtB9939cd9Cp.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894105.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/b1w9Qsslgk3VJD8yCKkRMfMfwW.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894106.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8ZlakTPOaBeq1h3zrcryPLsvFkS.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894107.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/9TMZsDlFTWRCq8yfGfIZfmTo6W4.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894108.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/1dGngRLtloW36an0YPcYTSpDZrF.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894109.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/v0V5Nk5upTRYORiiWpXEr8MXWcE.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894110.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/rLB3bPEzxPYSfu0yIPYCAfA2YRS.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894111.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/jez11zjTIQG64RqcazRAN0Opfek.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894112.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/5uu601B0Dkj39o0JB4RAeXPVLfT.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894113.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7TfqWj1T40jFPy6XmNS8uu7w8hP.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894114.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/vd0ZVxhm6ouricGYPA6nxH0WR2.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894115.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/tUxkNoIOTxeFR3iN2ZmEGrtAy6N.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894116.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/38sUQJFyUjtBAWxgH52A5uaAWvO.jpg" group-title="SERIES",Oi Tonbo
+http://zzzip.lat:80/series/65689527/29278256/1894117.mp4

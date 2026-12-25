@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="The Crime - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/dobeFShXOmHgGxUxTSwUzH3WIH7.jpg" group-title="SERIES",The Crime
+http://zzzip.lat:80/series/65689527/29278256/1928028.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/r43rUznVnRjlv9BS6ohSC6wGCch.jpg" group-title="SERIES",The Crime
+http://zzzip.lat:80/series/65689527/29278256/1928029.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qeMhEi3BvO4vyWZA6Fg4Z3xjfVE.jpg" group-title="SERIES",The Crime
+http://zzzip.lat:80/series/65689527/29278256/1928030.mp4

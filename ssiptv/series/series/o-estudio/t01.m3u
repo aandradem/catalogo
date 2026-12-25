@@ -1,21 +1,19 @@
-#EXTM3U x-tvg-url="" playlist-name="O Estúdio - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg" group-title="Séries",O Estúdio
-https://nixplay.lat/series/saimo-vods/221097/247767/1/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg" group-title="Séries",O Estúdio
-https://nixplay.lat/series/saimo-vods/221097/247767/1/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg" group-title="Séries",O Estúdio
-https://nixplay.lat/series/saimo-vods/221097/247767/1/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg" group-title="Séries",O Estúdio
-https://nixplay.lat/series/saimo-vods/221097/247767/1/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg" group-title="Séries",O Estúdio
-https://nixplay.lat/series/saimo-vods/221097/247767/1/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg" group-title="Séries",O Estúdio
-https://nixplay.lat/series/saimo-vods/221097/247767/1/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg" group-title="Séries",O Estúdio
-https://nixplay.lat/series/saimo-vods/221097/247767/1/7.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg" group-title="Séries",O Estúdio
-https://nixplay.lat/series/saimo-vods/221097/247767/1/8.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg" group-title="Séries",O Estúdio
-https://nixplay.lat/series/saimo-vods/221097/247767/1/9.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg" group-title="Séries",O Estúdio
-https://nixplay.lat/series/saimo-vods/221097/247767/1/10.mp4?economy=1
+#EXTM3U x-tvg-url="" playlist-name="O Estudio - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/eq9BVsnH8FFNEUaqAeyXze6wjlh.jpg" group-title="SERIES",O Estudio
+http://zzzip.lat:80/series/65689527/29278256/2049042.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ooGsHK3Fg5FWQeQgPX3ujg6LFBe.jpg" group-title="SERIES",O Estudio
+http://zzzip.lat:80/series/65689527/29278256/2049043.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Gy75JkMYp7DESqUdnlc1y6yMoY.jpg" group-title="SERIES",O Estudio
+http://zzzip.lat:80/series/65689527/29278256/2049044.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/1mMc3EPUCOogcGboCtEzQW24At7.jpg" group-title="SERIES",O Estudio
+http://zzzip.lat:80/series/65689527/29278256/2049045.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/3Aa2iO9O96u2mlRQMAMR7jYBDBr.jpg" group-title="SERIES",O Estudio
+http://zzzip.lat:80/series/65689527/29278256/2049046.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/AYEtoda25HjNpKrXnKKjhfyDxx.jpg" group-title="SERIES",O Estudio
+http://zzzip.lat:80/series/65689527/29278256/2049047.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/xc6IR18mgMQayrxLNPV2oe1HexQ.jpg" group-title="SERIES",O Estudio
+http://zzzip.lat:80/series/65689527/29278256/2049048.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/Ak8ecQWq227ToWxGCUmzrYIFOPK.jpg" group-title="SERIES",O Estudio
+http://zzzip.lat:80/series/65689527/29278256/2049049.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/x7JyRMWm6cFh8sGSfCNRh3sxYOP.jpg" group-title="SERIES",O Estudio
+http://zzzip.lat:80/series/65689527/29278256/2049050.mp4

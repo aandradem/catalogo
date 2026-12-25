@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="The Edge of Horizon - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/iMa5mjttp5x4aUi5eMM4nmsd5HZ.jpg" group-title="SERIES",The Edge of Horizon
+http://zzzip.lat:80/series/65689527/29278256/2347826.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/iuLXXTSnFENjYQi8DhLjLhAVx3r.jpg" group-title="SERIES",The Edge of Horizon
+http://zzzip.lat:80/series/65689527/29278256/2343098.mp4

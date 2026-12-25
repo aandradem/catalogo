@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="Towards Zero - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/fajC5RUzq61ed55TkKFs3cHkEJO.jpg" group-title="SERIES",Towards Zero
+http://zzzip.lat:80/series/65689527/29278256/1893518.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/cynVy2NWjXutx48fsWDUJIUVN2a.jpg" group-title="SERIES",Towards Zero
+http://zzzip.lat:80/series/65689527/29278256/1893519.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/w6KktFilPUnlARjmvll6EAeyzme.jpg" group-title="SERIES",Towards Zero
+http://zzzip.lat:80/series/65689527/29278256/1893520.mp4

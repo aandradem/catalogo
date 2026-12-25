@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="CANAIS ABERTOS"
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_CAMARA.png" group-title="CANAIS ABERTOS",TV CAMARA SD
+http://zzzip.lat:80/65689527/29278256/1774525
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_CAMARA.png" group-title="CANAIS ABERTOS",TV CAMARA HD
+http://zzzip.lat:80/65689527/29278256/1774524
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TV_CAMARA.png" group-title="CANAIS ABERTOS",TV CAMARA FHD
+http://zzzip.lat:80/65689527/29278256/235955

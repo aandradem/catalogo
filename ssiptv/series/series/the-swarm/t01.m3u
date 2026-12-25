@@ -1,13 +1,17 @@
 #EXTM3U x-tvg-url="" playlist-name="The Swarm - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6n06DWAkLMt52F6Ui1aWjuLUnKB.jpg" group-title="Séries",The Swarm
-https://nixplay.lat/series/saimo-vods/221097/211240/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6n06DWAkLMt52F6Ui1aWjuLUnKB.jpg" group-title="Séries",The Swarm
-https://nixplay.lat/series/saimo-vods/221097/211240/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6n06DWAkLMt52F6Ui1aWjuLUnKB.jpg" group-title="Séries",The Swarm
-https://nixplay.lat/series/saimo-vods/221097/211240/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6n06DWAkLMt52F6Ui1aWjuLUnKB.jpg" group-title="Séries",The Swarm
-https://nixplay.lat/series/saimo-vods/221097/211240/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6n06DWAkLMt52F6Ui1aWjuLUnKB.jpg" group-title="Séries",The Swarm
-https://nixplay.lat/series/saimo-vods/221097/211240/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6n06DWAkLMt52F6Ui1aWjuLUnKB.jpg" group-title="Séries",The Swarm
-https://nixplay.lat/series/saimo-vods/221097/211240/1/6.mp4?economy=1&lang=leg
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ppB9nPeBDfyxk2by8LnYUjPkFFs.jpg" group-title="SERIES",The Swarm
+http://zzzip.lat:80/series/65689527/29278256/1890462.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/uIJyGQPDLn4bbmI42oW2PDTZ1fD.jpg" group-title="SERIES",The Swarm
+http://zzzip.lat:80/series/65689527/29278256/1890464.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/3p0ggl43ZSPY4gEphaAfWjHr0aY.jpg" group-title="SERIES",The Swarm
+http://zzzip.lat:80/series/65689527/29278256/1890465.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/zLILsLAoxaslG6BRAQc8D13Nj1S.jpg" group-title="SERIES",The Swarm
+http://zzzip.lat:80/series/65689527/29278256/1890466.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/128BC0jc5fUdKbXsfuPHyXlPnl7.jpg" group-title="SERIES",The Swarm
+http://zzzip.lat:80/series/65689527/29278256/1890468.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/tXXsGSVNOm4zwxpsYCciFlaTGex.jpg" group-title="SERIES",The Swarm
+http://zzzip.lat:80/series/65689527/29278256/1890469.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/9CkmjrvnIUSx0IMBom8j4lc3tqe.jpg" group-title="SERIES",The Swarm
+http://zzzip.lat:80/series/65689527/29278256/1890470.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/tv1876yto187JKSgbhr30FwDFs8.jpg" group-title="SERIES",The Swarm
+http://zzzip.lat:80/series/65689527/29278256/1890472.mp4

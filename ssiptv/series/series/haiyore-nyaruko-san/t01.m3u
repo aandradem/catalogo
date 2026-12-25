@@ -1,23 +1,25 @@
-#EXTM3U x-tvg-url="" playlist-name="Haiyore! Nyaruko-san - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/6.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/8.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/9.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/10.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/11.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/r7oHbNaACrhNOu50Byezc8PjvQL.jpg" group-title="Séries",Haiyore! Nyaruko-san
-https://nixplay.lat/series/saimo-vods/221097/45254/1/12.mp4?economy=1&lang=leg
+#EXTM3U x-tvg-url="" playlist-name="Haiyore Nyaruko san - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7OeUykouD4vX3Wxv7ReFCARusqA.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900049.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/vbbfUbjvkXn9KwsamsISAKmvHH3.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900050.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/pVhhiYcMfvC751y2hPMPQgXxWpR.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900051.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/5IeCdzbnwBv061zZduHHhN0YgWh.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900052.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7s1and3IyVGR8L46ngyjR4dSRMx.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900053.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mA4OJUphXJuREHhyPHy53WRQNTe.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900054.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/jWVdDwLnjJPlEPDorqw1fBHWIMx.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900055.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/lkufID5bzBo7TPrABlRIvsjoWmw.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900056.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/3KkmFE60PRCFA2KYRqOOQEtKD9R.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900057.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/loe8JpRyQZJZlX4ipW1n47rICl9.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900058.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/5NHr3zyVtobQ1WMTEWnDCbAcQNY.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900059.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/sjt5uIEf0eMxvDREHLLmZaoygBS.jpg" group-title="SERIES",Haiyore Nyaruko san
+http://zzzip.lat:80/series/65689527/29278256/1900060.mp4

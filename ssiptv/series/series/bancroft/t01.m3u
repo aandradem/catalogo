@@ -1,17 +1,9 @@
 #EXTM3U x-tvg-url="" playlist-name="Bancroft - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfJ1zdGMETbJjAhkx35gdp8cU2i.jpg" group-title="Séries",Bancroft
-https://nixplay.lat/series/saimo-vods/221097/75456/1/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfJ1zdGMETbJjAhkx35gdp8cU2i.jpg" group-title="Séries",Bancroft
-https://nixplay.lat/series/saimo-vods/221097/75456/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfJ1zdGMETbJjAhkx35gdp8cU2i.jpg" group-title="Séries",Bancroft
-https://nixplay.lat/series/saimo-vods/221097/75456/1/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfJ1zdGMETbJjAhkx35gdp8cU2i.jpg" group-title="Séries",Bancroft
-https://nixplay.lat/series/saimo-vods/221097/75456/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfJ1zdGMETbJjAhkx35gdp8cU2i.jpg" group-title="Séries",Bancroft
-https://nixplay.lat/series/saimo-vods/221097/75456/1/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfJ1zdGMETbJjAhkx35gdp8cU2i.jpg" group-title="Séries",Bancroft
-https://nixplay.lat/series/saimo-vods/221097/75456/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfJ1zdGMETbJjAhkx35gdp8cU2i.jpg" group-title="Séries",Bancroft
-https://nixplay.lat/series/saimo-vods/221097/75456/1/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfJ1zdGMETbJjAhkx35gdp8cU2i.jpg" group-title="Séries",Bancroft
-https://nixplay.lat/series/saimo-vods/221097/75456/1/4.mp4?economy=1&lang=leg
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/cbt1ApTOqYVeeZCl25NcM1rxTis.jpg" group-title="SERIES",Bancroft
+http://zzzip.lat:80/series/65689527/29278256/2014818.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/1Jv7qt0MFcqBenoB8rgfyiQpsHv.jpg" group-title="SERIES",Bancroft
+http://zzzip.lat:80/series/65689527/29278256/2014819.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/vmcQBU1ZS4LgCChsNPCeL4FjBy9.jpg" group-title="SERIES",Bancroft
+http://zzzip.lat:80/series/65689527/29278256/2014820.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/pQssgznuYA4dJWPo1MQ5NRrf968.jpg" group-title="SERIES",Bancroft
+http://zzzip.lat:80/series/65689527/29278256/2014821.mp4

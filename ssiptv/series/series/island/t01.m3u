@@ -1,17 +1,25 @@
-#EXTM3U x-tvg-url="" playlist-name="ISLAND - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg" group-title="Séries",ISLAND
-https://nixplay.lat/series/saimo-vods/221097/80535/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg" group-title="Séries",ISLAND
-https://nixplay.lat/series/saimo-vods/221097/80535/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg" group-title="Séries",ISLAND
-https://nixplay.lat/series/saimo-vods/221097/80535/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg" group-title="Séries",ISLAND
-https://nixplay.lat/series/saimo-vods/221097/80535/1/7.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg" group-title="Séries",ISLAND
-https://nixplay.lat/series/saimo-vods/221097/80535/1/8.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg" group-title="Séries",ISLAND
-https://nixplay.lat/series/saimo-vods/221097/80535/1/9.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg" group-title="Séries",ISLAND
-https://nixplay.lat/series/saimo-vods/221097/80535/1/10.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg" group-title="Séries",ISLAND
-https://nixplay.lat/series/saimo-vods/221097/80535/1/11.mp4?economy=1&lang=leg
+#EXTM3U x-tvg-url="" playlist-name="Island - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/s2dTZU4JKk8A2QDBUt8cGfy9VI9.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899496.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/76VziZ5lm2OXdrsLW41PUf5KNzi.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899497.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/otdwAQUZ6LjYKufKVoYXjzH8shw.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899498.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/uAxZBDTuXR36Sas9zYn04hplUOA.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899499.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/jkUuiG4w55IDy454I8hvLTzT4KD.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899500.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/gQt10nIJGTl3U5SfxnfQmmpI7BR.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899501.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qJo0PxV0Px08Wbh5zQsmVYP32ZY.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899502.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/w1pGyUS9NQCpfUqor5EwANcvI1W.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899503.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/zwWA6bSr3xb1VP5T7UhY4MDsYgA.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899504.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ixV527LHqkQxVksXa0kVsBx1pSn.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899505.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/riL4l95HBmMdXiZGsimwtwpBvhx.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899506.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/rAKd3CoZztvzca8rrA6zRcdgwuy.jpg" group-title="SERIES",Island
+http://zzzip.lat:80/series/65689527/29278256/1899507.mp4

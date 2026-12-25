@@ -1,0 +1,11 @@
+#EXTM3U x-tvg-url="" playlist-name="The Responder - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qhIf57VNFqNTMeRNTasJf4FnPyi.jpg" group-title="SERIES",The Responder
+http://zzzip.lat:80/series/65689527/29278256/1957056.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hbLbhCZnvLZz9oi1yqfc3ofBGA1.jpg" group-title="SERIES",The Responder
+http://zzzip.lat:80/series/65689527/29278256/1957057.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/2VbA1WcbXOQkMPPXcXb40t9rS18.jpg" group-title="SERIES",The Responder
+http://zzzip.lat:80/series/65689527/29278256/1957058.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/1w5vZZB7WEIjfbpjHCcC8HgU1qw.jpg" group-title="SERIES",The Responder
+http://zzzip.lat:80/series/65689527/29278256/1957059.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/1sjnVEkSH4S3kfqN2pMYadm6vQg.jpg" group-title="SERIES",The Responder
+http://zzzip.lat:80/series/65689527/29278256/1957060.mp4

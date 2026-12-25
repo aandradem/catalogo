@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="Complexo do Salvador - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/aAGTuB9HKMnVOY8D56PQt7IWAhm.jpg" group-title="SERIES",Complexo do Salvador
+http://zzzip.lat:80/series/65689527/29278256/1902516.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/xBvZPhuRU5e5bmgpKKxs4tpKagC.jpg" group-title="SERIES",Complexo do Salvador
+http://zzzip.lat:80/series/65689527/29278256/1902517.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/roQ0JxZM0jopTsDTcqZ6zjjKZvX.jpg" group-title="SERIES",Complexo do Salvador
+http://zzzip.lat:80/series/65689527/29278256/1902518.mp4

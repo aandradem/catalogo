@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="" playlist-name="Safe Harbour - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/i2cz9tTYSJxqSfBhzoQGZKB1np3.jpg" group-title="SERIES | VARIADOS",Safe Harbour
+http://zzzip.lat:80/series/65689527/29278256/2403847.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/bdM1t3at0jVw3cdpCKuESGJQeUv.jpg" group-title="SERIES | VARIADOS",Safe Harbour
+http://zzzip.lat:80/series/65689527/29278256/2403848.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oMsfDlplTfFd3ep0WpdvNc1jQmw.jpg" group-title="SERIES | VARIADOS",Safe Harbour
+http://zzzip.lat:80/series/65689527/29278256/2403849.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/rZT6zHJY2LoxhiW3855YabXC36f.jpg" group-title="SERIES | VARIADOS",Safe Harbour
+http://zzzip.lat:80/series/65689527/29278256/2403850.mp4

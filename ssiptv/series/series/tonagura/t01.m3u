@@ -1,25 +1,27 @@
-#EXTM3U x-tvg-url="" playlist-name="Tonagura! - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/6.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/7.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/8.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/9.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/10.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/11.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/12.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg" group-title="Séries",Tonagura!
-https://nixplay.lat/series/saimo-vods/221097/34664/1/13.mp4?economy=1&lang=leg
+#EXTM3U x-tvg-url="" playlist-name="Tonagura - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/g4ykkJ39bd6zCVEXxvUvXaUCRKg.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898035.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/wAl3gl4bsAOWWr8ltvv29vltrd2.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898036.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/bxkbJ79reGuuxaGEOCYNPsM6DMV.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898037.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/lcW0BCb2aJuQxH0vzKMEcQTAb7A.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898038.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/wg1DcfMPyJRKYyQhG7pNeD3EqwA.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898039.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/yfp1ItnjsPQtC82Y0ExfdLQHqvu.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898040.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/jXdnpvHFl0xjfV4dVzKYVdooUFC.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898041.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/yPCFRTrlA3CeOphusAsv3YZhJ0e.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898042.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/fIpDLrf9rqOnFHbvp9fIRyzVLfl.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898043.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/diHYhSTr7QeFNrjnZ7Azumrnzqx.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898044.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6bRRezISGZBJ2ZFVpM6mbWoqFbZ.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898045.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qposF84iMSgAqeKAHnrT2EzLzbO.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898046.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/h8CIkN6VO6psnb7sjvCk87JUuIE.jpg" group-title="SERIES",Tonagura
+http://zzzip.lat:80/series/65689527/29278256/1898047.mp4

@@ -1,29 +1,21 @@
-#EXTM3U x-tvg-url="" playlist-name="NCIS: Sydney - T02"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/7.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/8.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/9.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg" group-title="Séries",NCIS: Sydney
-https://nixplay.lat/series/saimo-vods/221097/157950/2/10.mp4?economy=1
+#EXTM3U x-tvg-url="" playlist-name="NCIS Sydney - T02"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6xFSGw5VHXFrso38Y6MmMaCJbrk.jpg" group-title="SERIES",NCIS Sydney
+http://zzzip.lat:80/series/65689527/29278256/1978982.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/tvJ3kxJOB8P2G0aFyckGyQU2YSC.jpg" group-title="SERIES",NCIS Sydney
+http://zzzip.lat:80/series/65689527/29278256/1978983.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/uHxH7MZwxe1g6pf4M53eBHDkeip.jpg" group-title="SERIES",NCIS Sydney
+http://zzzip.lat:80/series/65689527/29278256/1978984.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/xqpoW0SsTUO4aUdyakrINYG50tA.jpg" group-title="SERIES",NCIS Sydney
+http://zzzip.lat:80/series/65689527/29278256/1978985.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/tkJXK0Zrpx2DScEdIZzMbq2oqGJ.jpg" group-title="SERIES",NCIS Sydney
+http://zzzip.lat:80/series/65689527/29278256/1978986.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/lvwD55ka1eeLwJXraoijbYH5qJI.jpg" group-title="SERIES",NCIS Sydney
+http://zzzip.lat:80/series/65689527/29278256/1978987.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8cXT7mHbIdHYG6gBd31WOjPC0dA.jpg" group-title="SERIES",NCIS Sydney
+http://zzzip.lat:80/series/65689527/29278256/1978988.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/z2oBNb4XMYC24ddIWm26Nh4JXVd.jpg" group-title="SERIES",NCIS Sydney
+http://zzzip.lat:80/series/65689527/29278256/1978989.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8ZXYIzSz0FrfdHWGt6zt84mZE31.jpg" group-title="SERIES",NCIS Sydney
+http://zzzip.lat:80/series/65689527/29278256/1978990.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7tuVIVbfUjYOM09V5uYtEKgnqtE.jpg" group-title="SERIES",NCIS Sydney
+http://zzzip.lat:80/series/65689527/29278256/1978991.mp4

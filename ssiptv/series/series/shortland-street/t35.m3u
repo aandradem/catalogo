@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="Shortland Street - T35"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ormGv99yoBTB3qdLQvR9amGFkcJ.jpg" group-title="SERIES",Shortland Street
+http://zzzip.lat:80/series/65689527/29278256/2349046.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/tNmNyQRx9pXTdA8PgniGWxcADu3.jpg" group-title="SERIES",Shortland Street
+http://zzzip.lat:80/series/65689527/29278256/2349047.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/kMgwwHPp3AgBGg423wIrTdGEfE5.jpg" group-title="SERIES",Shortland Street
+http://zzzip.lat:80/series/65689527/29278256/2360689.mp4

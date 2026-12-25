@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="" playlist-name="A Torre - T02"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7JnEjHVc9eveupA2cKh5jTAMZwi.jpg" group-title="SERIES",A Torre
+http://zzzip.lat:80/series/65689527/29278256/1894170.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/33BcDsUU5TYT4q3G9CsCuIFUKWC.jpg" group-title="SERIES",A Torre
+http://zzzip.lat:80/series/65689527/29278256/1894171.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/pg2aXOQFNv1qZn6dmvIxQKc843N.jpg" group-title="SERIES",A Torre
+http://zzzip.lat:80/series/65689527/29278256/1894172.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ppoRw6080HXhivuf4v1zqgdFKpL.jpg" group-title="SERIES",A Torre
+http://zzzip.lat:80/series/65689527/29278256/1894173.mp4

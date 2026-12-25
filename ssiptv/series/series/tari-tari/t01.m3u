@@ -1,21 +1,27 @@
 #EXTM3U x-tvg-url="" playlist-name="Tari Tari - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg" group-title="Séries",Tari Tari
-https://nixplay.lat/series/saimo-vods/221097/45211/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg" group-title="Séries",Tari Tari
-https://nixplay.lat/series/saimo-vods/221097/45211/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg" group-title="Séries",Tari Tari
-https://nixplay.lat/series/saimo-vods/221097/45211/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg" group-title="Séries",Tari Tari
-https://nixplay.lat/series/saimo-vods/221097/45211/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg" group-title="Séries",Tari Tari
-https://nixplay.lat/series/saimo-vods/221097/45211/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg" group-title="Séries",Tari Tari
-https://nixplay.lat/series/saimo-vods/221097/45211/1/8.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg" group-title="Séries",Tari Tari
-https://nixplay.lat/series/saimo-vods/221097/45211/1/9.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg" group-title="Séries",Tari Tari
-https://nixplay.lat/series/saimo-vods/221097/45211/1/10.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg" group-title="Séries",Tari Tari
-https://nixplay.lat/series/saimo-vods/221097/45211/1/11.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg" group-title="Séries",Tari Tari
-https://nixplay.lat/series/saimo-vods/221097/45211/1/12.mp4?economy=1&lang=leg
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/iYkCF9h0vApdEYiaUWGyvBb8o8m.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900104.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nG67LALDA5kMwLkaNeVWyPdzCiP.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900105.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/vtWHOU7bE1yAxDgnRWMoH8ae319.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900106.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/gZOy7MsYD4lEUwxzkLqLoftGAKZ.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900107.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nfsAJKS3Y685hy4WOz7C5Jf13Sk.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900108.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/gIXXhc69kzUGbepTDiZfFDplQCT.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900109.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qLYHAbQFb9NiiapbYeLYCAjJ06K.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900110.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/xqS9RBrvY73eCYVkQyjeBGweYRG.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900111.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/uWnrJdya7CNtkRzr7Fay6hT4gyp.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900112.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qE7pNjSaAOgSyUrAm6gTjoT8Mzh.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900113.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ywUf7YfzkXiu0tN6LKLoVvY1TGS.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900114.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/2iK75Wv3JkcOP0PaBwoXA066vZ3.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900115.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/4rhzaCsga9nBiqK1zPrNAszmgQY.jpg" group-title="SERIES",Tari Tari
+http://zzzip.lat:80/series/65689527/29278256/1900116.mp4

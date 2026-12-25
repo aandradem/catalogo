@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Home Alone - T13"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bq3Emv3pJLUyHvwGqiAXRwJvAmL.jpg" group-title="SERIES",Home Alone
+http://zzzip.lat:80/series/65689527/29278256/2365895.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bq3Emv3pJLUyHvwGqiAXRwJvAmL.jpg" group-title="SERIES",Home Alone
+http://zzzip.lat:80/series/65689527/29278256/2365896.mp4

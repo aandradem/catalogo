@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="VARIEDADES"
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/01/Adult-Swim-Logo.png" group-title="VARIEDADES",ADULT SWIM SD
+http://zzzip.lat:80/65689527/29278256/438373
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/01/Adult-Swim-Logo.png" group-title="VARIEDADES",ADULT SWIM HD
+http://zzzip.lat:80/65689527/29278256/438371
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/01/Adult-Swim-Logo.png" group-title="VARIEDADES",ADULT SWIM FHD
+http://zzzip.lat:80/65689527/29278256/438370

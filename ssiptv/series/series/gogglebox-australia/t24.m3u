@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="" playlist-name="Gogglebox Australia - T24"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vOOV7NmC7hZROLiQC0McMrxTS0A.jpg" group-title="SERIES",Gogglebox Australia
+http://zzzip.lat:80/series/65689527/29278256/2365551.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vOOV7NmC7hZROLiQC0McMrxTS0A.jpg" group-title="SERIES",Gogglebox Australia
+http://zzzip.lat:80/series/65689527/29278256/2365552.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vOOV7NmC7hZROLiQC0McMrxTS0A.jpg" group-title="SERIES",Gogglebox Australia
+http://zzzip.lat:80/series/65689527/29278256/2366367.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vOOV7NmC7hZROLiQC0McMrxTS0A.jpg" group-title="SERIES",Gogglebox Australia
+http://zzzip.lat:80/series/65689527/29278256/2366809.mp4

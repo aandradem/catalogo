@@ -1,0 +1,13 @@
+#EXTM3U x-tvg-url="" playlist-name="Red Eye - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/w34GSXanQPKyWsS5HfXZ7PAX8Vv.jpg" group-title="SERIES",Red Eye
+http://zzzip.lat:80/series/65689527/29278256/1897510.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/irYUmIQMHXatUc5CechvDqQey5.jpg" group-title="SERIES",Red Eye
+http://zzzip.lat:80/series/65689527/29278256/1897511.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/v12koz1EfeMn4kCNY2Igr3Bavju.jpg" group-title="SERIES",Red Eye
+http://zzzip.lat:80/series/65689527/29278256/1897512.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6cfkKPgXD35HexQmohX8tTkUB4p.jpg" group-title="SERIES",Red Eye
+http://zzzip.lat:80/series/65689527/29278256/1897513.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/sHAdGBqkBGcwdBsf59PxoxudbF9.jpg" group-title="SERIES",Red Eye
+http://zzzip.lat:80/series/65689527/29278256/1897514.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/AnJM5Q30ufIPBwvk1MAYunbLbEL.jpg" group-title="SERIES",Red Eye
+http://zzzip.lat:80/series/65689527/29278256/1897515.mp4

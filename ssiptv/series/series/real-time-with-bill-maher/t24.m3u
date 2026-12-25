@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="Real Time with Bill Maher - T24"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/750stdhzKHWr3dAi2Jo6sVojEJ3.jpg" group-title="SERIES",Real Time with Bill Maher
+http://zzzip.lat:80/series/65689527/29278256/2365960.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/fguUizBlVrtzF8gOuVCxfLmAqP3.jpg" group-title="SERIES",Real Time with Bill Maher
+http://zzzip.lat:80/series/65689527/29278256/2365961.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8evgLWdW1er69BCUjPaqbWZGOdw.jpg" group-title="SERIES",Real Time with Bill Maher
+http://zzzip.lat:80/series/65689527/29278256/2371047.mp4

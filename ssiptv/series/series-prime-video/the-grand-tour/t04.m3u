@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="The Grand Tour - T04"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/wAAIY0aOcPqbPSGIzAsbwMGll9D.jpg" group-title="SERIES | PRIME VIDEO",The Grand Tour
+http://zzzip.lat:80/series/65689527/29278256/2401152.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ewKVGzfLbsYlwitT4EnK8673yXH.jpg" group-title="SERIES | PRIME VIDEO",The Grand Tour
+http://zzzip.lat:80/series/65689527/29278256/2399266.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/zhGZsq8YK2muvwstMPZpIAUtlEb.jpg" group-title="SERIES | PRIME VIDEO",The Grand Tour
+http://zzzip.lat:80/series/65689527/29278256/2398714.mp4

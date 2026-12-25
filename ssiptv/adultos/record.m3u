@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="" playlist-name="RECORD"
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - TH+ CAMPINAS HD
+http://zzzip.lat:80/65689527/29278256/235920
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - TH+ CAMPINAS FHD
+http://zzzip.lat:80/65689527/29278256/235921
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RJ- CAMPOS DOS GOYTACAZES HD
+http://zzzip.lat:80/65689527/29278256/235904
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RJ- CAMPOS DOS GOYTACAZES FHD
+http://zzzip.lat:80/65689527/29278256/235905

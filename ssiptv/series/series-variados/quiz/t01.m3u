@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="Quiz - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="SERIES | VARIADOS",Quiz
+http://zzzip.lat:80/series/65689527/29278256/1944271.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="SERIES | VARIADOS",Quiz
+http://zzzip.lat:80/series/65689527/29278256/1944272.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="SERIES | VARIADOS",Quiz
+http://zzzip.lat:80/series/65689527/29278256/1944273.mp4

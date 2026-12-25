@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="" playlist-name="Taskmaster NZ - T07"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/wtR49omuw4oRyW334h0Z6Hadc20.jpg" group-title="SERIES",Taskmaster NZ
+http://zzzip.lat:80/series/65689527/29278256/2367031.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/kHIuLM1RsaGOOk4XIMcU2lOjUjF.jpg" group-title="SERIES",Taskmaster NZ
+http://zzzip.lat:80/series/65689527/29278256/2367032.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/kAAvzbFyQJa6fCsoxcsFIv9jxbI.jpg" group-title="SERIES",Taskmaster NZ
+http://zzzip.lat:80/series/65689527/29278256/2367193.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/eAf310ub2hVmPsnb4crZ5n7JYqI.jpg" group-title="SERIES",Taskmaster NZ
+http://zzzip.lat:80/series/65689527/29278256/2367325.mp4

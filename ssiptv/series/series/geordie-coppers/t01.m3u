@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="Geordie Coppers - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qQyGZnn33h2Vvg4bqkikx8pWHFF.jpg" group-title="SERIES",Geordie Coppers
+http://zzzip.lat:80/series/65689527/29278256/2367024.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/uvv30UOaEdpJcTpLKmHYJT5Cd4k.jpg" group-title="SERIES",Geordie Coppers
+http://zzzip.lat:80/series/65689527/29278256/2367321.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/e4FrjcrzpmL4pSD1s9x6363OcRU.jpg" group-title="SERIES",Geordie Coppers
+http://zzzip.lat:80/series/65689527/29278256/2371227.mp4

@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="A Odisséia - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/xWQ0KxliLlrtGX3Uqcn3yVY3cn9.jpg" group-title="SERIES | VARIADOS",A Odisséia
+http://zzzip.lat:80/series/65689527/29278256/2382154.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8Bwj58OzpAWHvPDBDcZcjhey4Xl.jpg" group-title="SERIES | VARIADOS",A Odisséia
+http://zzzip.lat:80/series/65689527/29278256/2382155.mp4

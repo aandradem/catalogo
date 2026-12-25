@@ -1,0 +1,11 @@
+#EXTM3U x-tvg-url="" playlist-name="The Challenge UK - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//l9SjZTOxjxySaitn85nDDKEclY2.jpg" group-title="SERIES",The Challenge UK
+http://zzzip.lat:80/series/65689527/29278256/1896123.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//l9SjZTOxjxySaitn85nDDKEclY2.jpg" group-title="SERIES",The Challenge UK
+http://zzzip.lat:80/series/65689527/29278256/1896124.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//l9SjZTOxjxySaitn85nDDKEclY2.jpg" group-title="SERIES",The Challenge UK
+http://zzzip.lat:80/series/65689527/29278256/1896125.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//l9SjZTOxjxySaitn85nDDKEclY2.jpg" group-title="SERIES",The Challenge UK
+http://zzzip.lat:80/series/65689527/29278256/1896126.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//l9SjZTOxjxySaitn85nDDKEclY2.jpg" group-title="SERIES",The Challenge UK
+http://zzzip.lat:80/series/65689527/29278256/1896127.mp4

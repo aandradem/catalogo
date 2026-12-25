@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="O Monstro ao Lado - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/4yWsUupX5o3zGAwRprSuVgeu5HG.jpg" group-title="SERIES | NETFLIX",O Monstro ao Lado
+http://zzzip.lat:80/series/65689527/29278256/2371911.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nOO9WZMs97tRFEHIW3f0ubbRlFd.jpg" group-title="SERIES | NETFLIX",O Monstro ao Lado
+http://zzzip.lat:80/series/65689527/29278256/2371912.mp4

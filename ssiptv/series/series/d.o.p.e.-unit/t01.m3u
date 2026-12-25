@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="D.O.P.E. Unit - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/pkcuGUyNAVjswGMpVzYDxFomvgx.jpg" group-title="SERIES",D.O.P.E. Unit
+http://zzzip.lat:80/series/65689527/29278256/2365902.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/kcvlH2sY7bvp7QBglevP2ZiJjFq.jpg" group-title="SERIES",D.O.P.E. Unit
+http://zzzip.lat:80/series/65689527/29278256/2366828.mp4

@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="Expurgo - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//81Prlt9DaZ05uvOGNbPkJZVdufh.jpg" group-title="SERIES | PRIME VIDEO",Expurgo
+http://zzzip.lat:80/series/65689527/29278256/2422832.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//81Prlt9DaZ05uvOGNbPkJZVdufh.jpg" group-title="SERIES | PRIME VIDEO",Expurgo
+http://zzzip.lat:80/series/65689527/29278256/2422834.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//81Prlt9DaZ05uvOGNbPkJZVdufh.jpg" group-title="SERIES | PRIME VIDEO",Expurgo
+http://zzzip.lat:80/series/65689527/29278256/2422836.mp4

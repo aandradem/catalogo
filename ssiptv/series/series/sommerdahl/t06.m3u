@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Sommerdahl - T06"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hXmnrRKt4iZ02U65TGfUsIERakU.jpg" group-title="SERIES",Sommerdahl
+http://zzzip.lat:80/series/65689527/29278256/2371688.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/gyE1bcnPjtaiLq92zO48sSqi2sA.jpg" group-title="SERIES",Sommerdahl
+http://zzzip.lat:80/series/65689527/29278256/2371689.mp4

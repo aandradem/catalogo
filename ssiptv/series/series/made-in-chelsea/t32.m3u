@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Made in Chelsea - T32"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//99xPXLPqKHcNRYq3fCU7GkHQyQI.jpg" group-title="SERIES",Made in Chelsea
+http://zzzip.lat:80/series/65689527/29278256/2367026.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//99xPXLPqKHcNRYq3fCU7GkHQyQI.jpg" group-title="SERIES",Made in Chelsea
+http://zzzip.lat:80/series/65689527/29278256/2367322.mp4

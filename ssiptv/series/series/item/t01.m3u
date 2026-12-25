@@ -1,11 +1,9 @@
-#EXTM3U x-tvg-url="" playlist-name="사이비 헌터 - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/c6TGtH7CyD6ndENuhTY7zPj4Frp.jpg" group-title="Séries",사이비 헌터
-https://nixplay.lat/series/saimo-vods/221097/322922/1/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/c6TGtH7CyD6ndENuhTY7zPj4Frp.jpg" group-title="Séries",사이비 헌터
-https://nixplay.lat/series/saimo-vods/221097/322922/1/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/c6TGtH7CyD6ndENuhTY7zPj4Frp.jpg" group-title="Séries",사이비 헌터
-https://nixplay.lat/series/saimo-vods/221097/322922/1/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/c6TGtH7CyD6ndENuhTY7zPj4Frp.jpg" group-title="Séries",사이비 헌터
-https://nixplay.lat/series/saimo-vods/221097/322922/1/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/c6TGtH7CyD6ndENuhTY7zPj4Frp.jpg" group-title="Séries",사이비 헌터
-https://nixplay.lat/series/saimo-vods/221097/322922/1/5.mp4?economy=1
+#EXTM3U x-tvg-url="" playlist-name="욕망의 덫 - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/wU7imSTmSkwNtqq5DUQXKRfGwYT.jpg" group-title="SERIES",욕망의 덫
+http://zzzip.lat:80/series/65689527/29278256/2384920.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/o2qYef58goA3nivCXGC8zivLWiQ.jpg" group-title="SERIES",욕망의 덫
+http://zzzip.lat:80/series/65689527/29278256/2384921.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8vWv9XK8dVDfXJTJlzrMNjNWlFI.jpg" group-title="SERIES",욕망의 덫
+http://zzzip.lat:80/series/65689527/29278256/2384922.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6Tm56KD2zwekqYJfJAGifpQdqvd.jpg" group-title="SERIES",욕망의 덫
+http://zzzip.lat:80/series/65689527/29278256/2384923.mp4

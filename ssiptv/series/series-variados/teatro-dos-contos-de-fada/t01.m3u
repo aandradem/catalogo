@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Teatro dos Contos de Fada - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oDpsCRaEI3w0zzss3ueJDJFIOgg.jpg" group-title="SERIES | VARIADOS",Teatro dos Contos de Fada
+http://zzzip.lat:80/series/65689527/29278256/1987223.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/rv9IzyjOrt3mIPak0Z1TGz4C5vp.jpg" group-title="SERIES | VARIADOS",Teatro dos Contos de Fada
+http://zzzip.lat:80/series/65689527/29278256/1987224.mp4

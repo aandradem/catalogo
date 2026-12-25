@@ -1,33 +1,17 @@
 #EXTM3U x-tvg-url="" playlist-name="The Copenhagen Test - T01"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/1.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/1.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/2.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/2.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/3.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/3.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/4.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/4.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/5.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/5.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/6.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/6.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/7.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/7.mp4?economy=1&lang=leg
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/8.mp4?economy=1
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg" group-title="Séries",The Copenhagen Test
-https://nixplay.lat/series/saimo-vods/221097/246412/1/8.mp4?economy=1&lang=leg
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nIFLnCWlWbiavYHTrwvr2DaWg9S.jpg" group-title="SERIES",The Copenhagen Test
+http://zzzip.lat:80/series/65689527/29278256/2051286.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/quM4MKKMScuss2A3vw9VkPkfCvx.jpg" group-title="SERIES",The Copenhagen Test
+http://zzzip.lat:80/series/65689527/29278256/2051287.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/j5Lc6hHadmHYgq5LxcAcQyrWGMe.jpg" group-title="SERIES",The Copenhagen Test
+http://zzzip.lat:80/series/65689527/29278256/2051288.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/myPTzFq3SUUp4wO9MRzYY3qrxGF.jpg" group-title="SERIES",The Copenhagen Test
+http://zzzip.lat:80/series/65689527/29278256/2051289.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/dYN9DwUxKAEDwNQD9gQ0Jzs8ANF.jpg" group-title="SERIES",The Copenhagen Test
+http://zzzip.lat:80/series/65689527/29278256/2051290.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oCnvMPMR47GWIud8qSHWSbQ5dqH.jpg" group-title="SERIES",The Copenhagen Test
+http://zzzip.lat:80/series/65689527/29278256/2051291.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/ixENQu7FE6Vx9vnk3MjgqYuDsLd.jpg" group-title="SERIES",The Copenhagen Test
+http://zzzip.lat:80/series/65689527/29278256/2051292.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/seAwqVrDrNgBUQwpzMkn75DKEAL.jpg" group-title="SERIES",The Copenhagen Test
+http://zzzip.lat:80/series/65689527/29278256/2051293.mp4

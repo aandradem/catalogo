@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="" playlist-name="Break Clause - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/mqRGzvPRrPJRUdWtzSc9xVElhep.jpg" group-title="SERIES",Break Clause
+http://zzzip.lat:80/series/65689527/29278256/2372263.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7WQdxjDZq3eH29mbpIgJEAycp09.jpg" group-title="SERIES",Break Clause
+http://zzzip.lat:80/series/65689527/29278256/2372265.mp4

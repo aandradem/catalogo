@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="" playlist-name="GLOBO | SUDESTE"
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | SUDESTE",GLOBO SP - EPTV CAMPINAS SD
+http://zzzip.lat:80/65689527/29278256/235412
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | SUDESTE",GLOBO SP - EPTV CAMPINAS HD
+http://zzzip.lat:80/65689527/29278256/235413
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | SUDESTE",GLOBO SP - EPTV CAMPINAS FHD
+http://zzzip.lat:80/65689527/29278256/235414
