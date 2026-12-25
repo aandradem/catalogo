@@ -69,6 +69,13 @@ jobs:
           python scripts/03_particionar.py
           python scripts/04_validar.py
 
+      - name: Verificar saída antes de publicar
+        run: |
+          set -euo pipefail
+          test -d dist-pages/ssiptv
+          test -f dist-pages/ssiptv/manifest.json
+          test -f dist-pages/ssiptv/index.m3u
+
       - name: Commit estado leve no main
         run: |
           set -euo pipefail
