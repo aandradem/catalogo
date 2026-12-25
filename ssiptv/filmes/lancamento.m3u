@@ -7,7 +7,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2427136.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1826044.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//i5jBVwAMY8CxKX5ENUqLSHeJI2x.jpg" group-title="LANÇAMENTO",13 Noites ' tvg-logo='https://image.tmdb.org/t/p/w500//i5jBVwAMY8CxKX5ENUqLSHeJI2x.jpg' group-title='LANÇAMENTO',13 Dias, 13 Noites
 http://zzzip.lat:80/movie/65689527/29278256/2325368.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zfpKOpwjvIz0NHgsgdmQAqmmRs5.jpg" group-title="LANÇAMENTO",17
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zfpKOpwjvIz0NHgsgdmQAqmmRs5.jpg" group-title="LANÇAMENTO" tvg-description="Mickey faz parte de um programa espacial de colonização e sempre é enviado para missões perigosas, quase suicidas. Se morrer, ele é clonado e boa parte de suas memórias são recuperadas. Mas, após seis mortes, ele começa a entender o porquê de seu cargo nunca ter sido ocupado antes.",17
 http://zzzip.lat:80/movie/65689527/29278256/2419585.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1TApAJqCQekKeoRV1Nza2damyfz.jpg" group-title="LANÇAMENTO",18 Rosas
 http://zzzip.lat:80/movie/65689527/29278256/2055406.mp4
@@ -71,7 +71,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2427154.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386229.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xbBpMvfntGLYSQ3MJ39cOt5NGgD.jpg" group-title="LANÇAMENTO",A Dois Passos do Assassino
 http://zzzip.lat:80/movie/65689527/29278256/2056755.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gLdFq6yVPJCzLy6RmWfkGKPUS47.jpg" group-title="LANÇAMENTO",A Fabulosa Maquina do Tempo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gLdFq6yVPJCzLy6RmWfkGKPUS47.jpg" group-title="LANÇAMENTO" tvg-description="E se fosse possível viajar no tempo para sonhar outros futuros? No sertão do Piauí, meninas atravessam o delicado caminho entre a infância e a adolescência enquanto convivem com redes sociais, religião, sonhos e as histórias das mulheres que vieram antes delas. Ao inventarem uma máquina do tempo, elas revisitam o passado de suas mães e avós e imaginam um futuro no qual possam ser livres, realizadas e donas das próprias escolhas.",A Fabulosa Maquina do Tempo
 http://zzzip.lat:80/movie/65689527/29278256/2398072.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xfDYqv4GSPMm1sK7yADzd9l5bex.jpg" group-title="LANÇAMENTO",A Familia Radical em Clima de Natal
 http://zzzip.lat:80/movie/65689527/29278256/2397445.mp4
@@ -139,7 +139,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386184.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2325784.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vcdnSEcm0f0shJohkJnrOBcCq1m.jpg" group-title="LANÇAMENTO",A Noiva!
 http://zzzip.lat:80/movie/65689527/29278256/2054319.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/m0ehGErq8GTLK4WZxaq9QLGAR3u.jpg" group-title="LANÇAMENTO",A Odisseia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/m0ehGErq8GTLK4WZxaq9QLGAR3u.jpg" group-title="LANÇAMENTO" tvg-description="Acompanhe o rei grego Odisseu em sua perigosa jornada de 20 anos para voltar a Ítaca após a Guerra de Troia, enfrentando monstros e deuses enquanto sua esposa Penélope resiste em seu reino.",A Odisseia
 http://zzzip.lat:80/movie/65689527/29278256/2397451.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5yaZn7arwlDSdiEH8aAxSArVJ0t.jpg" group-title="LANÇAMENTO",A Origem dos Red Hot Chili Peppers: Nosso Irmão Hillel
 http://zzzip.lat:80/movie/65689527/29278256/1840223.mp4
@@ -151,13 +151,13 @@ http://zzzip.lat:80/movie/65689527/29278256/2427162.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2328571.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xfDYqv4GSPMm1sK7yADzd9l5bex.jpg" group-title="LANÇAMENTO",A Proud Family Wizmas
 http://zzzip.lat:80/movie/65689527/29278256/2386187.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xtxEvJACNnbz3WYmJ5mYT1a0KGk.jpg" group-title="LANÇAMENTO",A Queda 2 No Limite
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xtxEvJACNnbz3WYmJ5mYT1a0KGk.jpg" group-title="LANÇAMENTO" tvg-description="De luto pela morte de sua irmã Shiloh, Jax Hunter cria um laço com Luce, a amiga corajosa de Shiloh. Juntas, elas enfrentam a perigosa passarela suspensa do Monte Kwan, na Tailândia. Quando um deslizamento de rochas as deixa presas em uma estreita prancha a mais de 3.000 metros de altitude, Jax precisa enfrentar seus medos para sobreviver.",A Queda 2 No Limite
 http://zzzip.lat:80/movie/65689527/29278256/2398067.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fAckgewEBm7lPkYDaqmBvxlcWf2.jpg" group-title="LANÇAMENTO",A Rainha do Xadrez
 http://zzzip.lat:80/movie/65689527/29278256/1839539.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/k8gLdDCymMWSHivaxoWy7eOzdjQ.jpg" group-title="LANÇAMENTO",A Revolucao dos Bichos
 http://zzzip.lat:80/movie/65689527/29278256/2360821.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg" group-title="LANÇAMENTO",A Rocha Encantada - Um Presente Especial
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg" group-title="LANÇAMENTO" tvg-description="É época de festas na rocha Encantada, e Wembley mal pode esperar para espalhar alegria na função de Capitão do Espírito Festivo. Mas, quando esse espírito festivo começa a desaparecer, Wembley parte em uma jornada para descobrir o que realmente torna esta época especial.",A Rocha Encantada - Um Presente Especial
 http://zzzip.lat:80/movie/65689527/29278256/2419601.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yiazMVDZ5Y5OTC1ouO6bbSRhNLn.jpg" group-title="LANÇAMENTO",A Season of Promises
 http://zzzip.lat:80/movie/65689527/29278256/2427128.mp4
@@ -173,9 +173,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2393612.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2055578.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mVwDPMZr6x3u2uEq9pclqbigPh2.jpg" group-title="LANÇAMENTO",A Tragédia de Moriah Wilson
 http://zzzip.lat:80/movie/65689527/29278256/2053927.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uDsZs8kzMayn3mbuinu4YNXuldZ.jpg" group-title="LANÇAMENTO",A Ultima Refeicao
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uDsZs8kzMayn3mbuinu4YNXuldZ.jpg" group-title="LANÇAMENTO" tvg-description="Durante uma missão secreta, a rota de fuga de Bekir se cruza com a da jovem pianista Sebahat, dando início a acontecimentos que selarão o destino dos dois. Anos mais tarde, ela recebe quatro vizinhas para um jantar. Ao ouvirem o relato da épica história de amor de Sebahat, o passado doloroso do casal vem à tona. Uma paixão capaz de desafiar a própria vida.",A Ultima Refeicao
 http://zzzip.lat:80/movie/65689527/29278256/2397455.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sCNKGPp21TMG239gF4LafbW55xB.jpg" group-title="LANÇAMENTO",A Ultima Semana de Jesus
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sCNKGPp21TMG239gF4LafbW55xB.jpg" group-title="LANÇAMENTO" tvg-description="Na última semana de Jesus em Jerusalém, as tensões políticas e religiosas aumentam, levando aos acontecimentos que culminariam em sua prisão e Crucificação.",A Ultima Semana de Jesus
 http://zzzip.lat:80/movie/65689527/29278256/2398071.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zjFYJ642S8O3mfG4Hxn5xGBL4kY.jpg" group-title="LANÇAMENTO",A Um Passo da Guerra
 http://zzzip.lat:80/movie/65689527/29278256/2393592.mp4
@@ -199,7 +199,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1840161.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361681.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dWsw0X420R6ngEcVCkNlZ189Amr.jpg" group-title="LANÇAMENTO",Aguas Mortais
 http://zzzip.lat:80/movie/65689527/29278256/2365145.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AfYLe1Kr73eXOyEaagBbQdWP0pO.jpg" group-title="LANÇAMENTO",Ajuste de Contas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AfYLe1Kr73eXOyEaagBbQdWP0pO.jpg" group-title="LANÇAMENTO" tvg-description="Recém-saído da prisão e em liberdade condicional, um ex-condenado precisa correr contra o tempo para recuperar sua parte de um antigo assalto antes que ela desapareça para sempre. Cercado por policiais, criminosos e antigos aliados de intenções duvidosas, ele embarca em uma arriscada missão onde cada decisão pode ser fatal.",Ajuste de Contas
 http://zzzip.lat:80/movie/65689527/29278256/2419631.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/NDpr8I9hjAaf5CHXD6iNGafNFy.jpg" group-title="LANÇAMENTO",Alem da Forca Alem da Fe
 http://zzzip.lat:80/movie/65689527/29278256/2360922.mp4
@@ -271,7 +271,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2381880.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2332054.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rAj4i60OwX8c1PIdRbci3udOAN.jpg" group-title="LANÇAMENTO",As Correntes
 http://zzzip.lat:80/movie/65689527/29278256/2386960.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vsog78JX7SOHSbY7pR4xlZ9gb17.jpg" group-title="LANÇAMENTO",As Dores do Mundo Hyldon
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vsog78JX7SOHSbY7pR4xlZ9gb17.jpg" group-title="LANÇAMENTO" tvg-description="Hyldon é uma lenda viva. Seu primeiro álbum, Na rua, na chuva, na fazenda, faz 50 anos. Uma série de canções compostas por ele e inspiradas em histórias reais que revelam o soul romântico de um dos maiores compositores da nossa música popular, parceiro de Cassiano e Tim Maia.",As Dores do Mundo Hyldon
 http://zzzip.lat:80/movie/65689527/29278256/2398073.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//thX8Rs7nfgmPHfCgjoFuRovy49l.jpg" group-title="LANÇAMENTO",As Novas Desventuras de Cliff Booth
 http://zzzip.lat:80/movie/65689527/29278256/2431654.mp4
@@ -321,7 +321,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386249.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387476.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1kuUHuFiCIXGdZUfrFobiYulycU.jpg" group-title="LANÇAMENTO",Beijar e Facil
 http://zzzip.lat:80/movie/65689527/29278256/2361362.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gPkUcp9GNoObLhefZ2xgdvHvtTJ.jpg" group-title="LANÇAMENTO",Blogueirinha Entrevista: O Documentário
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gPkUcp9GNoObLhefZ2xgdvHvtTJ.jpg" group-title="LANÇAMENTO" tvg-description="Acompanha com bom humor a movimentação de sua chegada ao Multishow, registrando desde as reuniões de pauta com a equipe até o tour pelos corredores da empresa. Conhecida pelo tom ácido e afiado, a apresentadora transforma a rotina de preparação em um especial que reforça a sua autenticidade.",Blogueirinha Entrevista: O Documentário
 http://zzzip.lat:80/movie/65689527/29278256/2419641.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jVCpljwYNJhGCBR9DzqiGV0jxAe.jpg" group-title="LANÇAMENTO",Blue Film
 http://zzzip.lat:80/movie/65689527/29278256/2386278.mp4
@@ -337,7 +337,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2361314.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387917.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/u02pvLi7D5EYNSWz2y3kkAQ3m1p.jpg" group-title="LANÇAMENTO",Brenda, David: O menino que nasceu três vezes ' tvg-logo='https://image.tmdb.org/t/p/w500/u02pvLi7D5EYNSWz2y3kkAQ3m1p.jpg' group-title='LANÇAMENTO',Bruce, Brenda, David: O menino que nasceu três vezes
 http://zzzip.lat:80/movie/65689527/29278256/2386227.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8gGtvGzwyQIZeHECopX9OeLPjYH.jpg" group-title="LANÇAMENTO",Broad Trip
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8gGtvGzwyQIZeHECopX9OeLPjYH.jpg" group-title="LANÇAMENTO" tvg-description="Segue a certinha Alice que planeja uma viagem de despedida de solteira com sua mãe descontrolada Jeanie para convencê-la a não se casar com um cara que acabou de conhecer, enquanto elas redescobrem seu vínculo ao confrontar velhas feridas.",Broad Trip
 http://zzzip.lat:80/movie/65689527/29278256/2419650.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/u02pvLi7D5EYNSWz2y3kkAQ3m1p.jpg" group-title="LANÇAMENTO",Bruce Brenda David O Menino Que Nasceu Tres Vezes
 http://zzzip.lat:80/movie/65689527/29278256/2367247.mp4
@@ -365,7 +365,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2071040.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2366439.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uvXHs10CYWRyerGSX2WuN2dzxse.jpg" group-title="LANÇAMENTO",Charlie: O Super Cão
 http://zzzip.lat:80/movie/65689527/29278256/2055689.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/feygypjrjjPS0OroINFLjJ5AiK5.jpg" group-title="LANÇAMENTO",Chiara Ferragni De Frente
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/feygypjrjjPS0OroINFLjJ5AiK5.jpg" group-title="LANÇAMENTO" tvg-description="A influenciadora Chiara Ferragni abre o jogo e fala, pela primeira vez, sobre o escândalo que abalou sua carreira e levou ao fim de seu casamento midiático.",Chiara Ferragni De Frente
 http://zzzip.lat:80/movie/65689527/29278256/2398068.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aGK0PhzunWCXnnpMwkUROmOd5jH.jpg" group-title="LANÇAMENTO",Chris e Martina: O Último Set
 http://zzzip.lat:80/movie/65689527/29278256/2393619.mp4
@@ -389,11 +389,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2386252.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385284.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//94AQpf6Rg6tblNpa65ogzYw4q6P.jpg" group-title="LANÇAMENTO",Colisão: Acidente ou Homicídio?
 http://zzzip.lat:80/movie/65689527/29278256/2325778.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xTp9NvziOk3e7ZuKGpZ2xuS92dJ.jpg" group-title="LANÇAMENTO",Collision Course
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xTp9NvziOk3e7ZuKGpZ2xuS92dJ.jpg" group-title="LANÇAMENTO" tvg-description="Depois que o esquilo Scrat, involuntariamente, provoca um acidente espacial em sua incansável perseguição pela noz, um enorme meteoro entra em rota de colisão com a Terra, ameaçando o lar de Manny, Diego, Sid e cia. Sem saber o que fazer para reverter a situação, eles terão que confiar em Buck, a elétrica doninha caolha do terceiro filme – único do grupo que realmente tem um plano para evitar o trágico fim de todos. Paralelamente, Manny e Ellie têm que lidar com iminente saída de Amora de casa, ao passo que Diego e Shira pensam em aumentar a família e Sid finalmente parece encontrar o amor.",Collision Course
 http://zzzip.lat:80/movie/65689527/29278256/2419591.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iKBCQUw8c6l3MOOI0OzLpP649du.jpg" group-title="LANÇAMENTO",Com Amor ' tvg-logo='https://image.tmdb.org/t/p/w500//iKBCQUw8c6l3MOOI0OzLpP649du.jpg' group-title='LANÇAMENTO',Da Toscana, Com Amor
 http://zzzip.lat:80/movie/65689527/29278256/2071036.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/93QnAEW9ILJEp1U1zUUak0huCJL.jpg" group-title="LANÇAMENTO",Com Amor Ted Bundy
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/93QnAEW9ILJEp1U1zUUak0huCJL.jpg" group-title="LANÇAMENTO" tvg-description="Enquanto Ted Bundy, o mais notório assassino em série dos Estados Unidos, aguardava sua execução, ele trocou uma série de cartas do corredor da morte com sua prima, Edna Martin, que o amava como a um irmão.",Com Amor Ted Bundy
 http://zzzip.lat:80/movie/65689527/29278256/2398074.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sRdbZJR44YzDoJo3FPYqAkT0Z4o.jpg" group-title="LANÇAMENTO",Como Mágica
 http://zzzip.lat:80/movie/65689527/29278256/2069181.mp4
@@ -407,7 +407,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2328588.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386243.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qK21d7a2cWWEPqbi88hv2ObgJcE.jpg" group-title="LANÇAMENTO",Concebido em Mentira
 http://zzzip.lat:80/movie/65689527/29278256/2386942.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4aBIocnMHvb7b6yBT1tYTYvV430.jpg" group-title="LANÇAMENTO",Conexão Perigosa
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4aBIocnMHvb7b6yBT1tYTYvV430.jpg" group-title="LANÇAMENTO" tvg-description="A história de um ladrão brilhante e experiente em tecnologia que é forçado a invadir a conta bancária de uma jovem aparentemente rica e realizar o roubo de quase um milhão de dólares.",Conexão Perigosa
 http://zzzip.lat:80/movie/65689527/29278256/2419645.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vmjK9vC8usvMQ4dRqKVnx8P18Np.jpg" group-title="LANÇAMENTO",Conforme a Música
 http://zzzip.lat:80/movie/65689527/29278256/2387734.mp4
@@ -443,9 +443,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2385757.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053253.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/v0eNvmZ3yMEAtZlP8N6OiAUsqKa.jpg" group-title="LANÇAMENTO",Coração Partido
 http://zzzip.lat:80/movie/65689527/29278256/2386235.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg" group-title="LANÇAMENTO",Corredora A Rena que Mudou o Natal
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg" group-title="LANÇAMENTO" tvg-description="Corredora é a rena mais rápida do mundo. Ela vive no calor de um circo itinerante, mas sonha com o Polo Norte gelado e coberto de neve que só conhece por histórias. Em uma noite de tempestade, ela arma uma fuga ousada e segue seu coração, embarcando em uma aventura selvagem que mudará o Natal para sempre e a ajudará a descobrir o verdadeiro significado de um lar.",Corredora A Rena que Mudou o Natal
 http://zzzip.lat:80/movie/65689527/29278256/2398057.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/38xHqU2bKbsXs0KD8bXtrDFpc8n.jpg" group-title="LANÇAMENTO",Correndo para o Natal
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/38xHqU2bKbsXs0KD8bXtrDFpc8n.jpg" group-title="LANÇAMENTO" tvg-description="Os editores rivais Ryan Mitchell e Hannah Hendricks não podem voar por causa de uma tempestade e são obrigados a dividir um carro alugado para chegar em Nova York, onde uma reunião pode salvar suas carreiras. À medida que imprevistos na estrada e paradas em cidadezinhas acontecem, o espírito natalino vai transformando a rivalidade entre eles em algo inesperado.",Correndo para o Natal
 http://zzzip.lat:80/movie/65689527/29278256/2398070.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zPlBUyu9rWhVrdiRfSClwMkmQiT.jpg" group-title="LANÇAMENTO",Corrida Contra o Tempo
 http://zzzip.lat:80/movie/65689527/29278256/2386993.mp4
@@ -453,7 +453,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386993.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387792.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6V0FLzciqJh7d1Y4zXyyqLAKnTs.jpg" group-title="LANÇAMENTO",Corta-fogo
 http://zzzip.lat:80/movie/65689527/29278256/1840477.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4WSMS2xx12pohQmwruv6YFeWJzQ.jpg" group-title="LANÇAMENTO",CORVOS
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4WSMS2xx12pohQmwruv6YFeWJzQ.jpg" group-title="LANÇAMENTO" tvg-description="No silêncio sufocante de uma cidade em colapso, surge O Corvo, um vigilante mascarado que redefine a justiça. Acionado pelo aplicativo clandestino BANG, ele transforma vingança em missão: eliminar Gê, traficante marcado por crimes e segredos. Brutal e implacável, o Corvo caça desde facções até sádicos, impondo sua própria lei. Mas por trás da máscara, há fantasmas e uma centelha de humanidade que revelam que sua cruzada vai além da vingança.  CORVOS - Curta Promocional da Série/Longa-metragem mistura ação visceral, drama psicológico e dilemas éticos, confrontando o limite entre justiça e barbárie. A narrativa provoca: até onde um herói pode ir antes de se tornar o vilão?",CORVOS
 http://zzzip.lat:80/movie/65689527/29278256/2419618.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9KfizVHHqo0QfjNNS5f8qUsQeqi.jpg" group-title="LANÇAMENTO",Cosmion: A Guerra do Tempo
 http://zzzip.lat:80/movie/65689527/29278256/2387762.mp4
@@ -499,9 +499,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2386211.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1823426.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xJUSPBMyt8U1XBlpW8s3IijIgSe.jpg" group-title="LANÇAMENTO",De Férias com Você
 http://zzzip.lat:80/movie/65689527/29278256/1853818.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sLO3aAWmNx9bOKJL4P5DYHS7SeQ.jpg" group-title="LANÇAMENTO",De Gaulle A Franca Livre Parte 1
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sLO3aAWmNx9bOKJL4P5DYHS7SeQ.jpg" group-title="LANÇAMENTO" tvg-description="A França é ocupada pelos nazistas, mas um homem se recusa a desistir. Sem tropas, sem país e movido por uma convicção irracional, o general De Gaulle tenta convencer o mundo de que a batalha pelo seu país ainda não terminou.",De Gaulle A Franca Livre Parte 1
 http://zzzip.lat:80/movie/65689527/29278256/2397456.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3ElUZHW6cfar2X07Kh68DDkaNla.jpg" group-title="LANÇAMENTO",De Gaulle A Franca Livre Parte 2
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3ElUZHW6cfar2X07Kh68DDkaNla.jpg" group-title="LANÇAMENTO" tvg-description="A França é ocupada pelos nazistas, mas um homem se recusa a desistir. Sem tropas, sem país e movido por uma convicção irracional, o general De Gaulle tenta convencer o mundo de que a batalha pelo seu país ainda não terminou.",De Gaulle A Franca Livre Parte 2
 http://zzzip.lat:80/movie/65689527/29278256/2397457.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mgteCoPVupMqCj9HjWcWki1gZjF.jpg" group-title="LANÇAMENTO",De Olhos Bem Abertos
 http://zzzip.lat:80/movie/65689527/29278256/2068703.mp4
@@ -521,7 +521,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2363009.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2427134.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zK4HmDCTALWOrVpUJV8fh2yPGFf.jpg" group-title="LANÇAMENTO",Depois do Fogo
 http://zzzip.lat:80/movie/65689527/29278256/2054267.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yzDuAQCY2n6zzOlBkn6JzhLhY3k.jpg" group-title="LANÇAMENTO",Depois do Impacto
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yzDuAQCY2n6zzOlBkn6JzhLhY3k.jpg" group-title="LANÇAMENTO" tvg-description="Depois que um acidente de ônibus mata três jogadores, um time brasileiro de futebol americano volta aos campos para uma nova temporada, superando o luto jarda a jarda.",Depois do Impacto
 http://zzzip.lat:80/movie/65689527/29278256/2419654.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1F0ZkDmiVq31SFj2YnTINGVLUoz.jpg" group-title="LANÇAMENTO",Desaparecida e Esquecida: O Caso Chompoo
 http://zzzip.lat:80/movie/65689527/29278256/2393650.mp4
@@ -585,7 +585,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2055397.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361582.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//601GQg8taGnx3hGvciVPCxCSFT0.jpg" group-title="LANÇAMENTO",Dossiê Fauci
 http://zzzip.lat:80/movie/65689527/29278256/2387680.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//roa7lJAj0m7XQEc9lY5zeYXggsu.jpg" group-title="LANÇAMENTO",Drag Queens Contra Zumbis
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//roa7lJAj0m7XQEc9lY5zeYXggsu.jpg" group-title="LANÇAMENTO" tvg-description="Durante uma festa, um surto zumbi obriga drag queens e club boys a deixarem rivalidades de lado para enfrentar mortos-vivos famintos e assim conseguirem sobreviver.",Drag Queens Contra Zumbis
 http://zzzip.lat:80/movie/65689527/29278256/2397832.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1mev1rnC2Cb3MD0oevXGnSjd1LP.jpg" group-title="LANÇAMENTO",DSI: Departamento Secreto de Intervenção
 http://zzzip.lat:80/movie/65689527/29278256/2393644.mp4
@@ -593,15 +593,15 @@ http://zzzip.lat:80/movie/65689527/29278256/2393644.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1839969.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mdvdmqmluqZjos4G3UqQ7PospzA.jpg" group-title="LANÇAMENTO",E Tempo de Amoras
 http://zzzip.lat:80/movie/65689527/29278256/2368509.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tY4GrALkdQWKIJ6wUDe8y5QHAFn.jpg" group-title="LANÇAMENTO",Eclipse
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tY4GrALkdQWKIJ6wUDe8y5QHAFn.jpg" group-title="LANÇAMENTO" tvg-description="Bella mais uma vez encontra-se rodeada pelo perigo, já que Seattle está sendo devastada por uma sequência de misteriosos assassinatos e um malicioso vampiro continua em sua busca por vingança. Em meio a tudo isso, ela é forçada a escolher entre Edward e Jacob, sabendo que sua decisão tem o poder de incendiar a luta entre os vampiros e os lobisomens. Prestes a concluir a graduação, Bella tem que enfrentar a decisão mais importante da sua vida.",Eclipse
 http://zzzip.lat:80/movie/65689527/29278256/2419590.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/a8qPjwfKA1MwjEoVPhTf1ptVzdE.jpg" group-title="LANÇAMENTO",Eclipse
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/a8qPjwfKA1MwjEoVPhTf1ptVzdE.jpg" group-title="LANÇAMENTO" tvg-description="Bella mais uma vez encontra-se rodeada pelo perigo, já que Seattle está sendo devastada por uma sequência de misteriosos assassinatos e um malicioso vampiro continua em sua busca por vingança. Em meio a tudo isso, ela é forçada a escolher entre Edward e Jacob, sabendo que sua decisão tem o poder de incendiar a luta entre os vampiros e os lobisomens. Prestes a concluir a graduação, Bella tem que enfrentar a decisão mais importante da sua vida.",Eclipse
 http://zzzip.lat:80/movie/65689527/29278256/2385303.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4Bqr7InOdVuNYSoLMEm6FAJT7L6.jpg" group-title="LANÇAMENTO",Edifício do Medo
 http://zzzip.lat:80/movie/65689527/29278256/1840201.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bg4KbU1M53QRFKGtoHOJPjFonbu.jpg" group-title="LANÇAMENTO",El Salvador - O dia em que o medo mudou de lado
 http://zzzip.lat:80/movie/65689527/29278256/2328490.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//voXT2JWo6XTohm4rFLygJkik8Ja.jpg" group-title="LANÇAMENTO",El vestido
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//voXT2JWo6XTohm4rFLygJkik8Ja.jpg" group-title="LANÇAMENTO" tvg-description="Após o divórcio, uma mãe e sua filha se mudam para uma casa remota, onde um vestido azul leva a criança a uma menina fantasma. Segredos obscuros vêm à tona, intensificando a tensão e resultando em violência e uma criança em coma.",El vestido
 http://zzzip.lat:80/movie/65689527/29278256/2419651.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ciqCPFDKYtvQjCjjEwGFoj5ywn2.jpg" group-title="LANÇAMENTO",Ele Te Vê Enquanto Você Dorme
 http://zzzip.lat:80/movie/65689527/29278256/2056752.mp4
@@ -683,7 +683,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386282.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1809111.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iFCfFSPdD0N9xzHEB9iVYu4H0jH.jpg" group-title="LANÇAMENTO",Felicidade em Dobro
 http://zzzip.lat:80/movie/65689527/29278256/2363796.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg" group-title="LANÇAMENTO",Felicidades
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg" group-title="LANÇAMENTO" tvg-description="Nesta comédia de humor ácido de Álex de la Iglesia, oito pessoas lutam para proteger as próprias vidas e seus segredos ao longo de uma noite macabra.",Felicidades
 http://zzzip.lat:80/movie/65689527/29278256/2421690.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/s9kLAZDpvjKCkaESrRhpfuuWAQP.jpg" group-title="LANÇAMENTO",Feras no Limite
 http://zzzip.lat:80/movie/65689527/29278256/2361346.mp4
@@ -725,17 +725,17 @@ http://zzzip.lat:80/movie/65689527/29278256/2386869.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386250.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yWtqjyk63EvpbmZprjvegLgPDC8.jpg" group-title="LANÇAMENTO",Fuga Mortal
 http://zzzip.lat:80/movie/65689527/29278256/2385616.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//YXIkoMLXPBd3gQdaIiTLqr6RxU.jpg" group-title="LANÇAMENTO",Futuro Futuro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//YXIkoMLXPBd3gQdaIiTLqr6RxU.jpg" group-title="LANÇAMENTO" tvg-description="Em um futuro próximo, a guerra entre humanos e máquinas foi iniciada. Com a tecnologia a seu dispor, um plano inusitado é arquitetado pelas máquinas ao enviar para o passado um andróide com a missão de matar a mãe daquele que viria a se transformar num líder e seu pior inimigo. Contudo, os humanos também conseguem enviar seu representante para proteger a mulher e tentar garantir o futuro da humanidade.",Futuro Futuro
 http://zzzip.lat:80/movie/65689527/29278256/2419657.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6zevVVuaUlg96IZcfDcGCdTbUtd.jpg" group-title="LANÇAMENTO",Fé em Cena
 http://zzzip.lat:80/movie/65689527/29278256/2431656.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/s7hNelWMQCqPTYhZHCtUaSd4hvC.jpg" group-title="LANÇAMENTO",Fúria Incansavel
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/s7hNelWMQCqPTYhZHCtUaSd4hvC.jpg" group-title="LANÇAMENTO" tvg-description="Após a filha de Wang Wei ser sequestrada por uma rede criminosa e ele não receber ajuda da polícia corrupta, Wei decide encontrá-la por conta própria. Seu único aliado é Navin, um jornalista implacável cuja esposa desapareceu misteriosamente. Movidos por uma fúria vingativa, a dupla improvável enfrenta os sequestradores impiedosamente neste explosivo confronto de artes marciais.",Fúria Incansavel
 http://zzzip.lat:80/movie/65689527/29278256/2398075.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jqUuc0hkNrrcmp2XWbi859RAwDb.jpg" group-title="LANÇAMENTO",Gajab Raat
 http://zzzip.lat:80/movie/65689527/29278256/2386218.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/e4N7M52cBbyi24xLga8yI6yt1u1.jpg" group-title="LANÇAMENTO",Gajab Raat
 http://zzzip.lat:80/movie/65689527/29278256/2383033.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3cQd75WvcnWF3V0RWjSkcc4S2GF.jpg" group-title="LANÇAMENTO",Galinha Pintadinha O Filme
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3cQd75WvcnWF3V0RWjSkcc4S2GF.jpg" group-title="LANÇAMENTO" tvg-description="A Galinha Pintadinha precisa se aventurar em território perigoso para recuperar seu ovo quando uma cegonha desastrada o troca pelo de um gavião.",Galinha Pintadinha O Filme
 http://zzzip.lat:80/movie/65689527/29278256/2398076.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hCHei97aPYCCsh4vicz9X0wmdFV.jpg" group-title="LANÇAMENTO",Gandhari
 http://zzzip.lat:80/movie/65689527/29278256/2393678.mp4
@@ -743,7 +743,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2393678.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361426.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gCzBuPXsj8UUwqKJ3Q4IntzujCV.jpg" group-title="LANÇAMENTO",Garota Desconhecida
 http://zzzip.lat:80/movie/65689527/29278256/2325229.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cuChyQhIhDvEBQqqszcAlBlw61H.jpg" group-title="LANÇAMENTO",Garotas Não Choram
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cuChyQhIhDvEBQqqszcAlBlw61H.jpg" group-title="LANÇAMENTO" tvg-description="Em uma pequena cidade da Nova Zelândia em 2006, uma garota de 14 anos tenta parecer mais velha e enfrenta seus sentimentos. A chegada da irmã e da amiga encantadora Freya acende um despertar que leva Sid a uma jornada de autodescoberta entre festas e amizades.",Garotas Não Choram
 http://zzzip.lat:80/movie/65689527/29278256/2419611.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xkBiIyrA8nyNENUulj27ptCnRxE.jpg" group-title="LANÇAMENTO",Garotas Só Querem Vingança
 http://zzzip.lat:80/movie/65689527/29278256/2386273.mp4
@@ -757,9 +757,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2360829.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2383043.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dBaJFZVqroSUHNErRz4ftkThvks.jpg" group-title="LANÇAMENTO",Girls Like Girls: Uma História de Amor Entre Garotas
 http://zzzip.lat:80/movie/65689527/29278256/2386213.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kLcn8chDgBRRN5XKCpCUwYcAuKG.jpg" group-title="LANÇAMENTO",Gloria
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kLcn8chDgBRRN5XKCpCUwYcAuKG.jpg" group-title="LANÇAMENTO" tvg-description="Quando a família de um menino é morta pela máfia, sua rude vizinha Gloria se torna sua guardiã relutante. Em posse de um livro que os gângsteres querem, a dupla sai correndo em Nova York.",Gloria
 http://zzzip.lat:80/movie/65689527/29278256/2419648.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ebVZ8n64rtHsSItTei4EgTKzPVu.jpg" group-title="LANÇAMENTO",Godzilla Minus Zero
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ebVZ8n64rtHsSItTei4EgTKzPVu.jpg" group-title="LANÇAMENTO" tvg-description="A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",Godzilla Minus Zero
 http://zzzip.lat:80/movie/65689527/29278256/2419636.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/clYkNUIdjFhe1PJGYiFEBepyy6k.jpg" group-title="LANÇAMENTO",Golden Kamuy 3 Invasao a Prisao Abashiri
 http://zzzip.lat:80/movie/65689527/29278256/2361210.mp4
@@ -775,9 +775,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2381700.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386189.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iJNVygzkuOSCOdCPNI1nLSeF7sz.jpg" group-title="LANÇAMENTO",Hadestown: O Musical
 http://zzzip.lat:80/movie/65689527/29278256/2386279.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7dnXFXzVqjzE6atElIpWwamt9cL.jpg" group-title="LANÇAMENTO",Hamlet
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7dnXFXzVqjzE6atElIpWwamt9cL.jpg" group-title="LANÇAMENTO" tvg-description="Hamlet é o príncipe da Dinamarca que deseja vingar o assassinato de seu pai e ocupar seu lugar como rei. Mas não será fácil, pois terá que brigar com sua própria família para recuperar o que lhe pertence.",Hamlet
 http://zzzip.lat:80/movie/65689527/29278256/2419632.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/njatIGrIlZCxB88UUBC2xgmfCNE.jpg" group-title="LANÇAMENTO",Hamlet
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/njatIGrIlZCxB88UUBC2xgmfCNE.jpg" group-title="LANÇAMENTO" tvg-description="Hamlet é o príncipe da Dinamarca que deseja vingar o assassinato de seu pai e ocupar seu lugar como rei. Mas não será fácil, pois terá que brigar com sua própria família para recuperar o que lhe pertence.",Hamlet
 http://zzzip.lat:80/movie/65689527/29278256/2361178.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/njatIGrIlZCxB88UUBC2xgmfCNE.jpg" group-title="LANÇAMENTO",Hamnet A Vida Antes de Hamlet
 http://zzzip.lat:80/movie/65689527/29278256/2360865.mp4
@@ -801,9 +801,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2329642.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2069364.mp4
 #EXTINF:-1 tvg-logo="https://canal231.com:443/images/x0nvYzQpyJc5pdT9lMnkMuYAg0O_big.jpg" group-title="LANÇAMENTO",Homem Aranha Vingadores 4 Um Novo Dia
 http://zzzip.lat:80/movie/65689527/29278256/2368395.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vwH5X2nfhrD7PPqDDCdIpmCxTMU.jpg" group-title="LANÇAMENTO",Honestino
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vwH5X2nfhrD7PPqDDCdIpmCxTMU.jpg" group-title="LANÇAMENTO" tvg-description="Fusão de documentário e ficção, o filme conta a história de Honestino Guimarães, líder estudantil da geração 68, presidente da UNE e aluno da UnB. Preso cinco vezes por sua militância, Honestino foi sequestrado em 1973, aos 26 anos, e é uma das centenas de pessoas desaparecidas durante a ditadura militar.",Honestino
 http://zzzip.lat:80/movie/65689527/29278256/2397460.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vwH5X2nfhrD7PPqDDCdIpmCxTMU.jpg" group-title="LANÇAMENTO",Honestino
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vwH5X2nfhrD7PPqDDCdIpmCxTMU.jpg" group-title="LANÇAMENTO" tvg-description="Fusão de documentário e ficção, o filme conta a história de Honestino Guimarães, líder estudantil da geração 68, presidente da UNE e aluno da UnB. Preso cinco vezes por sua militância, Honestino foi sequestrado em 1973, aos 26 anos, e é uma das centenas de pessoas desaparecidas durante a ditadura militar.",Honestino
 http://zzzip.lat:80/movie/65689527/29278256/2386177.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yfWe8Vaac8b8f9dagmzBWOroUcg.jpg" group-title="LANÇAMENTO",Hope O Primeiro Impacto
 http://zzzip.lat:80/movie/65689527/29278256/2386769.mp4
@@ -811,7 +811,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386769.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386232.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gfch3jiDphN2G53px3ICGZogtXb.jpg" group-title="LANÇAMENTO",Hora do Recreio
 http://zzzip.lat:80/movie/65689527/29278256/2368259.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5cxMFe6TC9OhaiUQXlAxkCuUbpe.jpg" group-title="LANÇAMENTO",Hot Wheels Velocidade Maxima Ataque do T Rex
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5cxMFe6TC9OhaiUQXlAxkCuUbpe.jpg" group-title="LANÇAMENTO" tvg-description="Quando um T-Rex gigante ameaça Hot Wheels City, cabe a Coop e seus amigos correr para resgatá-lo e salvar o dia.",Hot Wheels Velocidade Maxima Ataque do T Rex
 http://zzzip.lat:80/movie/65689527/29278256/2398055.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bwruAdJdxbZrUShcNJdPLz5QYwr.jpg" group-title="LANÇAMENTO",Hungria A Escolha de um Sonho
 http://zzzip.lat:80/movie/65689527/29278256/2361320.mp4
@@ -835,7 +835,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2381883.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385422.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cFy3ShFy7tJLOrjXRHetQEpTAO5.jpg" group-title="LANÇAMENTO",Instadocs: O Jogo dos Palpites
 http://zzzip.lat:80/movie/65689527/29278256/2386990.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uItPhP1Joq94T8BYCqQbIyZ73kE.jpg" group-title="LANÇAMENTO",Instadocs: The Decoy Plane
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uItPhP1Joq94T8BYCqQbIyZ73kE.jpg" group-title="LANÇAMENTO" tvg-description="Em julho de 2026, o presidente Trump desapareceu e embarcou em uma aeronave diferente sem que ninguém percebesse. A última parcela de Instadocs reúne o que realmente aconteceu, conforme contado pelas pessoas que estavam lá.",Instadocs: The Decoy Plane
 http://zzzip.lat:80/movie/65689527/29278256/2419642.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fc65EWzk6JwDyIUc4kAKL8p238n.jpg" group-title="LANÇAMENTO",Instinto Fatal
 http://zzzip.lat:80/movie/65689527/29278256/1840532.mp4
@@ -885,13 +885,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1839798.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2363797.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4qslE9Hembg7rlPhPpNO7cAkF47.jpg" group-title="LANÇAMENTO",Karla
 http://zzzip.lat:80/movie/65689527/29278256/2381061.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xqovj2p6HRsgHxN81qYAYF4StgM.jpg" group-title="LANÇAMENTO",Klara e o Sol
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xqovj2p6HRsgHxN81qYAYF4StgM.jpg" group-title="LANÇAMENTO" tvg-description="Klara é uma Amiga Artificial que deseja apenas encontrar o lar perfeito. Quando conhece Josie, ambas imediatamente percebem uma espécie de alma gêmea uma na outra. Josie tem uma relação conturbada com a mãe e ambas sofreram grandes perdas, mas a inocência e a lealdade inabalável de Klara começam a curar a família e a trazer luz ao mundo complicado de Josie.",Klara e o Sol
 http://zzzip.lat:80/movie/65689527/29278256/2419615.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lb8lEHDWRAflGr0daGsmJVoey2d.jpg" group-title="LANÇAMENTO",Kraken
 http://zzzip.lat:80/movie/65689527/29278256/2361490.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lb8lEHDWRAflGr0daGsmJVoey2d.jpg" group-title="LANÇAMENTO",Kraken O Terror das Profundezas
 http://zzzip.lat:80/movie/65689527/29278256/2362756.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ceMT5i6aCdkm1cgAamJ6Fn2GTNE.jpg" group-title="LANÇAMENTO",Kung Fu
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ceMT5i6aCdkm1cgAamJ6Fn2GTNE.jpg" group-title="LANÇAMENTO" tvg-description="Po é um panda que trabalha na loja de macarrão da sua família e sonha em transformar-se em um mestre de kung fu. Seu sonho se torna realidade quando, inesperadamente, ele deve cumprir uma profecia antiga e estudar a arte marcial com seus ídolos, os Cinco Furiosos. Po precisa de toda a sabedoria, força e habilidade que conseguir reunir para proteger seu povo de um leopardo da neve malvado.",Kung Fu
 http://zzzip.lat:80/movie/65689527/29278256/2421701.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//f6hXVGOjmwrmMjlPFHgXdFEmA8Y.jpg" group-title="LANÇAMENTO",Kung Fu Panda 1
 http://zzzip.lat:80/movie/65689527/29278256/1824080.mp4
@@ -899,7 +899,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1824080.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361410.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bC9K8ZWqSIG7sfe2XHzw73Sc8MC.jpg" group-title="LANÇAMENTO",Lampo O Cao Viajante
 http://zzzip.lat:80/movie/65689527/29278256/2368503.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iYMX7oUGxHn6Z9pSqcAgl5r0E4N.jpg" group-title="LANÇAMENTO",Landship
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iYMX7oUGxHn6Z9pSqcAgl5r0E4N.jpg" group-title="LANÇAMENTO" tvg-description="Durante a infame Batalha de Passchendaele, em 1917, uma tripulação de nove soldados britânicos a bordo de um tanque MKIV tem a missão de destruir bunkers alemães altamente protegidos. No entanto, ao avançarem pela 'terra de ninguém', o tanque fica preso em uma cratera gigante de bombardeio, a poucos metros das linhas inimigas. Encalhados e afundando lentamente na lama fétida e sob névoa tóxica, os homens precisam se unir para sobreviver por mais de 60 horas ao ataque implacável dos oponentes, à fome e ao forte estresse psicológico.",Landship
 http://zzzip.lat:80/movie/65689527/29278256/2419635.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3tCKtHBq9LC5Vd8S1UHVocZDj0l.jpg" group-title="LANÇAMENTO",Lego Disney Princesa Bagunca Magica
 http://zzzip.lat:80/movie/65689527/29278256/2361370.mp4
@@ -915,7 +915,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387870.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2381339.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3iXp0vlK5f8br4NTTgptLojPVz6.jpg" group-title="LANÇAMENTO",Lo único que te Pido
 http://zzzip.lat:80/movie/65689527/29278256/2386182.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1T252EaC7FXYQmwdEzz30Vjf9jP.jpg" group-title="LANÇAMENTO",Looping
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1T252EaC7FXYQmwdEzz30Vjf9jP.jpg" group-title="LANÇAMENTO" tvg-description="A história entrelaçada de três mulheres que acabam em uma clínica psiquiátrica em busca de proteção e segurança.",Looping
 http://zzzip.lat:80/movie/65689527/29278256/2419652.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg" group-title="LANÇAMENTO",Lorne
 http://zzzip.lat:80/movie/65689527/29278256/2386268.mp4
@@ -925,7 +925,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1851071.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386183.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/d5oG4nZKWdrZh4KXGwxM7nR4kWO.jpg" group-title="LANÇAMENTO",Maca Podre
 http://zzzip.lat:80/movie/65689527/29278256/2383047.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hCJ93wcAb0zGFK3G4MgkWJKx6Lm.jpg" group-title="LANÇAMENTO",Madden O Homem e o Jogo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hCJ93wcAb0zGFK3G4MgkWJKx6Lm.jpg" group-title="LANÇAMENTO" tvg-description="Inspirado na vida de um querido ícone americano, este filme narra a incrível jornada de John Madden ao lado de seu melhor amigo e autêntico Al Davis. A trama acompanha desde a parceria campeã do Super Bowl com a equipe do Raiders, até ele se tornar a voz mais reconhecível do futebol americano e construir a franquia mundial de videogame Madden NFL. É a celebração de uma mente brilhante, cujo espírito e personalidade únicos, a parceria com sua ousada esposa Virginia, as amizades duradouras e o amor contagiante pelas pessoas e pelo esporte transcenderam o mundo do futebol americano.",Madden O Homem e o Jogo
 http://zzzip.lat:80/movie/65689527/29278256/2397458.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hCJ93wcAb0zGFK3G4MgkWJKx6Lm.jpg" group-title="LANÇAMENTO",Madden: O Homem e o Jogo
 http://zzzip.lat:80/movie/65689527/29278256/2386185.mp4
@@ -1005,7 +1005,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2071038.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2056753.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2FYFBgdNVVaUgVfNSh9z5WVTZ9y.jpg" group-title="LANÇAMENTO",Michael
 http://zzzip.lat:80/movie/65689527/29278256/2330546.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tqep7mO0VRatflWDmYLTh8iYawy.jpg" group-title="LANÇAMENTO",Mickey: Esqueceram de Mim
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tqep7mO0VRatflWDmYLTh8iYawy.jpg" group-title="LANÇAMENTO" tvg-description="Quando a turma acidentalmente deixa Mickey e Pluto sozinhos em casa no Natal, a dupla precisa proteger a ceia de ladrões peludos. Enquanto isso, Minnie e os amigos correm para casa.",Mickey: Esqueceram de Mim
 http://zzzip.lat:80/movie/65689527/29278256/2419592.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sGG27jtVbmJ6xPwa8MINgGYavE5.jpg" group-title="LANÇAMENTO",Miguel Angel Blanco As 48 Horas que Mudaram a Espanha
 http://zzzip.lat:80/movie/65689527/29278256/2361216.mp4
@@ -1019,7 +1019,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386256.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385425.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2at1xfOiX5MlthMrPXITqCZeP2W.jpg" group-title="LANÇAMENTO",Minha Namorada Feminista e Doida
 http://zzzip.lat:80/movie/65689527/29278256/2427159.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ljkOL69YnnROpYitQTvkFIx8czf.jpg" group-title="LANÇAMENTO",Minha Primeira Namorada
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ljkOL69YnnROpYitQTvkFIx8czf.jpg" group-title="LANÇAMENTO" tvg-description="Paulinho, um jovem sonhador, tem a vida virada do avesso quando uma homenagem musical feita para Nina, sua primeira namorada, viraliza na internet. Entre ensaios para um concurso musical e a súbita reaproximação de Nina, ele aceita a proposta de comandar uma roda de pagode para ajudar a salvar a loja de noivas do pai dela. Em troca, Nina promete arrumar uma nova namorada para ele.",Minha Primeira Namorada
 http://zzzip.lat:80/movie/65689527/29278256/2419599.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gKJpNEcYCC6clmlfuAshJ5QiV24.jpg" group-title="LANÇAMENTO",Minha Querida Senhorita
 http://zzzip.lat:80/movie/65689527/29278256/2069178.mp4
@@ -1027,7 +1027,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2069178.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361470.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hTowtXrkCY7FJyoj4p91JckrJSE.jpg" group-title="LANÇAMENTO",Minions e Monstros
 http://zzzip.lat:80/movie/65689527/29278256/2361356.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg" group-title="LANÇAMENTO",Missao Resgate de Natal
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg" group-title="LANÇAMENTO" tvg-description="Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre perigo. Com a maior noite do ano batendo à porta, o Papai Noel pede a ajuda de um ladrão que ele encontra na sua 'Lista de Malcriados' e que rapidamente reúne uma equipe de bandidos habilidosos para realizar o assalto mais inusitado de suas vidas, com uma ajudinha dos elfos e renas, é claro.",Missao Resgate de Natal
 http://zzzip.lat:80/movie/65689527/29278256/2398056.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hSvhZRkbYD9crC4nqy8uCk9EdFH.jpg" group-title="LANÇAMENTO",Missão Refúgio
 http://zzzip.lat:80/movie/65689527/29278256/1840528.mp4
@@ -1055,7 +1055,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2328493.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2427127.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iKBFfOCdeu21lxxLxWaSAXxkmJ5.jpg" group-title="LANÇAMENTO",Mouse
 http://zzzip.lat:80/movie/65689527/29278256/2386191.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xGFpTUCaf0N3eyLnvDsLptGwxR3.jpg" group-title="LANÇAMENTO",Muito Prazer
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xGFpTUCaf0N3eyLnvDsLptGwxR3.jpg" group-title="LANÇAMENTO" tvg-description="Rubem, um motorista de aplicativo sem perspectivas, recebe de herança o Motel Pérola, que logo descobre ser um prédio em ruínas. Lá ele conhece Grace, ex-funcionária que ficou morando em uma das suítes quando o motel fechou. Sem conseguir vender o imóvel e atolados em dívidas, Grace e Rubem unem-se para reativar o motel. Quase de brincadeira e com a ajuda de Nalva, que sabe tudo de internet, eles começam a gravar seus clientes e, para fazer algum dinheiro extra, a vender os vídeos, com identidades protegidas, para sites eróticos. O esquema se torna rapidamente lucrativo e perigoso.",Muito Prazer
 http://zzzip.lat:80/movie/65689527/29278256/2398062.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/241eHBKRBWEhewlLprg0BBzY8Zi.jpg" group-title="LANÇAMENTO",Murder at the Merriweather
 http://zzzip.lat:80/movie/65689527/29278256/2386171.mp4
@@ -1085,11 +1085,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2397442.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386270.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4SRZCCE8ewm6ALXOTawnPUBXVek.jpg" group-title="LANÇAMENTO",Nas Mãos de Dante
 http://zzzip.lat:80/movie/65689527/29278256/2386192.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bupsYspTxUsOZmwhDLXnFkhFCQP.jpg" group-title="LANÇAMENTO",Nascido para Vencer
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bupsYspTxUsOZmwhDLXnFkhFCQP.jpg" group-title="LANÇAMENTO" tvg-description="Narra a história do turfe no Brasil, tomando como ponto de partida a trajetória de Jorge Ricardo, maior jóquei brasileiro considerado como o 'Pelé' do turfe. Recordista mundial absoluto com mais de 13.350 vitórias, o atleta de 65 anos continua em atividade até hoje.",Nascido para Vencer
 http://zzzip.lat:80/movie/65689527/29278256/2419659.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4LuFhKoO1NXZiB7R3Cu4Eiw1GWR.jpg" group-title="LANÇAMENTO",Naufrágio: O Pesadelo do Costa Concordia
 http://zzzip.lat:80/movie/65689527/29278256/2386848.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Ach9bQcB1KUrpyTSMiMHpD9s8XF.jpg" group-title="LANÇAMENTO",Nem Toda História De Amor Acaba Em Morte
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Ach9bQcB1KUrpyTSMiMHpD9s8XF.jpg" group-title="LANÇAMENTO" tvg-description="Sol se apaixona por Lola, uma jovem atriz surda, e elas iniciam um romance. Tudo se complica quando Lola passa a conviver sob o mesmo teto que o ex-marido de Sol, Miguel. Nesse curioso triângulo, eles irão descobrir que a morte de um amor pode ser o nascimento de outro.",Nem Toda História De Amor Acaba Em Morte
 http://zzzip.lat:80/movie/65689527/29278256/2421698.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mefkaNjQdM4pSKN79Rp3se28OQn.jpg" group-title="LANÇAMENTO",Ninguem Mexe com a Vovo
 http://zzzip.lat:80/movie/65689527/29278256/2361180.mp4
@@ -1099,7 +1099,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2385613.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2368268.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1lkVoZZiZ6LIKCEeCojblCf8eYP.jpg" group-title="LANÇAMENTO",Ninja Wars: BlackFox vs Shogun's Ninja
 http://zzzip.lat:80/movie/65689527/29278256/2386262.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rhtPUCWTsZX9aWYeOpQDgtgCqCQ.jpg" group-title="LANÇAMENTO",No Coração de Nashville
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rhtPUCWTsZX9aWYeOpQDgtgCqCQ.jpg" group-title="LANÇAMENTO" tvg-description="Misty Jones (Jessica Chastain), uma ex-estrela da música country, sai do isolamento para investigar o desaparecimento de sua sobrinha — também uma cantora country em ascensão — e precisa enfrentar seu próprio passado e o submundo sórdido de Nashville. Sua busca revela um lado obscuro da cidade, onde ninguém, nem mesmo Misty, é quem aparenta ser.",No Coração de Nashville
 http://zzzip.lat:80/movie/65689527/29278256/2419633.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/aD01dfnZ0RSrDEEOz7qwm4SReeD.jpg" group-title="LANÇAMENTO",No Limite da Justica
 http://zzzip.lat:80/movie/65689527/29278256/2385990.mp4
@@ -1115,7 +1115,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2055433.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2393700.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5ivxdAWTJf6YdQDBLmysTgJiqqh.jpg" group-title="LANÇAMENTO",Nossa Vizinhança
 http://zzzip.lat:80/movie/65689527/29278256/2361687.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bwF5JCCRunVuINuX9lw0r6lgTM2.jpg" group-title="LANÇAMENTO",Nosso Segredo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bwF5JCCRunVuINuX9lw0r6lgTM2.jpg" group-title="LANÇAMENTO" tvg-description="Uma família negra tenta reconstruir sua rotina após uma perda recente. Enquanto cada um foge do luto à sua maneira, o filho caçula guarda um segredo capaz de encarar as raízes de suas dores e, juntos, descobrirem um novo caminho.",Nosso Segredo
 http://zzzip.lat:80/movie/65689527/29278256/2397459.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lYQmXiKEooImScqysi2HbjjRrgC.jpg" group-title="LANÇAMENTO",Nothing to Lose
 http://zzzip.lat:80/movie/65689527/29278256/2337783.mp4
@@ -1149,7 +1149,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1838143.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386231.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pwxoDB6zD11cSeWdE5pEXpDfyoV.jpg" group-title="LANÇAMENTO",O Bolo do Presidente
 http://zzzip.lat:80/movie/65689527/29278256/2368256.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg" group-title="LANÇAMENTO",O Bosque Selvagem
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg" group-title="LANÇAMENTO" tvg-description="A determinada adolescente Prue McKeel embarca em uma missão desesperada de resgate depois que seu irmão caçula é sequestrado por um bando de corvos. Acompanhada por seu colega de classe desajeitado, mas leal, Curtis Mehlberg, Prue navega por um mundo habitado por animais falantes, bandidos e figuras poderosas movidas pela dor e pela ambição. À medida que a dupla é arrastada para um conflito que ameaça o equilíbrio da própria floresta, Prue precisa descobrir uma força e uma crença que jamais soube que possuía.",O Bosque Selvagem
 http://zzzip.lat:80/movie/65689527/29278256/2419647.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qILFLftThKcjhtVVdUqrbvMxQI.jpg" group-title="LANÇAMENTO",O Brasil Evangélico
 http://zzzip.lat:80/movie/65689527/29278256/2387926.mp4
@@ -1157,7 +1157,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387926.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053930.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//20VR40LCMnH19bxSbS4AMtPdpMd.jpg" group-title="LANÇAMENTO",O Cativo
 http://zzzip.lat:80/movie/65689527/29278256/1839832.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hhCVXNeTXXxMdh30GKaU4bSLdt1.jpg" group-title="LANÇAMENTO",O Clube do Pe Esquerdo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hhCVXNeTXXxMdh30GKaU4bSLdt1.jpg" group-title="LANÇAMENTO" tvg-description="Cansado da rotina, um homem de meia-idade resolve fazer aulas de dança. Só que esse novo hobby acaba provocando uma confusão daquelas com a esposa dele.",O Clube do Pe Esquerdo
 http://zzzip.lat:80/movie/65689527/29278256/2398080.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hhCVXNeTXXxMdh30GKaU4bSLdt1.jpg" group-title="LANÇAMENTO",O Clube do Pé Esquerdo
 http://zzzip.lat:80/movie/65689527/29278256/2386219.mp4
@@ -1167,11 +1167,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2387041.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387628.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yXLx87GoPrM1ofZyIdFJOaqCjKP.jpg" group-title="LANÇAMENTO",O Convite - QUALIDADE CINEMA
 http://zzzip.lat:80/movie/65689527/29278256/2343341.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/d0DNnLkkSoTxOXNjTjEb7WWFoWX.jpg" group-title="LANÇAMENTO",O Corpo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/d0DNnLkkSoTxOXNjTjEb7WWFoWX.jpg" group-title="LANÇAMENTO" tvg-description="Um menino encontra um corpo na mata. Todos os olhares se voltam para o corpo.",O Corpo
 http://zzzip.lat:80/movie/65689527/29278256/2360944.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//e58rW8tLiLaZs692Qp6YrzLIXat.jpg" group-title="LANÇAMENTO",O Cravista
 http://zzzip.lat:80/movie/65689527/29278256/2386890.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//alsb3UC17kxIcytLWvwkmL0STgU.jpg" group-title="LANÇAMENTO",O Criadouro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//alsb3UC17kxIcytLWvwkmL0STgU.jpg" group-title="LANÇAMENTO" tvg-description="Neste inquietante thriller de terror, um estudante universitário que precisa de recursos para sua pesquisa recebe uma oferta tentadora de uma ex-criadora de cães. Mas o dinheiro vem com uma condição perturbadora.",O Criadouro
 http://zzzip.lat:80/movie/65689527/29278256/2419602.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qUoznhGA1izG3G9xUE218JltOoz.jpg" group-title="LANÇAMENTO",O Demônio que Habita em Mim
 http://zzzip.lat:80/movie/65689527/29278256/1840173.mp4
@@ -1203,9 +1203,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2361368.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2323985.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4uuHvSqtAqbFFl0ZgOMx3xbGw1J.jpg" group-title="LANÇAMENTO",O Fim da Rua
 http://zzzip.lat:80/movie/65689527/29278256/2387207.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/i996T0lI1fGtFEowiH3V6eZthL0.jpg" group-title="LANÇAMENTO",O Futuro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/i996T0lI1fGtFEowiH3V6eZthL0.jpg" group-title="LANÇAMENTO" tvg-description="Em um futuro próximo, a guerra entre humanos e máquinas foi iniciada. Com a tecnologia a seu dispor, um plano inusitado é arquitetado pelas máquinas ao enviar para o passado um andróide com a missão de matar a mãe daquele que viria a se transformar num líder e seu pior inimigo. Contudo, os humanos também conseguem enviar seu representante para proteger a mulher e tentar garantir o futuro da humanidade.",O Futuro
 http://zzzip.lat:80/movie/65689527/29278256/2397448.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6tNdevmmSfeJ2Aenjj9YwCp40fq.jpg" group-title="LANÇAMENTO",O Garoto que Desapareceu
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6tNdevmmSfeJ2Aenjj9YwCp40fq.jpg" group-title="LANÇAMENTO" tvg-description="A alegria de uma mãe rapidamente se transforma em suspeita quando seu filho retorna uma década após seu sequestro, e ele começa a apresentar um comportamento cada vez mais estranho.",O Garoto que Desapareceu
 http://zzzip.lat:80/movie/65689527/29278256/2402467.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg" group-title="LANÇAMENTO",O Gatola da Cartola
 http://zzzip.lat:80/movie/65689527/29278256/2427122.mp4
@@ -1219,7 +1219,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2361516.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386234.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1htTohutnLXKUU30ylv6Hi8jcuT.jpg" group-title="LANÇAMENTO",O Golpista Russo
 http://zzzip.lat:80/movie/65689527/29278256/2381350.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Anmd3I4fm0UeZgMhE5p6EtoTSRG.jpg" group-title="LANÇAMENTO",O Herdeiro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Anmd3I4fm0UeZgMhE5p6EtoTSRG.jpg" group-title="LANÇAMENTO" tvg-description="Stalone e Aninha agora vivem confortavelmente num hotel decadente no Uruguai, sem sinais de Márcio. Stalone jura que o hotel é uma herança de sua mãe e convida os novos moradores do Instituto Santa Lúcia para uma temporada na propriedade, o que demanda mais uma aventura emocionante na estrada.",O Herdeiro
 http://zzzip.lat:80/movie/65689527/29278256/2419644.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5jyStWodsRAWC9OSdAXUVyO05M2.jpg" group-title="LANÇAMENTO",O Homem que Sussurra
 http://zzzip.lat:80/movie/65689527/29278256/2387130.mp4
@@ -1227,13 +1227,13 @@ http://zzzip.lat:80/movie/65689527/29278256/2387130.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2068098.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ppRmgI2MbEOADvKKvlNoRJHPXOT.jpg" group-title="LANÇAMENTO",O Justiceiro: Uma Última Morte
 http://zzzip.lat:80/movie/65689527/29278256/2325232.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ahj1JU8r0uJv7QII5Uj7tKzbEsC.jpg" group-title="LANÇAMENTO",O Legado do Apocalipse
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ahj1JU8r0uJv7QII5Uj7tKzbEsC.jpg" group-title="LANÇAMENTO" tvg-description="Quando criaturas dimensionais ameaçam destruir tudo, um pai treina a filha escondida. Porém, com o caos se espalhando, eles descobrem que nenhum lugar é seguro.",O Legado do Apocalipse
 http://zzzip.lat:80/movie/65689527/29278256/2397836.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7joKjcNIzDsJszsIlsUUMta17yX.jpg" group-title="LANÇAMENTO",O Mago do Kremlin
 http://zzzip.lat:80/movie/65689527/29278256/2328495.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dYwihSnQmCVuIQbuG9n18BK5Iqd.jpg" group-title="LANÇAMENTO",O Menino
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dYwihSnQmCVuIQbuG9n18BK5Iqd.jpg" group-title="LANÇAMENTO" tvg-description="Em outubro de 1980, uma explosão de gás em uma cidade do País Basco provoca uma tragédia que abala toda a comunidade e deixa famílias marcadas pela perda. Entre as vítimas está uma criança, cuja morte transforma para sempre a vida de Mariaje, sua mãe, e Nicasio, seu avô. Enquanto tentam lidar com a ausência, os dois enfrentam a dor de maneiras diferentes e embarcam em uma jornada pessoal para encontrar algum sentido depois da tragédia. Entre lembranças, sentimentos inesperados e conflitos familiares, mãe e avô precisam descobrir seus próprios caminhos para seguir em frente sem esquecer aquele que perderam.",O Menino
 http://zzzip.lat:80/movie/65689527/29278256/2398061.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2jcQNxdAt6ory848JlVGIuKbuKe.jpg" group-title="LANÇAMENTO",O Menino e o Panda
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2jcQNxdAt6ory848JlVGIuKbuKe.jpg" group-title="LANÇAMENTO" tvg-description="Tian, um garoto de 12 anos, é enviado para morar com a avó nas remotas montanhas de Sichuan por ter notas baixas na escola. Longe da cidade e imerso na natureza, ele secretamente faz amizade com um filhote de panda que chama de Lua.",O Menino e o Panda
 http://zzzip.lat:80/movie/65689527/29278256/2420200.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oY1BBlqlaSngmY6TcxrXfMI1TnI.jpg" group-title="LANÇAMENTO",O Mestre do Golpe
 http://zzzip.lat:80/movie/65689527/29278256/2387945.mp4
@@ -1243,7 +1243,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2360897.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2068702.mp4
 #EXTINF:-1 tvg-logo="http://206.109.58.14:80/images/2YhgEEGYOQfl3CzoRcYys8b6JxH_big.jpg" group-title="LANÇAMENTO",O Natal Perfeito de um Cachorro
 http://zzzip.lat:80/movie/65689527/29278256/2385615.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/51AEphEZ5JXaV0FL5PGITjLQE0m.jpg" group-title="LANÇAMENTO",O Outro Lado das Redes
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/51AEphEZ5JXaV0FL5PGITjLQE0m.jpg" group-title="LANÇAMENTO" tvg-description="Frances Haugen, uma jovem engenheira do Facebook, conta com a ajuda de Jeff Horwitz, repórter do The Wall Street Journal, para embarcar em uma jornada arriscada que acaba revelando alguns dos segredos mais bem guardados da rede social.",O Outro Lado das Redes
 http://zzzip.lat:80/movie/65689527/29278256/2398069.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/beH25Zp1QucmYcajcVdOiSXa2V5.jpg" group-title="LANÇAMENTO",O Passado Nunca Morre
 http://zzzip.lat:80/movie/65689527/29278256/2361139.mp4
@@ -1279,7 +1279,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2361396.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2069175.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uNuZwlnpH7Dk3H4gWVq9cGe6AwY.jpg" group-title="LANÇAMENTO",O Segredo do Ourives
 http://zzzip.lat:80/movie/65689527/29278256/2056678.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg" group-title="LANÇAMENTO",O Sentido da Vida
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg" group-title="LANÇAMENTO" tvg-description="Diretora de uma instituição de cuidados para idosos, Marie-Lou se esforça para introduzir uma filosofia de atendimento baseada na escuta e no respeito à dignidade dos residentes, apesar da resistência de parte de sua equipe. Seu encontro com Mari, uma diretora de teatro japonesa que luta contra o câncer, altera profundamente seu caminho. Ao formarem uma amizade profunda e de apoio mútuo, as duas unem forças em uma luta para tornar o impossível possível.",O Sentido da Vida
 http://zzzip.lat:80/movie/65689527/29278256/2386203.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fcL3OMQQfieDx1RZx50zjtuRq5.jpg" group-title="LANÇAMENTO",O Shaolin do Sertao 2
 http://zzzip.lat:80/movie/65689527/29278256/2385424.mp4
@@ -1315,7 +1315,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2056112.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053572.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aUP8lmnCvOUiG0n1ciXaeFEou3j.jpg" group-title="LANÇAMENTO",O Último Nascer do Sol
 http://zzzip.lat:80/movie/65689527/29278256/2386981.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ept9ZKHko1JbYPHEUxMK9cf6tzy.jpg" group-title="LANÇAMENTO",O Último Pedido
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ept9ZKHko1JbYPHEUxMK9cf6tzy.jpg" group-title="LANÇAMENTO" tvg-description="O Gato de Botas descobre que sua paixão pela aventura cobrou seu preço: ele queimou oito de suas nove vidas, deixando-o com apenas uma vida restante. Gato parte em uma jornada épica para encontrar o mítico Último Desejo e restaurar suas nove vidas.",O Último Pedido
 http://zzzip.lat:80/movie/65689527/29278256/2419589.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1qPeWzPxCa7qZ7s5zb7GKDrMlVC.jpg" group-title="LANÇAMENTO",O Último Ronin
 http://zzzip.lat:80/movie/65689527/29278256/2343133.mp4
@@ -1323,7 +1323,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2343133.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386829.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wUc6IDf5ChjM1UyQye21qFBeJY0.jpg" group-title="LANÇAMENTO",Obsessão
 http://zzzip.lat:80/movie/65689527/29278256/2387972.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jmKQduJyopArRZ1hooGrLROnmjB.jpg" group-title="LANÇAMENTO",Odessa
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jmKQduJyopArRZ1hooGrLROnmjB.jpg" group-title="LANÇAMENTO" tvg-description="Joshua Shapira é contratado para matar um homem em Little Odessa, região onde cresceu. Porém, ele precisa permanecer incógnito, pois o chefão da máfia russa está atrás dele. Rumores sobre o seu retorno se espalham e seu irmão caçula vai procurá-lo.",Odessa
 http://zzzip.lat:80/movie/65689527/29278256/2419596.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/b0z3ViIC5AkbJoqxmTpqyjgmoJs.jpg" group-title="LANÇAMENTO",Odysse
 http://zzzip.lat:80/movie/65689527/29278256/2386208.mp4
@@ -1355,7 +1355,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2361683.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361156.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rYgEah9dXy0iMEj4S15AwJv0dZ6.jpg" group-title="LANÇAMENTO",Os Rivais de Amziah King
 http://zzzip.lat:80/movie/65689527/29278256/2427131.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1wwV7arEj4AKQSGl5gnUDlTRCnV.jpg" group-title="LANÇAMENTO",Os Ruminantes
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1wwV7arEj4AKQSGl5gnUDlTRCnV.jpg" group-title="LANÇAMENTO" tvg-description="Em 1967, os cineastas Luiz Sergio Person e Jean-Claude Bernardet escreveram o roteiro daquele que seria um de seus mais importantes filmes, um projeto cinematográfico radical nunca filmado: A hora dos ruminantes. Uma história sobre o cinema brasileiro dos anos 1960 e 1970 e suas questões políticas, revelações de documentos inéditos e confidenciais da ditadura militar em diálogo com Hollywood.",Os Ruminantes
 http://zzzip.lat:80/movie/65689527/29278256/2398077.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tsE3nySukwrfUjouz8vzvKTcXNC.jpg" group-title="LANÇAMENTO",Oscar
 http://zzzip.lat:80/movie/65689527/29278256/2386217.mp4
@@ -1377,7 +1377,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386878.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385729.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kN86jEhf5xeHTPwlVeZ1ZAW861r.jpg" group-title="LANÇAMENTO",Paixão de Escritório
 http://zzzip.lat:80/movie/65689527/29278256/2330559.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tW8x5twKFnv7dDu8LBrYXRnkfsF.jpg" group-title="LANÇAMENTO",Papagaios
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tW8x5twKFnv7dDu8LBrYXRnkfsF.jpg" group-title="LANÇAMENTO" tvg-description="Tunico é o mais famoso “papagaio de pirata” do Rio de Janeiro, um grande representante da classe que sempre está perseguindo repórteres para aparecer na TV, seja em tragédias, velórios de famosos ou nos noticiários. Depois de uma matéria sobre um grave acidente em uma parque de diversões, ele conhece um jovem misterioso que se torna seu aprendiz. Esse encontro revelará a face oculta da busca pela fama a qualquer custo.",Papagaios
 http://zzzip.lat:80/movie/65689527/29278256/2421700.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/y0EhzwaNnpMezpIDNoBcRCoAhMN.jpg" group-title="LANÇAMENTO",Papi Ricky La Pelicula
 http://zzzip.lat:80/movie/65689527/29278256/2397441.mp4
@@ -1409,7 +1409,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386251.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385299.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vaKbGsLkF24AZZJxjBJ7Isd3ToK.jpg" group-title="LANÇAMENTO",Perdida no Ártico
 http://zzzip.lat:80/movie/65689527/29278256/2386269.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg" group-title="LANÇAMENTO",Perfeitos Mentirosos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg" group-title="LANÇAMENTO" tvg-description="Jude Derry chega à exclusiva Universidade de Tagus com uma missão secreta: se infiltrar no círculo dos irmãos Cash e descobrir a verdade sobre a morte do irmão dela. O que começa como vingança vira um perigoso triângulo de sedução, atração proibida e mentiras, que a empurra rumo a uma verdade para a qual talvez ela não esteja preparada. Baseado no romance de Alex Mírez.",Perfeitos Mentirosos
 http://zzzip.lat:80/movie/65689527/29278256/2419593.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3pwW7HGyDdt8eDF6ZFfc5a8xtbI.jpg" group-title="LANÇAMENTO",Perigo nas Alturas
 http://zzzip.lat:80/movie/65689527/29278256/2387079.mp4
@@ -1443,7 +1443,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2340205.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361625.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k4MYn93RcAQDVo7PRV05QZudQF1.jpg" group-title="LANÇAMENTO",POV: Presença Oculta
 http://zzzip.lat:80/movie/65689527/29278256/1840158.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pnMVyfJevpBCpElzKglYb8pD3hf.jpg" group-title="LANÇAMENTO",Pregadore$ no Horário Nobre
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pnMVyfJevpBCpElzKglYb8pD3hf.jpg" group-title="LANÇAMENTO" tvg-description="Três dos televangelistas mais poderosos dos anos 1980 vendiam a salvação pela TV. Até que ganância, sexo e egos inflados acabaram com tudo.",Pregadore$ no Horário Nobre
 http://zzzip.lat:80/movie/65689527/29278256/2419587.mp4
 #EXTINF:-1 tvg-logo="http://206.109.58.14:80/images/2DhObi3tET5JtvGP1BwvXdbkQv2_big.jpg" group-title="LANÇAMENTO",Pregadores no Horario Nobre
 http://zzzip.lat:80/movie/65689527/29278256/2398078.mp4
@@ -1459,11 +1459,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2361456.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2328500.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lLI9S1Gt5KdDtDMKeEUeCUiJpmb.jpg" group-title="LANÇAMENTO",Procurando Emily
 http://zzzip.lat:80/movie/65689527/29278256/2393676.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg" group-title="LANÇAMENTO",Protegendo Estrelas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg" group-title="LANÇAMENTO" tvg-description="Uma guarda-costas pragmática tem que proteger um ator de Hollywood durante as festas de fim de ano, mas o clima esquenta, segredos vêm à tona e o Natal fica bem mais complicado.",Protegendo Estrelas
 http://zzzip.lat:80/movie/65689527/29278256/2397453.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg" group-title="LANÇAMENTO",Protegendo Estrelas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg" group-title="LANÇAMENTO" tvg-description="Uma guarda-costas pragmática tem que proteger um ator de Hollywood durante as festas de fim de ano, mas o clima esquenta, segredos vêm à tona e o Natal fica bem mais complicado.",Protegendo Estrelas
 http://zzzip.lat:80/movie/65689527/29278256/2386186.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nNHzRcCukOLjaSwcfX7RZoIGnCU.jpg" group-title="LANÇAMENTO",Protocolo de Exterminio
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nNHzRcCukOLjaSwcfX7RZoIGnCU.jpg" group-title="LANÇAMENTO" tvg-description="Quando um grupo de supersoldados geneticamente modificados escapa de uma base no deserto, uma veterana do Exército é a única coisa entre eles e o caos. Para proteger sua filha, fará de tudo. Será que conseguirá detê-los?",Protocolo de Exterminio
 http://zzzip.lat:80/movie/65689527/29278256/2398064.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg" group-title="LANÇAMENTO",Psycho Killer
 http://zzzip.lat:80/movie/65689527/29278256/2055418.mp4
@@ -1473,9 +1473,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2056751.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053453.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/urTDh2cm1dY2YG7L91cq11ju09P.jpg" group-title="LANÇAMENTO",Póstumo
 http://zzzip.lat:80/movie/65689527/29278256/2386164.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vKqukS2wDGGpvRChyT2vd0zoZOp.jpg" group-title="LANÇAMENTO",Quando o Mundo Para
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vKqukS2wDGGpvRChyT2vd0zoZOp.jpg" group-title="LANÇAMENTO" tvg-description="Quando o Mundo Para é um documentário épico, uma jornada emocionante pelo maior evento esportivo do planeta: a Copa do Mundo da FIFA de 2026. Dos três países-sede a todos os cantos do mundo, o filme captura a paixão universal pelo futebol e revela por que ele é muito mais que um jogo. Uma experiência cinematográfica de tirar o fôlego que mergulha o público no poder extraordinário do futebol.",Quando o Mundo Para
 http://zzzip.lat:80/movie/65689527/29278256/2421694.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rSqBQa6ynABa2nZO7zLrvYHsyOS.jpg" group-title="LANÇAMENTO",Quasimodo A Alma de Paris
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rSqBQa6ynABa2nZO7zLrvYHsyOS.jpg" group-title="LANÇAMENTO" tvg-description="Enquanto a cólera ameaça devastar a cidade de Paris em 1830, um corcunda é caçado para experimentos médicos e fica dividido entre o caos político e um amor impossível.",Quasimodo A Alma de Paris
 http://zzzip.lat:80/movie/65689527/29278256/2398060.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1rYl0kaBlxsDNJtkn4msRIidBvM.jpg" group-title="LANÇAMENTO",Quatro Histórias de Desejo 3
 http://zzzip.lat:80/movie/65689527/29278256/2388081.mp4
@@ -1483,7 +1483,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2388081.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386954.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/kAhx6q4HqqpBzg6k4yWTDLUoDRI.jpg" group-title="LANÇAMENTO",Quem Matou a Viuva do Banqueiro
 http://zzzip.lat:80/movie/65689527/29278256/2427170.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3RNpH8pLa5QOmDNm746WrjR3DY2.jpg" group-title="LANÇAMENTO",Quem Matou Narciso?
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3RNpH8pLa5QOmDNm746WrjR3DY2.jpg" group-title="LANÇAMENTO" tvg-description="Paraguai, 1959. Sob um regime militar sufocante, o carismático Narciso vira sensação no rádio ao trazer o rock'n'roll de Buenos Aires. Símbolo de liberdade desejado por todos, ele inquieta o sistema tradicional até ser misteriosamente encontrado sem vida. Quem matou Narciso?",Quem Matou Narciso?
 http://zzzip.lat:80/movie/65689527/29278256/2419612.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1weQr5FPbzPABJMl69aFaq3kZLG.jpg" group-title="LANÇAMENTO",Quem Tem com Que Me Pague Nao Me Deve Nada
 http://zzzip.lat:80/movie/65689527/29278256/2368507.mp4
@@ -1497,7 +1497,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387612.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2325205.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4NSwhJVIvO54GyWsvGXHxRPRd3q.jpg" group-title="LANÇAMENTO",Rattle & Roll: As Origens do Mal ' tvg-logo='https://image.tmdb.org/t/p/w500/4NSwhJVIvO54GyWsvGXHxRPRd3q.jpg' group-title='LANÇAMENTO',Shake, Rattle & Roll: As Origens do Mal
 http://zzzip.lat:80/movie/65689527/29278256/2361444.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rpP29aOKpHy1FhX8OZQdUICEs2j.jpg" group-title="LANÇAMENTO",Ray Gunn
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rpP29aOKpHy1FhX8OZQdUICEs2j.jpg" group-title="LANÇAMENTO" tvg-description="Em Metropia, uma cidade retrofuturista, o detetive particular Raymond Gunn embarca em um caso envolvendo aliens, assassinato e a estrela multimídia Venus Nova.",Ray Gunn
 http://zzzip.lat:80/movie/65689527/29278256/2421692.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4VHCMXDUfmvvHJ2ruwP59dZrgcW.jpg" group-title="LANÇAMENTO",Razão E Sensibilidade
 http://zzzip.lat:80/movie/65689527/29278256/2386205.mp4
@@ -1521,13 +1521,13 @@ http://zzzip.lat:80/movie/65689527/29278256/2427125.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053568.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5n4Po7mgGQKxGQav9tO4A390A6O.jpg" group-title="LANÇAMENTO",Ricos Sem Dinheiro
 http://zzzip.lat:80/movie/65689527/29278256/2388064.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg" group-title="LANÇAMENTO",Rio de Sangue
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg" group-title="LANÇAMENTO" tvg-description="Após comandar uma operação fracassada, uma policial jurada de morte se afasta de São Paulo em busca de segurança e da retomada dos laços com a filha, que atua numa ONG como médica e é raptada no interior do Pará por garimpeiros ilegais.",Rio de Sangue
 http://zzzip.lat:80/movie/65689527/29278256/2332093.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oplfuv5KbwAKn9HFUlZrUmPDo3f.jpg" group-title="LANÇAMENTO",Risa e o Telefone do Vento
 http://zzzip.lat:80/movie/65689527/29278256/2329643.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5Czi3k9zc8BhJFaz6XNDKC4AUtm.jpg" group-title="LANÇAMENTO",Rise
 http://zzzip.lat:80/movie/65689527/29278256/2386199.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg" group-title="LANÇAMENTO",Rob Lowe The Outsider
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg" group-title="LANÇAMENTO" tvg-description="Rob Lowe relembra décadas de fama, contratempos e segundas chances neste documentário revelador sobre como se tornou um dos astros de carreira mais longa em Hollywood.",Rob Lowe The Outsider
 http://zzzip.lat:80/movie/65689527/29278256/2398079.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//maWJacCZG07VixdUA5QhKJifp3o.jpg" group-title="LANÇAMENTO",Rob1n: Inteligência Assassina
 http://zzzip.lat:80/movie/65689527/29278256/2069367.mp4
@@ -1539,7 +1539,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2427133.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361143.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/y69KNVpj3emldDfZ8lV2DuHYdye.jpg" group-title="LANÇAMENTO",Russell Brand - Um Segredo Nada Secreto
 http://zzzip.lat:80/movie/65689527/29278256/2386225.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/y69KNVpj3emldDfZ8lV2DuHYdye.jpg" group-title="LANÇAMENTO",Russell Brand Um Segredo Nada Secreto
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/y69KNVpj3emldDfZ8lV2DuHYdye.jpg" group-title="LANÇAMENTO" tvg-description="Este documentário acompanha a investigação sobre os supostos crimes sexuais cometidos pelo comediante Russell Brand e as jornalistas determinadas que trouxeram a história à tona.",Russell Brand Um Segredo Nada Secreto
 http://zzzip.lat:80/movie/65689527/29278256/2397450.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zPAJgcCJOnQrHsxGCjvtmr3nrNC.jpg" group-title="LANÇAMENTO",Sacrificio
 http://zzzip.lat:80/movie/65689527/29278256/2427157.mp4
@@ -1571,9 +1571,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2361420.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2367916.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vmsQbvd1kykD4hZvvnAh88eyuXA.jpg" group-title="LANÇAMENTO",Sem Deixar Vestigios
 http://zzzip.lat:80/movie/65689527/29278256/2360884.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/k0f4a5RVBwLJUq3UYXnfcOaXjCu.jpg" group-title="LANÇAMENTO",Sem Desistir
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/k0f4a5RVBwLJUq3UYXnfcOaXjCu.jpg" group-title="LANÇAMENTO" tvg-description="Depois que uma gangue violenta invade sua casa isolada, um veterano atormentado pela culpa e os netos que ele mal conhece precisam unir forças para sobreviver.",Sem Desistir
 http://zzzip.lat:80/movie/65689527/29278256/2398083.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/k0f4a5RVBwLJUq3UYXnfcOaXjCu.jpg" group-title="LANÇAMENTO",Sem Desistir
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/k0f4a5RVBwLJUq3UYXnfcOaXjCu.jpg" group-title="LANÇAMENTO" tvg-description="Depois que uma gangue violenta invade sua casa isolada, um veterano atormentado pela culpa e os netos que ele mal conhece precisam unir forças para sobreviver.",Sem Desistir
 http://zzzip.lat:80/movie/65689527/29278256/2386168.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//h18Yg7onsoRDsOlkGhIiMCUT9W8.jpg" group-title="LANÇAMENTO",Sem Nada a Perder
 http://zzzip.lat:80/movie/65689527/29278256/2387398.mp4
@@ -1587,7 +1587,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2368266.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385294.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5fPMOvgKCDmvJHL3zbeldOiTwDr.jpg" group-title="LANÇAMENTO",Sex Drive
 http://zzzip.lat:80/movie/65689527/29278256/2386247.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dC87cWCGJ29d8ECxVOjYbvYjOA0.jpg" group-title="LANÇAMENTO",Sexo e Destino
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dC87cWCGJ29d8ECxVOjYbvYjOA0.jpg" group-title="LANÇAMENTO" tvg-description="Entre duas famílias marcadas por traições e obsessões, os Nogueira e os Torres, forças do plano espiritual atuam para conduzir cada membro ao acerto de contas com o próprio destino.",Sexo e Destino
 http://zzzip.lat:80/movie/65689527/29278256/2419594.mp4
 #EXTINF:-1 tvg-logo="http://cdn4k.net:80/images/4NSwhJVIvO54GyWsvGXHxRPRd3q_big.jpg" group-title="LANÇAMENTO",Shake Rattle e Roll As Origens do Mal
 http://zzzip.lat:80/movie/65689527/29278256/2361297.mp4
@@ -1605,7 +1605,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2053929.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361400.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6Ucmnt3nUaYY5rLfMjntK5WObNA.jpg" group-title="LANÇAMENTO",Snoopy ' tvg-logo='https://image.tmdb.org/t/p/w500//6Ucmnt3nUaYY5rLfMjntK5WObNA.jpg' group-title='LANÇAMENTO',Snoopy Apresenta - Não Há Nada Como a Nossa Casa, Snoopy
 http://zzzip.lat:80/movie/65689527/29278256/2387440.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AccTOvxpGMfPM8mO8GrAxUY8zix.jpg" group-title="LANÇAMENTO",Snoopy Apresenta: 12 Dias do Beagle
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AccTOvxpGMfPM8mO8GrAxUY8zix.jpg" group-title="LANÇAMENTO" tvg-description="Na intenção de sair da lista dos malcriados do Papai Noel, Snoopy dá tudo de si para ser o melhor beagle da cidade.",Snoopy Apresenta: 12 Dias do Beagle
 http://zzzip.lat:80/movie/65689527/29278256/2419649.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dhGTfE0YEopNG4qryJ5eEPnPlAH.jpg" group-title="LANÇAMENTO",Sobrenatural: Agora Entre Nós
 http://zzzip.lat:80/movie/65689527/29278256/2387850.mp4
@@ -1627,7 +1627,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2393742.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386175.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/wzK9X310uch35VFy7X9uwi8foPj.jpg" group-title="LANÇAMENTO",Speed Faster Velocidade Sem Limites
 http://zzzip.lat:80/movie/65689527/29278256/2365141.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hPucpn2pmszkcqRVHmrlUYK0PtG.jpg" group-title="LANÇAMENTO",Spidey e Os Vingadores: Equipe Halloween
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hPucpn2pmszkcqRVHmrlUYK0PtG.jpg" group-title="LANÇAMENTO" tvg-description="O Halloween do Aranha e dos Vingadores vira de cabeça para baixo quando a misteriosa Hallows' Eve aparece para pregar peças mágicas em quem pede doces e arruinar a festa para sempre.",Spidey e Os Vingadores: Equipe Halloween
 http://zzzip.lat:80/movie/65689527/29278256/2419658.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yvaaQHDBOXrz0eaNypzDf1VkVvq.jpg" group-title="LANÇAMENTO",Squatch
 http://zzzip.lat:80/movie/65689527/29278256/2386173.mp4
@@ -1681,11 +1681,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2361558.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2330586.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//13SyU6DvAwgI5MZdYJPTjhk6N50.jpg" group-title="LANÇAMENTO",That Time I Get Reincarnated as a Slime: O Filme
 http://zzzip.lat:80/movie/65689527/29278256/1846896.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7l3q6AywT2ZzoV2LemzqdX2XMrm.jpg" group-title="LANÇAMENTO",That Time I Got Reincarnated as a Slime o Filme: Lágrimas do mar azul-celeste
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7l3q6AywT2ZzoV2LemzqdX2XMrm.jpg" group-title="LANÇAMENTO" tvg-description="Hiiro é um dos ogros que sobreviveram ao ataque dos orcs e, após ser salvo pela benevolente rainha de um pequeno país chamado Raja, passou a servi-la. Mas o país e sua governante estão em apuros - uma antiga e misteriosa maldição consome a monarca e envenena as águas de seu território. Hiiro parte para Tempest em busca de ajuda, e descobre que Benimaru e outros ogros de seu passado também sobreviveram aos orcs. Com Rimuru ao seu lado, os ogros partirão para salvar o pequeno vizinho e sua rainha.",That Time I Got Reincarnated as a Slime o Filme: Lágrimas do mar azul-celeste
 http://zzzip.lat:80/movie/65689527/29278256/2419639.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4rkG2U0OOauyiYLYsBdfuikLlWY.jpg" group-title="LANÇAMENTO",The Baddest Speechwriter of All
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4rkG2U0OOauyiYLYsBdfuikLlWY.jpg" group-title="LANÇAMENTO" tvg-description="Advogado e redator de discursos para Martin Luther King Jr., Clarence B. Jones reflete sobre os sacrifícios que fez pelo ativismo e sobre fazer história.",The Baddest Speechwriter of All
 http://zzzip.lat:80/movie/65689527/29278256/2419613.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg" group-title="LANÇAMENTO",The Chosen: The Three Kings
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg" group-title="LANÇAMENTO" tvg-description="Três reis do Oriente seguem uma estrela para homenagear o rei recém-nascido e, para protegê-lo, arriscam-se a despertar a ira de Herodes.",The Chosen: The Three Kings
 http://zzzip.lat:80/movie/65689527/29278256/2421691.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/m0SmTFThfKTMZMKxUsxc7vFUla.jpg" group-title="LANÇAMENTO",The Dangers in My Heart: The Movie
 http://zzzip.lat:80/movie/65689527/29278256/2361454.mp4
@@ -1703,7 +1703,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386230.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361586.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1J8OvKva6G6tsk3ZGXeptU037z8.jpg" group-title="LANÇAMENTO",The Mortuary Assistant
 http://zzzip.lat:80/movie/65689527/29278256/2053446.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg" group-title="LANÇAMENTO",The Mosquito Bowl
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg" group-title="LANÇAMENTO" tvg-description="Depois de Pearl Harbor, quatro astros do futebol americano universitário se alistam nos fuzileiros navais e descobrem o poder da amizade e o preço da guerra.",The Mosquito Bowl
 http://zzzip.lat:80/movie/65689527/29278256/2419586.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ox9U8j29MFOtGjjEwsPlN7tvyv1.jpg" group-title="LANÇAMENTO",The Muppet Show
 http://zzzip.lat:80/movie/65689527/29278256/1837673.mp4
@@ -1711,7 +1711,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1837673.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2419598.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5cgEwgV878aqjTxbEApfeGRNvxl.jpg" group-title="LANÇAMENTO",The Odyssey
 http://zzzip.lat:80/movie/65689527/29278256/2386179.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/smghVMoMWSIFi5dgIz4w1UIcEcY.jpg" group-title="LANÇAMENTO",The Paradise
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/smghVMoMWSIFi5dgIz4w1UIcEcY.jpg" group-title="LANÇAMENTO" tvg-description="Na década de 1980, em Secunderabad, uma tribo marginalizada luta contra a discriminação e luta pela cidadania sob a orientação de um líder inesperado, desafiando a opressão sistêmica.",The Paradise
 http://zzzip.lat:80/movie/65689527/29278256/2398065.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iIjGv0jWcSCUltcZB0Ftj5aTHc1.jpg" group-title="LANÇAMENTO",The Summoning of Chloe Kane
 http://zzzip.lat:80/movie/65689527/29278256/2386176.mp4
@@ -1751,7 +1751,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2361428.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859177.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tOQyBO0EnQRRX6gcc2irU9MHDMR.jpg" group-title="LANÇAMENTO",Transacao Perigosa 3
 http://zzzip.lat:80/movie/65689527/29278256/2427150.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/cwbRuD96GobB3YSRMnKVw3LVRLx.jpg" group-title="LANÇAMENTO",Transformacao de Natal
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/cwbRuD96GobB3YSRMnKVw3LVRLx.jpg" group-title="LANÇAMENTO" tvg-description="Freddie é uma garota estressada da cidade grande. Mathilda curte a rotina e adora ficar em casa. Até que elas resolvem trocar de lugar bem antes do Natal, e tudo vira um caos.",Transformacao de Natal
 http://zzzip.lat:80/movie/65689527/29278256/2398082.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qxzn5xrGtIuSO5E3g4O6KiwetA8.jpg" group-title="LANÇAMENTO",Treinada para Matar
 http://zzzip.lat:80/movie/65689527/29278256/2053261.mp4
@@ -1809,7 +1809,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2385758.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387844.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//x0SRTrltSJi1iQiIAUpyvkxnr41.jpg" group-title="LANÇAMENTO",Um Cabra Bom de Bola
 http://zzzip.lat:80/movie/65689527/29278256/2052123.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/82mJFoloEZ8XIx7ksx0IN4Fg8dx.jpg" group-title="LANÇAMENTO",Um Desejo de Natal em Walt Disney World
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/82mJFoloEZ8XIx7ksx0IN4Fg8dx.jpg" group-title="LANÇAMENTO" tvg-description="Após um encontro às cegas desastroso, Lindsey e Philip acabam se encontrando inesperadamente no Walt Disney World Resort, onde um desejo de Natal os leva do 'jamais' ao 'felizes para sempre'.",Um Desejo de Natal em Walt Disney World
 http://zzzip.lat:80/movie/65689527/29278256/2398058.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uWdLlDO50Den8pxTywDsXsRxOKb.jpg" group-title="LANÇAMENTO",Um Dia de Cada Vez
 http://zzzip.lat:80/movie/65689527/29278256/2361135.mp4
@@ -1821,7 +1821,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2361701.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1837809.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/j2i6v0njGD5pEo05pBWy23Ketlm.jpg" group-title="LANÇAMENTO",Um Envolvimento Fatal A Historia de Pamela Smart
 http://zzzip.lat:80/movie/65689527/29278256/2427129.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9gfTOhWYY95Zjv5ByE7KUNTVKQx.jpg" group-title="LANÇAMENTO",Um Estranho Nao Tao Perfeito
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9gfTOhWYY95Zjv5ByE7KUNTVKQx.jpg" group-title="LANÇAMENTO" tvg-description="Depois de um divórcio complicado, uma mulher faz uma viagem às Cataratas do Niágara com sua melhor amiga. Lá, ela se conecta com um belo estranho que pode estar escondendo um segredo obscuro.",Um Estranho Nao Tao Perfeito
 http://zzzip.lat:80/movie/65689527/29278256/2398059.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sxZL5hNC6sHxZTjSiVIQGY5VPik.jpg" group-title="LANÇAMENTO",Um Goleiro Muito Improvavel
 http://zzzip.lat:80/movie/65689527/29278256/2361182.mp4
@@ -1841,11 +1841,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2365412.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2328045.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg" group-title="LANÇAMENTO",Um Sonho de Ferias
 http://zzzip.lat:80/movie/65689527/29278256/2427155.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rA3I7qzs47r4iVRxVLYgP3i7rc5.jpg" group-title="LANÇAMENTO",Um Tio Quase Perfeito 3
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rA3I7qzs47r4iVRxVLYgP3i7rc5.jpg" group-title="LANÇAMENTO" tvg-description="Tio Tony está se sentindo cada vez mais abandonado pelos sobrinhos, que cresceram e estão independentes. Até que um dia um bebê é deixado na porta da casa dele. Sem saber o que fazer, ele aciona os sobrinhos e, juntos, eles criam planos mirabolantes para encontrar os pais da criança.",Um Tio Quase Perfeito 3
 http://zzzip.lat:80/movie/65689527/29278256/2398066.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qymQv3Nqq4HnVjfByuey09k6Aux.jpg" group-title="LANÇAMENTO",Um Toque de Outro Mundo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qymQv3Nqq4HnVjfByuey09k6Aux.jpg" group-title="LANÇAMENTO" tvg-description="Joey e Craig são melhores amigos que dependem um do outro. Sem ter onde morar, eles se mudam para a mansão de Brian, um ser extraterreste capaz de dissipar todo o medo e a ansiedade com um simples toque.",Um Toque de Outro Mundo
 http://zzzip.lat:80/movie/65689527/29278256/2398081.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qymQv3Nqq4HnVjfByuey09k6Aux.jpg" group-title="LANÇAMENTO",Um Toque de Outro Mundo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qymQv3Nqq4HnVjfByuey09k6Aux.jpg" group-title="LANÇAMENTO" tvg-description="Joey e Craig são melhores amigos que dependem um do outro. Sem ter onde morar, eles se mudam para a mansão de Brian, um ser extraterreste capaz de dissipar todo o medo e a ansiedade com um simples toque.",Um Toque de Outro Mundo
 http://zzzip.lat:80/movie/65689527/29278256/2386228.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xNOOOaRmv3NvRnVx8L0FK1aIq6N.jpg" group-title="LANÇAMENTO",Uma Carta à Minha Juventude
 http://zzzip.lat:80/movie/65689527/29278256/1840012.mp4
@@ -1911,7 +1911,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2068412.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385300.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4TwxIbnEwvoRAWyHrIU66HUiOKP.jpg" group-title="LANÇAMENTO",Viagem Gelada: O Resgate do Urso Polar
 http://zzzip.lat:80/movie/65689527/29278256/2333850.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//EE0nu2jPKGio3ICEG193Z7DDSe.jpg" group-title="LANÇAMENTO",Vicentina Pede Desculpas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//EE0nu2jPKGio3ICEG193Z7DDSe.jpg" group-title="LANÇAMENTO" tvg-description="Uma mulher que, aos 75 anos, tem de encarar a morte (e potencial suicídio) de seu filho motorista de ônibus e todos os passageiros, após o ônibus lotado cair de um viaduto. Vicentina decide embarcar em uma jornada para procurar as famílias das vítimas para pedir desculpas.",Vicentina Pede Desculpas
 http://zzzip.lat:80/movie/65689527/29278256/2419588.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aEwUSfuJErxc5h75djN2IYPZPcg.jpg" group-title="LANÇAMENTO",Vidas Entrelaçadas
 http://zzzip.lat:80/movie/65689527/29278256/2330531.mp4
@@ -1923,7 +1923,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2068278.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825099.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/88P3qzWBRYvI0K5fNtqwwXQsvwi.jpg" group-title="LANÇAMENTO",Vinganca Brutal
 http://zzzip.lat:80/movie/65689527/29278256/2360932.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nYjtL7MdOxxGdX3adOSY1Q80sDM.jpg" group-title="LANÇAMENTO",Vinganca Divina
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nYjtL7MdOxxGdX3adOSY1Q80sDM.jpg" group-title="LANÇAMENTO" tvg-description="Uma mulher solitária é assombrada por vozes que a levam a matar pessoas e escapar impune, até que seu último assassinato a arrasta para uma toca cheia de corrupção, tráfico e visões da vida após a morte.",Vinganca Divina
 http://zzzip.lat:80/movie/65689527/29278256/2398063.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg" group-title="LANÇAMENTO",Virtuosas
 http://zzzip.lat:80/movie/65689527/29278256/2427146.mp4

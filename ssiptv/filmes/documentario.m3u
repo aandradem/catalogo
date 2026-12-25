@@ -17,11 +17,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2367109.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864943.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nTz0ZDc2PdHpn07O37Jmq2vaSPV.jpg" group-title="DOCUMENTÁRIO",2000 Mules
 http://zzzip.lat:80/movie/65689527/29278256/1865480.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//d0v6PnoZgSIsk5jQVrwge7C7iMC.jpg" group-title="DOCUMENTÁRIO",25
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//d0v6PnoZgSIsk5jQVrwge7C7iMC.jpg" group-title="DOCUMENTÁRIO" tvg-description="Uma jovem ladra, que ganha a vida com pequenos furtos, vai se enrascar em uma situação complexa. Vivendo ao lado de seu pai trambiqueiro, os dois estão em sérios apuros quando se vêem ligados a um cobrador de dívidas, cuja vida também é tumultuada. Visando um futuro melhor, juntos eles criam um plano ousado para resolver todos seus problemas.",25
 http://zzzip.lat:80/movie/65689527/29278256/2424762.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//a53v4rBquvcQvJJDIrZvjxSobQm.jpg" group-title="DOCUMENTÁRIO",32 – A Guerra Civil
 http://zzzip.lat:80/movie/65689527/29278256/2386607.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rQTocFcQKqnhspsqbVAdDZ8ISKV.jpg" group-title="DOCUMENTÁRIO",38
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rQTocFcQKqnhspsqbVAdDZ8ISKV.jpg" group-title="DOCUMENTÁRIO" tvg-description="De volta de uma viagem profissional à China, Louise descobre que uma jovem foi apunhalada na sua rua e nenhuma testemunha se manifesta. Pierre, seu marido, diz que estava no trabalho. Porém, certa noite, achando que Louise estava dormindo, ele começa a contar o que viu e escutou naquela noite.",38
 http://zzzip.lat:80/movie/65689527/29278256/2415216.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wjnwXm6Ypj0IhyugxJAHvuCUYfp.jpg" group-title="DOCUMENTÁRIO",5 Casas
 http://zzzip.lat:80/movie/65689527/29278256/1865197.mp4
@@ -377,7 +377,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2053316.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2339481.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//c9icAXf6SwBgMpjTBHYxopph4Lj.jpg" group-title="DOCUMENTÁRIO",Babenco - Alguém Tem que Ouvir o Coração e Dizer: Parou
 http://zzzip.lat:80/movie/65689527/29278256/1865813.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yzkuRcozZMDGFGYPt9ShzQ4uCnQ.jpg" group-title="DOCUMENTÁRIO",Babilonia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yzkuRcozZMDGFGYPt9ShzQ4uCnQ.jpg" group-title="DOCUMENTÁRIO" tvg-description="Durante a era de ouro de Hollywood, em Los Angeles da década de 1920, um jovem latino está determinado a conseguir uma carreira enquanto o cinema entra em fase de transição dos filmes mudos para produções com falas.",Babilonia
 http://zzzip.lat:80/movie/65689527/29278256/1867023.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//22LFfaPiVjkq4826FD959XaCP6f.jpg" group-title="DOCUMENTÁRIO",Backyard Wilderness
 http://zzzip.lat:80/movie/65689527/29278256/1867423.mp4
@@ -467,11 +467,11 @@ http://zzzip.lat:80/movie/65689527/29278256/1864481.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864485.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bSjLkaugGzwBwf4ecH4btXYWJRc.jpg" group-title="DOCUMENTÁRIO",Brincando com Tubarões
 http://zzzip.lat:80/movie/65689527/29278256/1864394.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ZHQuvREip6UbRLJHekbRyWRaOX.jpg" group-title="DOCUMENTÁRIO",Brizola
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ZHQuvREip6UbRLJHekbRyWRaOX.jpg" group-title="DOCUMENTÁRIO" tvg-description="Uma reflexão sobre a construção da classe política brasileira, de Getúlio Vargas até o começo do século 21. Aos fatos históricos se soma um Brizola astuto e ambicioso, mas acima de tudo apaixonado pelo povo brasileiro",Brizola
 http://zzzip.lat:80/movie/65689527/29278256/2400670.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wVIgNSuX3TQ4rTCAXFTvSyiCEMZ.jpg" group-title="DOCUMENTÁRIO",Bruce Lee The Lost Interview
 http://zzzip.lat:80/movie/65689527/29278256/1867048.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oSJhm6X4FOAmBSEfTe2OvqGuBN0.jpg" group-title="DOCUMENTÁRIO",Bruce Lee: A Jornada de um Guerreiro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oSJhm6X4FOAmBSEfTe2OvqGuBN0.jpg" group-title="DOCUMENTÁRIO" tvg-description="O diretor John Little usa imagens de valor incalculável, perdidas há 28 anos, e lança um magnífico olhar sobre o astro das artes marciais Bruce Lee e especialmente sobre 'Jogo da Morte', o filme que ele deixou incompleto ao morrer prematuramente, em 1973. Em 'Bruce Lee: A História De Um Guerreiro', são exibidos pela primeira vez mais de 30 minutos de ação total nunca vistos antes, pertencentes ao grandioso filme que Lee estava filmando.",Bruce Lee: A Jornada de um Guerreiro
 http://zzzip.lat:80/movie/65689527/29278256/2417893.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qQafOV8Kk1J531j0R1lv3nTmEOI.jpg" group-title="DOCUMENTÁRIO",Bruscky: Um Autorretrato
 http://zzzip.lat:80/movie/65689527/29278256/1864986.mp4
@@ -613,7 +613,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386740.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865681.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1sCawwtBif3Ggt6sr4DXG7SYf8d.jpg" group-title="DOCUMENTÁRIO",Contornando a Morte
 http://zzzip.lat:80/movie/65689527/29278256/1864814.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5acoOfBMKwLOoWIC75sdD5fegT1.jpg" group-title="DOCUMENTÁRIO",Contos de Nazaré
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5acoOfBMKwLOoWIC75sdD5fegT1.jpg" group-title="DOCUMENTÁRIO" tvg-description="Em Nazaré, onde fé e oceano se encontram, Contos de Nazaré revela histórias reais de superação e entrega nas ondas gigantes. Surfistas, fotógrafos e pilotos compartilham jornadas de cura e propósito. Mais que adrenalina, o filme retrata o lado humano do big surf: em Nazaré, vencer o mar é vencer a si mesmo.",Contos de Nazaré
 http://zzzip.lat:80/movie/65689527/29278256/2397831.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fHoGuZKn7y4JswyuScppBUj0Vox.jpg" group-title="DOCUMENTÁRIO",Convergência: Coragem em Tempos de Crise
 http://zzzip.lat:80/movie/65689527/29278256/1865946.mp4
@@ -809,7 +809,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2431603.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1867114.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8RMgIMHhFikR1SNqCKixl8Ja3YZ.jpg" group-title="DOCUMENTÁRIO",Dominguinhos
 http://zzzip.lat:80/movie/65689527/29278256/1864694.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yFpmPKDOoYhVOHyqehhEpqsPAf5.jpg" group-title="DOCUMENTÁRIO",Don't Go Gentle: A Film About IDLES
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yFpmPKDOoYhVOHyqehhEpqsPAf5.jpg" group-title="DOCUMENTÁRIO" tvg-description="Don't Go Gentle é um filme/documentário sobre encontrar força na vulnerabilidade. Ele acompanha a determinação, a amizade e as adversidades da banda IDLES enquanto lutam por um lugar em um ambiente sociopolítico dividido, inspirando e unindo inesperadamente uma comunidade internacional ao longo do caminho.",Don't Go Gentle: A Film About IDLES
 http://zzzip.lat:80/movie/65689527/29278256/2400672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oKouGDBV9TSGzI4fWiIt0OwGUfU.jpg" group-title="DOCUMENTÁRIO",Dorival Caymmi - Um Homem de Afetos
 http://zzzip.lat:80/movie/65689527/29278256/1867640.mp4
@@ -871,7 +871,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1866856.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864466.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1CQ5Ux7pvqzpZemKVIzUsUylo1S.jpg" group-title="DOCUMENTÁRIO",Em Busca Do Ouro
 http://zzzip.lat:80/movie/65689527/29278256/2387668.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//w1AHc8g0KHFSG09F4PKcmkb7dZz.jpg" group-title="DOCUMENTÁRIO",Em busca do vôo AF447
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//w1AHc8g0KHFSG09F4PKcmkb7dZz.jpg" group-title="DOCUMENTÁRIO" tvg-description="Em 1º de junho de 2009 o voo 447 da Air France, do Rio de Janeiro para Paris, desapareceu em algum ponto do Atlântico Sul. Depois de cinco longas e caras campanhas de busca, o avião foi finalmente localizado e as caixas pretas foram recuperadas. Agora, pela primeira vez, imagens das missões de busca foram disponibilizadas. Descobrimos a história por trás dessa busca por uma aeronave perdida e encontrada no meio do nada.",Em busca do vôo AF447
 http://zzzip.lat:80/movie/65689527/29278256/2402464.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//j1H1kBjV7akTbQxtK5wTsZiiPuV.jpg" group-title="DOCUMENTÁRIO",Em Nome da Razão
 http://zzzip.lat:80/movie/65689527/29278256/1864779.mp4
@@ -1055,7 +1055,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1867484.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865547.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qfPjPZF2AqB2XnXPFcHlYtlQRS3.jpg" group-title="DOCUMENTÁRIO",Frida
 http://zzzip.lat:80/movie/65689527/29278256/1866981.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fzHHWd3dB2Dns936AWkEu7cJAUQ.jpg" group-title="DOCUMENTÁRIO",Frida Kahlo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fzHHWd3dB2Dns936AWkEu7cJAUQ.jpg" group-title="DOCUMENTÁRIO" tvg-description="Um mergulho íntimo na vida e na arte de Frida Kahlo, explorando a mulher por trás das cores vibrantes e coroas de flores. Usando cartas escritas por Kahlo e a tecnologia mais recente, o documentário descodifica obras-chave e revela as emoções profundas e o simbolismo singular de sua arte, resgatando sua voz e legado com profundidade inédita.",Frida Kahlo
 http://zzzip.lat:80/movie/65689527/29278256/2407233.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//67fK8emF86mO5AtlykXGPRXbJXy.jpg" group-title="DOCUMENTÁRIO",Frida Viva a vida
 http://zzzip.lat:80/movie/65689527/29278256/1867551.mp4
@@ -1131,7 +1131,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1864297.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864936.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tntCXUmED9KwU8s7vw8uNyfDUay.jpg" group-title="DOCUMENTÁRIO",Hip Hop e a Casa Branca
 http://zzzip.lat:80/movie/65689527/29278256/1866920.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oP2gP06isyDzL7moxlM45dH7IU.jpg" group-title="DOCUMENTÁRIO",Hitler vs Picasso: A Obsessão Nazista pela Arte
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oP2gP06isyDzL7moxlM45dH7IU.jpg" group-title="DOCUMENTÁRIO" tvg-description="O regime nazista sempre demonstrou interesse na grande arte, reunindo obras para o Führer. A partir de 4 exposições, o documentário conta o que aconteceu com diversos tesouros roubados pelos Nazistas.",Hitler vs Picasso: A Obsessão Nazista pela Arte
 http://zzzip.lat:80/movie/65689527/29278256/2404067.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lvtyQcHuUc4xh392DeoqPVyUqZk.jpg" group-title="DOCUMENTÁRIO",Hitting the Apex: A Curva Perfeita
 http://zzzip.lat:80/movie/65689527/29278256/2387990.mp4
@@ -1153,7 +1153,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2365391.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387066.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ikisdXpiMVSALvFjFn1bTvCHIMQ.jpg" group-title="DOCUMENTÁRIO",Icaro
 http://zzzip.lat:80/movie/65689527/29278256/1867310.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8Oo2SDrDrcQ72bo1ppeuZjLaCzf.jpg" group-title="DOCUMENTÁRIO",Icaro I
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8Oo2SDrDrcQ72bo1ppeuZjLaCzf.jpg" group-title="DOCUMENTÁRIO" tvg-description="Logo após ser reeleito o presidente Marc Jarry (Gabriel Cattand) é morto. Após um ano de investigações, a comissão Heiniger concluiu que o assassino tinha sido Karl Eric Daslow, um louco que agiu sozinho. Entretanto o procurador Henri Volney (Yves Montand), que fazia parte da comissão, se recusa a assinar o relatório final e começa investigar o caso com sua equipe. Logo ele percebe que o assassinato de Jarry foi obra de uma conspiração muito bem tramada.",Icaro I
 http://zzzip.lat:80/movie/65689527/29278256/2403263.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//p0iJ4QQ6zKqzgeP9cZtcr7HE1du.jpg" group-title="DOCUMENTÁRIO",Idade da Água
 http://zzzip.lat:80/movie/65689527/29278256/1865004.mp4
@@ -1171,7 +1171,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2069198.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1866662.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mWzjWop4AqqAHBmLN2kYFMYqGgW.jpg" group-title="DOCUMENTÁRIO",Imported
 http://zzzip.lat:80/movie/65689527/29278256/1867066.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="DOCUMENTÁRIO",In the Dirt
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="DOCUMENTÁRIO" tvg-description="Levi conseguiu um apartamento sem aluguel em Hollywood Hills para dormir enquanto ele se arruma para sair de Los Angeles. Ele rapidamente estabelece um relacionamento com seu novo vizinho John, trocando histórias como velhos amigos. Um dia, Levi e John testemunham algo impossível em um de seus apartamentos. Aterrorizados no início, eles logo percebem que isso pode mudar suas vidas e dar-lhes um propósito. Com cifrões nos olhos, esses dois tentarão provar o sobrenatural.",In the Dirt
 http://zzzip.lat:80/movie/65689527/29278256/2424705.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//71uvEshkXPqKbWxg0INltdJkd4P.jpg" group-title="DOCUMENTÁRIO",In the Same Breath: Verdades e Mentiras da Pandemia
 http://zzzip.lat:80/movie/65689527/29278256/1867577.mp4
@@ -1193,7 +1193,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386641.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865876.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iGeS46JuFkpfjCSYO3G7xQK4UPn.jpg" group-title="DOCUMENTÁRIO",Invasão Alienígena: Hudson Valley
 http://zzzip.lat:80/movie/65689527/29278256/1865906.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bftmeauvIehgdTdkhNsSB8qNi30.jpg" group-title="DOCUMENTÁRIO",Invisíveis
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bftmeauvIehgdTdkhNsSB8qNi30.jpg" group-title="DOCUMENTÁRIO" tvg-description="Garotos descobrem fórmula capaz de tornar as pessoas ou objetos invisíveis, mas nem tudo é alegria na vida deles. Bandidos tentam pegar a fórmula com objetivos nada corretos, levando a resultados desastrosos.",Invisíveis
 http://zzzip.lat:80/movie/65689527/29278256/2400659.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//b8BS8gF7O90vmb71vSo3nk1uzwJ.jpg" group-title="DOCUMENTÁRIO",Irmaos por Acidente
 http://zzzip.lat:80/movie/65689527/29278256/1867363.mp4
@@ -1221,7 +1221,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2053324.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865715.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wNIdUakKOG6xUgqgGb6UeC3vNIS.jpg" group-title="DOCUMENTÁRIO",Jayne Mansfield Minha Mae
 http://zzzip.lat:80/movie/65689527/29278256/1867602.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m9YYyRGsDbG0gIzuJos7h5SjbZl.jpg" group-title="DOCUMENTÁRIO",Jim Allison - A Grande Descoberta
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m9YYyRGsDbG0gIzuJos7h5SjbZl.jpg" group-title="DOCUMENTÁRIO" tvg-description="“Jim Allison: A Grande Descoberta” narra a jornada de um homem em busca pela cura do câncer. Reverenciado no mundo científico com o Prêmio Nobel de 2018, Jim Allison se destacou por suas descobertas revolucionárias sobre o papel do sistema imunológico contra o câncer. Este documentário retrata sua batalha solitária contra o ceticismo no meio médico, destacando uma persistência inabalável.",Jim Allison - A Grande Descoberta
 http://zzzip.lat:80/movie/65689527/29278256/2402476.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Ak6spmD2DonJRZRGyOmMWQBG0f8.jpg" group-title="DOCUMENTÁRIO",Jim Henson o Homem Ideia
 http://zzzip.lat:80/movie/65689527/29278256/1867282.mp4
@@ -1271,7 +1271,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1866174.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864390.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iQvuAfRkGg2eYwttF8brwgy9rjk.jpg" group-title="DOCUMENTÁRIO",Last Song from Kabul
 http://zzzip.lat:80/movie/65689527/29278256/1867369.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="DOCUMENTÁRIO",Lavanda
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="DOCUMENTÁRIO" tvg-description="Quando Jane, uma fotógrafa, sofre de perda de memória depois de um traumático acidente de carro, estranhas pistas expostas em suas fotos sugerem que ela pode ser a responsável pela morte da família que ela nunca soube que teve.",Lavanda
 http://zzzip.lat:80/movie/65689527/29278256/2386773.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3ZRbU81aYrizRVm305eAzTQqZOL.jpg" group-title="DOCUMENTÁRIO",Leaving Neverland 2: Surviving Michael Jackson
 http://zzzip.lat:80/movie/65689527/29278256/2068761.mp4
@@ -1301,7 +1301,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1867278.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1866611.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wvaVhCRVPSYZp2A3utfyrPl0dNw.jpg" group-title="DOCUMENTÁRIO",Lixo Extraordinario
 http://zzzip.lat:80/movie/65689527/29278256/1867244.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9Lqxd728j8ihxrEEUnUf5cDfaH3.jpg" group-title="DOCUMENTÁRIO",Lobos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9Lqxd728j8ihxrEEUnUf5cDfaH3.jpg" group-title="DOCUMENTÁRIO" tvg-description="Dois solucionadores rivais se cruzam quando ambos são chamados para encobrir o erro de uma importante figura pública de Nova York. Durante uma noite conturbada, eles terão que deixar de lado suas diferenças e egos para concluir o serviço.",Lobos
 http://zzzip.lat:80/movie/65689527/29278256/2068407.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hhndjUdo9wblPlcu1pjwu6rrCjH.jpg" group-title="DOCUMENTÁRIO",Luigi Mangione: O Assassino do CEO
 http://zzzip.lat:80/movie/65689527/29278256/1864231.mp4
@@ -1313,7 +1313,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1865304.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2365390.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mSqDWnzKPq7hHOlcBWp6LRkGAj2.jpg" group-title="DOCUMENTÁRIO",Lutar, Lutar ' tvg-logo='https://image.tmdb.org/t/p/w500//mSqDWnzKPq7hHOlcBWp6LRkGAj2.jpg' group-title='DOCUMENTÁRIO',Lutar, Lutar, Lutar
 http://zzzip.lat:80/movie/65689527/29278256/1866144.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xCEmjnQkNMVgkh7sRjwAbmPoXRB.jpg" group-title="DOCUMENTÁRIO",Maale: Desejo de Paz
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xCEmjnQkNMVgkh7sRjwAbmPoXRB.jpg" group-title="DOCUMENTÁRIO" tvg-description="2021 marca os 10 anos de independência da nação mais jovem do mundo. Mosaico de 60 etnias, o Sudão do Sul superou guerras, mas ainda não conquistou a paz. Apesar disso, esperança, música e cores não faltam nesse país em construção.",Maale: Desejo de Paz
 http://zzzip.lat:80/movie/65689527/29278256/2399190.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tns0JHZQql0LJORShbml2ATm0Dk.jpg" group-title="DOCUMENTÁRIO",Macaléia
 http://zzzip.lat:80/movie/65689527/29278256/1867650.mp4
@@ -1363,7 +1363,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1864621.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865258.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qQQBCtmHaUreTLljfRhAju3bBcb.jpg" group-title="DOCUMENTÁRIO",Massacre de Tulsa
 http://zzzip.lat:80/movie/65689527/29278256/1866170.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qF5vfyjDhpFRmR6iNyZDsnZ66jL.jpg" group-title="DOCUMENTÁRIO",Mata
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qF5vfyjDhpFRmR6iNyZDsnZ66jL.jpg" group-title="DOCUMENTÁRIO" tvg-description="O ex-agente federal e justiceiro mexicano Machete Cortez é contratado pelo presidente dos Estados Unidos para encontrar traficantes perigosos no México e impedir que eles comecem uma guerra nuclear.",Mata
 http://zzzip.lat:80/movie/65689527/29278256/1867086.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//954awevQWhHGrtTVlbUJoLX0h5b.jpg" group-title="DOCUMENTÁRIO",Matar um Tigre
 http://zzzip.lat:80/movie/65689527/29278256/1866051.mp4
@@ -1405,7 +1405,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2381096.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1866339.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qlAGF4AyDmMR0otbMl2BhwFM0ZV.jpg" group-title="DOCUMENTÁRIO",Meu Tricolor de Aço
 http://zzzip.lat:80/movie/65689527/29278256/1864273.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uNZuAxLNUDNSdCzt4OdF4mhGVRr.jpg" group-title="DOCUMENTÁRIO",Mexico
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uNZuAxLNUDNSdCzt4OdF4mhGVRr.jpg" group-title="DOCUMENTÁRIO" tvg-description="Um prefeito excêntrico busca transformar Alvarado, Veracruz, em um destino turístico filmando um filme ao estilo de Hollywood. Ele reúne uma equipe peculiar de locais, liderada por um camarógrafo novato, para embarcar nesse projeto ambicioso.",Mexico
 http://zzzip.lat:80/movie/65689527/29278256/2419354.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mpD6RvnN4Q9SKBntQ8yaIGiPyX1.jpg" group-title="DOCUMENTÁRIO",Migracoes Animais Epicas Patagonia
 http://zzzip.lat:80/movie/65689527/29278256/1867173.mp4
@@ -1603,7 +1603,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1866645.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1867100.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mvwd9nwqJQZJTpyAixojJrfxd76.jpg" group-title="DOCUMENTÁRIO",o Compadre de Picasso ' tvg-logo='https://image.tmdb.org/t/p/w500//mvwd9nwqJQZJTpyAixojJrfxd76.jpg' group-title='DOCUMENTÁRIO',Cícero Dias, o Compadre de Picasso
 http://zzzip.lat:80/movie/65689527/29278256/1864442.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//x1rnRmWnLqBaFUODmNToGLlQQn7.jpg" group-title="DOCUMENTÁRIO",O Conto de Silyan
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//x1rnRmWnLqBaFUODmNToGLlQQn7.jpg" group-title="DOCUMENTÁRIO" tvg-description="O fazendeiro Nikola enfrenta a dura realidade de novas políticas econômicas e não consegue vender suas terras ou sua safra. Quando sua família parte em busca de uma vida melhor no exterior, ele aceita um emprego em um aterro sanitário, onde encontra Silyan, uma cegonha-branca ferida. Ao cuidar da ave, um laço improvável nasce entre o homem e o animal.",O Conto de Silyan
 http://zzzip.lat:80/movie/65689527/29278256/2398085.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//y2qBj3svCmHlDGi2d94PNKhRQwj.jpg" group-title="DOCUMENTÁRIO",O Corpo é Nosso!
 http://zzzip.lat:80/movie/65689527/29278256/1866181.mp4
@@ -1645,7 +1645,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1865017.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1866846.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qvl8lx0wIK5VyFMLEOKmdaoR2XJ.jpg" group-title="DOCUMENTÁRIO",O Garoto Problema ' tvg-logo='https://image.tmdb.org/t/p/w500//qvl8lx0wIK5VyFMLEOKmdaoR2XJ.jpg' group-title='DOCUMENTÁRIO',Untold: Jake Paul, O Garoto Problema
 http://zzzip.lat:80/movie/65689527/29278256/1865880.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8gqNlClQHqVfQ9vZbT3iUZ5isdc.jpg" group-title="DOCUMENTÁRIO",O Garoto que Hackeou o Twitter
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8gqNlClQHqVfQ9vZbT3iUZ5isdc.jpg" group-title="DOCUMENTÁRIO" tvg-description="Elon Musk, Bill Gates, Kanye West, Joe Biden, Barack Obama e outros estavam sendo hackeados. Quem conseguiu enganar o Twitter? Um garoto de 17 anos de Tampa.",O Garoto que Hackeou o Twitter
 http://zzzip.lat:80/movie/65689527/29278256/2400665.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//icqHxVObPHyo6N8Cn58EhQ1n5SX.jpg" group-title="DOCUMENTÁRIO",O Grande Irmão: O Dia que Durou 21 Anos 2
 http://zzzip.lat:80/movie/65689527/29278256/1865379.mp4
@@ -1733,11 +1733,11 @@ http://zzzip.lat:80/movie/65689527/29278256/1866112.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387274.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jJAF2h2iLLCpKUocEnoJz7wKtWq.jpg" group-title="DOCUMENTÁRIO",O Rei dos Clones
 http://zzzip.lat:80/movie/65689527/29278256/1864757.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gHtGIuSuKJg53AZpVtTWdZYwcub.jpg" group-title="DOCUMENTÁRIO",O Renascimento do Parto
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gHtGIuSuKJg53AZpVtTWdZYwcub.jpg" group-title="DOCUMENTÁRIO" tvg-description="A realidade médica e obstétrica mundial encontra-se em grave condição não por aspectos de infra-estrutura, mas devido a questões éticas e de coerência. De fato, o número de cesarianas e partos com intervenções traumáticas é alto demais para o nível recomendado. Alguns especialistas relatam suas experiências e questionam a opção médica dominante na hora do parto, além de outros elementos científicos que envolvem o futuro do homem.",O Renascimento do Parto
 http://zzzip.lat:80/movie/65689527/29278256/2410332.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tAzwxHJc8xiQGr2Oj6jbjkhsgtL.jpg" group-title="DOCUMENTÁRIO",O Renascimento do Parto
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tAzwxHJc8xiQGr2Oj6jbjkhsgtL.jpg" group-title="DOCUMENTÁRIO" tvg-description="A realidade médica e obstétrica mundial encontra-se em grave condição não por aspectos de infra-estrutura, mas devido a questões éticas e de coerência. De fato, o número de cesarianas e partos com intervenções traumáticas é alto demais para o nível recomendado. Alguns especialistas relatam suas experiências e questionam a opção médica dominante na hora do parto, além de outros elementos científicos que envolvem o futuro do homem.",O Renascimento do Parto
 http://zzzip.lat:80/movie/65689527/29278256/1865852.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q1oh7Os4AU5PhT3D3myN64crigJ.jpg" group-title="DOCUMENTÁRIO",O Resgate
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q1oh7Os4AU5PhT3D3myN64crigJ.jpg" group-title="DOCUMENTÁRIO" tvg-description="Cinquenta e sete anos após escapar da 'Nostromo', a tenente Ripley é encontrada a flutuar, perdida no espaço, ainda adormecida. De volta ao nosso planeta, ela conta tudo o que lhe aconteceu, mas ninguém acredita realmente nela, ou lhe parece dar crédito, até que uma colônia de humanos, criada no planeta onde ela encontrou o primeiro Alienígena, deixa de emitir comunicações subitamente. Ela então é convocada para auxiliar uma expedição militar ao local, sendo a única aparentemente consciente de que o pesadelo está longe do fim.",O Resgate
 http://zzzip.lat:80/movie/65689527/29278256/1864032.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mb0rrqgdakTikzQfeb7Hsey9CQB.jpg" group-title="DOCUMENTÁRIO",O Roubo dos Sapatos de Magico de Oz
 http://zzzip.lat:80/movie/65689527/29278256/1867518.mp4
@@ -1745,7 +1745,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1867518.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1866215.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//co47qUCNSa3LIPWwNcqq0PGhnJJ.jpg" group-title="DOCUMENTÁRIO",O Sal da Terra
 http://zzzip.lat:80/movie/65689527/29278256/1867251.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4hx5gDveLh4NJDkBVY8xL0PAA3h.jpg" group-title="DOCUMENTÁRIO",O Sentido da Vida
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4hx5gDveLh4NJDkBVY8xL0PAA3h.jpg" group-title="DOCUMENTÁRIO" tvg-description="Diretora de uma instituição de cuidados para idosos, Marie-Lou se esforça para introduzir uma filosofia de atendimento baseada na escuta e no respeito à dignidade dos residentes, apesar da resistência de parte de sua equipe. Seu encontro com Mari, uma diretora de teatro japonesa que luta contra o câncer, altera profundamente seu caminho. Ao formarem uma amizade profunda e de apoio mútuo, as duas unem forças em uma luta para tornar o impossível possível.",O Sentido da Vida
 http://zzzip.lat:80/movie/65689527/29278256/2399185.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tIhjQ2WT3X2dQpRwNfZuqYJlODr.jpg" group-title="DOCUMENTÁRIO",O Sequestro do Ônibus 300
 http://zzzip.lat:80/movie/65689527/29278256/1865799.mp4
@@ -1811,7 +1811,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1867444.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1866637.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uBOS7RbRFmEkXQ98drgL9H4jjXc.jpg" group-title="DOCUMENTÁRIO",Operação Esperança: As Crianças perdidas na Amazônia
 http://zzzip.lat:80/movie/65689527/29278256/1864677.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1ibkgLrUx5K2Ejoij3VkAJgnCCh.jpg" group-title="DOCUMENTÁRIO",Operação Resgate – Caverna na Tailândia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1ibkgLrUx5K2Ejoij3VkAJgnCCh.jpg" group-title="DOCUMENTÁRIO" tvg-description="O filme conta a saga dos 12 garotos e seu treinador-monge que ficaram presos numa caverna entre a fronteira da Tailândia e Myanmar.",Operação Resgate – Caverna na Tailândia
 http://zzzip.lat:80/movie/65689527/29278256/2403260.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7DTWN79hsN5AZEhW8w4SOquSI4D.jpg" group-title="DOCUMENTÁRIO",Oppy ' tvg-logo='https://image.tmdb.org/t/p/w500//7DTWN79hsN5AZEhW8w4SOquSI4D.jpg' group-title='DOCUMENTÁRIO',Boa noite, Oppy
 http://zzzip.lat:80/movie/65689527/29278256/1866632.mp4
@@ -1851,7 +1851,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1864878.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864567.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//t3C3YfExXMy8puug6iBW18T3XVH.jpg" group-title="DOCUMENTÁRIO",Os Ossos da Saudade
 http://zzzip.lat:80/movie/65689527/29278256/1865745.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="DOCUMENTÁRIO",Os Outros
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="DOCUMENTÁRIO" tvg-description="Grace Stewart vive em uma casa velha com seus dois filhos e os criados. Uma condição rara das crianças, que são fotossensíveis, faz com que eles vivam na escuridão, algo que complica a rotina diária de todos. Acontece que coisas esquisitas têm acontecido na casa e Grace começa a suspeitar que sua casa é assombrada.",Os Outros
 http://zzzip.lat:80/movie/65689527/29278256/1867356.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zlyVkREj6gYucWlpKMTA4vye8lV.jpg" group-title="DOCUMENTÁRIO",Os Pais
 http://zzzip.lat:80/movie/65689527/29278256/1864572.mp4
@@ -1995,7 +1995,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1865070.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1866853.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//24bh2SaydGoP9Jsi7eP2TkWGkLd.jpg" group-title="DOCUMENTÁRIO",Pumping Iron O Homem dos Musculos de Aco
 http://zzzip.lat:80/movie/65689527/29278256/1865455.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4ZqUTECWjB9C4RooLJobTNs82nN.jpg" group-title="DOCUMENTÁRIO",Purgatorio
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4ZqUTECWjB9C4RooLJobTNs82nN.jpg" group-title="DOCUMENTÁRIO" tvg-description="Um bando de foras da lei foge de um grupo e entra em Refúgio, uma pequena cidade onde ninguém anda armado, bebe ou xinga. A cidade é, na verdade, o Purgatório, e os pacíficos habitantes são todos bandidos e criminosos famosos, como Doc Holiday e Wild Bill Hickok, que precisam se redimir antes de serem admitidos no Céu... ou cometer um erro e ir para o Inferno.",Purgatorio
 http://zzzip.lat:80/movie/65689527/29278256/1867449.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//csvc2q2o4dJWqYipE9Lv0nPoDT4.jpg" group-title="DOCUMENTÁRIO",Pé na Estrada – O Movimento de uma Nação
 http://zzzip.lat:80/movie/65689527/29278256/2385192.mp4
@@ -2131,7 +2131,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1865943.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865180.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zHauLUlaLpAUpyU2UtwvCFFaV02.jpg" group-title="DOCUMENTÁRIO",Secrets of Blackmoor The True History of Dungeons Dragons
 http://zzzip.lat:80/movie/65689527/29278256/1866874.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//i3eldAB8dwhLEpe9TOgmTf92WH0.jpg" group-title="DOCUMENTÁRIO",Segredos do Putumayo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//i3eldAB8dwhLEpe9TOgmTf92WH0.jpg" group-title="DOCUMENTÁRIO" tvg-description="Documentário sobre aquele que é considerado hoje o pai dos inquéritos sobre a violação de direitos humanos, Roger Casement (1864-1916). As ações de quando ele esteve na África, no Brasil e na sua Irlanda nativa ainda repercutem em nossos dias.",Segredos do Putumayo
 http://zzzip.lat:80/movie/65689527/29278256/2400664.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fN3e2pFVhnyOdYpmZ4up9mTzfAI.jpg" group-title="DOCUMENTÁRIO",Seleção Militar
 http://zzzip.lat:80/movie/65689527/29278256/1866655.mp4
@@ -2211,7 +2211,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386950.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865477.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iW4mq2aivdBJ8P7MUgzlWK7zst.jpg" group-title="DOCUMENTÁRIO",Socorro Nobre
 http://zzzip.lat:80/movie/65689527/29278256/1865346.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5LZCFbgzU7MGZuQIkAlMGQC0AWP.jpg" group-title="DOCUMENTÁRIO",Soldado Estrangeiro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5LZCFbgzU7MGZuQIkAlMGQC0AWP.jpg" group-title="DOCUMENTÁRIO" tvg-description="Três brasileiros vivem diferentes estágios da mesma escolha: ser um guerreiro em um grande exército de uma nação estrangeira. Conheça histórias de personagens que se alistaram na Legião Estrangeira, Israel e Estados Unidos.",Soldado Estrangeiro
 http://zzzip.lat:80/movie/65689527/29278256/2401556.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vB7TYmb6T0LfcMCjSSMsAisOO8w.jpg" group-title="DOCUMENTÁRIO",Soldados da Borracha
 http://zzzip.lat:80/movie/65689527/29278256/2387650.mp4
@@ -2269,11 +2269,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2367105.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386605.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qQISazwKwf0JUi8arxETFdCg0pQ.jpg" group-title="DOCUMENTÁRIO",Terra dos Índios
 http://zzzip.lat:80/movie/65689527/29278256/2053318.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uFJ9qP5GFhtkY4Nd3FHIWRXqu77.jpg" group-title="DOCUMENTÁRIO",Terra Revolta
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uFJ9qP5GFhtkY4Nd3FHIWRXqu77.jpg" group-title="DOCUMENTÁRIO" tvg-description="A vida de João Pinheiro Neto, Presidente da Superintendência da Reforma Agrária (Supra) durante o governo João Goulart. O longa-metragem retrata a luta do político e advogado para a implementar políticas de renovação do trabalho e distribuição de terras rurais, atitude vista como subversiva pelos seus opositores e que custou seu encarceramento após o Golpe Militar de 1964. O longa propõe um olhar intimista de período emblemático na História brasileira, a partir do ponto de vista de uma figura que esteve presente nos bastidores do poder e desafiou os interesses das elites para defender os direitos sociais dos trabalhadores do campo. O filme, contado por um dos seus filhos, Henrique João Pinheiro, busca, ao longo da produção, a compreensão sobre quem foi o seu pai.",Terra Revolta
 http://zzzip.lat:80/movie/65689527/29278256/2400668.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dQiijwojvGq0zha73YC29BgWbnV.jpg" group-title="DOCUMENTÁRIO",Território do Brincar
 http://zzzip.lat:80/movie/65689527/29278256/2388019.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xNPiVRtn3j6sL3uqwGJZCI55YRB.jpg" group-title="DOCUMENTÁRIO",Território do Cocar
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xNPiVRtn3j6sL3uqwGJZCI55YRB.jpg" group-title="DOCUMENTÁRIO" tvg-description="A obra aborda os 200 anos da independência do Brasil a partir da perspectiva dos povos originários, apresentando depoimentos de lideranças indígenas e historiadores, além de registros da cultura de diversas tribos e povos indígenas.",Território do Cocar
 http://zzzip.lat:80/movie/65689527/29278256/2402475.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7RPUEmNtMORxOlkBQCHBsO4Y36Q.jpg" group-title="DOCUMENTÁRIO",Terrorismo Americano O Atentado de Oklahoma City
 http://zzzip.lat:80/movie/65689527/29278256/1865613.mp4
@@ -2397,7 +2397,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1866084.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2329335.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bcMYCfPzYqUbAoWZBjDIucPAaGB.jpg" group-title="DOCUMENTÁRIO",Torn
 http://zzzip.lat:80/movie/65689527/29278256/1865992.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//VBPaA0XDfDIgURS5wWFXkCFrsV.jpg" group-title="DOCUMENTÁRIO",Torn Apart: Separados na Fronteira
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//VBPaA0XDfDIgURS5wWFXkCFrsV.jpg" group-title="DOCUMENTÁRIO" tvg-description="Acompanhe duas mães que foram separadas de seus filhos nos Estados Unidos por meses enquanto procuravam asilo após fugirem do perigo em seus países de origem.",Torn Apart: Separados na Fronteira
 http://zzzip.lat:80/movie/65689527/29278256/2401567.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hLpEhBWxerkqkIjwf5aBVgG2riz.jpg" group-title="DOCUMENTÁRIO",Tornado - Twister
 http://zzzip.lat:80/movie/65689527/29278256/1866785.mp4
@@ -2511,7 +2511,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1864114.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1867372.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//37ZjYyJuTVy1aS268KUTeTFASKP.jpg" group-title="DOCUMENTÁRIO",Ursos Polares
 http://zzzip.lat:80/movie/65689527/29278256/1864463.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5LqF0PDg9mpYIUdeN4yQszwabQd.jpg" group-title="DOCUMENTÁRIO",Uruguai na Vanguarda
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5LqF0PDg9mpYIUdeN4yQszwabQd.jpg" group-title="DOCUMENTÁRIO" tvg-description="Uruguai na vanguarda mostra como os movimentos sociais no Uruguai se organizaram ao longo dos anos e conquistaram, no governo do presidente José Mujica, a legalização do cannabis, do matrimônio igualitário, do aborto e a Lei de Cotas para Afrodescendentes. Com a participação de cientistas políticos e sociais, historiadores, ativistas, educadores, políticos e artistas – como Mariana González Guyer, ex-presidente do Instituto Nacional de Direitos Humanos do Uruguai - INDDHH, Margarita Percovich, ex-senadora da Frente Ampla/Bancada Bicameral Femenina, e Rodrigo Borda e Sergio Miranda, primeiro casal gay a se casar no Uruguai -  o filme vai atrás das raízes desses movimentos que colocaram o pequeno país da América do Sul na linha de frente da justiça social no século XXI.",Uruguai na Vanguarda
 http://zzzip.lat:80/movie/65689527/29278256/2401557.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//amMBFvXCv8Opc0RrAtRRmy3AnsI.jpg" group-title="DOCUMENTÁRIO",Utopia Distopia
 http://zzzip.lat:80/movie/65689527/29278256/1866159.mp4
@@ -2567,7 +2567,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1864452.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864421.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tGaFFNfqS6rH51LJS8a663OGwdO.jpg" group-title="DOCUMENTÁRIO",Vítima X Suspeita
 http://zzzip.lat:80/movie/65689527/29278256/1865873.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aTezwu4b18GMsi1zHOVKsU4Z1di.jpg" group-title="DOCUMENTÁRIO",We are Greenland: Football Is Freedom
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aTezwu4b18GMsi1zHOVKsU4Z1di.jpg" group-title="DOCUMENTÁRIO" tvg-description="Football is Freedom conta a história de cinco jogadores groenlandeses e seu treinador, que, em nome de sua nação, sonham em ser aceitos na comunidade global do futebol. Eles querem mostrar o que a Groenlândia pode alcançar.",We are Greenland: Football Is Freedom
 http://zzzip.lat:80/movie/65689527/29278256/2400669.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//om3ojwYvXOkEifztuSIFKqUruly.jpg" group-title="DOCUMENTÁRIO",Whindersson Nunes: Isso não é um culto
 http://zzzip.lat:80/movie/65689527/29278256/1864827.mp4
@@ -2591,7 +2591,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1866162.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864993.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4v2iFPGjIfid64KGQAJurh0artS.jpg" group-title="DOCUMENTÁRIO",Zico
 http://zzzip.lat:80/movie/65689527/29278256/2387322.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//j3allg6y0gtoHLYGq7ct6dWvSe3.jpg" group-title="DOCUMENTÁRIO",Zimba
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//j3allg6y0gtoHLYGq7ct6dWvSe3.jpg" group-title="DOCUMENTÁRIO" tvg-description="A trajetória e o imaginário artístico do ator e diretor Zbigniew Ziembinski (1908-1978), precursor do teatro moderno na América Latina e mestre de gerações de atores brasileiros. A montagem polifônica parte de um vasto material inédito, que cobre meio século de performances, teleteatros e entrevistas de Zimba, como era conhecido – antes e depois de fugir da Polônia, às vésperas da invasão de Varsóvia –, e recria fragmentos de Vestido de Noiva, peça de Nelson Rodrigues que ganhou do diretor polonês-brasileiro montagem revolucionária em 1943.",Zimba
 http://zzzip.lat:80/movie/65689527/29278256/2399748.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jagidjTZRikxkeXb1f6N8QNIU5g.jpg" group-title="DOCUMENTÁRIO",Zinder
 http://zzzip.lat:80/movie/65689527/29278256/1867487.mp4
@@ -2599,7 +2599,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1867487.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865298.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ttVbSskaTVw910FmxiHLDWgaIYk.jpg" group-title="DOCUMENTÁRIO",Zélia - Memórias de Amor
 http://zzzip.lat:80/movie/65689527/29278256/1864200.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//p6zJjfKybsylsoMka1Y6s5e54ak.jpg" group-title="DOCUMENTÁRIO",¡Despertar!
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//p6zJjfKybsylsoMka1Y6s5e54ak.jpg" group-title="DOCUMENTÁRIO" tvg-description="Uma unidade militar de elite em uma missão na selva sul-americana encontra uma força sobrenatural mortal, revelando uma presença ancestral que continua a reivindicar qualquer um que ouse entrar em seu domínio.",¡Despertar!
 http://zzzip.lat:80/movie/65689527/29278256/2403264.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//68QOpNSKy7uc8dSKivu7cJKbxkS.jpg" group-title="DOCUMENTÁRIO",Àkàrà: No Fogo da Intolerância
 http://zzzip.lat:80/movie/65689527/29278256/1866332.mp4

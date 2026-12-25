@@ -63,9 +63,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2393654.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859658.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zz1wnnIS22JI10NU7cT9r4YP7DQ.jpg" group-title="AÇÃO",A Entrevista
 http://zzzip.lat:80/movie/65689527/29278256/1860805.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//swOexPWujYsroCcWh6CdiS6i63J.jpg" group-title="AÇÃO",A Escalada
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//swOexPWujYsroCcWh6CdiS6i63J.jpg" group-title="AÇÃO" tvg-description="'Para você, eu poderia escalar o Everest!' Samy teria feito melhor se tivesse ficado calado aquele dia... Especialmente por que Nadia não acredita muito em palavras. Por amor a ela, Samy deixa projetos de vida de lado e vai subir os 8.848 metros que fazem do Everest o telhado do mundo.",A Escalada
 http://zzzip.lat:80/movie/65689527/29278256/1860312.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kHiBkgmMY8QJQo2r5yXRhJ7P7k.jpg" group-title="AÇÃO",A Escuridão
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kHiBkgmMY8QJQo2r5yXRhJ7P7k.jpg" group-title="AÇÃO" tvg-description="Durante o apagão de 2020 em Macapá (AP), a história de uma jovem e um assassino a solta pela cidade se cruzam.",A Escuridão
 http://zzzip.lat:80/movie/65689527/29278256/2406412.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tlMVU37EuUzgfc737cuusJMTQlr.jpg" group-title="AÇÃO",A Face da Vingança
 http://zzzip.lat:80/movie/65689527/29278256/1858158.mp4
@@ -109,7 +109,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1858338.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869501.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//epzHc7RNjgpj9e2IVH88g7cr7DG.jpg" group-title="AÇÃO",A Liga
 http://zzzip.lat:80/movie/65689527/29278256/1857832.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//XWl4RT8LzX9l7DfMNXbnwXRxjX.jpg" group-title="AÇÃO",A Lista
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//XWl4RT8LzX9l7DfMNXbnwXRxjX.jpg" group-title="AÇÃO" tvg-description="O alemão Oskar Schindler viu na mão de obra judia uma solução barata e viável para lucrar com negócios durante a guerra. Com sua forte influência dentro do partido nazista, foi fácil conseguir as autorizações e abrir uma fábrica. O que poderia parecer uma atitude de um homem não muito bondoso, transformou-se em um dos maiores casos de amor à vida da História, pois este alemão abdicou de toda sua fortuna para salvar a vida de mais de mil judeus em plena luta contra o extermínio alemão.",A Lista
 http://zzzip.lat:80/movie/65689527/29278256/1858944.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//p48nL4Hus5NxRkM1cyN85Aha8jq.jpg" group-title="AÇÃO",A Luta da Minha Vida
 http://zzzip.lat:80/movie/65689527/29278256/2387775.mp4
@@ -131,7 +131,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387191.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858654.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eh2e6feFLOmlQDcKSDCJCwXVsUd.jpg" group-title="AÇÃO",A Noite nos Persegue
 http://zzzip.lat:80/movie/65689527/29278256/1859945.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7Uk4Crwwuz3OHeEtOZIRxFSgSxY.jpg" group-title="AÇÃO",A Nova Fúria do Dragão
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7Uk4Crwwuz3OHeEtOZIRxFSgSxY.jpg" group-title="AÇÃO" tvg-description="Após a morte do grande mestre Chen Chun, o serviço secreto se apodera de sua academia para transformá-la numa escola de assassinos profissionais. Mas, um jovem aluno se rebela e decide lutar para reverter a situação.",A Nova Fúria do Dragão
 http://zzzip.lat:80/movie/65689527/29278256/2424755.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//89PrfqYkqafUrSK8YhWqyMt4E3M.jpg" group-title="AÇÃO",A Origem do Dragao
 http://zzzip.lat:80/movie/65689527/29278256/1860707.mp4
@@ -165,7 +165,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1859184.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861006.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qje1KVE0ceIaAzo3KT3zRzR53f4.jpg" group-title="AÇÃO",A Terra e o Sangue
 http://zzzip.lat:80/movie/65689527/29278256/1857768.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cQbQNdOr6S7XNJAV5woU1KdbHUQ.jpg" group-title="AÇÃO",A Travessia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cQbQNdOr6S7XNJAV5woU1KdbHUQ.jpg" group-title="AÇÃO" tvg-description="A história real do equilibrista Philippe Petit, famoso por atravessar as Torres Gêmeas usando apenas um cabo. Mesmo sem ter autorização legal para a arriscada aventura, ele reuniu um grupo de assistentes internacionais e contou com a ajuda de um mentor para bolar o plano, que sofreu diversos obstáculos poder ser finalmente executado. A travessia ocorreu na ilegalidade em 7 de agosto de 1974 e ganhou destaque no mundo inteiro.",A Travessia
 http://zzzip.lat:80/movie/65689527/29278256/1860370.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zuGOxhG6eqYzCeauUg1rW7pQpmo.jpg" group-title="AÇÃO",A Tribo
 http://zzzip.lat:80/movie/65689527/29278256/1860688.mp4
@@ -331,7 +331,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1878702.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879937.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qau4xA1zi1pooxG7hItZSQDZymI.jpg" group-title="AÇÃO",Assalto! - 0
 http://zzzip.lat:80/movie/65689527/29278256/2387568.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5wGAfVATbWAL6g91XMnMZeMKz5F.jpg" group-title="AÇÃO",Assassinato nos Estados Unidos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5wGAfVATbWAL6g91XMnMZeMKz5F.jpg" group-title="AÇÃO" tvg-description="Primeira-dama dos Estados Unidos vem sofrendo atentados de terroristas, e passa a ser protegida por agente do FBI. Porém, tudo leva a crer que as ordens para sua morte partem da Casa Branca.",Assassinato nos Estados Unidos
 http://zzzip.lat:80/movie/65689527/29278256/2420843.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AbO2OzFiWt9cEjgZfSOnp75ihGE.jpg" group-title="AÇÃO",Assassino a Preco Fixo
 http://zzzip.lat:80/movie/65689527/29278256/1877409.mp4
@@ -497,7 +497,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1859117.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858749.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yadBGd39zQSBGBY6qjlPr5q1btI.jpg" group-title="AÇÃO",Calor Mortal
 http://zzzip.lat:80/movie/65689527/29278256/1873333.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kSZ0wNkXXbAgghujEuUfMhSV4Rr.jpg" group-title="AÇÃO",Candyman
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kSZ0wNkXXbAgghujEuUfMhSV4Rr.jpg" group-title="AÇÃO" tvg-description="Em um bairro pobre de Chicago, a lenda de um espírito assassino conhecido como Candyman assolou a população anos atrás. Agora, o local foi renovado e é lar de cidadãos de alta classe. Quando o espírito retorna, os novos habitantes também serão obrigados a enfrentar a ira de Candyman.",Candyman
 http://zzzip.lat:80/movie/65689527/29278256/2401566.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//l0yMxpDDqs1WdDfMrG3ZZK34UTi.jpg" group-title="AÇÃO",Cao de Briga
 http://zzzip.lat:80/movie/65689527/29278256/1860070.mp4
@@ -575,7 +575,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1878930.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2337746.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w780/x3Tdt3yawUlNQfoBq8JIYxuNPpd.jpg" group-title="AÇÃO",CIC Central de Inteligencia Cearense - 2025
 http://zzzip.lat:80/movie/65689527/29278256/1860625.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AlSaxV84P4yEU4kuYBEQAFmtbB5.jpg" group-title="AÇÃO",Cidade em Chamas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AlSaxV84P4yEU4kuYBEQAFmtbB5.jpg" group-title="AÇÃO" tvg-description="Depois de ser despedido da empresa onde trabalhava, homem provoca criminosamente o vazamento do estoque de óleo de uma refinaria, que escorre em direção às galerias de águas pluviais. O incêndio é inevitável e alastra-se por toda a cidade.",Cidade em Chamas
 http://zzzip.lat:80/movie/65689527/29278256/2421597.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//91l0z34bVolGAu1iHfuqXxU7sEm.jpg" group-title="AÇÃO",Cidade Sombria
 http://zzzip.lat:80/movie/65689527/29278256/2387867.mp4
@@ -625,7 +625,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1860440.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387185.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uyouwLnTIGx1FKifjdIKq3SRyNB.jpg" group-title="AÇÃO",Contagem Regressiva
 http://zzzip.lat:80/movie/65689527/29278256/1860618.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hMm9hIhErPcgONWknYBgfQP2Z00.jpg" group-title="AÇÃO",Contato Mortal
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hMm9hIhErPcgONWknYBgfQP2Z00.jpg" group-title="AÇÃO" tvg-description="Uma das aeronaves táticas mais modernas das forças armadas norte-americanas com sistemas de orientação à laser sofre um acidente e cai perto do mar em Malta, região onde as forças soviéticas são muito fortes. Imediatamente, a CIA manda o melhor agente, Ken Tami, para resgatar o sistema antes que ele pare nas mãos erradas.",Contato Mortal
 http://zzzip.lat:80/movie/65689527/29278256/2420842.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//z6ago1etfmMOBqNx3lWxCCrzp1o.jpg" group-title="AÇÃO",Contra o Relógio
 http://zzzip.lat:80/movie/65689527/29278256/1860162.mp4
@@ -711,11 +711,11 @@ http://zzzip.lat:80/movie/65689527/29278256/1868724.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870542.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//a1ce5xYYkwSCqIHh0nGKnh7Zs7Q.jpg" group-title="AÇÃO",Defendor
 http://zzzip.lat:80/movie/65689527/29278256/1879210.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//19EAWSOy3GTWM7dROiPfetkInEz.jpg" group-title="AÇÃO",Demonios
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//19EAWSOy3GTWM7dROiPfetkInEz.jpg" group-title="AÇÃO" tvg-description="Ambientado durante o violento regime católico que tomava conta da França nos idos de 1631, parte da suposta possessão de uma madre-superiora cujas fantasias sexuais com o mais proeminente padre do vilarejo de Loudon resulta num dos mais sangrentos episódios daquela era.",Demonios
 http://zzzip.lat:80/movie/65689527/29278256/1879899.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sFdfWjHpLKRqxmTUdB4AYvcKTcQ.jpg" group-title="AÇÃO",Dentro do Labirinto Cinzento
 http://zzzip.lat:80/movie/65689527/29278256/1870311.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hJR239Fep2R75f8gGc9uxei0Buh.jpg" group-title="AÇÃO",Desafiando o Assassino
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hJR239Fep2R75f8gGc9uxei0Buh.jpg" group-title="AÇÃO" tvg-description="Bronson interpreta Majestyk, um ex-presidiário e veterano da Guerra do Vietnã, cujo esforço para tocar uma fazenda é perturbado por alguns cidadãos de mente estreita e por policiais corruptos. Mas quando um capanga da Máfia (Al Lettieri) destrói a colheita de Majestyk, o pavio do fazendeiro finalmente se incendeia. Com o rifle na mão e a namorada a tiracolo (Linda Cristal), ele parte em busca do bando de assassinos. Em caçadas em alta velocidade pelas estradas vicinais e explosivos confrontos, os bandidos e o rebelde se enfrentam em uma luta de igual para igual: inimigos até à morte.",Desafiando o Assassino
 http://zzzip.lat:80/movie/65689527/29278256/2424757.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bVyI4esshQyZzJ4DubAI77Y6nbs.jpg" group-title="AÇÃO",Desastre Iminente
 http://zzzip.lat:80/movie/65689527/29278256/1861014.mp4
@@ -727,7 +727,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1876990.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877101.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iJgY7pFXAs2PKhoA1g9jeoqUmQd.jpg" group-title="AÇÃO",Desespero Profundo
 http://zzzip.lat:80/movie/65689527/29278256/1859257.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cYNZM1xdhOH6NybMcX9E1LPOl3l.jpg" group-title="AÇÃO",Desta Vez Te Agarro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cYNZM1xdhOH6NybMcX9E1LPOl3l.jpg" group-title="AÇÃO" tvg-description="O popular herói Bandit está passando por tempos ruins, mas fica feliz quando é contratado para ajudar a transportar uma elefanta grávida a uma convenção republicana, na cidade de Dallas. As complicações surgem quando o xerife Buford T. Justice, seu inimigo, descobre sobre a empreitada e resolve estragar o retorno do herói.",Desta Vez Te Agarro
 http://zzzip.lat:80/movie/65689527/29278256/2421587.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nwEnFfGog2PjaJNJci0EMPWdFOX.jpg" group-title="AÇÃO",Destinos Opostos
 http://zzzip.lat:80/movie/65689527/29278256/1857858.mp4
@@ -821,7 +821,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386899.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872169.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ovgL7y93qKZpOWLlmYsZPf8HzYM.jpg" group-title="AÇÃO",Encontro Explosivo
 http://zzzip.lat:80/movie/65689527/29278256/1857930.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gnExk4j3yiXCpew16F5yuQB8wuE.jpg" group-title="AÇÃO",Encruzilhada
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gnExk4j3yiXCpew16F5yuQB8wuE.jpg" group-title="AÇÃO" tvg-description="Eugene Martone é um jovem e talentoso guitarrista que está buscando uma canção de sucesso para alcançar o estrelato. Ele pede ajuda a Willie Brown, um veterano músico de blues, e o segue até sua cidade de origem. Aprendendo a arte do blues, o jovem não sabe que está a caminho de uma encruzilhada.",Encruzilhada
 http://zzzip.lat:80/movie/65689527/29278256/1858604.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9qxMHUcTmvgy4UqAm6bO5ATkYsc.jpg" group-title="AÇÃO",Entrando Numa Roubada
 http://zzzip.lat:80/movie/65689527/29278256/1859039.mp4
@@ -853,7 +853,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1858071.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2393623.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fLxXvMcpsK8fGKguP3wZ7Urb2ao.jpg" group-title="AÇÃO",Esquema de Risco: Operação Fortune
 http://zzzip.lat:80/movie/65689527/29278256/1857843.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8hvt4L3EXWq3ANutok32ODQIGwV.jpg" group-title="AÇÃO",Estrada Alucinante
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8hvt4L3EXWq3ANutok32ODQIGwV.jpg" group-title="AÇÃO" tvg-description="Jack Crews sai da prisão e consegue emprego como motorista de caminhão. Em sua primeira viagem, descobre que a carga que leva é de armas ilegais, e é forçado a fugir desesperadamente da polícia, para não acabar de volta atrás das grades.",Estrada Alucinante
 http://zzzip.lat:80/movie/65689527/29278256/2418478.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dyKXaCl8w4MZyFLLiP7LsIGaQC2.jpg" group-title="AÇÃO",Estranha Obsessão
 http://zzzip.lat:80/movie/65689527/29278256/1859639.mp4
@@ -943,9 +943,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1857920.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858617.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//A5Pt5eksuxKFC6EUIKTW4qsSAEH.jpg" group-title="AÇÃO",FX 2 - Ilusão Fatal
 http://zzzip.lat:80/movie/65689527/29278256/1859861.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ufbA7v7b2xt85Cf1tocr69cwuCO.jpg" group-title="AÇÃO",Fúria Cega
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ufbA7v7b2xt85Cf1tocr69cwuCO.jpg" group-title="AÇÃO" tvg-description="Nick Parker (Rutger Hauer) foi dado como desaparecido em combate por mais de duas décadas, após ter sido abandonado, cego e moribundo no Vietnã. Quando finalmente volta para casa, decide procurar e perdoar o seu ex-companheiro de exército, Frank Devereaux (Terrance O'Quinn). Este encontra-se sob o domínio de um corrupto diretor de um casino, que o obriga a manipular drogas. Mas Devereaux tenta fugir, colocando a sua ex-mulher e o seu filho em perigo. Apanhado no meio do caos e perseguido pelos criminosos Nick aproveita a sua capacidade sensorial superior para escapar de uma batalha cheia de ação.",Fúria Cega
 http://zzzip.lat:80/movie/65689527/29278256/2420844.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ltJD95v3n6nwgxyueNrpVXCScDp.jpg" group-title="AÇÃO",Fúria de Vingança
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ltJD95v3n6nwgxyueNrpVXCScDp.jpg" group-title="AÇÃO" tvg-description="Cansado da impunidade generalizada entre os criminosos que assolam seu bairro, John D’Angelo toma a justiça nas próprias mãos.",Fúria de Vingança
 http://zzzip.lat:80/movie/65689527/29278256/2421592.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dnWTFNmb8JNfJGseBrHQudvys88.jpg" group-title="AÇÃO",Fúria Mortal
 http://zzzip.lat:80/movie/65689527/29278256/1879696.mp4
@@ -1181,7 +1181,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1860089.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858291.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6x0wmp2LlLqhEbd8XKjJpTHdHsT.jpg" group-title="AÇÃO",Kingdom
 http://zzzip.lat:80/movie/65689527/29278256/1874274.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7Xajyek8VgKTt43hfvs8SIpBE4B.jpg" group-title="AÇÃO",Kinjite: Desejos Proibidos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7Xajyek8VgKTt43hfvs8SIpBE4B.jpg" group-title="AÇÃO" tvg-description="Em Los Angeles Crowe (Charles Bronson) é um detetive que não suporta bandidos e às vezes age extra-oficialmente. No momento Duke (Juan Fernández), um cafetão que está levando para a prostituição jovens inocentes além de deixá-las viciadas em drogas, está na sua mira. Duke seqüestra Fumiko Hada (Kumiko Hayakawa), a filha de Hiroshi Hada (James Pax), um executivo japonês, droga a garota e a faz trabalhar para ele. Para investigar o desaparecimento de Fumiko são escalados Crowe e Eddie Rios (Perry Lopez), seu parceiro, sendo que isto é uma grande ironia, pois Hiroshi em um coletivo molestou Rita Crowe (Amy Hathaway), a filha do detetive.",Kinjite: Desejos Proibidos
 http://zzzip.lat:80/movie/65689527/29278256/2420818.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uHN4tw6WENLyXft9Ycu7ScTc4nj.jpg" group-title="AÇÃO",Knuckle Girl
 http://zzzip.lat:80/movie/65689527/29278256/1860836.mp4
@@ -1211,7 +1211,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1858552.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860211.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cE7C87RQUMRVwAShtNeua49mHsy.jpg" group-title="AÇÃO",Livre: Encanto Criminal
 http://zzzip.lat:80/movie/65689527/29278256/1857739.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5LvefZZsapIsOIckLZHbYlwCAkm.jpg" group-title="AÇÃO",Lobos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5LvefZZsapIsOIckLZHbYlwCAkm.jpg" group-title="AÇÃO" tvg-description="Dois solucionadores rivais se cruzam quando ambos são chamados para encobrir o erro de uma importante figura pública de Nova York. Durante uma noite conturbada, eles terão que deixar de lado suas diferenças e egos para concluir o serviço.",Lobos
 http://zzzip.lat:80/movie/65689527/29278256/1857854.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//djM2s4wSaATn4jVB33cV05PEbV7.jpg" group-title="AÇÃO",Lou
 http://zzzip.lat:80/movie/65689527/29278256/1858647.mp4
@@ -1229,17 +1229,17 @@ http://zzzip.lat:80/movie/65689527/29278256/1860063.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860372.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//x6JEK2rD0emPpk1N0MxoNuyoVdp.jpg" group-title="AÇÃO",Luta pela Sobrevivência
 http://zzzip.lat:80/movie/65689527/29278256/1859298.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dzyAF9aSPUUurhemrBWKBO1hlma.jpg" group-title="AÇÃO",Luta Pelo Amanhã
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dzyAF9aSPUUurhemrBWKBO1hlma.jpg" group-title="AÇÃO" tvg-description="O Capitão Malcolm Reynalds, um veterano da guerra civil galáctica, agora vive em sua nave, Serenity. Ele coordena uma pequena, mas elétrica equipe. Quando Malcom pega dois novos passageiros: um jovem doutor e sua telepática irmã, as surpresas são maiores do que ele poderia imaginar. A dupla é fugitiva da coalizão dominante do universo e assim Serenity se vê entre a imensa força militar da Aliança, a grande fúria de Reavers e outro perigo a espreita dentro de sua própria nave.",Luta Pelo Amanhã
 http://zzzip.lat:80/movie/65689527/29278256/2420199.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gJbV4A1NNAysDfNbiUo4biapSY0.jpg" group-title="AÇÃO",Luta Por Sobrevivência
 http://zzzip.lat:80/movie/65689527/29278256/1859326.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aZe5gBct2i9JIAUlJNvQ099gpaK.jpg" group-title="AÇÃO",Luta Satanica
 http://zzzip.lat:80/movie/65689527/29278256/1859204.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sJimm75NK0XmCDFG3WCjxkj87M7.jpg" group-title="AÇÃO",Luta Solitária
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sJimm75NK0XmCDFG3WCjxkj87M7.jpg" group-title="AÇÃO" tvg-description="O filme conta a história de um veterano de guerra que entra em conflito e declara guerra com traficantes do bairro!",Luta Solitária
 http://zzzip.lat:80/movie/65689527/29278256/2421546.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kYZmkpiBWL2TuPbbvV5cwa6fdqP.jpg" group-title="AÇÃO",Lutador Misterioso
 http://zzzip.lat:80/movie/65689527/29278256/1860682.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fgn7eFNxaE05jYIaFWoNaLZyfBn.jpg" group-title="AÇÃO",Lutar ou Morrer
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fgn7eFNxaE05jYIaFWoNaLZyfBn.jpg" group-title="AÇÃO" tvg-description="Chen Zhen, um estudante de engenharia chinês em Kyoto, enfrenta os insultos e abusos de seus colegas japoneses por seu amor local, Mitsuko Yamada, filha do diretor. Ele retorna em 1937 para sua terra natal, Shangai, sob o protetorado japonês - na verdade, ocupação militar - depois de ler sobre a morte de seu mestre de kung-fu Hou Ting-An em uma luta contra o campeão japonês Ryuichi Akutagawa.",Lutar ou Morrer
 http://zzzip.lat:80/movie/65689527/29278256/2419347.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4nDgg0DgIuNk1FpyI7jHJyB9Rd8.jpg" group-title="AÇÃO",Machete
 http://zzzip.lat:80/movie/65689527/29278256/1858156.mp4
@@ -1269,7 +1269,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1857773.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858029.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1XDIAYXiN5WDIM5TElF6a5ejU93.jpg" group-title="AÇÃO",Matando Gunther
 http://zzzip.lat:80/movie/65689527/29278256/1860419.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9esPzvETVnmBgXLbUrA1psg9ag1.jpg" group-title="AÇÃO",Matar ou Morrer
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9esPzvETVnmBgXLbUrA1psg9ag1.jpg" group-title="AÇÃO" tvg-description="Para o xerife Will Kane, o dia do seu casamento será marcado não pela emoção, mas pela adrenalina e a perseguição com o perigoso bandido Frank Miller. Miller fugiu atrás de vingança, já que Kane o colocou na prisão. Mas, agora, nem a população local irá ajudá-lo.",Matar ou Morrer
 http://zzzip.lat:80/movie/65689527/29278256/2406411.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oP0RHOC2rghP3To2twStAc5EBmU.jpg" group-title="AÇÃO",Max Payne Retribuicao
 http://zzzip.lat:80/movie/65689527/29278256/1860718.mp4
@@ -1347,7 +1347,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1860473.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858561.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eOboWXZ66o4OlhBPvsIWnaBZ6e.jpg" group-title="AÇÃO",Na Mira do Perigo
 http://zzzip.lat:80/movie/65689527/29278256/1859479.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gyz4sBxx4V6Ja0s8WJ1fSLIdQFx.jpg" group-title="AÇÃO",Na Mira Dos Assassinos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gyz4sBxx4V6Ja0s8WJ1fSLIdQFx.jpg" group-title="AÇÃO" tvg-description="O magnata Max Zorin (Christopher Walken) pretende controlar o mercado de informática. Ele resolve arquitetar um louco plano, no qual milhares de pessoas vão morrer para ficar ainda mais rico. Após retornar da sua viagem na União Soviética com um chip de computador, James Bond (Roger Moore) precisa investigar as indústrias de Zorin e tentar impedir que o vilão realize os seus planos.",Na Mira Dos Assassinos
 http://zzzip.lat:80/movie/65689527/29278256/1877021.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1Pak3gqLpv4JjadaEqnn37Q2XdL.jpg" group-title="AÇÃO",Na Mira dos Mercenários
 http://zzzip.lat:80/movie/65689527/29278256/1858988.mp4
@@ -1365,7 +1365,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1860987.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858262.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4aQLOBLdqrvzjDQIGppj4biMsbR.jpg" group-title="AÇÃO",Nascido para Lutar
 http://zzzip.lat:80/movie/65689527/29278256/2365333.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4i3j5sX9RDj9AywcAEk7SHQPkuO.jpg" group-title="AÇÃO",Nascido para Vencer
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4i3j5sX9RDj9AywcAEk7SHQPkuO.jpg" group-title="AÇÃO" tvg-description="Narra a história do turfe no Brasil, tomando como ponto de partida a trajetória de Jorge Ricardo, maior jóquei brasileiro considerado como o 'Pelé' do turfe. Recordista mundial absoluto com mais de 13.350 vitórias, o atleta de 65 anos continua em atividade até hoje.",Nascido para Vencer
 http://zzzip.lat:80/movie/65689527/29278256/1859714.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wvVfymH7XYLz1Cz3oxfWWkqKz5d.jpg" group-title="AÇÃO",Navio dos Amaldiçoados
 http://zzzip.lat:80/movie/65689527/29278256/1858328.mp4
@@ -1383,7 +1383,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1858982.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859190.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AJhywpVfqlt9qB0avYJl8e3HDP.jpg" group-title="AÇÃO",Nikita: Criada para Matar
 http://zzzip.lat:80/movie/65689527/29278256/1873622.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5jI566mcs4iCYvbBXhJgGZatZGG.jpg" group-title="AÇÃO",Ninja Negro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5jI566mcs4iCYvbBXhJgGZatZGG.jpg" group-title="AÇÃO" tvg-description="Em missão contra narcotraficantes, agentes policiais são assaltados e a mulher de um deles é morta. Louco de raiva, o agente viúvo vai para Hong Kong, onde recebe a ajuda de um mestre em artes marciais para se vingar dos assassinos.",Ninja Negro
 http://zzzip.lat:80/movie/65689527/29278256/2420820.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qJPAmzQ86gr0MEAMyuQYhG54m6Q.jpg" group-title="AÇÃO",No Corredor da Morte
 http://zzzip.lat:80/movie/65689527/29278256/1880151.mp4
@@ -1487,7 +1487,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1859617.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860405.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//txABuWsMwUuhJ0lwkPxQroWsN7Z.jpg" group-title="AÇÃO",O Despertar de Um Assassino -2022
 http://zzzip.lat:80/movie/65689527/29278256/1858996.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5JHPHQxcE1b0W2Spbncq5uJKW7i.jpg" group-title="AÇÃO",O Destruidor
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5JHPHQxcE1b0W2Spbncq5uJKW7i.jpg" group-title="AÇÃO" tvg-description="Para que a rainha Taramis cumpra a promessa de trazer a amada de Conan, Valeria, do mundo dos mortos, o bárbaro terá de cumprir uma perigosa missão que envolve a princesa Jehnna. Mas o que ele desconhece é que Taramis ordenou que, após a missão cumprida, Conan seja morto e a virginal princesa retorne para então ser sacrificada ao deus demônio Dagoth.",O Destruidor
 http://zzzip.lat:80/movie/65689527/29278256/2397835.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//QTM1kdNzoPlu1yGLUYyiKZwSG.jpg" group-title="AÇÃO",O Detonador
 http://zzzip.lat:80/movie/65689527/29278256/2381092.mp4
@@ -1513,9 +1513,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1878344.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874231.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jp6f4UqPmZVyUrJQT83oYYCCAXN.jpg" group-title="AÇÃO",O Forasteiro 2
 http://zzzip.lat:80/movie/65689527/29278256/2337715.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5at1BDsHZ2lcnBZkZQCJhBbAKBz.jpg" group-title="AÇÃO",O Futuro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5at1BDsHZ2lcnBZkZQCJhBbAKBz.jpg" group-title="AÇÃO" tvg-description="Em um futuro próximo, a guerra entre humanos e máquinas foi iniciada. Com a tecnologia a seu dispor, um plano inusitado é arquitetado pelas máquinas ao enviar para o passado um andróide com a missão de matar a mãe daquele que viria a se transformar num líder e seu pior inimigo. Contudo, os humanos também conseguem enviar seu representante para proteger a mulher e tentar garantir o futuro da humanidade.",O Futuro
 http://zzzip.lat:80/movie/65689527/29278256/2387085.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ydLRZlP2YAAnxBf3Hy6GcpXVRck.jpg" group-title="AÇÃO",O Grande Assalto
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ydLRZlP2YAAnxBf3Hy6GcpXVRck.jpg" group-title="AÇÃO" tvg-description="Um dono de clube enfrenta perigos dos cartéis após um assalto que ameaça seus planos de aposentadoria. Enquanto a situação se agrava, um comprador misterioso surge, complicando seu sonho de vender o clube e se aposentar com a namorada.",O Grande Assalto
 http://zzzip.lat:80/movie/65689527/29278256/1860771.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//32u0UK4GeKSkv6T0eAKqQoHDgUt.jpg" group-title="AÇÃO",O Grande Dragao Branco 4 O Capitulo Final
 http://zzzip.lat:80/movie/65689527/29278256/1860714.mp4
@@ -1525,7 +1525,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1860195.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879854.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xKWAZSjfr8dHyewirbR9NMeTz9j.jpg" group-title="AÇÃO",O Grande Tsunami
 http://zzzip.lat:80/movie/65689527/29278256/1858407.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//w2kb6XyPQjG9bSjitoSDgUATVfc.jpg" group-title="AÇÃO",O Guarda Costas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//w2kb6XyPQjG9bSjitoSDgUATVfc.jpg" group-title="AÇÃO" tvg-description="Frank Farmer, um guarda-costas altamente eficiente e caro, é contratado para proteger Rachel Marron, uma grande cantora e atriz que está recebendo cartas anônimas e ameaçadoras. Frank é um ex-agente do Serviço Secreto que ainda não se perdoou do sentimento de culpa em relação à sua inabilidade de proteger o presidente Reagan, que quase foi assassinado por John Hinckley. Frank e Rachel se apaixonam, mas ele não deixa este amor evoluir, pois quando estão juntos Rachel fica vulnerável. Paralelamente, novos atentados acontecem.",O Guarda Costas
 http://zzzip.lat:80/movie/65689527/29278256/2424823.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gwgEZV7WisBafE7PP6h5eEhM5in.jpg" group-title="AÇÃO",O Guarda Costas 1
 http://zzzip.lat:80/movie/65689527/29278256/1859071.mp4
@@ -1551,7 +1551,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1859074.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860946.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jILHhjChpQgKwMMPxKEhK1YzDnx.jpg" group-title="AÇÃO",O Homem Sem Medo
 http://zzzip.lat:80/movie/65689527/29278256/1877536.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AoUVvVDnOzhkE3xZD9kv6HDrrf2.jpg" group-title="AÇÃO",O infiltrado
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AoUVvVDnOzhkE3xZD9kv6HDrrf2.jpg" group-title="AÇÃO" tvg-description="Ivan é um ex-soldado que aceita uma perigosa missão na Síria para resgatar seu antigo comandante, capturado pelo Estado Islâmico. Os dois precisam pensar em uma maneira de fugir do país, enquanto são perseguidos pelos terroristas mais impiedosos do planeta.",O infiltrado
 http://zzzip.lat:80/movie/65689527/29278256/2412873.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qql5LcwpfooxQFk8RKimSduHUsP.jpg" group-title="AÇÃO",O Infiltrado ' tvg-logo='https://image.tmdb.org/t/p/w500//qql5LcwpfooxQFk8RKimSduHUsP.jpg' group-title='AÇÃO',Karim, O Infiltrado
 http://zzzip.lat:80/movie/65689527/29278256/1858401.mp4
@@ -1567,9 +1567,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1858219.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858147.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//d9O2dIxU1X8Qc8s8kf9RFiiDMMB.jpg" group-title="AÇÃO",O Jogo do Disfarce
 http://zzzip.lat:80/movie/65689527/29278256/1858524.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dVySxFxeaUvT6COQ4Rx7znwh9C4.jpg" group-title="AÇÃO",O Justiceiro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dVySxFxeaUvT6COQ4Rx7znwh9C4.jpg" group-title="AÇÃO" tvg-description="Após ter sua esposa e filho assassinados, Frank Castle decidiu por dedicar sua vida a eliminar o crime das ruas da cidade em que vive. Para tanto, Castle não apenas persegue os bandidos como também os elimina, usando sua experiência como agente secreto do FBI. Seu novo alvo é Howard Saint, um homem ligado ao submundo do crime que decide se vingar da sociedade após ter seu filho morto.",O Justiceiro
 http://zzzip.lat:80/movie/65689527/29278256/2419359.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ymYOIoWu4bfHmU6XYInvpMDAevw.jpg" group-title="AÇÃO",O Justiceiro
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ymYOIoWu4bfHmU6XYInvpMDAevw.jpg" group-title="AÇÃO" tvg-description="Após ter sua esposa e filho assassinados, Frank Castle decidiu por dedicar sua vida a eliminar o crime das ruas da cidade em que vive. Para tanto, Castle não apenas persegue os bandidos como também os elimina, usando sua experiência como agente secreto do FBI. Seu novo alvo é Howard Saint, um homem ligado ao submundo do crime que decide se vingar da sociedade após ter seu filho morto.",O Justiceiro
 http://zzzip.lat:80/movie/65689527/29278256/2335191.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fhU40W8ryuDAPKTbUgxIwOCKJbZ.jpg" group-title="AÇÃO",O Legado
 http://zzzip.lat:80/movie/65689527/29278256/1859376.mp4
@@ -1591,7 +1591,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1860095.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860757.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qL8CO0vq3cpmqj4IjSGivBMByIb.jpg" group-title="AÇÃO",O Negociador
 http://zzzip.lat:80/movie/65689527/29278256/1860567.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lhTFpwp18qeCktHGhKFfSszkCuL.jpg" group-title="AÇÃO",O Ninja do Deserto
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lhTFpwp18qeCktHGhKFfSszkCuL.jpg" group-title="AÇÃO" tvg-description="Ex-campeão de kick boxing se torna ajudante do Xerife em uma região desértica. Quando um violento chefe do crime começa a perturbar e ameaçar duas pessoas inocentes no local, ele tentará usar todas as suas forças para que o criminoso pague por seus erros.",O Ninja do Deserto
 http://zzzip.lat:80/movie/65689527/29278256/2420182.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7KQb1DLRrPV14wbntZ5bWzCUItr.jpg" group-title="AÇÃO",O Nome Dele e OG
 http://zzzip.lat:80/movie/65689527/29278256/1859107.mp4
@@ -1629,7 +1629,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1878265.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877658.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tHA2wltMBWuaTzOzSf7P2bzhmIy.jpg" group-title="AÇÃO",O Rei dos Assassinos
 http://zzzip.lat:80/movie/65689527/29278256/1858140.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tkYIt0hYhDP5J1UhMPRlpwyBm46.jpg" group-title="AÇÃO",O Resgate
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tkYIt0hYhDP5J1UhMPRlpwyBm46.jpg" group-title="AÇÃO" tvg-description="Cinquenta e sete anos após escapar da 'Nostromo', a tenente Ripley é encontrada a flutuar, perdida no espaço, ainda adormecida. De volta ao nosso planeta, ela conta tudo o que lhe aconteceu, mas ninguém acredita realmente nela, ou lhe parece dar crédito, até que uma colônia de humanos, criada no planeta onde ela encontrou o primeiro Alienígena, deixa de emitir comunicações subitamente. Ela então é convocada para auxiliar uma expedição militar ao local, sendo a única aparentemente consciente de que o pesadelo está longe do fim.",O Resgate
 http://zzzip.lat:80/movie/65689527/29278256/1860854.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//r3eg88OcnLcCihQdaW3IAOlui4F.jpg" group-title="AÇÃO",O Retorno de Davy Crockett
 http://zzzip.lat:80/movie/65689527/29278256/2383763.mp4
@@ -1669,7 +1669,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2365337.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859588.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2bhKQFCyQzbjYNSome3OUrpZHum.jpg" group-title="AÇÃO",O Templo de Shaolin: Os Herdeiros de Shaolin
 http://zzzip.lat:80/movie/65689527/29278256/2386665.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5NwhAvXqaVDacl3fvXlfsYXt8Dw.jpg" group-title="AÇÃO",O Templo do Dragão
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5NwhAvXqaVDacl3fvXlfsYXt8Dw.jpg" group-title="AÇÃO" tvg-description="Um meteoro cai na Terra libertando cinco espíritos, que ensinam a Jackie o 'Kung Fu Espiritual', também conhecido como 'Estilo dos Cinco Punhos'. Jackie é um órfão criado por um grande mestre das artes marciais, que recebe sua prova de fogo quando o Templo Shaolin é atacado e roubado. Chan usa então essa 'técnica do outro mundo' para recuperar o manual sobre o 'Estilo dos Sete Punhos' um dos mais mortais, que desapareceu misteriosamente. Caso consiga pôr em prática tudo o que aprendeu, Jackie se tornaria assim um grande mestre.",O Templo do Dragão
 http://zzzip.lat:80/movie/65689527/29278256/2421564.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8NueL7FxycgLMd9krpQenDUQvU4.jpg" group-title="AÇÃO",O Trampo
 http://zzzip.lat:80/movie/65689527/29278256/1861054.mp4
@@ -1763,9 +1763,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2386976.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2054325.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//o1KfmIKXZb3zXYWFKWt31G3w8DI.jpg" group-title="AÇÃO",Os Opostos Sempre Se Atraem
 http://zzzip.lat:80/movie/65689527/29278256/1859476.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qgxpjJieJFeB652qBOUrybJRQiZ.jpg" group-title="AÇÃO",Os Renegados
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qgxpjJieJFeB652qBOUrybJRQiZ.jpg" group-title="AÇÃO" tvg-description="Depois de ser recrutado por um grupo de ladrões não convencionais, o renomado criminoso Richard Pace se vê envolvido em um elaborado assalto a ouro, que promete ter implicações de longo alcance em sua vida e na vida de inúmeras outras pessoas.",Os Renegados
 http://zzzip.lat:80/movie/65689527/29278256/2411106.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vrYpppKn5UimPMwsuL8cM2aoFXL.jpg" group-title="AÇÃO",Os Renegados
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vrYpppKn5UimPMwsuL8cM2aoFXL.jpg" group-title="AÇÃO" tvg-description="Depois de ser recrutado por um grupo de ladrões não convencionais, o renomado criminoso Richard Pace se vê envolvido em um elaborado assalto a ouro, que promete ter implicações de longo alcance em sua vida e na vida de inúmeras outras pessoas.",Os Renegados
 http://zzzip.lat:80/movie/65689527/29278256/1859507.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3rgP74AFvUT0jiBTfH8CKirGGzS.jpg" group-title="AÇÃO",Os Selvagens
 http://zzzip.lat:80/movie/65689527/29278256/1859100.mp4
@@ -1779,7 +1779,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1857805.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860943.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1jVlr869bV5ulcrJzqNlJs5KTMx.jpg" group-title="AÇÃO",Pacto de Redenção
 http://zzzip.lat:80/movie/65689527/29278256/1877671.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vfEG79SQIg3p6B8rBLVeIo2BBhb.jpg" group-title="AÇÃO",Pacto de Sangue
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vfEG79SQIg3p6B8rBLVeIo2BBhb.jpg" group-title="AÇÃO" tvg-description="Um agente de seguros encontra a atraente (e casada) Phyllis quando vai efetuar um negócio e ambos logo se apaixonam. Phyllis o convence a efetuar um plano para assassinar seu marido após fazer um seguro de vida para ele. O objetivo? Ficar com o dinheiro do seguro. Mas nem tudo dá certo na execução do plano.",Pacto de Sangue
 http://zzzip.lat:80/movie/65689527/29278256/1876780.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1qezEuwiVS4Q5YSFcCDI4BjSRM0.jpg" group-title="AÇÃO",Pandora
 http://zzzip.lat:80/movie/65689527/29278256/2381090.mp4
@@ -1859,7 +1859,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1858623.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860753.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5fLyxYUmERnEqKYBTdOuQ3uaLID.jpg" group-title="AÇÃO",Praga Zumbi: Invasão Americana
 http://zzzip.lat:80/movie/65689527/29278256/1859482.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tqrOHGWLPB47FWO32gYQnjRMF9t.jpg" group-title="AÇÃO",Predadores
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tqrOHGWLPB47FWO32gYQnjRMF9t.jpg" group-title="AÇÃO" tvg-description="Em um planeta misterioso, um mercenário e um grupo de assassinos a sangue a frio agora são presas. Uma nova raça de alienígenas persegue os humanos pela floresta densa e o grupo precisa se unir se não quiser virar troféu dos caçadores intergalácticos.",Predadores
 http://zzzip.lat:80/movie/65689527/29278256/1859237.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zjy40Ia8RusC6tKxOSkx32071oi.jpg" group-title="AÇÃO",Predadores Assassinos
 http://zzzip.lat:80/movie/65689527/29278256/1859934.mp4
@@ -1923,7 +1923,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1859612.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860276.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dPpGc8M4aEXUcXNQf4tFgxYw0yi.jpg" group-title="AÇÃO",Recrutas da Pesada
 http://zzzip.lat:80/movie/65689527/29278256/2387278.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qXdHumJpMh8p7r0urhzfZyq44An.jpg" group-title="AÇÃO",Rede de Intrigas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qXdHumJpMh8p7r0urhzfZyq44An.jpg" group-title="AÇÃO" tvg-description="Um locutor de noticiário de uma rede de televisão americana é demitido em razão da baixa audiência do programa. Ele então anuncia que irá cometer suicídio no ar. Por esta razão, os índices de audiência do programa voltam a crescer, ele passa a ser conhecido como o Profeta Louco, e é readmitido. Mas seu comportamento insano faz com que os responsáveis pela sua ascensão decidam detê-lo.",Rede de Intrigas
 http://zzzip.lat:80/movie/65689527/29278256/2413663.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wIUBj0wIcTsqcFsxGFUdx6e5Lhp.jpg" group-title="AÇÃO",Rede de Mentiras
 http://zzzip.lat:80/movie/65689527/29278256/1874040.mp4
@@ -2049,11 +2049,11 @@ http://zzzip.lat:80/movie/65689527/29278256/1858927.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880355.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k2c5I6tYPLpZA1CT7uTsSw3w7hS.jpg" group-title="AÇÃO",Segurando As Pontas
 http://zzzip.lat:80/movie/65689527/29278256/1859810.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jlQW7qPp9j6yGqiIEcB3uNYbjys.jpg" group-title="AÇÃO",Segurança em Risco
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jlQW7qPp9j6yGqiIEcB3uNYbjys.jpg" group-title="AÇÃO" tvg-description="Um ex-militar está desempregado e disposto a aceitar qualquer trabalho. Ele consegue o cargo de segurança de shopping. Na primeira noite de emprego, ele ajuda uma garota que aparece desesperada na porta. Não demora para o lugar ser invadido por um grupo de mercenários que enfrenta o segurança para tentar matar a menina.",Segurança em Risco
 http://zzzip.lat:80/movie/65689527/29278256/2398346.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uPrMoy75cIBQSnIX947CakeZ6Nx.jpg" group-title="AÇÃO",Sem Culpa
 http://zzzip.lat:80/movie/65689527/29278256/1871617.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5isHYEcUY0nE90uMhkGrs1nnal.jpg" group-title="AÇÃO",Sem Limite para Vingar
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5isHYEcUY0nE90uMhkGrs1nnal.jpg" group-title="AÇÃO" tvg-description="Por sete anos em que esteve preso, o psicopar e assassino Earl Blake investigou cada palmo da vida de Nick Styles, o policial responsável por colocá-lo na cadeia. Agora, após forjar sua própria morte e escapar da penitenciária, ele está pronto para executar sua vingança. Sua intenção não é matar Styles, mas algo muito pior. Passo a passo, ele começa a destruir sua reputação junto à corporação, ao público e à sua família, deixando-lha apenas uma saída, voltar às ruas para um duelo do qual apenas um deles poderá sobreviver.",Sem Limite para Vingar
 http://zzzip.lat:80/movie/65689527/29278256/2420208.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iVfTyl5FV6GTFNVM8rmsecpRkX8.jpg" group-title="AÇÃO",Sem Misericórdia
 http://zzzip.lat:80/movie/65689527/29278256/1873552.mp4
@@ -2215,7 +2215,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1860494.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860884.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8bpW6da6cYTlKDTGJSJVqIkv5Zc.jpg" group-title="AÇÃO",The White Storm 2 Drug Lords
 http://zzzip.lat:80/movie/65689527/29278256/1871666.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dhdT4JIqC2kExGPMmLcicAMthtJ.jpg" group-title="AÇÃO",Thunderbolt: Ação Sobre Rodas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dhdT4JIqC2kExGPMmLcicAMthtJ.jpg" group-title="AÇÃO" tvg-description="Foh, é um competente mecânico de carros de corrida. Seus problemas começam quando, em um 'racha' na estrada, ele persegue e ajuda a prender um perigoso criminoso procurado pela Interpol. Furioso, o sujeito promete vingança e após sequestrar a irmã do mecânico, força-o a ir até o Japão e participar de uma perigosa corrida.",Thunderbolt: Ação Sobre Rodas
 http://zzzip.lat:80/movie/65689527/29278256/2419343.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5Cdi9MFxEGsfphvDxV4TyY4znP6.jpg" group-title="AÇÃO",Thunivu
 http://zzzip.lat:80/movie/65689527/29278256/1858954.mp4
@@ -2229,7 +2229,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1860157.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859058.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nmTztGsJIToPkdWbvTgQ4EY6SrR.jpg" group-title="AÇÃO",Tokyo Ghoul
 http://zzzip.lat:80/movie/65689527/29278256/1873477.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2psanhsRyBxZOlg9zg9uE54M32w.jpg" group-title="AÇÃO",Tom Horn
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2psanhsRyBxZOlg9zg9uE54M32w.jpg" group-title="AÇÃO" tvg-description="Um famoso ex batedor do exército é contratado por fazendeiros para caçar ladrões, mas se vê sendo julgado pelo assassinato de um menino quando estava realizando o seu trabalho muito bem. Tom descobre que as habilidades simples que ele domina não são de nenhuma ajuda para lidar com as ambições de fazendeiros e funcionários corruptos e nem com a marcha do progresso sobre ele e o velho oeste.",Tom Horn
 http://zzzip.lat:80/movie/65689527/29278256/2421557.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dDrMtnVgtDeecIgNchb9F8JcO5w.jpg" group-title="AÇÃO",Top Gun Ases indomaveis
 http://zzzip.lat:80/movie/65689527/29278256/1860238.mp4
@@ -2403,7 +2403,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1860110.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860027.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xl19he5lcrfbh4m99zx8WAtj1nT.jpg" group-title="AÇÃO",Uma Aula de Coragem
 http://zzzip.lat:80/movie/65689527/29278256/1858793.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9JGsiUlDcopSuCcd1CCaKSyQaeB.jpg" group-title="AÇÃO",Uma Cilada Implacável
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9JGsiUlDcopSuCcd1CCaKSyQaeB.jpg" group-title="AÇÃO" tvg-description="Assassina da CIA é escalada para liqüidar antigo agente. Ela entra de corpo e alma na missão até descobrir que Mars, o homem que deve matar, é o pai que não vê desde o nascimento. Traída pela agência, ela e o pai se unem em busca de vingança.",Uma Cilada Implacável
 http://zzzip.lat:80/movie/65689527/29278256/2420187.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gZ3K1xXE4QnlEKnhWXFHTFVkKWc.jpg" group-title="AÇÃO",Uma Corrida Pela Vida
 http://zzzip.lat:80/movie/65689527/29278256/1859240.mp4

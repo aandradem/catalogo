@@ -1,9 +1,9 @@
 #EXTM3U x-tvg-url="" playlist-name="Filmes - VARIADOS"
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iPAxvdwQ9ZncL3iA6oCCgtPNMpH.jpg" group-title="VARIADOS",#UberXTáxis
 http://zzzip.lat:80/movie/65689527/29278256/2386979.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ajq1v9WGh53YMIF3hRKgEdfYIjz.jpg" group-title="VARIADOS",02
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ajq1v9WGh53YMIF3hRKgEdfYIjz.jpg" group-title="VARIADOS" tvg-description="Os Digiescolhidos estão prontos para mais uma história inesquecível! Agora, eles precisam descobrir quem é e como ajudar um misterioso jovem, que afirma ser o primeiro humano a fazer parceria com um Digimon.",02
 http://zzzip.lat:80/movie/65689527/29278256/2415217.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m9pKorM8eJuK6dBfveQ44eyGPvY.jpg" group-title="VARIADOS",18
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m9pKorM8eJuK6dBfveQ44eyGPvY.jpg" group-title="VARIADOS" tvg-description="Crescer não é nada fácil para alguns, como para Nadine (Hailee Steinfeld), uma estudante que está enfrentando uma difícil situação desde que sua melhor amiga, Krista (Haley Lu Richardson), está namorando com o seu irmão mais velho, Darian (Blake Jenner). Nadine se sente mais sozinha do que nunca, ao menos até começar uma amizade com um jovem atencioso (Hayden Szeto).",18
 http://zzzip.lat:80/movie/65689527/29278256/2403252.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yWen5FVTUMCfCKWSqZW74KBGZSX.jpg" group-title="VARIADOS",1985 ' tvg-logo='https://image.tmdb.org/t/p/w500//yWen5FVTUMCfCKWSqZW74KBGZSX.jpg' group-title='VARIADOS',Argentina, 1985
 http://zzzip.lat:80/movie/65689527/29278256/2386668.mp4
@@ -23,7 +23,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387116.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891697.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS",A Good Person - 0
 http://zzzip.lat:80/movie/65689527/29278256/2387818.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iU21ibI24tpl1spmMYDlM72zELv.jpg" group-title="VARIADOS",A Maldição de Medeia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iU21ibI24tpl1spmMYDlM72zELv.jpg" group-title="VARIADOS" tvg-description="Liza, uma mãe divorciada com duas crianças para criar, conhece uma misteriosa mulher que diz que sua família é amaldiçoada e seus dois filhos corre um grande perigo. Liza se recusa a acreditar na mulher, mas após ser atormentada por estranhas visões, começa a buscar uma maneira de salvar a vida dos garotos.",A Maldição de Medeia
 http://zzzip.lat:80/movie/65689527/29278256/2410333.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uA3eRmpO2UEh9TKdAdtTKy7tNh3.jpg" group-title="VARIADOS",A Mentira
 http://zzzip.lat:80/movie/65689527/29278256/2386715.mp4
@@ -65,13 +65,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1891515.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891532.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3l8WLZjetMhes6PELEZxwHsK2fj.jpg" group-title="VARIADOS",As Pegadas de Jesus em Roma
 http://zzzip.lat:80/movie/65689527/29278256/2387131.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//x2SIYFs5IOmH8MowoMrD8u4XL4t.jpg" group-title="VARIADOS",As Três
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//x2SIYFs5IOmH8MowoMrD8u4XL4t.jpg" group-title="VARIADOS" tvg-description="As Três Irmãs, uma das produções mais famosas da Sovremennik, é encenada em um palco giratório, representando o carrossel emocional de que os personagens não conseguem escapar, mas também o paradoxo da obra de Tchekhov sobre pessoas presas nas próprias tragédias, mas que ainda querem mudar o mundo. O famoso drama de Tchekhov centra-se na família Prozorova e nas três irmãs: Olga, Maria e Irina, que sonham em sair de casa e mudar-se para Moscou. No entanto, quando a esposa de seu irmão começa a controlar a casa, as irmãs veem seu sonho acabar.",As Três
 http://zzzip.lat:80/movie/65689527/29278256/2404812.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS",Assassino Em Série - 0
 http://zzzip.lat:80/movie/65689527/29278256/2387188.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iXuPnVbI96LZbZfQj40xg8Z8etv.jpg" group-title="VARIADOS",Atomica
 http://zzzip.lat:80/movie/65689527/29278256/1891747.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uXqNVqLNBxO2qUxeofpzHnnB7KU.jpg" group-title="VARIADOS",Babilonia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uXqNVqLNBxO2qUxeofpzHnnB7KU.jpg" group-title="VARIADOS" tvg-description="Durante a era de ouro de Hollywood, em Los Angeles da década de 1920, um jovem latino está determinado a conseguir uma carreira enquanto o cinema entra em fase de transição dos filmes mudos para produções com falas.",Babilonia
 http://zzzip.lat:80/movie/65689527/29278256/2399203.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//y3xfgK7jtReOecx8b3VVR80C8Fr.jpg" group-title="VARIADOS",Balança mas não Cai
 http://zzzip.lat:80/movie/65689527/29278256/1891529.mp4
@@ -79,7 +79,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891529.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385233.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rVp3wMAxbFptf0HgIPUnzROAbQK.jpg" group-title="VARIADOS",Bita e as Brincadeiras
 http://zzzip.lat:80/movie/65689527/29278256/1891676.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3fzwTFTqmabNtiKn00UlyUfaSYD.jpg" group-title="VARIADOS",Bloco dos Corações Valentes
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3fzwTFTqmabNtiKn00UlyUfaSYD.jpg" group-title="VARIADOS" tvg-description="Em sua última noite, Mocinha recebe amigos para um jantar que vira celebração da vida e do amor, reafirmando os laços profundos entre quatro idosos.",Bloco dos Corações Valentes
 http://zzzip.lat:80/movie/65689527/29278256/2402471.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//omnH1Vu2CtSZKznSA18WFJBObDx.jpg" group-title="VARIADOS",Bon Jovi Live at Rock In Rio - 0
 http://zzzip.lat:80/movie/65689527/29278256/1891687.mp4
@@ -93,7 +93,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891729.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891722.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7lWS0UPWNcFDxjRzyZDqyHps9L1.jpg" group-title="VARIADOS",Calígula: O Corte Final
 http://zzzip.lat:80/movie/65689527/29278256/1891594.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vNyGsCqjmRUqE1Jiy7qdbJ6dTFZ.jpg" group-title="VARIADOS",Casa de Praia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vNyGsCqjmRUqE1Jiy7qdbJ6dTFZ.jpg" group-title="VARIADOS" tvg-description="Brasília é um deserto. O calor, o ócio e a melancolia, próprios de sua juventude, tomam conta da cidade vazia. Mazé acorda num lugar estranho em um futuro que poderia ser amanhã ou um dia que poderia nunca ter existido. Ela é convidada a ir à praia. E vai.",Casa de Praia
 http://zzzip.lat:80/movie/65689527/29278256/2403253.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uaUSlWrDA2G4cj6L4qqlgFOMh95.jpg" group-title="VARIADOS",Causa e Efeito
 http://zzzip.lat:80/movie/65689527/29278256/1891499.mp4
@@ -155,13 +155,13 @@ http://zzzip.lat:80/movie/65689527/29278256/2387070.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387312.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cVaQVKLgcinQphGGVKPBMfDypvA.jpg" group-title="VARIADOS",Ela Está Aqui
 http://zzzip.lat:80/movie/65689527/29278256/2387997.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oJMlwUJi0kMnqiagOhRTjq5H5np.jpg" group-title="VARIADOS",Em Orbita
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oJMlwUJi0kMnqiagOhRTjq5H5np.jpg" group-title="VARIADOS" tvg-description="Com Gabi Lopes e Victor Salomão, dois desconhecidos se encontram à beira do fim e, juntos, descobrem novos sentidos para continuar.",Em Orbita
 http://zzzip.lat:80/movie/65689527/29278256/2408791.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS",Embarque
 http://zzzip.lat:80/movie/65689527/29278256/2386712.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rdFOVAlGrS3Fz3X77DedH6OvXRh.jpg" group-title="VARIADOS",Encanto Quebrado - 0
 http://zzzip.lat:80/movie/65689527/29278256/2342421.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS",Encruzilhada
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS" tvg-description="Eugene Martone é um jovem e talentoso guitarrista que está buscando uma canção de sucesso para alcançar o estrelato. Ele pede ajuda a Willie Brown, um veterano músico de blues, e o segue até sua cidade de origem. Aprendendo a arte do blues, o jovem não sabe que está a caminho de uma encruzilhada.",Encruzilhada
 http://zzzip.lat:80/movie/65689527/29278256/2411107.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qwihkmUuQcS0lfKDsBMvLl32NfE.jpg" group-title="VARIADOS",Ensinando Como Apreciar Vinhos
 http://zzzip.lat:80/movie/65689527/29278256/1891570.mp4
@@ -199,9 +199,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2388052.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386739.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/csw7g2zOUeCsqIqO7Qf7nxnQMjk.jpg" group-title="VARIADOS",God Complex - O Complexo Industrial da Censura
 http://zzzip.lat:80/movie/65689527/29278256/1891553.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//itYeSYr7duV6FGB9GRyBfWh0baQ.jpg" group-title="VARIADOS",Gorete Canivete
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//itYeSYr7duV6FGB9GRyBfWh0baQ.jpg" group-title="VARIADOS" tvg-description="Personagem folclórico e popular das festas juninas em Teresina, Gorete Canivete convive com o conflito entre o Ele e o Ela no mercado popular em que trabalha. Preto, pobre e semianalfabeto, Gregorio ou Gorete, tem 59 anos, e reflete sobre preconceito e felicidade, enquanto se prepara para comemorar aniversário entre os colegas de trabalho, que o acolhem independente do seu gênero.",Gorete Canivete
 http://zzzip.lat:80/movie/65689527/29278256/2402473.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rIgOQzBdrJaLNAZMrBMqKTuUQhy.jpg" group-title="VARIADOS",Greenfield
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rIgOQzBdrJaLNAZMrBMqKTuUQhy.jpg" group-title="VARIADOS" tvg-description="James vai à pequena cidade de Greenfield para tentar reconquistar sua ex-namorada Kelly, mas seus planos logo vão por água abaixo quando o irmão dela o envolve em um segredo perigoso.",Greenfield
 http://zzzip.lat:80/movie/65689527/29278256/2424845.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fV8aL9KDdpiiggy9F32H4qyaH2c.jpg" group-title="VARIADOS",Guerra 2
 http://zzzip.lat:80/movie/65689527/29278256/2387600.mp4
@@ -231,7 +231,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891587.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2426630.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7MsOvQUrU1BWx3ftv3QSawYdrNm.jpg" group-title="VARIADOS",Largou as Botas e Mergulhou no Céu
 http://zzzip.lat:80/movie/65689527/29278256/2381113.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6G0WSgDmtO4U1Z65AGmUuupMysJ.jpg" group-title="VARIADOS",Lavanda
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6G0WSgDmtO4U1Z65AGmUuupMysJ.jpg" group-title="VARIADOS" tvg-description="Quando Jane, uma fotógrafa, sofre de perda de memória depois de um traumático acidente de carro, estranhas pistas expostas em suas fotos sugerem que ela pode ser a responsável pela morte da família que ela nunca soube que teve.",Lavanda
 http://zzzip.lat:80/movie/65689527/29278256/2404807.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6sqTcC2LmQfAQJhXQ679uSuCXPC.jpg" group-title="VARIADOS",Lethal Warning: The Killing of Luai Kahil and Amir a-Nimrah
 http://zzzip.lat:80/movie/65689527/29278256/2381111.mp4
@@ -253,7 +253,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387192.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891486.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eyzGLEujmThUHpkGuxn6dFAcMMg.jpg" group-title="VARIADOS",Meet Cute
 http://zzzip.lat:80/movie/65689527/29278256/2387091.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eukH7fjSh4kgRok9g7k4qkHs7Jf.jpg" group-title="VARIADOS",Menino de Areia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eukH7fjSh4kgRok9g7k4qkHs7Jf.jpg" group-title="VARIADOS" tvg-description="Natan, um homem marcado pelo desaparecimento de seu pai, encontra uma foto perdida de um dia apagado de sua memória. O contato com o passado provoca um conflito de identidade e o nascimento do seu Duplo, um monstro que encarna tudo o que ele nega em si mesmo.",Menino de Areia
 http://zzzip.lat:80/movie/65689527/29278256/2404808.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zU0mK6kxgUXE79SRyCp7fKswRYS.jpg" group-title="VARIADOS",Meu Coração é um Pouco Mais Vazio na Cheia
 http://zzzip.lat:80/movie/65689527/29278256/2334428.mp4
@@ -261,7 +261,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2334428.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891756.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oRJCSjL685J9lnJsTXA6dGdAj4v.jpg" group-title="VARIADOS",Miss Dora
 http://zzzip.lat:80/movie/65689527/29278256/2387472.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dYjmvzXmOcDLwv5crK6LG6NYYt2.jpg" group-title="VARIADOS",Moonfall
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dYjmvzXmOcDLwv5crK6LG6NYYt2.jpg" group-title="VARIADOS" tvg-description="Poucas semanas antes do impacto e com a humanidade à beira da aniquilação, a ex-astronauta da NASA Jo Fowler está convencida de que tem a resposta para salvar o planeta, mas apenas um colega do passado, o astronauta Brian Harper, e o teorista K.C. Houseman, acreditam nela. Os improváveis heróis correm contra o tempo para montar uma missão ao espaço, mas lá descobrem que a Lua não é o que parece.",Moonfall
 http://zzzip.lat:80/movie/65689527/29278256/2415218.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aYTpRNGtPLmOzR7K4kEddGfgvno.jpg" group-title="VARIADOS",Morning Glory
 http://zzzip.lat:80/movie/65689527/29278256/2365416.mp4
@@ -289,11 +289,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2387231.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891556.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5laTANyEApcIFj3xeP0tcwYyb00.jpg" group-title="VARIADOS",Noe - Uma Adaptacao da Novela Genesis
 http://zzzip.lat:80/movie/65689527/29278256/1891744.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eU4JfmShoyFj4qzoD20nS8hcAbz.jpg" group-title="VARIADOS",Não me Mande Flores
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eU4JfmShoyFj4qzoD20nS8hcAbz.jpg" group-title="VARIADOS" tvg-description="Rosa convive com a velhice e a saudade de sua juventude, passando por seus dias com a tranquilidade de limpar a casa e relembrar momentos. Mas o peso de estar sozinha a faz visualizar sua solidão.",Não me Mande Flores
 http://zzzip.lat:80/movie/65689527/29278256/2404810.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bzVg6sHx84Lrx8YmmS5JHhhie2z.jpg" group-title="VARIADOS",O Acre Existe
 http://zzzip.lat:80/movie/65689527/29278256/1891492.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rfUzUhSto3NwAg9iYnmr9iJUTPp.jpg" group-title="VARIADOS",O ARREBATAMENTO
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rfUzUhSto3NwAg9iYnmr9iJUTPp.jpg" group-title="VARIADOS" tvg-description="O filme O Arrebatamento é o primeiro da triologia escatologica da norte-americana DRC Produções, aqui no Brasil ele toda a triologia é distribuida pela COMEV, veja a ficha técnica do filme:  Sinopse:Michael enfrenta muitas barreiras para sustentar sua fé em uma época em que a incredulidade evidencia os sinais apocalípticos da Bíblia. Sua esposa se sente traída por sua dedicação à sua fé. Sua sogra acha que ele perdeu a razão. Através de visões e uma experiência íntima com Deus, ele fala a todos sobre o arrebatamento mas a dificuldade que o incrédulo tem de enxergar a realidade também é um cumprimento profético.",O ARREBATAMENTO
 http://zzzip.lat:80/movie/65689527/29278256/2418486.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS",O Bloqueio
 http://zzzip.lat:80/movie/65689527/29278256/2417902.mp4
@@ -301,7 +301,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2417902.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891694.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//g0dzrgcxVA9mpSQnfJ9yPAYUDu6.jpg" group-title="VARIADOS",O Coiote
 http://zzzip.lat:80/movie/65689527/29278256/1891664.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ttqrFUQvUC5om92ks7lQ9vnGEE0.jpg" group-title="VARIADOS",O Corpo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ttqrFUQvUC5om92ks7lQ9vnGEE0.jpg" group-title="VARIADOS" tvg-description="Um menino encontra um corpo na mata. Todos os olhares se voltam para o corpo.",O Corpo
 http://zzzip.lat:80/movie/65689527/29278256/2408784.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uHaTS3VTWfqL7dmnA8M1CkpILKz.jpg" group-title="VARIADOS",O Estigma
 http://zzzip.lat:80/movie/65689527/29278256/1891423.mp4
@@ -309,13 +309,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1891423.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891628.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS",O Garoto Perdido - 0
 http://zzzip.lat:80/movie/65689527/29278256/2387592.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2JWORChwVRZbvfji4cuTZk1XTDd.jpg" group-title="VARIADOS",O Garoto que Hackeou o Twitter
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2JWORChwVRZbvfji4cuTZk1XTDd.jpg" group-title="VARIADOS" tvg-description="Elon Musk, Bill Gates, Kanye West, Joe Biden, Barack Obama e outros estavam sendo hackeados. Quem conseguiu enganar o Twitter? Um garoto de 17 anos de Tampa.",O Garoto que Hackeou o Twitter
 http://zzzip.lat:80/movie/65689527/29278256/1891537.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS",O Grande Livro Mágico - 0' tvg-logo='https://image.tmdb.org/t/p/w500/' group-title='VARIADOS',Primum, O Grande Livro Mágico - 0
 http://zzzip.lat:80/movie/65689527/29278256/2387376.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ySGsyqiQkfQOkCue37rIY92nhkU.jpg" group-title="VARIADOS",O Homem Cordial
 http://zzzip.lat:80/movie/65689527/29278256/1891671.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9KKs4RYT2DNrY22jZgjcbdSsXgf.jpg" group-title="VARIADOS",O Marido Virgem
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9KKs4RYT2DNrY22jZgjcbdSsXgf.jpg" group-title="VARIADOS" tvg-description="Joel e Márcia são namorados. Ele tenta transar com ela antes do casamento, mas ela não aceita. Ela quer se casar de véu e grinalda. Ele faz novas tentativas, mas sempre em vão. Finalmente se casam e na hora da lua-de-mel, ele fica impotente.",O Marido Virgem
 http://zzzip.lat:80/movie/65689527/29278256/2424831.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vRRKMARH3G271kQjg8Boi7GVWfG.jpg" group-title="VARIADOS",O Menino de Ouro
 http://zzzip.lat:80/movie/65689527/29278256/2386625.mp4
@@ -325,11 +325,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2393638.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891504.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3P3K3FHuZEIJspXGmo9DEPnsXYI.jpg" group-title="VARIADOS",O Pai da Rainha de Angola
 http://zzzip.lat:80/movie/65689527/29278256/2387872.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8a1x1G5Z4h7ytAGHcxgzND8wI3n.jpg" group-title="VARIADOS",O Que Fica
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8a1x1G5Z4h7ytAGHcxgzND8wI3n.jpg" group-title="VARIADOS" tvg-description="Vera e Ligia se amaram em tempos conturbados durante a juventude e trocavam afetos por meio de cartas de amor entre os livros da biblioteca universitária. Anos mais tarde, Vera revisita esse amor em uma última carta para Lígia.",O Que Fica
 http://zzzip.lat:80/movie/65689527/29278256/2407230.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//p6iZU9PHvUmDTBc8Ov9iNJd2Wnh.jpg" group-title="VARIADOS",O Que Veio do Décimo Andar
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//p6iZU9PHvUmDTBc8Ov9iNJd2Wnh.jpg" group-title="VARIADOS" tvg-description="William, um ator e escritor fracassado, tenta criar sua obra-prima no décimo andar de um prédio, rodeado por garrafas e fumaça, enquanto confronta seu passado com a enigmática Alice.",O Que Veio do Décimo Andar
 http://zzzip.lat:80/movie/65689527/29278256/2407232.mp4
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PbZS1ej.png" group-title="VARIADOS",O Rebelde
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PbZS1ej.png" group-title="VARIADOS" tvg-description="Enquanto a guerra e a peste devastam a Inglaterra do século XIV, um humilde camponês dá início a uma revolta, reunindo um exército de homens e mulheres do povo para desafiar o poder do rei numa luta desesperada por justiça e sobrevivência.",O Rebelde
 http://zzzip.lat:80/movie/65689527/29278256/2398344.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6AxPfLwofMOW7q4WrJBp0kwxCpW.jpg" group-title="VARIADOS",O Roubo do Cão
 http://zzzip.lat:80/movie/65689527/29278256/1891460.mp4
@@ -371,7 +371,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891605.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891430.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cAzoRCWrj22WJsSdguAmoQvgr4H.jpg" group-title="VARIADOS",Pose
 http://zzzip.lat:80/movie/65689527/29278256/2387017.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rO0b17sp8UDdQFPo0E1tR7DxXTV.jpg" group-title="VARIADOS",Presságio
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rO0b17sp8UDdQFPo0E1tR7DxXTV.jpg" group-title="VARIADOS" tvg-description="Um professor abre uma cápsula do tempo que foi desenterrada na escola de seu filho; dentro dela há algumas previsões assustadoras - algumas que já aconteceram e outras que ainda estão por vir. Isto leva o professor a acreditar que sua família faz parte dos eventos que foram descritos nas previsões.",Presságio
 http://zzzip.lat:80/movie/65689527/29278256/2399201.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rUj5Djtpddog2E5xIsncjUQxUeC.jpg" group-title="VARIADOS",Pulmão de Pedra
 http://zzzip.lat:80/movie/65689527/29278256/2387407.mp4
@@ -385,7 +385,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891638.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2426627.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//obLmvToIZQPDevvtA0LWJpXUSI5.jpg" group-title="VARIADOS" tvg-description="O documentário mostra em detalhes os segredos e a vida do cantor de rock Freddie Mercury, da banda Queen, com depoimentos de pessoas mais próximas desde o início da carreira até sua morte por AIDS.",Retratos De Uma Vida: Freddie Mercury - 0
 http://zzzip.lat:80/movie/65689527/29278256/2426626.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2lsPpAQFRkZYqbnyE7GkZPvJc3g.jpg" group-title="VARIADOS",Retratos de uma Vida: John Lennon
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2lsPpAQFRkZYqbnyE7GkZPvJc3g.jpg" group-title="VARIADOS" tvg-description="As fotos mostram a busca de John Lennon para encontrar seu lugar no mundo, registrando o descontentamento com a vida de um Beatle e o relacionamento com seu grande amor: Yoko Ono.",Retratos de uma Vida: John Lennon
 http://zzzip.lat:80/movie/65689527/29278256/2399198.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rCkqZM4r2GvnvHs6ZUYadQ8j1Pr.jpg" group-title="VARIADOS",Rio Sonata: Nana Caymmi
 http://zzzip.lat:80/movie/65689527/29278256/2387054.mp4
@@ -407,7 +407,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387520.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387582.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hXbpmYdFdi1ZvbJfYeaObC1UUf4.jpg" group-title="VARIADOS",Seventeen Girlfriends
 http://zzzip.lat:80/movie/65689527/29278256/2381112.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS",Shortcomings
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS" tvg-description="Ben Tanaka, Miko Hayashi e Alice Kim, um trio de jovens da Bay Area, navegam em uma série de relacionamentos interpessoais, atravessando o país em busca da conexão ideal.",Shortcomings
 http://zzzip.lat:80/movie/65689527/29278256/2412877.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//A445V7IiZvc43CKC3BeW1WO1wVX.jpg" group-title="VARIADOS",Solidão: Uma Linda História de Amor
 http://zzzip.lat:80/movie/65689527/29278256/2387781.mp4
@@ -419,7 +419,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891489.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891464.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bGKGfS5d6NQrCxjQPy60KqguslQ.jpg" group-title="VARIADOS",Sujeito Oculto
 http://zzzip.lat:80/movie/65689527/29278256/2332176.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aC3ZkybatzNJ4o0LKhzl2pmCE5f.jpg" group-title="VARIADOS",Survival Run
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aC3ZkybatzNJ4o0LKhzl2pmCE5f.jpg" group-title="VARIADOS" tvg-description="Um grupo de jovens rebeldes vão para o deserto em busca de sexo e cerveja.  Quando a caminhonete deles estraga, eles encontram um grupo de delinqüentes arruaceiros que lhes oferecem ajuda para esperarem o resgate. Torna-se logo evidente, que o resgate jamais chegará e os jovens terão que lutar por suas vidas desesperadamente.",Survival Run
 http://zzzip.lat:80/movie/65689527/29278256/2421611.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//n2jOPYPjbiZIMldbovYxJqaTuuW.jpg" group-title="VARIADOS",Tancredo - A Travessia
 http://zzzip.lat:80/movie/65689527/29278256/1891640.mp4
@@ -437,7 +437,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2393653.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2367553.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k8wXU6S3I5Xg2VaYcsdA4RaIV79.jpg" group-title="VARIADOS",Transamazonia
 http://zzzip.lat:80/movie/65689527/29278256/2386707.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wFSDfL8JgAkyi7ZEuQreFMIvl9b.jpg" group-title="VARIADOS",Tripped Up
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wFSDfL8JgAkyi7ZEuQreFMIvl9b.jpg" group-title="VARIADOS" tvg-description="Nessa comédia jovem, quatro meninas que são amigas desde criança e agora que estão em seus vinte e poucos anos decidem botar o pé na estrada em direção ao ‘Saucy Food Festival’ no norte do estado de Nova York. Unidas pela diversão e pela aventura, elas dão de cara com surpresas e dificuldades pela viagem, pondo sua amizade à prova e aproximando ainda mais as 4 amigas.",Tripped Up
 http://zzzip.lat:80/movie/65689527/29278256/2404072.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iVELstuyxA6Fx8ZhSQlQtyYnqkQ.jpg" group-title="VARIADOS",Tudo de Novo
 http://zzzip.lat:80/movie/65689527/29278256/2387851.mp4
@@ -459,7 +459,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387126.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891652.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lSxkdbL69IzB7AQLhGHcUA73UV5.jpg" group-title="VARIADOS",Uma Historia de Superacao
 http://zzzip.lat:80/movie/65689527/29278256/1891522.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lJ3JeW6qNqHsIIpOFFTHuK37vp.jpg" group-title="VARIADOS",Umami
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lJ3JeW6qNqHsIIpOFFTHuK37vp.jpg" group-title="VARIADOS" tvg-description="Como chef e proprietário de um dos restaurantes mais populares de Istambul, Sina Bora enfrenta uma noite cheia de desafios pessoais e profissionais. Antes da abertura do restaurante, ele fica sabendo que seu pai precisa de uma cirurgia de emergência. Em conflito entre sua família e as dificuldades do restaurante, Sina também se depara com ingredientes faltando, tensões entre a equipe e uma inspeção inesperada. A situação piora quando seu antigo mentor, o famoso chef Renzo, chega. Durante toda a noite, Sina precisa resolver várias crises enquanto equilibra sua devoção à família e ao trabalho. Sua jornada testa seus limites como chef, líder, filho e ser humano.",Umami
 http://zzzip.lat:80/movie/65689527/29278256/2403250.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1vmaZ0ETn5BMYhq6tKKXB2ExsWF.jpg" group-title="VARIADOS",Vazio Coração
 http://zzzip.lat:80/movie/65689527/29278256/1891421.mp4

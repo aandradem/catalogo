@@ -21,11 +21,11 @@ http://zzzip.lat:80/movie/65689527/29278256/1872864.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872166.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//HV5hFJsqogckCfHiAwgKpP9R1j.jpg" group-title="THRILLER",1992
 http://zzzip.lat:80/movie/65689527/29278256/1877562.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wZ0l6or5juuVWqDkLEgaghs4f9l.jpg" group-title="THRILLER",21
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wZ0l6or5juuVWqDkLEgaghs4f9l.jpg" group-title="THRILLER" tvg-description="Ben Campbell, um aluno brilhante do Instituto Tecnológico de Massachusetts, precisa de dinheiro para pagar as mensalidades da faculdade. Ele entra para um grupo de estudantes liderado pelo professor Mickey Rosa, que usa seu conhecimento em matemática para ganhar nos cassinos em Las Vegas. Seduzido por sua bela colega e muito dinheiro, Ben descobre que os riscos são maiores do que imaginava quando cruza o caminho de Cole Williams.",21
 http://zzzip.lat:80/movie/65689527/29278256/2416097.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AnblzAH3bcexvBfb20I5oUrI85w.jpg" group-title="THRILLER",22
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AnblzAH3bcexvBfb20I5oUrI85w.jpg" group-title="THRILLER" tvg-description="Um oficial da inteligência de elite dos Estados Unidos, auxiliado por uma unidade de comando tático ultrassecreta, tenta tirar do país um misterioso policial com informações confidenciais.",22
 http://zzzip.lat:80/movie/65689527/29278256/2417901.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7QCfZb0KTN3Iu8jkLoog3NRBNud.jpg" group-title="THRILLER",23
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7QCfZb0KTN3Iu8jkLoog3NRBNud.jpg" group-title="THRILLER" tvg-description="Um homem encontra um livro obscuro sobre o número 23 e inicia uma jornada sombria. À medida que ele se torna cada vez mais obcecado com o conteúdo, ele se convence de que o livro é baseado em sua vida. Para o seu desespero, ele descobre ainda que graves consequências estão armazenadas para o principal personagem da obra.",23
 http://zzzip.lat:80/movie/65689527/29278256/2418480.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kW6zkRGYiwHViMRUy0wJkbXIFBv.jpg" group-title="THRILLER",3 Dias para Matar
 http://zzzip.lat:80/movie/65689527/29278256/1860010.mp4
@@ -113,7 +113,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1873231.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869974.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lvH3BPbeTNWzLppEbR8cCwtPf1Z.jpg" group-title="THRILLER",A Estrada do Medo
 http://zzzip.lat:80/movie/65689527/29278256/1860412.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tkdeCwZhy9hzzVjZFjw0RPGWUIg.jpg" group-title="THRILLER",A Faca na Água
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tkdeCwZhy9hzzVjZFjw0RPGWUIg.jpg" group-title="THRILLER" tvg-description="Um casal quase atropela um jovem de 19 anos numa estrada e acaba oferecendo uma carona para o rapaz, convidando-o também a passar o dia velejando. A partir daí, estabelece-se uma disputa entre os dois homens, mediada pela mulher.",A Faca na Água
 http://zzzip.lat:80/movie/65689527/29278256/2424736.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9Zgllr1UnyiqBNYtmsTiRK71yky.jpg" group-title="THRILLER",A Floresta Que Se Move
 http://zzzip.lat:80/movie/65689527/29278256/2386932.mp4
@@ -173,7 +173,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1879230.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872919.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4TdwOqwIPdG0BMuCDZdmQz92zjT.jpg" group-title="THRILLER",A Libertação
 http://zzzip.lat:80/movie/65689527/29278256/1867680.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//s2iDjVMtraiTnIhnWB6K1oHu2IO.jpg" group-title="THRILLER",A Lista
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//s2iDjVMtraiTnIhnWB6K1oHu2IO.jpg" group-title="THRILLER" tvg-description="O alemão Oskar Schindler viu na mão de obra judia uma solução barata e viável para lucrar com negócios durante a guerra. Com sua forte influência dentro do partido nazista, foi fácil conseguir as autorizações e abrir uma fábrica. O que poderia parecer uma atitude de um homem não muito bondoso, transformou-se em um dos maiores casos de amor à vida da História, pois este alemão abdicou de toda sua fortuna para salvar a vida de mais de mil judeus em plena luta contra o extermínio alemão.",A Lista
 http://zzzip.lat:80/movie/65689527/29278256/2410334.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k8medyObgY0XTt2dL7BqjxXkqmw.jpg" group-title="THRILLER",A Lição de Moremi
 http://zzzip.lat:80/movie/65689527/29278256/1874214.mp4
@@ -231,7 +231,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1873323.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874709.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3k1alZiI1zp6DSY0wWxiqSRCvmB.jpg" group-title="THRILLER",A Pena Máxima
 http://zzzip.lat:80/movie/65689527/29278256/1873348.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cm8STyb2gk61v6ocZ4Kk7RRv6YT.jpg" group-title="THRILLER",A Piscina
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cm8STyb2gk61v6ocZ4Kk7RRv6YT.jpg" group-title="THRILLER" tvg-description="Jean-Paul e Marianne formam o casal ideal e estão de férias em sua casa na bela cidade de Saint-Tropez. Tudo vai bem nos dias dos dois até que dois visitantes chegam: Harry e sua filha Penelope. O problema é que Harry é um antigo amante de Marianne. As altas tensões aumentam ainda mais quando Jean-Paul tenta seduzir Penelope.",A Piscina
 http://zzzip.lat:80/movie/65689527/29278256/2424763.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jNLBN8Hbz6wkklvfgjW41PW4rd5.jpg" group-title="THRILLER",A Porta do Porao
 http://zzzip.lat:80/movie/65689527/29278256/1874624.mp4
@@ -257,9 +257,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1873585.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874438.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6LyFyzc2TGioGjmueMb4vD2HTvv.jpg" group-title="THRILLER",A Sombra do Mal
 http://zzzip.lat:80/movie/65689527/29278256/1868413.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//n6O3coyPMmeNi0Y6qny6YDkFLQ3.jpg" group-title="THRILLER",A Tentação
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//n6O3coyPMmeNi0Y6qny6YDkFLQ3.jpg" group-title="THRILLER" tvg-description="Jesus completa 30 anos e leva um convidado especial para conhecer sua família, mas a festa reserva outras surpresas. Um especial de Natal que só poderia ser feito pelo Porta dos Fundos.",A Tentação
 http://zzzip.lat:80/movie/65689527/29278256/2420194.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xvC1g8ymxLWuoU5ZsxK9j8rwqCr.jpg" group-title="THRILLER",A Tentação
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xvC1g8ymxLWuoU5ZsxK9j8rwqCr.jpg" group-title="THRILLER" tvg-description="Jesus completa 30 anos e leva um convidado especial para conhecer sua família, mas a festa reserva outras surpresas. Um especial de Natal que só poderia ser feito pelo Porta dos Fundos.",A Tentação
 http://zzzip.lat:80/movie/65689527/29278256/1873654.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tqZTmF9vZHeoHT0MmrhoQcZxVrl.jpg" group-title="THRILLER",A Verdade em Segredo
 http://zzzip.lat:80/movie/65689527/29278256/1872586.mp4
@@ -353,7 +353,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1872002.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871323.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uVIMSSGdcBJZaaBbJaYuql9CH5x.jpg" group-title="THRILLER",Alice no País das Trevas
 http://zzzip.lat:80/movie/65689527/29278256/1873050.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eNL4ydW0KVhennniy3QSYYv18Hp.jpg" group-title="THRILLER",Almas Mortas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eNL4ydW0KVhennniy3QSYYv18Hp.jpg" group-title="THRILLER" tvg-description="Numa noite de sábado Lucy Harbin (Joan Crawford), que estava viajando, volta antes do previsto e vê que Frank Harbin (Lee Majors), seu marido, tinha sido infiel. Desta forma ela mata o marido e sua amante, Stella Fulton (Patricia Crest), com violentos golpes de machado. Lucy não é condenada, pois foi considerada legalmente louca. Após passar 20 anos num sanatório, Lucy é libertada e volta para casa para tentar reatar os laços com Carol Harbin (Diane Baker), a filha que na época era uma garotinha. Carol testemunhou os crimes e foi criada pelos tios, Bill Cutler (Leif Erickson) e Emily Cutler (Rochelle Hudson), tornando-se uma escultora ao crescer. Ela pensa em se casar com Michael Fields (John Anthony Hayes), que pertence a uma rica família e que não se importa que a mãe de Carol seja uma assassina. Ao voltar para casa Lucy acha tudo muito estranho, inclusive Carol, que durante toda a internação foi proibida de visitá-la.",Almas Mortas
 http://zzzip.lat:80/movie/65689527/29278256/2424750.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tEZKz8x1fZjphsC8RjWMQJCv7vG.jpg" group-title="THRILLER",Alta Temperatura
 http://zzzip.lat:80/movie/65689527/29278256/1876919.mp4
@@ -439,7 +439,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1867972.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869386.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3Y0Xr8aZSBoyq2f7g7VFnXa36BV.jpg" group-title="THRILLER",Ataque ao Hotel
 http://zzzip.lat:80/movie/65689527/29278256/2387486.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uvDTyyRpM8MenTBZwtBnn93VSoh.jpg" group-title="THRILLER",Ataque Terrorista
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uvDTyyRpM8MenTBZwtBnn93VSoh.jpg" group-title="THRILLER" tvg-description="Após a celebração do Dia da Independência da Finlândia ser interrompida por um ataque terrorista ao Palácio Presidencial e convidados ilustres serem feitos reféns, um oficial do serviço de segurança tenta descobrir quem está a tentar desestabilizar a Europa.",Ataque Terrorista
 http://zzzip.lat:80/movie/65689527/29278256/1858515.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mVgilmJLovxTFsX19Yto3ht2qc.jpg" group-title="THRILLER",Aterrorizante
 http://zzzip.lat:80/movie/65689527/29278256/1873143.mp4
@@ -647,7 +647,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1871677.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874659.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3kY3rX2qAlZDTpgFnrjmD1XHild.jpg" group-title="THRILLER",Conexão
 http://zzzip.lat:80/movie/65689527/29278256/1872915.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q4EsAk0IeIaNe9tpGPCe86t3YZ7.jpg" group-title="THRILLER",Conexão Perigosa
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q4EsAk0IeIaNe9tpGPCe86t3YZ7.jpg" group-title="THRILLER" tvg-description="A história de um ladrão brilhante e experiente em tecnologia que é forçado a invadir a conta bancária de uma jovem aparentemente rica e realizar o roubo de quase um milhão de dólares.",Conexão Perigosa
 http://zzzip.lat:80/movie/65689527/29278256/1871528.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ktBSBdEPvo8NJ5QEdCj8baYKmHf.jpg" group-title="THRILLER",Confiar
 http://zzzip.lat:80/movie/65689527/29278256/1877941.mp4
@@ -691,7 +691,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2055298.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873841.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//A8JVg2YkJnZSB7rIFM4tqws2CDw.jpg" group-title="THRILLER",Crimes na Tempestade
 http://zzzip.lat:80/movie/65689527/29278256/1873011.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//n9iKgDtt8Q6DHkj0xTIycKwoFfj.jpg" group-title="THRILLER",Crimes Obscuros
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//n9iKgDtt8Q6DHkj0xTIycKwoFfj.jpg" group-title="THRILLER" tvg-description="O policial Tadek investiga um caso de assassinato não resolvido e encontra semelhanças do crime em um livro do artista polonês Krystov Kozlow. Ele começa a investigar a vida do escritor e da sua namorada, uma mulher misteriosa que trabalha num sex club. Sua obsessão aumenta e Tadek fica cada vez mais atormentado, adentrando num submundo de sexo, mentiras e corrupção.",Crimes Obscuros
 http://zzzip.lat:80/movie/65689527/29278256/1874082.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4SLbUr8qlbODbiuuyixpy8rytTb.jpg" group-title="THRILLER",Crimes Ocultos
 http://zzzip.lat:80/movie/65689527/29278256/1873667.mp4
@@ -713,7 +713,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1870788.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871473.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q6VBMQ0r1kP8iYcVNmFpw9yWxae.jpg" group-title="THRILLER",Cárcere Privado
 http://zzzip.lat:80/movie/65689527/29278256/1873150.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//A0ClZVdo3cNZy2b3x3CbWv4ueQs.jpg" group-title="THRILLER",Câmera Oculta
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//A0ClZVdo3cNZy2b3x3CbWv4ueQs.jpg" group-title="THRILLER" tvg-description="Cinegrafista amadora é esnobada por seu ídolo na profissão. Ao descobrir que ele faz bico plantando câmeras para espionar casais, ela resolve impressioná-lo realizando um trabalho quase impossível, e acaba gravando imagens que põem sua vida em risco.",Câmera Oculta
 http://zzzip.lat:80/movie/65689527/29278256/2419344.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cxmDKBPkBNYCNMhjbPE5DUuEEq0.jpg" group-title="THRILLER",Câmera, Assassinato! ' tvg-logo='https://image.tmdb.org/t/p/w500//cxmDKBPkBNYCNMhjbPE5DUuEEq0.jpg' group-title='THRILLER',Luz, Câmera, Assassinato!
 http://zzzip.lat:80/movie/65689527/29278256/1871500.mp4
@@ -749,7 +749,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1871484.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869264.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oBh6Cljpg7678grLPZFLLmzMCPq.jpg" group-title="THRILLER",Delicious
 http://zzzip.lat:80/movie/65689527/29278256/1871309.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sU3xrLwWGAnZtkK9JP5CoaJ0ERa.jpg" group-title="THRILLER",Demonios
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sU3xrLwWGAnZtkK9JP5CoaJ0ERa.jpg" group-title="THRILLER" tvg-description="Ambientado durante o violento regime católico que tomava conta da França nos idos de 1631, parte da suposta possessão de uma madre-superiora cujas fantasias sexuais com o mais proeminente padre do vilarejo de Loudon resulta num dos mais sangrentos episódios daquela era.",Demonios
 http://zzzip.lat:80/movie/65689527/29278256/2405604.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//n8HkVU1IWFD1lywIQa783LqN87w.jpg" group-title="THRILLER",Dente por Dente
 http://zzzip.lat:80/movie/65689527/29278256/1870199.mp4
@@ -773,11 +773,11 @@ http://zzzip.lat:80/movie/65689527/29278256/1870184.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387978.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cmwhDmDPA3NWgjIvbVL0NvlJVmM.jpg" group-title="THRILLER",Desejo Sombrio
 http://zzzip.lat:80/movie/65689527/29278256/2381135.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tjlBZxFrqEAZP73BFPO4iOlS0yY.jpg" group-title="THRILLER",Desejos Proibidos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tjlBZxFrqEAZP73BFPO4iOlS0yY.jpg" group-title="THRILLER" tvg-description="Elise está infeliz, desempregada e vivendo como dona de casa para seu marido Rick, um rico empresário. Ao investigar se está sendo traída, ela conhece Felix, um fotógrafo misterioso e sedutor. Uma paixão arrebatadora surge entre os dois, e ele leva Elise a experimentar sensações e fantasias sexuais que ela nunca imaginou.",Desejos Proibidos
 http://zzzip.lat:80/movie/65689527/29278256/2403259.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oXbThdfSnR9tZbhItsJURZVSIZp.jpg" group-title="THRILLER",Deserto
 http://zzzip.lat:80/movie/65689527/29278256/1871800.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3UkmGmAIJPLpBH2TXzNDO8kykkw.jpg" group-title="THRILLER",Deserto em Fogo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3UkmGmAIJPLpBH2TXzNDO8kykkw.jpg" group-title="THRILLER" tvg-description="Uma cientista culpa o chefe de uma grande empresa por causar um desastre ecológico na América do Sul. Mas quando um vulcão, dado como inativo, começa a apresentar sinais de erupção, eles devem unir forças para evitar um enorme desastre e salvar o mundo, apesar de suas diferenças ideológicas.",Deserto em Fogo
 http://zzzip.lat:80/movie/65689527/29278256/2405602.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lJonRBSvmX3TEGhxSHooGmJa4GG.jpg" group-title="THRILLER",Destinos à Deriva
 http://zzzip.lat:80/movie/65689527/29278256/1871373.mp4
@@ -869,7 +869,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1872668.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873227.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//36jn1EpZomNsvzyHseQ2MmiZUYt.jpg" group-title="THRILLER",Entrelinhas
 http://zzzip.lat:80/movie/65689527/29278256/1874165.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k6AJBsc35xakWNKJDtg00FOHnrY.jpg" group-title="THRILLER",Envolvidos com o Perigo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k6AJBsc35xakWNKJDtg00FOHnrY.jpg" group-title="THRILLER" tvg-description="Depois que sua mãe é morta por um carro-bomba, uma garota de 17 anos vive um estilo de vida imprudente e decadente. Ela começa a fazer sexo com um garoto que trabalha em uma estação de esqui local. Ele se apaixona, e ela conta-lhe de suas suspeitas de que seu pai rigoroso foi responsável pela morte de sua mãe e quer que ele a ajude a sair de sua situação. Ele deve decidir se ela está dizendo a verdade ou usando-o para seus próprios fins.",Envolvidos com o Perigo
 http://zzzip.lat:80/movie/65689527/29278256/2420206.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zgr02U2Fh0sR5JtaAXY5yBU1wka.jpg" group-title="THRILLER",Era Uma Vez em… Hollywood
 http://zzzip.lat:80/movie/65689527/29278256/2385208.mp4
@@ -935,7 +935,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386813.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874698.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aqUTMmzAmNgmr55U1dezPVTQAHP.jpg" group-title="THRILLER",Fim da Estrada
 http://zzzip.lat:80/movie/65689527/29278256/1871734.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hydVvVAnJBy0NYix4FPwRd9vXYv.jpg" group-title="THRILLER",Fluxx: Pesadelo Sem Fim
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hydVvVAnJBy0NYix4FPwRd9vXYv.jpg" group-title="THRILLER" tvg-description="A trama acompanha Vada Pierce, uma atriz que não consegue sair de sua mansão em Hollywood Hills. Presa em um ciclo surreal e sem conseguir deixar o local, ela tenta descobrir o que aconteceu com o marido desaparecido enquanto o tempo parece se fragmentar e sua percepção da realidade começa a falhar.",Fluxx: Pesadelo Sem Fim
 http://zzzip.lat:80/movie/65689527/29278256/2398348.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3O14EoAAQYZqZ6P2lmrDF49Qwi1.jpg" group-title="THRILLER",Fogg
 http://zzzip.lat:80/movie/65689527/29278256/1872813.mp4
@@ -963,7 +963,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1872737.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872942.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4EPxPtPbgbid2bBvwJ1PbW1KLgL.jpg" group-title="THRILLER",Fronteira Virtual
 http://zzzip.lat:80/movie/65689527/29278256/1874723.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lrpXrpmnOtFT0gJEQ5vVBL8tIlh.jpg" group-title="THRILLER",Fuga Audaciosa
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lrpXrpmnOtFT0gJEQ5vVBL8tIlh.jpg" group-title="THRILLER" tvg-description="Por 250 mil doláres um piloto de avião é contratado para resgatar, no México, um prisioneiro que foi condenado injustamente.",Fuga Audaciosa
 http://zzzip.lat:80/movie/65689527/29278256/2424796.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hxmqEhjMIC5OPc6uQVGHhArWNSV.jpg" group-title="THRILLER",Fuga de Alcatraz
 http://zzzip.lat:80/movie/65689527/29278256/1873893.mp4
@@ -971,13 +971,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1873893.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874317.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6zYwDv1TikoMPROjcg9MES3DCuo.jpg" group-title="THRILLER",Fugindo do Paraiso
 http://zzzip.lat:80/movie/65689527/29278256/1859400.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//w4sxXgXpALEDFexRZE9cb3j8bb2.jpg" group-title="THRILLER",Fugindo Para Viver
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//w4sxXgXpALEDFexRZE9cb3j8bb2.jpg" group-title="THRILLER" tvg-description="Depois que estudante de Direito entra em luta ilegal e mata acidentalmente o filho de um chefe da máfia, passa a ser perseguido de forma implacável tanto pela máfia - que põe sua cabeça a prêmio - quanto pela polícia.",Fugindo Para Viver
 http://zzzip.lat:80/movie/65689527/29278256/2420193.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3PFEWKFqfZZoxDpJNceL6XKzsGk.jpg" group-title="THRILLER",Fuja
 http://zzzip.lat:80/movie/65689527/29278256/1867683.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nqVkI5j6s6LpX6ZMWTIkKwy1ZBg.jpg" group-title="THRILLER",Furacão: A Luta Interna
 http://zzzip.lat:80/movie/65689527/29278256/1873204.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dxqWgIQkwFVCSkB64EjD3fc1lwG.jpg" group-title="THRILLER",FX - Assassinato sem Morte
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dxqWgIQkwFVCSkB64EjD3fc1lwG.jpg" group-title="THRILLER" tvg-description="Especialista em efeitos especiais simula, a pedido da polícia, o assassinato de um mafioso, testemunha-chave da promotoria num caso contra a Máfia, mantido sob proteção da polícia. Mas ele descobre que foi enganado e começa a ser perseguido por assassinos reais, e agora ele dever usar todas as suas habilidades de simulações para sair dessa enrascada.",FX - Assassinato sem Morte
 http://zzzip.lat:80/movie/65689527/29278256/2421594.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9KEjkM8M6AU1D5jCnikJR5hN6qP.jpg" group-title="THRILLER",Fórmula Fatal
 http://zzzip.lat:80/movie/65689527/29278256/1869260.mp4
@@ -1145,7 +1145,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1873436.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871934.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zHBnfCzPJq4cQtXzsIxMGeRz3od.jpg" group-title="THRILLER",Jogo de Assassinato
 http://zzzip.lat:80/movie/65689527/29278256/1871793.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4i27Ut4cIoLbcNpW7aeuUQErEPE.jpg" group-title="THRILLER",Jogo de Emoções
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4i27Ut4cIoLbcNpW7aeuUQErEPE.jpg" group-title="THRILLER" tvg-description="Uma psiquiatra tenta ajudar um jogador compulsivo e é conduzida por um vigarista de fala mansa a um mundo sombrio, mas atraente, de drogas, golpes e vigaristas.",Jogo de Emoções
 http://zzzip.lat:80/movie/65689527/29278256/2420826.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8dO92o0yg4BGvGidbwjDWkJdSPQ.jpg" group-title="THRILLER",Jogo de Intrigas
 http://zzzip.lat:80/movie/65689527/29278256/1873658.mp4
@@ -1223,9 +1223,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1874484.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878497.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fpBzu5ekoaDlzr1I6LO5ertxJkn.jpg" group-title="THRILLER",Lar Doce Inferno
 http://zzzip.lat:80/movie/65689527/29278256/1874120.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zfyspQdOULiEEMj3Cd5FB7KmtV6.jpg" group-title="THRILLER",Latency
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zfyspQdOULiEEMj3Cd5FB7KmtV6.jpg" group-title="THRILLER" tvg-description="Quando Hana, uma gamer profissional que sofre de agorafobia aguda, recebe um novo equipamento que melhora seu jogo, ela começa a se perguntar se ele está lendo sua mente - ou controlando-a.",Latency
 http://zzzip.lat:80/movie/65689527/29278256/2405606.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tAPvkv0XTeLFqlvMgtlFB8mqk3L.jpg" group-title="THRILLER",Lavanda
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tAPvkv0XTeLFqlvMgtlFB8mqk3L.jpg" group-title="THRILLER" tvg-description="Quando Jane, uma fotógrafa, sofre de perda de memória depois de um traumático acidente de carro, estranhas pistas expostas em suas fotos sugerem que ela pode ser a responsável pela morte da família que ela nunca soube que teve.",Lavanda
 http://zzzip.lat:80/movie/65689527/29278256/1873834.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pkE530dc3fURwivZlQH0cFS3siX.jpg" group-title="THRILLER",Laços de um Crime
 http://zzzip.lat:80/movie/65689527/29278256/2387874.mp4
@@ -1241,7 +1241,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1877762.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2070889.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nQLt14Yb7B5Mlq4KruQHTSaTCE6.jpg" group-title="THRILLER",Lobisomem
 http://zzzip.lat:80/movie/65689527/29278256/1867740.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hb4TJBeElGyIa7tmF2466iwwItB.jpg" group-title="THRILLER",Lobos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hb4TJBeElGyIa7tmF2466iwwItB.jpg" group-title="THRILLER" tvg-description="Dois solucionadores rivais se cruzam quando ambos são chamados para encobrir o erro de uma importante figura pública de Nova York. Durante uma noite conturbada, eles terão que deixar de lado suas diferenças e egos para concluir o serviço.",Lobos
 http://zzzip.lat:80/movie/65689527/29278256/2421569.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//48r2dXIs8aR9G7l6o5l7wIg4P5Z.jpg" group-title="THRILLER",Lobos e Cordeiros
 http://zzzip.lat:80/movie/65689527/29278256/1871910.mp4
@@ -1291,13 +1291,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1873279.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387934.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iFnu7VIeaB6xQtlgmChWMrUTUlg.jpg" group-title="THRILLER",Massacre no Texas
 http://zzzip.lat:80/movie/65689527/29278256/1868018.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9e89MukmUXe6c8hDes3Z7asuNnD.jpg" group-title="THRILLER",Mata
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9e89MukmUXe6c8hDes3Z7asuNnD.jpg" group-title="THRILLER" tvg-description="O ex-agente federal e justiceiro mexicano Machete Cortez é contratado pelo presidente dos Estados Unidos para encontrar traficantes perigosos no México e impedir que eles comecem uma guerra nuclear.",Mata
 http://zzzip.lat:80/movie/65689527/29278256/2400666.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k4jpv403NHo9LQcFHmKQBLEPwuI.jpg" group-title="THRILLER",Matador de Aluguel
 http://zzzip.lat:80/movie/65689527/29278256/1860728.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lWMj9UGqwel6DJFPtG3b8nyArO7.jpg" group-title="THRILLER",Mate-me Por Favor
 http://zzzip.lat:80/movie/65689527/29278256/1870995.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oEcPtHGsueSCyHu6qppm9Q8Cpm8.jpg" group-title="THRILLER",Matou a Família e Foi ao Cinema
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oEcPtHGsueSCyHu6qppm9Q8Cpm8.jpg" group-title="THRILLER" tvg-description="Bebeto (Alexandre Frota) mata os pais a facadas para espantar o tédio e vai ao cinema se distrair. No filme que assiste, várias estórias toscas e macabras se desenrolam, como as socialites (Claudia Raia e Louise Carodoso) que se entregam a fantasias sexuais e depois se matam; a ninfeta lésbica que mata a mãe que não aceita sua sexualidade; o tarado ladrão de calcinhas, entre outras.",Matou a Família e Foi ao Cinema
 http://zzzip.lat:80/movie/65689527/29278256/2420185.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1fvGVddff72w8r5v08rMzmMuX2n.jpg" group-title="THRILLER",Mecânica das Sombras
 http://zzzip.lat:80/movie/65689527/29278256/2365339.mp4
@@ -1425,7 +1425,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1874727.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871937.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dB5vP9rfJqhM8lGreEABbqIKTMD.jpg" group-title="THRILLER",No Rastro do Tráfico
 http://zzzip.lat:80/movie/65689527/29278256/1859487.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3Rhwy4Wp79OzgOdUyhz5IHIDzto.jpg" group-title="THRILLER",Noite das Bruxas Macabra
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3Rhwy4Wp79OzgOdUyhz5IHIDzto.jpg" group-title="THRILLER" tvg-description="Na noite anterior ao 'Halloween', um assassino mascarado persegue uma babá adolescente. Porém, numa reviravolta, a verdadeira natureza da jovem é revelada.",Noite das Bruxas Macabra
 http://zzzip.lat:80/movie/65689527/29278256/1868882.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AjRV3LC1Edi3HfVnwxnMgJKTWQn.jpg" group-title="THRILLER",Noite de Jogos
 http://zzzip.lat:80/movie/65689527/29278256/1873351.mp4
@@ -1513,7 +1513,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2055694.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387782.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sSMz9j9oeydYLviGNYoro7Zk8Uc.jpg" group-title="THRILLER",O Chamado do Mal
 http://zzzip.lat:80/movie/65689527/29278256/1870241.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//trv4FHZzMgEG2GCbbqOJP0oCrRv.jpg" group-title="THRILLER",O Chamado vs. O Grito
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//trv4FHZzMgEG2GCbbqOJP0oCrRv.jpg" group-title="THRILLER" tvg-description="Depois de assistir a uma gravação de vídeo amaldiçoada, Natsumi tem apenas dois dias antes de ser morta pela entidade demoníaca Sadako. Sua única esperança é colocar Sadako contra Kayako, um espírito ameaçador que habita uma casa mal-assombrada.",O Chamado vs. O Grito
 http://zzzip.lat:80/movie/65689527/29278256/1871160.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yfjwYvbAZ2FLC959gQN4LK4S96N.jpg" group-title="THRILLER",O Chefe
 http://zzzip.lat:80/movie/65689527/29278256/1874591.mp4
@@ -1563,7 +1563,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1868215.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871306.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m2Ubk7aBWywqtHhYHbmlS4ylBOU.jpg" group-title="THRILLER",O Exorcista: O Devoto
 http://zzzip.lat:80/movie/65689527/29278256/1867807.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aqNZWM9bspt8zaDvVRIRiWxRVJ7.jpg" group-title="THRILLER",O Exército das Sombras
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aqNZWM9bspt8zaDvVRIRiWxRVJ7.jpg" group-title="THRILLER" tvg-description="Traído por um informante, Philippe Gerbier se vê preso em um campo de prisioneiros nazista. Embora consiga escapar para se juntar à Resistência na Marselha ocupada, na França, e se vingar do informante, ele precisa continuar uma batalha silenciosa e aparentemente interminável contra os nazistas em uma atmosfera de tensão, paranoia e desconfiança.",O Exército das Sombras
 http://zzzip.lat:80/movie/65689527/29278256/2424843.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tevlea1T7hUA5mZnnrbJnWjtJwV.jpg" group-title="THRILLER",O Fantasma da Opera
 http://zzzip.lat:80/movie/65689527/29278256/1873900.mp4
@@ -1701,7 +1701,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1874147.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858835.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dtDfNAUoCPJVKexcRx2JlT2JAxI.jpg" group-title="THRILLER",O Preço do Poder
 http://zzzip.lat:80/movie/65689527/29278256/1872190.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4LqLUNoCwoPQNmrRuDZa0zC3hT8.jpg" group-title="THRILLER",O Primeiro Assalto de Trem
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4LqLUNoCwoPQNmrRuDZa0zC3hT8.jpg" group-title="THRILLER" tvg-description="Na Inglaterra Vitoriana de 1855, dois homens e uma mulher planejam roubar o ouro de um trem em movimento. Liderados por um ladrão experiente, eles elaboram um plano detalhado para a ação que ficará conhecida como o primeiro roubo a trem de que se tem notícia.",O Primeiro Assalto de Trem
 http://zzzip.lat:80/movie/65689527/29278256/2421581.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k3gc6NrsSIvXCQ3yFQ9vBXO0uim.jpg" group-title="THRILLER",O Primeiro Ministro
 http://zzzip.lat:80/movie/65689527/29278256/1873982.mp4
@@ -1729,9 +1729,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1858979.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872511.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eHvt9CL7nnyg1FtCv0KxNU6SnHr.jpg" group-title="THRILLER",O Rio nos Pertence!
 http://zzzip.lat:80/movie/65689527/29278256/1871865.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jzXX7YkcvARSGAvgpeH28pzJyAW.jpg" group-title="THRILLER",O Ritual
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jzXX7YkcvARSGAvgpeH28pzJyAW.jpg" group-title="THRILLER" tvg-description="Inspirado em fatos reais, o filme dirigido por David Midell acompanha dois padres: um em crise de fé e outro com um passado conturbado. Juntos, eles enfrentam exorcismos perigosos para salvar Emma Schmidt, uma jovem possuída por forças demoníacas.",O Ritual
 http://zzzip.lat:80/movie/65689527/29278256/2411113.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fQv7neaPTFjBzvKkysAA6FXDIz7.jpg" group-title="THRILLER",O Ritual
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fQv7neaPTFjBzvKkysAA6FXDIz7.jpg" group-title="THRILLER" tvg-description="Inspirado em fatos reais, o filme dirigido por David Midell acompanha dois padres: um em crise de fé e outro com um passado conturbado. Juntos, eles enfrentam exorcismos perigosos para salvar Emma Schmidt, uma jovem possuída por forças demoníacas.",O Ritual
 http://zzzip.lat:80/movie/65689527/29278256/1867787.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eDvlugEI8hxIfKU0KxEEipzKsMV.jpg" group-title="THRILLER",O Salto
 http://zzzip.lat:80/movie/65689527/29278256/2381100.mp4
@@ -1753,7 +1753,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1873964.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874563.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//c72IR5I8UbmJxn8RGkTyIjE9eyQ.jpg" group-title="THRILLER",O Silencio do Pantano
 http://zzzip.lat:80/movie/65689527/29278256/1874741.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ampweVzwwWQHSwFvz2YTyRIrJza.jpg" group-title="THRILLER",O Sol da Meia-Noite
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ampweVzwwWQHSwFvz2YTyRIrJza.jpg" group-title="THRILLER" tvg-description="Nikolai Rodchenko (Mikhail Baryshnikov) é um bailarino da União Soviética exilado nos Estados Unidos que é aprisionado pela KGB quando seu avião sofre uma pane e pousa em território soviético. Lá tem contato com um bailarino americano, que desertou do exército na época da Guerra do Vietnã, foi morar em Moscou e está casado com uma russa.",O Sol da Meia-Noite
 http://zzzip.lat:80/movie/65689527/29278256/2421543.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//egX3IyHva7VDZPCSO4TSTGlGmsg.jpg" group-title="THRILLER",O Substituto
 http://zzzip.lat:80/movie/65689527/29278256/1873160.mp4
@@ -1879,7 +1879,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1872785.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874507.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cjEpz3rZNOae9SghNhoUqxpEjlY.jpg" group-title="THRILLER",Paralisia
 http://zzzip.lat:80/movie/65689527/29278256/2387026.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ynZsniA5f49z4VlvXkmbYXIaQ82.jpg" group-title="THRILLER",Paranoia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ynZsniA5f49z4VlvXkmbYXIaQ82.jpg" group-title="THRILLER" tvg-description="O jovem Kale está em prisão domiciliar por três meses. Em meio ao tédio, ele adquire a prática de espionar a vida alheia e conhece a Ashley, sua linda vizinha. Até que um dia eles começam a suspeitar que o morador da casa ao lado seja um assassino.",Paranoia
 http://zzzip.lat:80/movie/65689527/29278256/2411108.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bik2BZjmVjeE6LOZqtuTjb4jJPQ.jpg" group-title="THRILLER",Parasita
 http://zzzip.lat:80/movie/65689527/29278256/1873178.mp4
@@ -2119,7 +2119,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1872678.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872709.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//p3speI5oGXTRETSXBP8T91aM0lq.jpg" group-title="THRILLER",Sangre Comigo
 http://zzzip.lat:80/movie/65689527/29278256/1869029.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//x2YEr1zlAHRFcN3nk0aMOm7QF9G.jpg" group-title="THRILLER",Sangue Frio
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//x2YEr1zlAHRFcN3nk0aMOm7QF9G.jpg" group-title="THRILLER" tvg-description="Nels é um tranquilo homem de família que trabalha como motorista de um removedor de neve e vê seu mundo virado de cabeça para baixo quando seu filho é morto por um poderoso traficante de drogas. Impulsionado pelo desejo de vingança e sem nada para perder, ele faz tudo o que for preciso para destruir o cartel.",Sangue Frio
 http://zzzip.lat:80/movie/65689527/29278256/2424777.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vU3ir5iniBfK3neM2UFTeFSV4ye.jpg" group-title="THRILLER",Sangue Jovem
 http://zzzip.lat:80/movie/65689527/29278256/1874001.mp4
@@ -2135,7 +2135,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1868475.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872440.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1yxef9PA6WRYqpQjKxbst7BKdzW.jpg" group-title="THRILLER",Seberg Contra Todos
 http://zzzip.lat:80/movie/65689527/29278256/1873942.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ws1teH5HrnDBzKn7xYq45RR9hsG.jpg" group-title="THRILLER",Sede de Vingança
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ws1teH5HrnDBzKn7xYq45RR9hsG.jpg" group-title="THRILLER" tvg-description="Em algum lugar no deserto primitivo perto das Montanhas das Sombras, no ano de 1983, Red Miller e sua esposa Mandy vivem uma vida tranquila. Depois que uma seita religiosa invade o local e mata o amor de sua vida, Red vive apenas por uma coisa: caçar esses maníacos e exigir vingança.",Sede de Vingança
 http://zzzip.lat:80/movie/65689527/29278256/1872491.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dztS7aqdW1BMbyr4beisngVf7kE.jpg" group-title="THRILLER",Sedução Perigosa
 http://zzzip.lat:80/movie/65689527/29278256/1871648.mp4
@@ -2197,7 +2197,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1870712.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872762.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qjjBoBPUQgw7MhbCefyObLa8yTG.jpg" group-title="THRILLER",Sindrome de Estocolmo
 http://zzzip.lat:80/movie/65689527/29278256/2386996.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4nnLQ69phX5TsEuZHTtd3u9sAs1.jpg" group-title="THRILLER",Sirat
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4nnLQ69phX5TsEuZHTtd3u9sAs1.jpg" group-title="THRILLER" tvg-description="Pai e filho chegam a uma rave nas montanhas do sul do Marrocos. Ambos estão em busca de Mar — filha e irmã —, que desapareceu meses antes em uma dessas festas intermináveis. Cercados por música eletrônica e por uma sensação crua e desconhecida de liberdade, eles distribuem a foto da jovem repetidas vezes. A esperança vai se apagando, mas os dois persistem e seguem um grupo de frequentadores rumo a uma última festa no deserto. Conforme avançam por esse cenário escaldante, a jornada os obriga a confrontar seus próprios limites.",Sirat
 http://zzzip.lat:80/movie/65689527/29278256/1874398.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pvEwSWdCGuNjFoiJGOFX0v1pZ2R.jpg" group-title="THRILLER",Sissy
 http://zzzip.lat:80/movie/65689527/29278256/1871005.mp4
@@ -2265,7 +2265,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1873008.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872675.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wRDveV217UL8dLf9WUCH4QOIvnj.jpg" group-title="THRILLER",Sétimo
 http://zzzip.lat:80/movie/65689527/29278256/1871681.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uHwwQIlt4XwpTFhX9ZT1A8xSW7F.jpg" group-title="THRILLER",Síndrome da China
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uHwwQIlt4XwpTFhX9ZT1A8xSW7F.jpg" group-title="THRILLER" tvg-description="Kimberly Wells e Richard Adams são jornalistas que filmam um acontecimento irregular em visita a uma usina nuclear, mas a matéria não vai ao ar. Intrigados, os dois decidem investigar o caso, e a verdade pode ser mais grave do que eles imaginavam.",Síndrome da China
 http://zzzip.lat:80/movie/65689527/29278256/2421550.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9zQaMgFEBKtSB2ZZu73nBis71t9.jpg" group-title="THRILLER",Tamara
 http://zzzip.lat:80/movie/65689527/29278256/1872837.mp4
@@ -2319,9 +2319,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1872647.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872552.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bpK8vUAI5KdPwQo7VyU1OkhmA5v.jpg" group-title="THRILLER",The Lesson
 http://zzzip.lat:80/movie/65689527/29278256/1873168.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yKeVZq9X5RmmvKp1ripTz7dsorZ.jpg" group-title="THRILLER",The List
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yKeVZq9X5RmmvKp1ripTz7dsorZ.jpg" group-title="THRILLER" tvg-description="O bilionário Edward Cole e o mecânico Carter Chambers são dois pacientes terminais em um mesmo quarto de hospital. Quando se conhecem, resolvem escrever uma lista das coisas que desejam fazer antes de morrer e fogem do hospital para realizá-las.",The List
 http://zzzip.lat:80/movie/65689527/29278256/2393707.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cW6CkhoTCfhweHL5gnRVg5Nmov0.jpg" group-title="THRILLER",The List
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cW6CkhoTCfhweHL5gnRVg5Nmov0.jpg" group-title="THRILLER" tvg-description="O bilionário Edward Cole e o mecânico Carter Chambers são dois pacientes terminais em um mesmo quarto de hospital. Quando se conhecem, resolvem escrever uma lista das coisas que desejam fazer antes de morrer e fogem do hospital para realizá-las.",The List
 http://zzzip.lat:80/movie/65689527/29278256/1874620.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//78d1x2dJBj1w3vbIf0L9rVVCxfy.jpg" group-title="THRILLER",The Parts You Lose
 http://zzzip.lat:80/movie/65689527/29278256/1879484.mp4
@@ -2471,7 +2471,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1874571.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860073.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bvMKSZtN8KAdtlKoYbEi1Zhyaou.jpg" group-title="THRILLER",V/H/S/HALLOWEEN
 http://zzzip.lat:80/movie/65689527/29278256/1872226.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cGoHAtxw8ICaQq82Ef0o1KHKxcr.jpg" group-title="THRILLER",Velha Louca
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cGoHAtxw8ICaQq82Ef0o1KHKxcr.jpg" group-title="THRILLER" tvg-description="Neste terror psicológico, uma idosa senil confunde o ex-genro com alguém de seu passado que lhe fez mal e o transforma em alvo de sua vingança.",Velha Louca
 http://zzzip.lat:80/movie/65689527/29278256/2397834.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//h8SD0Kkqv3PUBneQX9tFsDrFu8.jpg" group-title="THRILLER",Velozes e Furiosos 6
 http://zzzip.lat:80/movie/65689527/29278256/1860434.mp4
@@ -2519,7 +2519,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1877990.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2393757.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dsGzK6zfvI4lAuejHewAAQ64iVC.jpg" group-title="THRILLER",Vingança
 http://zzzip.lat:80/movie/65689527/29278256/1872458.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2yIvl6ce4MA1lKmFWgNbIQ2QS0Y.jpg" group-title="THRILLER",Vingança Maligna
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2yIvl6ce4MA1lKmFWgNbIQ2QS0Y.jpg" group-title="THRILLER" tvg-description="Duas irmãs, que foram abusadas pelo seu falecido pai quando ainda eram crianças, decidem usar feitiçaria para trazer o seu espírito de volta a vida e conseguirem a vingança que elas merecem.",Vingança Maligna
 http://zzzip.lat:80/movie/65689527/29278256/2401571.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//y5Q0m0QMg5kWdwtz3RkIiJEKAwE.jpg" group-title="THRILLER",Visoes De Um Crime
 http://zzzip.lat:80/movie/65689527/29278256/1873848.mp4
@@ -2529,7 +2529,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1869658.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873163.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7rCISJiSduhnowiA6m7LbsvJYI7.jpg" group-title="THRILLER",Volte para Casa
 http://zzzip.lat:80/movie/65689527/29278256/1867766.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hwIptgAwZmRwCbR4hNvLJak7eAB.jpg" group-title="THRILLER",Vulcão: Fogo debaixo da Terra
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hwIptgAwZmRwCbR4hNvLJak7eAB.jpg" group-title="THRILLER" tvg-description="Anna Arnardóttir, a principal vulcanóloga da Islândia, enfrenta dois desastres simultaneamente: uma erupção vulcânica que ameaça a segurança da capital e um caso amoroso que pode destruir seu casamento.",Vulcão: Fogo debaixo da Terra
 http://zzzip.lat:80/movie/65689527/29278256/2398340.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//g5hx5kepkzUFm1czj1MZse1klX4.jpg" group-title="THRILLER",We Summon the Darkness
 http://zzzip.lat:80/movie/65689527/29278256/1872847.mp4

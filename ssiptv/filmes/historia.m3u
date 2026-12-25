@@ -31,7 +31,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1876578.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1876123.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gzlOgNUz6qaBPFRSb9ixsg5b3yN.jpg" group-title="HISTÓRIA",A Batalha do Biscoito Pop-Tart
 http://zzzip.lat:80/movie/65689527/29278256/1875312.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xeI1M8GR467AigykGxhPFf16xzS.jpg" group-title="HISTÓRIA",A Batalha do Rio da Prata
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xeI1M8GR467AigykGxhPFf16xzS.jpg" group-title="HISTÓRIA" tvg-description="Nos primeiros anos da Segunda Guerra Mundial, a Marinha Real Britânica está lutando uma batalha desesperada para manter as rotas dos comboios do Atlântico abertas para abastecer as Ilhas Britânicas, enfrentando o grande perigo representado pelos muitos navios de guerra alemães, como o Almirante Graf Spee, que estão vasculhando o oceano em busca de navios de carga para afundarem.",A Batalha do Rio da Prata
 http://zzzip.lat:80/movie/65689527/29278256/2425815.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//n8oNR7R2WVCzMXIiYA1NYGVHhGk.jpg" group-title="HISTÓRIA",A Biblia do Diabo
 http://zzzip.lat:80/movie/65689527/29278256/1875572.mp4
@@ -187,9 +187,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1875519.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1875421.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bAqMkNmHVZtPOEaL0lgA0mTVsZm.jpg" group-title="HISTÓRIA",Anna e o Rei
 http://zzzip.lat:80/movie/65689527/29278256/1876312.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oRdM9wA9LnFl1vsnAvHIoQtOKbg.jpg" group-title="HISTÓRIA",Anna Karenina
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oRdM9wA9LnFl1vsnAvHIoQtOKbg.jpg" group-title="HISTÓRIA" tvg-description="Anna Karenina, casada um alto funcionário do governo russo, envolve-se com o Conde Vronsky, oficial da cavalaria, chocando a alta sociedade de 1874. Ela pede o divórcio, mas o marido, além de se recusar a concedê-lo, ainda a impede de ver o filho.",Anna Karenina
 http://zzzip.lat:80/movie/65689527/29278256/1876217.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gKI66eHbl8dBcF0p4BhBYg275jU.jpg" group-title="HISTÓRIA",Anna Karenina
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gKI66eHbl8dBcF0p4BhBYg275jU.jpg" group-title="HISTÓRIA" tvg-description="Anna Karenina, casada um alto funcionário do governo russo, envolve-se com o Conde Vronsky, oficial da cavalaria, chocando a alta sociedade de 1874. Ela pede o divórcio, mas o marido, além de se recusar a concedê-lo, ainda a impede de ver o filho.",Anna Karenina
 http://zzzip.lat:80/movie/65689527/29278256/1875970.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vSFSLvujrm8dMhwnZYdlau3BkTm.jpg" group-title="HISTÓRIA",Anton: Laços de Amizade
 http://zzzip.lat:80/movie/65689527/29278256/1875777.mp4
@@ -375,7 +375,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1876500.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1876532.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jOjyC0eUa0PvyQYkigSjrjQwj2g.jpg" group-title="HISTÓRIA",Delorean - Do Motor ao Crime
 http://zzzip.lat:80/movie/65689527/29278256/1875373.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg" group-title="HISTÓRIA",Demonios
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg" group-title="HISTÓRIA" tvg-description="Ambientado durante o violento regime católico que tomava conta da França nos idos de 1631, parte da suposta possessão de uma madre-superiora cujas fantasias sexuais com o mais proeminente padre do vilarejo de Loudon resulta num dos mais sangrentos episódios daquela era.",Demonios
 http://zzzip.lat:80/movie/65689527/29278256/1875093.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bByS6Y9LRAmTZdNEv3oqBPVNr7G.jpg" group-title="HISTÓRIA",Demétrio e os Gladiadores
 http://zzzip.lat:80/movie/65689527/29278256/1875032.mp4
@@ -507,7 +507,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1876382.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1876635.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aj9mQjMn5cL04ZXigG60gbLPNWO.jpg" group-title="HISTÓRIA",Fukushima - Ameaça Nuclear
 http://zzzip.lat:80/movie/65689527/29278256/1876177.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//un7VCqTmjrq3u75mQ204a8tofD4.jpg" group-title="HISTÓRIA",Gallipoli
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//un7VCqTmjrq3u75mQ204a8tofD4.jpg" group-title="HISTÓRIA" tvg-description="Mel Gibson apresenta uma eletrizante performance, nesta empolgante história do diretor Peter Weir, sobre a amizade e a aventura de dois soldados australianos em 1915. Eles cruzam continentes e oceanos, sobre pirâmides e caminham pelas antigas areias do Egito para juntar-se a seu regimento na batalha de Gallipoli. Os ecos da história misturam-se com o destino desses amigos, à medida que eles se tornam parte de um lendário confronto na 1ª Guerra Mundial, entre Austrália e os turcos, aliados da Alemanha – uma batalha que significou para os australianos o que Álamo significou para os americanos. Estrelando Mel Gibson e Mark Lee..",Gallipoli
 http://zzzip.lat:80/movie/65689527/29278256/2421552.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wHPEKlzg7CaJFCjWlMdZKpCRIDl.jpg" group-title="HISTÓRIA",Gangubai Kathiawadi
 http://zzzip.lat:80/movie/65689527/29278256/1876588.mp4
@@ -637,7 +637,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1876338.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1875846.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1frazS4iRtqLG2lcJKuoLaqRTo4.jpg" group-title="HISTÓRIA",Judy: Muito Além do Arco-Íris
 http://zzzip.lat:80/movie/65689527/29278256/1886782.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eOLgOrjOPtjaU3c7LNNnhuZ4cS5.jpg" group-title="HISTÓRIA",Julia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eOLgOrjOPtjaU3c7LNNnhuZ4cS5.jpg" group-title="HISTÓRIA" tvg-description="Uma lenda da culinária fornece uma nova receita de vida para uma frustrada funcionária de escritório. As histórias reais de como a vida e o livro de receitas de Julia Child inspiraram a escritora principiante Julie Powell a reproduzir 524 receitas em 365 dias e apresentar a magia da culinária francesa para novas gerações.",Julia
 http://zzzip.lat:80/movie/65689527/29278256/2398345.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aigJxGPcgyB7gr2sOuolPh6LdOn.jpg" group-title="HISTÓRIA",Kalinda ' tvg-logo='https://image.tmdb.org/t/p/w500//aigJxGPcgyB7gr2sOuolPh6LdOn.jpg' group-title='HISTÓRIA',Prazer, Kalinda
 http://zzzip.lat:80/movie/65689527/29278256/1875208.mp4
@@ -653,7 +653,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1875893.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387970.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kchdd5IbZzUursmoDOB7ztn6CSs.jpg" group-title="HISTÓRIA",Lamborghini: O Homem Por Trás da Lenda
 http://zzzip.lat:80/movie/65689527/29278256/1875667.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AiAm0EtDvyGqNpVoieRw4u65vD1.jpg" group-title="HISTÓRIA",Lawrence da Arábia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AiAm0EtDvyGqNpVoieRw4u65vD1.jpg" group-title="HISTÓRIA" tvg-description="Graças ao seu conhecimento dos beduínos, o oficial britânico T.E. Lawrence é enviado à Arábia para encontrar o príncipe Faisal e servir de ligação entre árabes e ingleses na luta contra os turcos. Com a ajuda do nativo xerife Ali, Lawrence se rebela contra as ordens de seus superiores e enfrenta uma jornada através do deserto para atacar um porto turco bem protegido.",Lawrence da Arábia
 http://zzzip.lat:80/movie/65689527/29278256/2424802.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7ZeC10eLB09JVVvaxt9Nh9dm1xm.jpg" group-title="HISTÓRIA",LBJ A Esperanca De Uma Nacao
 http://zzzip.lat:80/movie/65689527/29278256/1875007.mp4
@@ -793,7 +793,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1875535.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874948.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rkFQsofJnZ0367NBTjrsz8WDTj0.jpg" group-title="HISTÓRIA",Niki de Saint Phalle
 http://zzzip.lat:80/movie/65689527/29278256/1875451.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Aqp4PH27zI4Uqqag41y2gXwmXma.jpg" group-title="HISTÓRIA",No
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Aqp4PH27zI4Uqqag41y2gXwmXma.jpg" group-title="HISTÓRIA" tvg-description="James Bond investiga o desaparecimento de um agente britânico. Em meio às suas investigações ele descobre o esconderijo do Dr. No, um gênio louco que pretende desviar o rumo dos foguetes americanos.",No
 http://zzzip.lat:80/movie/65689527/29278256/2411104.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//v0f6zLv2TwhscRFDRnbcw8McBeI.jpg" group-title="HISTÓRIA",No Coracao do Mar
 http://zzzip.lat:80/movie/65689527/29278256/1876417.mp4
@@ -841,11 +841,11 @@ http://zzzip.lat:80/movie/65689527/29278256/1876566.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1875553.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uZcE76FQEjVDs2oogIdziCoJ0kw.jpg" group-title="HISTÓRIA",O Clã
 http://zzzip.lat:80/movie/65689527/29278256/2387246.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xb5PBtqe5rHJkuXwwJGxXwjUcZA.jpg" group-title="HISTÓRIA",O Colosso de Rodes
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xb5PBtqe5rHJkuXwwJGxXwjUcZA.jpg" group-title="HISTÓRIA" tvg-description="No ano de 280 a.C., Darios, um herói militar grego, está visitando seu tio em Rodes. A cidade acabou de construir um enorme Colosso em homenagem a Apolo, para guardar o seu porto, e está planejando uma aliança com a Fenícia para atacar a Grécia. Por acidente, Darios se envolve com rebeldes que querem tirar o tirânico rei Xerxes do poder.",O Colosso de Rodes
 http://zzzip.lat:80/movie/65689527/29278256/2424765.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eTUmWjp7DhARIfJLbw5DuWrD0Lb.jpg" group-title="HISTÓRIA",O Compositor
 http://zzzip.lat:80/movie/65689527/29278256/1875178.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pjoMyKnMh0EY6o2IxT1aiM1xqpk.jpg" group-title="HISTÓRIA",O Conde de Monte Cristo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pjoMyKnMh0EY6o2IxT1aiM1xqpk.jpg" group-title="HISTÓRIA" tvg-description="Alvo de uma armadilha, o jovem Edmond Dantès é preso no dia de seu casamento por um crime que não cometeu. Após 14 anos na prisão da ilha de Château d’If, ele consegue fugir. Agora rico, ele assume a identidade do Conde de Monte Cristo e se vinga dos homens que o traíram.",O Conde de Monte Cristo
 http://zzzip.lat:80/movie/65689527/29278256/1875070.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AgNh3bsQLTwkWzmKgnbsfrlDCv6.jpg" group-title="HISTÓRIA",O Confidente da Rainha
 http://zzzip.lat:80/movie/65689527/29278256/1875680.mp4
@@ -903,7 +903,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1875848.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874962.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bDd2AW6VlFtXUJa2ZqgdP7vVKKz.jpg" group-title="HISTÓRIA",O Físico
 http://zzzip.lat:80/movie/65689527/29278256/1875414.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//30edZxvbt7W8p8y5OsMX9XSWSwK.jpg" group-title="HISTÓRIA",O Gavião e a Flecha
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//30edZxvbt7W8p8y5OsMX9XSWSwK.jpg" group-title="HISTÓRIA" tvg-description="Dardo, uma espécie de Robin Hood, e seus seguidores leais usar uma ruína romana na Lombardia Medieval como sua sede de onde eles conduzem uma revolta contra seus conquistadores de Hesse.  No Século XII a Lombardia encontra-se sob o tacão de ferro de um senhor alemão, o conde Ulrich 'O Falcão', mas nas montanhas os guerrilheiros ainda resistem. Cinco anos antes de nossa história, Ulrich roubou a linda mulher do jovem arqueiro Dardo que, cínico, em vez de amargurado, ainda tem pouco interesse em juntar-se aos rebeldes. Mas isso muda quando seu filho, também, lhe é tirado. O resto é alegre fanfarronice interlúdios românticos com bela refém Anne.",O Gavião e a Flecha
 http://zzzip.lat:80/movie/65689527/29278256/2425824.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k0gVckm4cPZADGIljCALidbP7nR.jpg" group-title="HISTÓRIA",O Genio e o Louco
 http://zzzip.lat:80/movie/65689527/29278256/2070893.mp4
@@ -925,7 +925,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387198.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1876030.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8pOdwZoDE7lLOQwOwE8C4vD3ejh.jpg" group-title="HISTÓRIA",O Homem que Nao Se Calou
 http://zzzip.lat:80/movie/65689527/29278256/1876497.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kcwcqMitcnRO1SySlX1HKVn7yUV.jpg" group-title="HISTÓRIA",O Homem Que Não Vendeu Sua Alma
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kcwcqMitcnRO1SySlX1HKVn7yUV.jpg" group-title="HISTÓRIA" tvg-description="Na Inglaterra do século XVI, Henrique VIII planeja separar de sua primeira esposa para casar com Ana Bolena. O católico fervoroso Sir Thomas More desaprova e começa uma verdadeira jornada contra a maior autoridade do reino para impedir que ele continue a burlar as regras.",O Homem Que Não Vendeu Sua Alma
 http://zzzip.lat:80/movie/65689527/29278256/2424824.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rWjX81f0fX5JfB1kephw3K4nRct.jpg" group-title="HISTÓRIA",O Homem que Viu o Infinito
 http://zzzip.lat:80/movie/65689527/29278256/1876316.mp4
@@ -1049,13 +1049,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1875385.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1876137.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fagWQmo7VZkjtMchqCu9jR7d6fK.jpg" group-title="HISTÓRIA",Os Conquistadores ' tvg-logo='https://image.tmdb.org/t/p/w500//fagWQmo7VZkjtMchqCu9jR7d6fK.jpg' group-title='HISTÓRIA',Vikings, Os Conquistadores
 http://zzzip.lat:80/movie/65689527/29278256/2424794.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ncrB07xLfGzbw10JE1vjQ7gQIT8.jpg" group-title="HISTÓRIA",Os Deuses Malditos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ncrB07xLfGzbw10JE1vjQ7gQIT8.jpg" group-title="HISTÓRIA" tvg-description="O dramático colapso de uma família rica, industrial e nobre durante o reinado do Terceiro Reich.  Nos primeiros dias da Alemanha nazista, uma poderosa família de nobres deve se adaptar à vida sob o novo regime de ditadura. A transição da democracia para a ditadura é assim dramatizada através da vida da família, que também possui uma poderosa empresa industrial alemã. Através de personagens como um barão alemão, um molestador de crianças, um soldado de Tempestade Nazista, um homem inocente preso por assassinato, e um capitão na SS alemã, o filme mostra como a assim chamada 'alta classe da nobreza alemã' se ressentia com Adolf Hitler. Então o aceitou, e finalmente o abraçou. (e 16 - Estimado 16 Anos)",Os Deuses Malditos
 http://zzzip.lat:80/movie/65689527/29278256/2424734.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dJI5sg5IOVAlxTmxbtT6nYdyiTk.jpg" group-title="HISTÓRIA",Os Dez Mandamentos
 http://zzzip.lat:80/movie/65689527/29278256/1875941.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//59ihgrfeqiNgLPT9ltVpXQtAyxf.jpg" group-title="HISTÓRIA",Os Emigrantes
 http://zzzip.lat:80/movie/65689527/29278256/1875279.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cX6Bv7natnZwQjsV9bLL8mmWjkS.jpg" group-title="HISTÓRIA",Os Gritos do Silêncio
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cX6Bv7natnZwQjsV9bLL8mmWjkS.jpg" group-title="HISTÓRIA" tvg-description="Os Gritos do Silêncio conta a história real de uma amizade entre dois jornalistas, um americano e um cambojano, durante a sangrenta tomada do Camboja em 1975 pelo Khmer Vermelho, que levou à morte de 2 a 3 milhões de cambojanos durante os próximos quatro anos, até regime que Pol Pot foi derrubado pelos intervenientes vietnamitas em 1979.",Os Gritos do Silêncio
 http://zzzip.lat:80/movie/65689527/29278256/2421574.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ncP6jWDPqjstvI5WMpN4PPB4l83.jpg" group-title="HISTÓRIA",Os Inconfidentes
 http://zzzip.lat:80/movie/65689527/29278256/1876612.mp4
@@ -1151,7 +1151,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1875424.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1875901.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ytmcHHnOgzGwAkCy7fNaSjGrz7i.jpg" group-title="HISTÓRIA",Remando para o Ouro
 http://zzzip.lat:80/movie/65689527/29278256/1875811.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xyBDhcgxyffS7uomHDLIuvNwvd9.jpg" group-title="HISTÓRIA",Repórteres de Guerra
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xyBDhcgxyffS7uomHDLIuvNwvd9.jpg" group-title="HISTÓRIA" tvg-description="Baseado em uma história real, o filme apresenta o drama de quatro fotógrafos que estão trabalhando na África do Sul durante os momentos finais do apartheid.",Repórteres de Guerra
 http://zzzip.lat:80/movie/65689527/29278256/2412880.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//44FCGQqrv32S9LrEKPeVmTKkW7X.jpg" group-title="HISTÓRIA",Resgate Fantástico
 http://zzzip.lat:80/movie/65689527/29278256/1875039.mp4
@@ -1193,7 +1193,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1876681.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2393646.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//A2lqpqmemmgXFJ9ucLg0zuz7xV5.jpg" group-title="HISTÓRIA",Sao Pedro Poveda
 http://zzzip.lat:80/movie/65689527/29278256/1876442.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4eYOlDkBmcAVs2NaTeU0QwXtukj.jpg" group-title="HISTÓRIA",Savior: A Última Guerra
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4eYOlDkBmcAVs2NaTeU0QwXtukj.jpg" group-title="HISTÓRIA" tvg-description="Um mercenário durão na Legião Estrangeira começa a encontrar sua própria humanidade quando confrontado com atrocidades durante os combates na Bósnia.",Savior: A Última Guerra
 http://zzzip.lat:80/movie/65689527/29278256/2418483.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qEcPXNRT19zq6zdFDizqdJOpFIC.jpg" group-title="HISTÓRIA",Seabiscuit: Alma de Herói
 http://zzzip.lat:80/movie/65689527/29278256/1876396.mp4
@@ -1245,7 +1245,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1875366.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1876041.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Qf0jXym7ayEfkUHK4aMffALj2a.jpg" group-title="HISTÓRIA",Somos Marshall
 http://zzzip.lat:80/movie/65689527/29278256/1876221.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2CP2eazEBKJ3njm4HM63pMfs5tW.jpg" group-title="HISTÓRIA",Sorgo Vermelho
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2CP2eazEBKJ3njm4HM63pMfs5tW.jpg" group-title="HISTÓRIA" tvg-description="Um velho leproso que possuía uma distante vinícola de sorgo morre. Jiu'er, a esposa comprada pelo leproso, e seu amante, identificado apenas como 'meu avô' pelo narrador, assumem a vinícola e montam uma comunidade idealizada quase matriarcal liderada por Jiu'er. Quando os invasores japoneses submetem a área ao seu domínio e cortam o sorgo para abrir caminho para uma estrada, a comunidade se ergue e resiste à medida que o sorgo cresce novamente.",Sorgo Vermelho
 http://zzzip.lat:80/movie/65689527/29278256/2420810.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wEIMnGFeRpyKMHSycH0AK770I77.jpg" group-title="HISTÓRIA",Soy Nevenka
 http://zzzip.lat:80/movie/65689527/29278256/2387111.mp4
@@ -1261,7 +1261,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1875976.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1888221.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uvxer5TJsaluy2bLArwKh8InS3o.jpg" group-title="HISTÓRIA",Sully O Heroi do Rio Hudson
 http://zzzip.lat:80/movie/65689527/29278256/1875179.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fbxyzSWJ2yoDmz0nDe9etP2K6Ml.jpg" group-title="HISTÓRIA",Suprema
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fbxyzSWJ2yoDmz0nDe9etP2K6Ml.jpg" group-title="HISTÓRIA" tvg-description="A jovem advogada Ruth Bader Ginsburg se une ao marido Marty para apresentar um caso inovador ao Tribunal de Apelações dos EUA e derrubar um século de discriminação de gênero.",Suprema
 http://zzzip.lat:80/movie/65689527/29278256/1876297.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//c1diSEnYzofbGFnWmYt2qTh5YuI.jpg" group-title="HISTÓRIA",Ted Bundy: A Confissão Final
 http://zzzip.lat:80/movie/65689527/29278256/1876224.mp4

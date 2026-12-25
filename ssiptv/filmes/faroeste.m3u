@@ -3,9 +3,9 @@
 http://zzzip.lat:80/movie/65689527/29278256/1890444.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//slmaFStLZ0RMaWopC1xMT125cXy.jpg" group-title="FAROESTE",100 Rifles
 http://zzzip.lat:80/movie/65689527/29278256/1891264.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1RMUXKkFimEWfGSenop5Gd7Buo4.jpg" group-title="FAROESTE",7 Homens Sem Destino
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1RMUXKkFimEWfGSenop5Gd7Buo4.jpg" group-title="FAROESTE" tvg-description="Um ex-xerife, assombrado pela perda da esposa em um assalto ao Wells Fargo, parte em busca dos sete homens responsáveis pela morte dela. Ao longo do caminho, ele auxilia um casal que viaja de Kansas City para a Califórnia, no oeste, e é forçado a lidar com outro ex-bandido que ele já havia mandado para a prisão.",7 Homens Sem Destino
 http://zzzip.lat:80/movie/65689527/29278256/2425808.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yYI5wI9p61vrupNNkyXHMCjkDh7.jpg" group-title="FAROESTE",7 Pistolas para os MacGregor
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yYI5wI9p61vrupNNkyXHMCjkDh7.jpg" group-title="FAROESTE" tvg-description="O dono de um rancho, MacGregor, tem sete filhos e o mais velho, Gregor, lidera seus irmãos até Las Mesas, uma pequena cidade onde eles venderão cavalos. Lá, eles arranjam problemas com os moradores da cidade.",7 Pistolas para os MacGregor
 http://zzzip.lat:80/movie/65689527/29278256/2424760.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//spR7fNK7vzp8uhPakXsFHbF9uKf.jpg" group-title="FAROESTE",8 Segundos
 http://zzzip.lat:80/movie/65689527/29278256/1891255.mp4
@@ -19,7 +19,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1890896.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1890608.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8pEzu77gmRXadlsgmsXaFKcQjNT.jpg" group-title="FAROESTE" tvg-description="Ambientado há 300 anos na Nação Comanche, esta é a história de Naru, uma guerreira destemida e hábil, criada na sombra dos lendários caçadores que habitam as Grandes Planícies. Quando um perigo ameaça seu povo, ela parte para protegê-los. Porém, sua presa é um predador alienígena altamente evoluído munido com armas tecnologicamente avançadas.",A Caçada
 http://zzzip.lat:80/movie/65689527/29278256/2424716.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k3lNVBQkETQoki9ZKkN4iRL1pwt.jpg" group-title="FAROESTE",A Desforra do Estranho
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k3lNVBQkETQoki9ZKkN4iRL1pwt.jpg" group-title="FAROESTE" tvg-description="Um estranho chega à cidade e diz que está procurando um índio local. Ao ser informado de que ele deixou a cidade, a verdade que todos estavam escondendo vem à tona, incluindo a verdadeira identidade do estranho.",A Desforra do Estranho
 http://zzzip.lat:80/movie/65689527/29278256/2424776.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lG3GFHevR0C56szIkv7broOId0k.jpg" group-title="FAROESTE",A Face Oculta
 http://zzzip.lat:80/movie/65689527/29278256/1891282.mp4
@@ -53,7 +53,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1890837.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1890994.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oE9JPR27sJVrfA3i9wYae1T9C4j.jpg" group-title="FAROESTE",A Trindade Profana
 http://zzzip.lat:80/movie/65689527/29278256/1891389.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//reWmkD0D2QGYivWZ5Lv9pVC75CS.jpg" group-title="FAROESTE",A Um Passo da Morte
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//reWmkD0D2QGYivWZ5Lv9pVC75CS.jpg" group-title="FAROESTE" tvg-description="Johnny Hawks (Kirk Douglas), um ex-lutador indiano, retorna ao Ocidente após a Guerra Civil. Ele reconhece a banda indiana liderada por Red Cloud (Eduard Franz) e sua filha, que cresceu e está linda. Mas, alguns comerciantes inescrupulosos de uísque começam a ficar atrás de ouro nas terra indianas e Hawks, para evitar derramamento de sangue, convence Red Cloud a fazer um acordo. Hawks lidera um trem que vai passando pelo território indiano, mas quando ele foge para ver a filha do chefe, os problemas entre os bravos e os comerciantes de uísque acendem-se novamente, colocando toda a missão em perigo.",A Um Passo da Morte
 http://zzzip.lat:80/movie/65689527/29278256/2425801.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//y30AxTVrQUVKlokjz1TR0m5ISoY.jpg" group-title="FAROESTE",A Verdadeira História de Ned Kelly
 http://zzzip.lat:80/movie/65689527/29278256/1891094.mp4
@@ -69,7 +69,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891029.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891341.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//e8wlyVoXqyFYqg7FVUOCDL9dOA2.jpg" group-title="FAROESTE",Alem da Liberdade
 http://zzzip.lat:80/movie/65689527/29278256/1890667.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lSk1CWl7EaHKBNMPaDWGnhRO598.jpg" group-title="FAROESTE",Aliança de Aço
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lSk1CWl7EaHKBNMPaDWGnhRO598.jpg" group-title="FAROESTE" tvg-description="Um dos últimos projetos de lei assinados pelo presidente Lincoln autoriza a construção da Union Pacific Railroad através do deserto até a Califórnia. Mas o oportunista financeiro Asa Barrows espera lucrar com a obstrução. O principal solucionador de problemas, Jeff Butler, está ocupado lutando contra o agente de Barrows, o jogador Sid Campeau; o parceiro de Campeau, Dick Allen, é companheiro de guerra de Jeff e pretendente rival de Molly Monahan, filha do engenheiro. Quem sobreviverá ao esforço de construir a ferrovia a qualquer custo?",Aliança de Aço
 http://zzzip.lat:80/movie/65689527/29278256/2425799.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7OBNEWwkFhsArvWJwgeL9BFmU7c.jpg" group-title="FAROESTE",Alma de Cowboy
 http://zzzip.lat:80/movie/65689527/29278256/1890604.mp4
@@ -81,7 +81,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2393673.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1890869.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zV8ryjrhjpD08RneaWuviLzk8w5.jpg" group-title="FAROESTE",Amor Fora da Lei
 http://zzzip.lat:80/movie/65689527/29278256/2387119.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vbY56Vl2hoW5N5CuPDuaE8sDwpy.jpg" group-title="FAROESTE",Annie e os Bandidos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vbY56Vl2hoW5N5CuPDuaE8sDwpy.jpg" group-title="FAROESTE" tvg-description="Cattle Annie é assertiva e um pouco indisciplinada, e Little Britches sua companheira mais nova. As duas moças começam no meio de tentativas do legendário xerife Bill Tilghman em prender a quadrilha liderada por Bill Doolin. Filme com base na vida de duas adolescentes no final do século 19, que tornaram-se apaixonadas pelos heróis de faroeste que tinham lido nas histórias de Ned Buntline e deixaram suas casas para se juntar a eles.",Annie e os Bandidos
 http://zzzip.lat:80/movie/65689527/29278256/2421576.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//A9K2LeeXnVIvtd6LworYwXNpp3v.jpg" group-title="FAROESTE",Apache Junction – Cidade Sem Lei
 http://zzzip.lat:80/movie/65689527/29278256/2385230.mp4
@@ -145,13 +145,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1891362.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2325369.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vMfcyQAb1YybrQEazNPZlPiG1ag.jpg" group-title="FAROESTE",Cavaleiros Desesperados
 http://zzzip.lat:80/movie/65689527/29278256/1890397.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1Dk9dieSkZeiEVarZFsPJdF9Qel.jpg" group-title="FAROESTE",Cavalgada dos Proscritos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1Dk9dieSkZeiEVarZFsPJdF9Qel.jpg" group-title="FAROESTE" tvg-description="As origens, as façanhas e o destino final da gangue Jesse James são contados em um retrato simpático dos assaltantes de banco, formados por irmãos que iniciam seus lendários assaltos a bancos por vingança.",Cavalgada dos Proscritos
 http://zzzip.lat:80/movie/65689527/29278256/2421613.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1PHMKqoyZ4JS1iXBDSgKrbirox.jpg" group-title="FAROESTE",Cavalgada Trágica
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1PHMKqoyZ4JS1iXBDSgKrbirox.jpg" group-title="FAROESTE" tvg-description="O solitário Cody negocia com os comanches para libertar uma mulher branca, uma vida na qual se meteu desde que sua própria esposa foi sequestrada. No caminho de volta para o marido da mulher, ele encontra um fora da lei e seus capangas. Acontece que há uma grande recompensa pelo retorno da mulher, e com os índios em pé de guerra e o fora da lei sendo um velho inimigo de Cody, a situação se encaminha para vários confrontos.",Cavalgada Trágica
 http://zzzip.lat:80/movie/65689527/29278256/2424761.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//53zYYgWqxxmTaMlsIfiCWCLRwJf.jpg" group-title="FAROESTE",Cercados
 http://zzzip.lat:80/movie/65689527/29278256/1890415.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tdvrICQFuaaYNfeQ2BU2sLKqTO.jpg" group-title="FAROESTE",Chicote da Vingança
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tdvrICQFuaaYNfeQ2BU2sLKqTO.jpg" group-title="FAROESTE" tvg-description="Um vaqueiro se encontra numa guerra entre um nobre rancheiro e ladrões de terra impiedosos.",Chicote da Vingança
 http://zzzip.lat:80/movie/65689527/29278256/2425823.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//j8Nhms9H7VJSEaDDWqLBTiKboHE.jpg" group-title="FAROESTE",Com Sartana Cada Bala e Uma Cruz
 http://zzzip.lat:80/movie/65689527/29278256/1890685.mp4
@@ -187,7 +187,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891086.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891257.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1t5UXZYhjqoaz7vUUNJw78F1Yzz.jpg" group-title="FAROESTE",Django Livre
 http://zzzip.lat:80/movie/65689527/29278256/1891164.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gtzylsOLaSkMGZDBiFb5PGbrT9A.jpg" group-title="FAROESTE",Django: O Bastardo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gtzylsOLaSkMGZDBiFb5PGbrT9A.jpg" group-title="FAROESTE" tvg-description="Um soldado da União retorna dos mortos para se vingar de três oficiais que traíram sua unidade em batalha.",Django: O Bastardo
 http://zzzip.lat:80/movie/65689527/29278256/2424720.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cw0izcXHFuOGwgaVmdoYZL6lDyf.jpg" group-title="FAROESTE",Do Outro Lado da Lei
 http://zzzip.lat:80/movie/65689527/29278256/1890851.mp4
@@ -223,7 +223,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891124.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891337.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wANzNYcnY4uxyGPFKBtreVN6Kev.jpg" group-title="FAROESTE",Enterrem Meu Coração na Curva do Rio
 http://zzzip.lat:80/movie/65689527/29278256/1890455.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6hSNNOwJIYkNXYjn6yhJPCd9oio.jpg" group-title="FAROESTE",Era Uma Vez na China e na América
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6hSNNOwJIYkNXYjn6yhJPCd9oio.jpg" group-title="FAROESTE" tvg-description="Jet Li interpreta Wong Fei Hong, um lendário justiceiro chinês em vista a América que após sofrer um grava acidente, é salvo por uma tribo de índios. Usando toda sua habilidade e técnica nas artes marciais, Wong ajuda seus amigos a derrotarem uma tribo inimiga e, após o combate, descobre que trabalhadores chineses estão sendo explorados por um tirano que governa o local. Assim, resolve ficar e lutar para libertar seu povo.",Era Uma Vez na China e na América
 http://zzzip.lat:80/movie/65689527/29278256/2419355.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zaCMbBMT9v3lGBXT4RAOkWqpb4h.jpg" group-title="FAROESTE",Era uma Vez no Oeste
 http://zzzip.lat:80/movie/65689527/29278256/1891017.mp4
@@ -235,7 +235,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891067.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1890404.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kqphM2bAYbuwnwbJz3KebgMhxOU.jpg" group-title="FAROESTE",Faroeste Caboclo
 http://zzzip.lat:80/movie/65689527/29278256/1891146.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nj11O1s6e6X2I9iCxwgDSPHO303.jpg" group-title="FAROESTE",Fibra de Herói
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nj11O1s6e6X2I9iCxwgDSPHO303.jpg" group-title="FAROESTE" tvg-description="No caminho de volta para a sua casa, Tom Buchanan passa pela cidade de Agry, na fronteira entre a Califórnia e o México, e acaba se envolvendo em um conflito entre o mexicano Abe Carbo e a família que domina a região.",Fibra de Herói
 http://zzzip.lat:80/movie/65689527/29278256/2424728.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//h54QflwgAKx0sy2bE4qm7SGg1Tw.jpg" group-title="FAROESTE",Frank e Jesse - Fora da Lei
 http://zzzip.lat:80/movie/65689527/29278256/2387244.mp4
@@ -243,9 +243,9 @@ http://zzzip.lat:80/movie/65689527/29278256/2387244.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891074.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8NWwT1YhZKcSDben3OZiEbAlaRY.jpg" group-title="FAROESTE",Fúria Abrasadora
 http://zzzip.lat:80/movie/65689527/29278256/2425820.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6I94myoMi28trV8lxDq2DWhzLFe.jpg" group-title="FAROESTE",Fúria Indomável
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6I94myoMi28trV8lxDq2DWhzLFe.jpg" group-title="FAROESTE" tvg-description="Depois de alguns anos tentando ganhar dinheiro para se casar com Jessica Harrison, Jim Craig retorna a Snowy River. Mas ele acha que muitas coisas mudaram.",Fúria Indomável
 http://zzzip.lat:80/movie/65689527/29278256/2420811.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7cySamNwhXYdqmzdQRYOOrk15iH.jpg" group-title="FAROESTE",Gentil Tirano
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7cySamNwhXYdqmzdQRYOOrk15iH.jpg" group-title="FAROESTE" tvg-description="Baseado no livro 'The Saga of Billy the Kid', de Walter Noble Burns, sobre o pistoleiro William Bonney, ou apenas Billy the Kid, que passa a ser perseguido pelo xerife quando decide se vingar daqueles que assassinaram seu protetor. Filmado antes por por King Vidor em 1930.",Gentil Tirano
 http://zzzip.lat:80/movie/65689527/29278256/2425805.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9FNuwnhHngkblD6eVRXnmJN8kQq.jpg" group-title="FAROESTE",Geronimo Uma Lenda Americana
 http://zzzip.lat:80/movie/65689527/29278256/1890769.mp4
@@ -333,9 +333,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1891105.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387196.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kaJEMqoKcH0c64FHOeyT4NWyGNA.jpg" group-title="FAROESTE",Matadores de Canibais
 http://zzzip.lat:80/movie/65689527/29278256/1890593.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nDgbZ1JYQxrqNmv3HNLULDBysKL.jpg" group-title="FAROESTE",Matando Sem Compaixão
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nDgbZ1JYQxrqNmv3HNLULDBysKL.jpg" group-title="FAROESTE" tvg-description="Nesse primeiro filme Western rodado em Israel, Gregory Peck vive o ladrão de bancos Arch Deans. Por acidente, ele e seu parceiro acabam matando uma pessoa em um assalto, ele consegue fugir mas o seu amigo é preso pelo xerife, a partir daí Deans vai fazer de tudo para livrá-lo da prisão.",Matando Sem Compaixão
 http://zzzip.lat:80/movie/65689527/29278256/2424717.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nIDBtFFERJxg8DYAfL0Z1zSNzs0.jpg" group-title="FAROESTE",Matar ou Morrer
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nIDBtFFERJxg8DYAfL0Z1zSNzs0.jpg" group-title="FAROESTE" tvg-description="Para o xerife Will Kane, o dia do seu casamento será marcado não pela emoção, mas pela adrenalina e a perseguição com o perigoso bandido Frank Miller. Miller fugiu atrás de vingança, já que Kane o colocou na prisão. Mas, agora, nem a população local irá ajudá-lo.",Matar ou Morrer
 http://zzzip.lat:80/movie/65689527/29278256/1890847.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mTVbGGi5PIexmxVzeyFd2RYKwfM.jpg" group-title="FAROESTE",Maverick
 http://zzzip.lat:80/movie/65689527/29278256/1890564.mp4
@@ -353,7 +353,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891374.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2425846.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6Z5l7LH9NuTZSvJ8hQRpanAXKZT.jpg" group-title="FAROESTE",Mortos de Fome
 http://zzzip.lat:80/movie/65689527/29278256/1890997.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bhrBywq8DlLXbZYIBg0R3vtXvvX.jpg" group-title="FAROESTE",Mustang
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bhrBywq8DlLXbZYIBg0R3vtXvvX.jpg" group-title="FAROESTE" tvg-description="No início do verão em um vilarejo turco, Lale e suas 4 irmãs brincam de forma debochada com os meninos, o que acarreta em um escândalo de consequências muito fortes: a casa delas se torna praticamente uma prisão, elas aprendem a limpar ao invés de ir para a escola e seus casamentos começam a ser arranjados. As cinco não deixam de desejar a liberdade, e tentam resistir aos limites que lhes são impostos.",Mustang
 http://zzzip.lat:80/movie/65689527/29278256/2424813.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1UL2Fd4DV65ubXenv3psZdcMry8.jpg" group-title="FAROESTE",No Coração do Velho Oeste
 http://zzzip.lat:80/movie/65689527/29278256/1890581.mp4
@@ -397,7 +397,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891212.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891313.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//s0UPQWu6tR2iMlV23fvOAYP45Gh.jpg" group-title="FAROESTE",O Menino Da Porteira
 http://zzzip.lat:80/movie/65689527/29278256/1890982.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gD9uOTEgdTNsl5SH52Bg3jGFYIo.jpg" group-title="FAROESTE",O Mensageiro da Morte
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gD9uOTEgdTNsl5SH52Bg3jGFYIo.jpg" group-title="FAROESTE" tvg-description="A história começa no Kuwait, durante a Guerra do Golfo, quando oficiais norte-americanos são abatidos acidentalmente por eles mesmos - o chamado 'fogo amigo'. Um deles é Sam Harper, cujo corpo é velado na sua cidade natal durante as comemorações do Dia da Independência. E exatamente a meia noite do dia 4 de julho, três jovens profanam alguns túmulos e queimam a bandeira dos Estados Unidos, fazendo com que o oficial morto volte para um acerto de contas com todos os que falam mal do seu país ou desrespeitam o 'american way of life'. Ironicamente, o zumbi se veste com as roupas do Tio Sam, símbolo do exército norte-americano!",O Mensageiro da Morte
 http://zzzip.lat:80/movie/65689527/29278256/2424725.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cAywXQWKv0QgjrKQPHGY6Qle3Zn.jpg" group-title="FAROESTE",O Meu Melhor Companheiro
 http://zzzip.lat:80/movie/65689527/29278256/1891248.mp4
@@ -411,7 +411,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1890956.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1890797.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2M7VRtiCkY6ysKO8aSBSXAS61qP.jpg" group-title="FAROESTE",O Peregrino
 http://zzzip.lat:80/movie/65689527/29278256/1890935.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sJhuwZz6Hj1Zj4PxyhUHAdoeA1o.jpg" group-title="FAROESTE",O Pistoleiro Esquecido
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sJhuwZz6Hj1Zj4PxyhUHAdoeA1o.jpg" group-title="FAROESTE" tvg-description="Mann é um pistoleiro informado por um amigo de infância de que seu pai foi assassinado anos antes por sua mãe e seu amante. Para piorar a situação, a irmã de Mann, que está apaixonada por seu amigo, é mantida sob o controle de sua mãe assassina. Os dois pistoleiros partem para fazer um balanço com ela. Escrito por Anônimo.",O Pistoleiro Esquecido
 http://zzzip.lat:80/movie/65689527/29278256/2424732.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1OI7f4KGoXC9rWR1jNbqkJ6RPnG.jpg" group-title="FAROESTE",o Pistoleir‪o‬ ' tvg-logo='https://image.tmdb.org/t/p/w500//1OI7f4KGoXC9rWR1jNbqkJ6RPnG.jpg' group-title='FAROESTE',Latigo, o Pistoleir‪o‬
 http://zzzip.lat:80/movie/65689527/29278256/2385231.mp4
@@ -451,7 +451,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387043.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891117.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iGSq9ldKGq2RoLDHp2ZAbPOuge8.jpg" group-title="FAROESTE",O Último Selvagem
 http://zzzip.lat:80/movie/65689527/29278256/1891036.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1fatP9UP4MqTjOh0TXrrUJ58zg3.jpg" group-title="FAROESTE",Obrigado a Matar
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1fatP9UP4MqTjOh0TXrrUJ58zg3.jpg" group-title="FAROESTE" tvg-description="João Amorim é um pacato homem do interior, vive com sua esposa e filha em sua casa no campo. Mal podia ele imaginar o que estaria prestes a acontecer.",Obrigado a Matar
 http://zzzip.lat:80/movie/65689527/29278256/2425855.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Ug4a4PVByVtUpYYSg2ayqjelgA.jpg" group-title="FAROESTE",Oeste Outra Vez
 http://zzzip.lat:80/movie/65689527/29278256/1890446.mp4
@@ -459,7 +459,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1890446.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891190.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zbE1IDcN91G6RxWDBkAqiPE4U1M.jpg" group-title="FAROESTE",Onde Começa o Inferno
 http://zzzip.lat:80/movie/65689527/29278256/1890943.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2Qj29Mz2SehlVJxlmz9yLvktH8i.jpg" group-title="FAROESTE",Onde Impera a Traição
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2Qj29Mz2SehlVJxlmz9yLvktH8i.jpg" group-title="FAROESTE" tvg-description="Os mineradores vivem com medo dos bandidos que chegam de uma hora para outra, obrigando-lhes a assinarem a transferência de propriedade para os assaltantes. O xerife Tyrone, mais conhecido como Relâmpago, vai atrás dos bandidos. No meio do caminho, ele encontra a simpática Opal, mas ela tem um segredo que o esperto xerife terá que descobrir ele, mas é ferido durante a perseguição aos bandidos… Porem ao voltar Ele também tentará que descobrir quem matou o seu companheiro Dan Musick em sua ausência e vingar a sua morte, então nomeia o jovem Luke Cromwell, chamado de Silver Kid, como seu novo braço direito. Luke, aliás, esse está em busca de vingança, porque o pai foi uma das vítimas dos salteadores.",Onde Impera a Traição
 http://zzzip.lat:80/movie/65689527/29278256/2425809.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mCCoKay6QPxvgaYmTmF3aGpNS4k.jpg" group-title="FAROESTE",Onde os Fracos Não Têm Vez
 http://zzzip.lat:80/movie/65689527/29278256/1890777.mp4
@@ -473,7 +473,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891241.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1890740.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gBMAT45t5zAEjYolu4j4qqV58OJ.jpg" group-title="FAROESTE",Os Colonos
 http://zzzip.lat:80/movie/65689527/29278256/1890476.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//awFLQbAuddc9atznFrdFZTeuhRA.jpg" group-title="FAROESTE",Os Comancheros
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//awFLQbAuddc9atznFrdFZTeuhRA.jpg" group-title="FAROESTE" tvg-description="O Capitão Cutter é um Texas Ranger determinado a encontrar e destruir um grupo de bandidos que vende armas para os índios e são chamados de Comancheros. Aprisiona um jogador de pôquer Paul Regret que acaba se transformando em seu aliado. e 14.",Os Comancheros
 http://zzzip.lat:80/movie/65689527/29278256/2424810.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oxAGYHNQeScvCxZuhzMj0dRUEFp.jpg" group-title="FAROESTE",Os Desajustados
 http://zzzip.lat:80/movie/65689527/29278256/1890852.mp4
@@ -559,7 +559,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891152.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2332175.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/eYeu5zK5OKYymE4mGv3o5Ov0eSB.jpg" group-title="FAROESTE",Rastros de Ódio
 http://zzzip.lat:80/movie/65689527/29278256/1890714.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hkPgmx39U5rWjyFMcYa3btZnh76.jpg" group-title="FAROESTE",Renegado Impiedoso
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hkPgmx39U5rWjyFMcYa3btZnh76.jpg" group-title="FAROESTE" tvg-description="Charles Bronson (Sete Homens e Um Destino) e o vencedor do Oscar Jack Palance (Amigos, Sempre Amigos) estrelam este magnífico western tão selvagem e indomado quando o próprio Velho Oeste. Queimando com dinâmicas sequências de ação e excelentes performances, Renegado Impiedoso é um audacioco conto de paixão, vingança e assassinato a sangue-frio. Chato (Bronson) é um índio Apache mestiço que vive na linha entre duas culturas, balanceando a sua lealdade e sua tribo com o encantamento que tem pelo mundo dos brancos. Mas quando Chato mata um cruel xerife em legítima-defesa, ele se vê caçado por um bando de assassinos liderados pelo impiedoso Quincey Whitmore (Palance), um ex-soldado Confederado que está determinado a vê-lo enforcado. São 13 homens contra um, mas a situação muda a favor de Chato quando ele guia seus perseguidores até o território apache, onde o difícil e cruel deserto consegue matar tanto quanto as balas de um atirador.",Renegado Impiedoso
 http://zzzip.lat:80/movie/65689527/29278256/2424819.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cZc77NqnbELikUxv8i7YpnOCfkO.jpg" group-title="FAROESTE",Resgate no Oeste
 http://zzzip.lat:80/movie/65689527/29278256/1890966.mp4
@@ -569,7 +569,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1890393.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2424826.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wbjhR6kPoo2n8gi9MIzIH44zXuj.jpg" group-title="FAROESTE",Reza a Lenda
 http://zzzip.lat:80/movie/65689527/29278256/1891209.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//acHUJg9FexmhNLneMdMweeKHS2n.jpg" group-title="FAROESTE",Rio de Sangue
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//acHUJg9FexmhNLneMdMweeKHS2n.jpg" group-title="FAROESTE" tvg-description="Após comandar uma operação fracassada, uma policial jurada de morte se afasta de São Paulo em busca de segurança e da retomada dos laços com a filha, que atua numa ONG como médica e é raptada no interior do Pará por garimpeiros ilegais.",Rio de Sangue
 http://zzzip.lat:80/movie/65689527/29278256/2425816.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wHM3T5Dd32mZqIllD41katmvvul.jpg" group-title="FAROESTE",Rio Lobo
 http://zzzip.lat:80/movie/65689527/29278256/1891044.mp4
@@ -591,13 +591,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1890900.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2424737.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nP2rqnnkCZz5U55I5xD1QqAeFSH.jpg" group-title="FAROESTE",Segredos de Família
 http://zzzip.lat:80/movie/65689527/29278256/1890910.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//71AQUFbw49ALCNtKZ69flFmbRhF.jpg" group-title="FAROESTE",Sem Lei e Sem Alma
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//71AQUFbw49ALCNtKZ69flFmbRhF.jpg" group-title="FAROESTE" tvg-description="Wyatt Earp é um homem da lei que chega a tombstone para limpar a cidade dos bandidos. Doc Holliday é um dentista de formação, famoso pela rapidez no gatilho e pelo gosto pelos jogos de carta. Eles se unem para enfrentar Ike Clanton e seu perverso bando.",Sem Lei e Sem Alma
 http://zzzip.lat:80/movie/65689527/29278256/2424738.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xWU9jhaL6Dg47MEW57IqAjaXj10.jpg" group-title="FAROESTE",Sergeant Rutledge
 http://zzzip.lat:80/movie/65689527/29278256/1891368.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jjAJqve8qj4dVbO7kJXTpsojXSv.jpg" group-title="FAROESTE",Serra Pelada
 http://zzzip.lat:80/movie/65689527/29278256/1891102.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//akxybiTgk4qH5Ccp8l5PxxAQdaq.jpg" group-title="FAROESTE",Serras Sangrentas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//akxybiTgk4qH5Ccp8l5PxxAQdaq.jpg" group-title="FAROESTE" tvg-description="Ring Hassard e seu pai Jeff capturam e domam cavalos selvagens. Eles vivem isolados nas montanhas, porque Jeff é procurado por um crime que não cometeu. Quando Ring conhece a advogada Riley Martin, Jeff é ferido por um cavalo. Ring e Riley partem em busca de socorro, porém Ring acaba preso acusado de roubar cavalos. Riley defende-o, mas a essa altura o juiz está mais interessado é em saber onde seu pai está escondido.",Serras Sangrentas
 http://zzzip.lat:80/movie/65689527/29278256/2425817.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//i6nmR2prwsUwuPv20zJnpKQxbhM.jpg" group-title="FAROESTE",Sertânia
 http://zzzip.lat:80/movie/65689527/29278256/2387213.mp4
@@ -621,7 +621,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891051.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891058.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//di43EvahPBbdTgZrBxx8yZjvFu8.jpg" group-title="FAROESTE",Super-Heróis do Oeste
 http://zzzip.lat:80/movie/65689527/29278256/2394167.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//i47dolQL1igTPUQ7jvCzyiBENDQ.jpg" group-title="FAROESTE",Tambores Distantes
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//i47dolQL1igTPUQ7jvCzyiBENDQ.jpg" group-title="FAROESTE" tvg-description="Depois de destruir um forte dos índios Seminole, soldados americanos e seus companheiros resgatados devem enfrentar os perigosos pântanos Everglades e os índios hostis para alcançar a segurança.",Tambores Distantes
 http://zzzip.lat:80/movie/65689527/29278256/2425797.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9IbRglxl5qZhhmp8dowyi17R9Sm.jpg" group-title="FAROESTE",Teia de Crimes
 http://zzzip.lat:80/movie/65689527/29278256/1890484.mp4
@@ -681,9 +681,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1890697.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891121.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//as59RjHMv1q92aiLgGYslB3pVJx.jpg" group-title="FAROESTE",Um Fascinante Novo Mundo
 http://zzzip.lat:80/movie/65689527/29278256/1890907.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5TO2o7hp96glEs8wX0yIrt6ZY3G.jpg" group-title="FAROESTE",Um Homem Chamado Cavalo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5TO2o7hp96glEs8wX0yIrt6ZY3G.jpg" group-title="FAROESTE" tvg-description="Richard Harris estrela esta épica e maravilhosa história, que retrata realisticamente a vida dos índios Sioux americanos no início do século XIX. Quando um senhor inglês é capturado por uma tribo indígena Sioux, e é dado de presente à mãe do chefe (Dame Judith Anderson) para ser seu criado. Gradualmente, ele abraça o modo de vida da tribo e apaixona-se pela irmã do Chefe. Mas antes, ele deverá ser aceito com honra e coragem como um guerreiro da tribo. Então, deverá suportar o 'Voto do Sol' - um ritual selvagem com um sacrifício muito além do que qualquer um possa sonhar no mundo civilizado. Um faroeste ímpar, com uma interpretação irretocável de Harris e um figurino perfeito criado pela melhor equipe de pesquisa de arte de Hollywood.",Um Homem Chamado Cavalo
 http://zzzip.lat:80/movie/65689527/29278256/2424790.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mbTxHtL23Bf6yKx8VOWiFUS0MJp.jpg" group-title="FAROESTE",Um Homem Solitário
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mbTxHtL23Bf6yKx8VOWiFUS0MJp.jpg" group-title="FAROESTE" tvg-description="Em uma praça aparentemente comum, um rapaz solitário transforma um momento cotidiano em um mergulho íntimo em sua própria vida. Ao se sentar em um banco e iniciar uma conversa inesperada, ele revela fragmentos de sua rotina, memórias e sentimentos, misturando leveza e melancolia.",Um Homem Solitário
 http://zzzip.lat:80/movie/65689527/29278256/2425802.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8wffY45d5YqD6JkbTjIXVzCnTAs.jpg" group-title="FAROESTE",Um Milhão de Maneiras de Pegar na Pistola
 http://zzzip.lat:80/movie/65689527/29278256/1891162.mp4
@@ -719,7 +719,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1891155.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891298.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5PraFOIOtaHbB7ZZjffh9SYgTM7.jpg" group-title="FAROESTE",Westworld - Onde Ninguém Tem Alma
 http://zzzip.lat:80/movie/65689527/29278256/1890918.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4OkVImn4c5CyX7TEtql7kAfuAZM.jpg" group-title="FAROESTE",Wild Bill
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4OkVImn4c5CyX7TEtql7kAfuAZM.jpg" group-title="FAROESTE" tvg-description="Ele era uma lenda em seu tempo... e será para sempre. Jeff Bridges interpreta Wild Bill Hickok, o pistoleiro beberrão, rápido no gatilho, que vivia sempre em perigo. A incrível história de Hickok é contada em magnífico estilo e rápido desenrolar, demonstrando a personalidade de um dos mais interessantes heróis do Oeste americano. Wild Bill - Uma Lenda no Oeste é uma 'obra de arte do cinema de ação' (Paul Wunder,WBAI Radio). Na cidade de Deadwood, South Dakota,Wild Bill precisa enfrentar seu inimigo mais mortal. Um misterioso estrangeiro (David Arquette) chegou à cidade anunciando que não irá embora até que Hickok esteja morto. Wild Bill encontra abrigo nos braços da sensual Calamity Jane (Ellen Barkin), mas é perseguido pela memória da única mulher a quem ele verdadeiramente amou, uma saudade que pode custar sua vida. À medida que Hickok e seu adversário se aproximam do confronto decisivo, o cenário está pronto para um clímax intenso, dramático e excitante.",Wild Bill
 http://zzzip.lat:80/movie/65689527/29278256/1891325.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rqRgjWqSmK9oI6duvigPmn49aVG.jpg" group-title="FAROESTE",Winchester 73
 http://zzzip.lat:80/movie/65689527/29278256/1890954.mp4

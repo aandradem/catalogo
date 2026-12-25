@@ -5,7 +5,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2414424.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2383767.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nBwGQFymu3EhnBnhNSN1GX7zsZL.jpg" group-title="MISTÉRIO",1408
 http://zzzip.lat:80/movie/65689527/29278256/1886348.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aCRp0XB7EG0wX6SEPnIWdYrkpAX.jpg" group-title="MISTÉRIO",32
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aCRp0XB7EG0wX6SEPnIWdYrkpAX.jpg" group-title="MISTÉRIO" tvg-description="O policial aéreo Gu Chaoyang enfrenta um sequestro durante seu voo para a China. Guiado pelas suas habilidades de elite em artes marciais, ele confronta os sequestradores em um combate mortal a trinta e dois mil pés de altitude.",32
 http://zzzip.lat:80/movie/65689527/29278256/2403265.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1FHo1tTKMWGwv9gxXASWhkctuC3.jpg" group-title="MISTÉRIO" tvg-description="O patriarca da família foi esfaqueado. Sete mulheres, todas com motivos para cometer o crime, ficam presas em uma mansão para tentar desvendar o assassinato.",7 Mulheres e Um Mistério
 http://zzzip.lat:80/movie/65689527/29278256/1884193.mp4
@@ -121,7 +121,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1884463.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885112.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hvwA6rkBVQY9SMIe2ImfD1PEOCN.jpg" group-title="MISTÉRIO",A Herança
 http://zzzip.lat:80/movie/65689527/29278256/1885093.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vSLrddsvH8bJzryOS5BD9qtTtFa.jpg" group-title="MISTÉRIO",A História de um Soldado
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vSLrddsvH8bJzryOS5BD9qtTtFa.jpg" group-title="MISTÉRIO" tvg-description="Um advogado negro, oficial do Exército, vai a uma base militar remota no interior da Louisiana para conduzir o inquérito sobre o brutal assassinato de um sargento negro. Ele desconfia de crime racial, mas enfrenta a resistência de oficiais brancos para identificar os culpados.",A História de um Soldado
 http://zzzip.lat:80/movie/65689527/29278256/2421573.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//psEJSjQr6I9GSJTdW28CKC4Kffs.jpg" group-title="MISTÉRIO",A Hora do Mal
 http://zzzip.lat:80/movie/65689527/29278256/1884123.mp4
@@ -163,7 +163,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1885158.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885058.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kxuR1RpAUWRHKzCwbjg2bw6RTGI.jpg" group-title="MISTÉRIO",A Manhã Seguinte
 http://zzzip.lat:80/movie/65689527/29278256/1884640.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dpz5hyD5YhNMgqnVSvdtMuWmxr4.jpg" group-title="MISTÉRIO",A Mansão
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dpz5hyD5YhNMgqnVSvdtMuWmxr4.jpg" group-title="MISTÉRIO" tvg-description="Uma cantora de boate em crise herda uma propriedade décadas após uma morte misteriosa ocorrer ali e cria uma conexão perturbadora com o lugar.",A Mansão
 http://zzzip.lat:80/movie/65689527/29278256/1884298.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iuiIq8KZSKxsoZlaGC8NIMmjhAB.jpg" group-title="MISTÉRIO",A Marca do Mal
 http://zzzip.lat:80/movie/65689527/29278256/1884850.mp4
@@ -227,7 +227,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1884967.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885919.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vo2dP7jNmDxjFgyfQHCYYJ5Vhed.jpg" group-title="MISTÉRIO",A Professora Desaparecida
 http://zzzip.lat:80/movie/65689527/29278256/1886560.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9QOzFL3FPMAUNNPrNiKC3mEDxco.jpg" group-title="MISTÉRIO",A Promessa
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9QOzFL3FPMAUNNPrNiKC3mEDxco.jpg" group-title="MISTÉRIO" tvg-description="Os encantos de uma linda princesa na China antiga seduzem três homens totalmente diferentes, todos envolvidos em uma trama política e militar. Na tentativa de conquistá-la, eles comprometem muito mais do que o seu amor.",A Promessa
 http://zzzip.lat:80/movie/65689527/29278256/2417898.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sZbsbX1y4N89zEOkb4P3FD1YUB9.jpg" group-title="MISTÉRIO",A Propria Carne
 http://zzzip.lat:80/movie/65689527/29278256/1884704.mp4
@@ -327,7 +327,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1886420.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885706.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gOgagKvS83RwWcNbz7UOFFbIgZn.jpg" group-title="MISTÉRIO",Amizade Desfeita 2 - Dark Web
 http://zzzip.lat:80/movie/65689527/29278256/1886098.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m1RskOwQD766ucXVZUzwX69jKj9.jpg" group-title="MISTÉRIO",AmnesiA
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m1RskOwQD766ucXVZUzwX69jKj9.jpg" group-title="MISTÉRIO" tvg-description="Leonard está caçando o homem que estuprou e matou sua esposa. Ele tem dificuldades em encontrar o assassino pois sofre de uma forma intratável de perda de memória. Mesmo que ele possa lembrar detalhes da vida antes do acidente, Leonard não consegue lembrar o que aconteceu quinze minutos atrás, onde está indo ou a razão.",AmnesiA
 http://zzzip.lat:80/movie/65689527/29278256/2417895.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7leBWM27Q0TUnvmhw6WnFNgGn4G.jpg" group-title="MISTÉRIO",Amnésia
 http://zzzip.lat:80/movie/65689527/29278256/1885513.mp4
@@ -361,7 +361,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1885802.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883914.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ArVwz2CXHiY2SuCRYRsfRlG2Fac.jpg" group-title="MISTÉRIO",Armadilha
 http://zzzip.lat:80/movie/65689527/29278256/1883651.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//A2l54MDhZjc2aD6sQPB7IeRAJjt.jpg" group-title="MISTÉRIO",Armadilhas do Amor
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//A2l54MDhZjc2aD6sQPB7IeRAJjt.jpg" group-title="MISTÉRIO" tvg-description="Louise é uma consagrada advogada de Manhattan que não vê a hora de passar o fim de semana ao lado de Ian, com quem vive há 13 anos. Na casa de campo ela é recebida com um buquê de rosas, mas acaba descobrindo que as flores foram encomendadas para a amante do maridão, Sara, muito mais jovem do que ela. Em segredo, ele já começou o processo de separação da mulher. Enfurecida e não se conformando com a notícia, Louise resolve manter Ian em cativeiro. Ela se recusa a liberá-lo enquanto ele não voltar a pensar no casamento. O filme é muito mais do que uma divertida guerra dos sexos. É uma batalha entre pessoas que pensam diferente.",Armadilhas do Amor
 http://zzzip.lat:80/movie/65689527/29278256/2420807.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mtt7m7mjWcuq7XeEdbnVWUikVfu.jpg" group-title="MISTÉRIO",Arquivo X Eu Quero Acreditar
 http://zzzip.lat:80/movie/65689527/29278256/1882438.mp4
@@ -399,7 +399,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1885624.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1886053.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ojQNkoiS3dhqVE4PXcQdFPbLSVp.jpg" group-title="MISTÉRIO",Assassinato no Expresso do Oriente
 http://zzzip.lat:80/movie/65689527/29278256/1883865.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rQNMZoVVURf9YyYiBTsrOTEKALH.jpg" group-title="MISTÉRIO",Assassinato Num Dia de Sol
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rQNMZoVVURf9YyYiBTsrOTEKALH.jpg" group-title="MISTÉRIO" tvg-description="Quem poderia ter estrangulado a famosa estrela da Broadway, enquanto ela despreocupadamente descansava nas areias de uma praia localizada em exclusiva ilha no Mediterrâneo? Conhecendo-se Agatha Christie, a resposta só pode ser... Todos!! Esta é a quarta, e provavelmente a melhor, produção de Brabourne/Goodwin, que começou com 'Assassinato no Expresso Oriente' (1974), baseada em história da Rainha do Crime. Hercule Poirot tem, então, mais um caso a resolver. Um excelente elenco participa deste filme, James Mason e Sylvia Miles, como dois produtores da Broadway que a vítima humilharia, Roddy McDowall como um colunista social que vê em uma biografia da explosiva artista a sua tímida e ciumenta esposa. Além, é claro , de Peter Ustinov como o grande Hercule Poirot. A música de Cole Porter completa o pedigree deste filme que não só é um excelente filme de suspense como também um bom exemplo de como manter o clima de mistério sem apelar para a violência excessiva.",Assassinato Num Dia de Sol
 http://zzzip.lat:80/movie/65689527/29278256/2421575.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//y0ndFHhNP2foJ8tjL4NMTWh8vBB.jpg" group-title="MISTÉRIO",Assassinatos em East London
 http://zzzip.lat:80/movie/65689527/29278256/1886595.mp4
@@ -445,9 +445,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1884871.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1886157.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//51EYuxGoyv1VqxMz4gxWh2OhweR.jpg" group-title="MISTÉRIO",Beleza Avassaladora 2
 http://zzzip.lat:80/movie/65689527/29278256/1885132.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2AKId9RkBWfBQqWJOY8oJxQyEzP.jpg" group-title="MISTÉRIO",Bethany
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2AKId9RkBWfBQqWJOY8oJxQyEzP.jpg" group-title="MISTÉRIO" tvg-description="Uma jovem é assombrada por seu amigo imaginário de infância. Muitas surpresas lhe aguardam ao voltar para casa.",Bethany
 http://zzzip.lat:80/movie/65689527/29278256/2401565.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pUDlxXGJjv8FoNJRusmacfUcwEZ.jpg" group-title="MISTÉRIO",Bi Küçük Eylül Meselesi
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pUDlxXGJjv8FoNJRusmacfUcwEZ.jpg" group-title="MISTÉRIO" tvg-description="Uma linda garota que tem tudo, mas um acidente de carro e seu coração para por alguns minutos.  Quando ela acorda, todos garantem que está tudo bem.  Mas ela sabe que não está, pois não consegue se lembrar do último mês (setembro) de sua vida. Ela retorna para Bozcaada para saber a verdade e se aproxima de um artista chamado Tekin.",Bi Küçük Eylül Meselesi
 http://zzzip.lat:80/movie/65689527/29278256/2410331.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//f3bCGzvwk03UzuLpiKyAGKP7KqL.jpg" group-title="MISTÉRIO",Blackwater Lane
 http://zzzip.lat:80/movie/65689527/29278256/1886609.mp4
@@ -481,7 +481,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1884812.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1884661.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//o3DVBrlCv4wp1tibgWhxZ5bLmsz.jpg" group-title="MISTÉRIO",Calmaria
 http://zzzip.lat:80/movie/65689527/29278256/1886088.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wyMjZJNAsvfnW8OS4JWh6TdKWzk.jpg" group-title="MISTÉRIO",Casa de Praia
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wyMjZJNAsvfnW8OS4JWh6TdKWzk.jpg" group-title="MISTÉRIO" tvg-description="Brasília é um deserto. O calor, o ócio e a melancolia, próprios de sua juventude, tomam conta da cidade vazia. Mazé acorda num lugar estranho em um futuro que poderia ser amanhã ou um dia que poderia nunca ter existido. Ela é convidada a ir à praia. E vai.",Casa de Praia
 http://zzzip.lat:80/movie/65689527/29278256/1886640.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ca9IhQ2H72TRmnHf2ZDJXbffIdX.jpg" group-title="MISTÉRIO",Cascavel
 http://zzzip.lat:80/movie/65689527/29278256/1883803.mp4
@@ -533,7 +533,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1886483.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1884343.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//A8jwu1dOiLIg3OKvW2vkNNBwoM0.jpg" group-title="MISTÉRIO",Com a Maldade na Alma
 http://zzzip.lat:80/movie/65689527/29278256/1885321.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kNMfXPm1f8OgVYFU4aEhmP9TJzO.jpg" group-title="MISTÉRIO",Coma
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kNMfXPm1f8OgVYFU4aEhmP9TJzO.jpg" group-title="MISTÉRIO" tvg-description="Dez casos. Agora 12. Por que pacientes jovens e saudáveis são submetidos para cirurgia no Boston Memorial Hospital e terminam ligados a uma máquina? A Dra. Susan Wheeler quer saber.",Coma
 http://zzzip.lat:80/movie/65689527/29278256/2424789.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//g3sdrWXD7GknI0e5OTIyH01Kxs9.jpg" group-title="MISTÉRIO",Compartilhar
 http://zzzip.lat:80/movie/65689527/29278256/1884186.mp4
@@ -571,7 +571,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1886067.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885610.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//h1bg5dDXem2VfUFoo7J6zRdgJUr.jpg" group-title="MISTÉRIO",Crianças da Noite
 http://zzzip.lat:80/movie/65689527/29278256/2328645.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sAFaKQv2tgGffy4y4cpxPzPmcYH.jpg" group-title="MISTÉRIO",Crimes Obscuros
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sAFaKQv2tgGffy4y4cpxPzPmcYH.jpg" group-title="MISTÉRIO" tvg-description="O policial Tadek investiga um caso de assassinato não resolvido e encontra semelhanças do crime em um livro do artista polonês Krystov Kozlow. Ele começa a investigar a vida do escritor e da sua namorada, uma mulher misteriosa que trabalha num sex club. Sua obsessão aumenta e Tadek fica cada vez mais atormentado, adentrando num submundo de sexo, mentiras e corrupção.",Crimes Obscuros
 http://zzzip.lat:80/movie/65689527/29278256/2415219.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yBATtnu1bkeeMQx0HHGJQXA1vqp.jpg" group-title="MISTÉRIO",Criminosos de Novembro
 http://zzzip.lat:80/movie/65689527/29278256/1886633.mp4
@@ -673,7 +673,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1886487.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1886102.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zcQwUsOUwg286tuvj8CtyH2dzBL.jpg" group-title="MISTÉRIO",Dívida de Sangue
 http://zzzip.lat:80/movie/65689527/29278256/1885589.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iFBY02sqbyNHEtfRpHAKi5m9KDZ.jpg" group-title="MISTÉRIO",E Não Sobrou Nenhum
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iFBY02sqbyNHEtfRpHAKi5m9KDZ.jpg" group-title="MISTÉRIO" tvg-description="Dez pessoas, oito estranhos e um casal de empregados, desfrutam de um final de semana em um castelo longínquo. Sem saber, cada um deles foi convidado para seu próprio assassinato. Você passará o tempo todo tentando adivinhar quem é o verdadeiro assassino enquanto assiste à mais esta brilhante adaptação da obra de Agatha Christie, O Caso dos 10 Negrinhos",E Não Sobrou Nenhum
 http://zzzip.lat:80/movie/65689527/29278256/2424839.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fxh3CSHaUD4uoKFAOHj31VENb6l.jpg" group-title="MISTÉRIO",Eclipse Total
 http://zzzip.lat:80/movie/65689527/29278256/1885813.mp4
@@ -691,7 +691,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387741.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1886091.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vyLVIE66c9EjWL5o4S5fVO58aWD.jpg" group-title="MISTÉRIO",Em Carne Viva
 http://zzzip.lat:80/movie/65689527/29278256/2381137.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kXiF80o74fE9gf3Utf9moAI7ar0.jpg" group-title="MISTÉRIO",Em Chamas
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kXiF80o74fE9gf3Utf9moAI7ar0.jpg" group-title="MISTÉRIO" tvg-description="Após saírem vencedores da última edição dos Jogos Vorazes, as atitudes desafiadoras de Katniss e Peeta acabam inspirando uma rebelião contra a opressiva Capital. No entanto, os dois são obrigados a participarem de uma edição especial do torneio, o Massacre Quaternário, que acontece apenas a cada 25 anos, e reúne vencedores das edições anteriores.",Em Chamas
 http://zzzip.lat:80/movie/65689527/29278256/2404073.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sOo3RztOx8U3fMsmZTdHVm0RVJa.jpg" group-title="MISTÉRIO",Em Transe
 http://zzzip.lat:80/movie/65689527/29278256/1884840.mp4
@@ -705,7 +705,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1883602.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2332173.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8R1vPXPpftsrX1TxUD5M1W0KvTS.jpg" group-title="MISTÉRIO",Enterre-me Quando Eu Morrer
 http://zzzip.lat:80/movie/65689527/29278256/1884944.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//peR2LUS5UlMsKavSNiqXPSfsbTX.jpg" group-title="MISTÉRIO",Entre a Loucura e a Ficção
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//peR2LUS5UlMsKavSNiqXPSfsbTX.jpg" group-title="MISTÉRIO" tvg-description="Uma famosa escritora policial se torna uma vítima depois que um fã enlouquecido a ataca brutalmente. Ela agora se isolou em seu apartamento tentando lidar e seguir com sua vida, mas quando ela começa a vivenciar eventos cada vez mais estranhos, não apenas seu psiquiatra, mas ela também começa a questionar onde a realidade termina, e a fantasia assume o controle. Não demora muito para que ela se convença de que seu agressor está perseguindo-a de volta, mas será que tudo está apenas em sua imaginação?...",Entre a Loucura e a Ficção
 http://zzzip.lat:80/movie/65689527/29278256/2405600.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AtPef71peagutmWMuqpZU7f3aid.jpg" group-title="MISTÉRIO",Entre Facas e Segredos
 http://zzzip.lat:80/movie/65689527/29278256/1883566.mp4
@@ -775,7 +775,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1886417.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1884541.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//KaLMpKXgt0LDXcoN5tz3D6tYjF.jpg" group-title="MISTÉRIO",Federal
 http://zzzip.lat:80/movie/65689527/29278256/2393720.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aLGaVrMBga6TyLYSGfSnPB3WkN5.jpg" group-title="MISTÉRIO",Feitiço Mortal
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aLGaVrMBga6TyLYSGfSnPB3WkN5.jpg" group-title="MISTÉRIO" tvg-description="Em 1948, na cidade de Los Angeles, todos usam magia negra - menos o detetive Lovecraft. Por isso ele é contratado por um rico e misterioso homem, para reaver um valioso livro que contém instruções de como dominar o mundo por meio da utilização de forças ocultas. O nosso herói tem apenas 48 horas para cumprir sua missão, caso contrário pode ser o fim da existência humana.",Feitiço Mortal
 http://zzzip.lat:80/movie/65689527/29278256/2420178.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5koTG0Ex1EhDc9bhNLCIYQTXaWU.jpg" group-title="MISTÉRIO",Feliz Aniversário Para Mim
 http://zzzip.lat:80/movie/65689527/29278256/1884612.mp4
@@ -929,7 +929,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1885260.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885233.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uuz4Obfwm1i1pQ5Wjw8BGUC5gxe.jpg" group-title="MISTÉRIO",Insano
 http://zzzip.lat:80/movie/65689527/29278256/2328643.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tmIS7VBd8p0yX0AzUbNmYROtLPH.jpg" group-title="MISTÉRIO",Instinto
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tmIS7VBd8p0yX0AzUbNmYROtLPH.jpg" group-title="MISTÉRIO" tvg-description="Em São Francisco, um detetive de polícia trabalha em uma série de homicídios envolvendo um picador de gelo. Conforme a investigação avança, ele se apaixona pela principal suspeita, uma romancista sedutora cujo livro recente também conta com um assassino que mata suas vítimas com um picador de gelo.",Instinto
 http://zzzip.lat:80/movie/65689527/29278256/1885554.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6jFs6wuMRKfR0jdfsA4lyLTCdmI.jpg" group-title="MISTÉRIO",Instinto Selvagem
 http://zzzip.lat:80/movie/65689527/29278256/1885466.mp4
@@ -1015,7 +1015,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1885236.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1884743.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1jufELRGiHtpMcbsbQXHAf1ME7.jpg" group-title="MISTÉRIO",Livro de Sangue
 http://zzzip.lat:80/movie/65689527/29278256/1884975.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1AZ2S0MeeswLfR8YUMNE5r1Zqmj.jpg" group-title="MISTÉRIO",Lobos
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1AZ2S0MeeswLfR8YUMNE5r1Zqmj.jpg" group-title="MISTÉRIO" tvg-description="Dois solucionadores rivais se cruzam quando ambos são chamados para encobrir o erro de uma importante figura pública de Nova York. Durante uma noite conturbada, eles terão que deixar de lado suas diferenças e egos para concluir o serviço.",Lobos
 http://zzzip.lat:80/movie/65689527/29278256/1884658.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cVh4Sf6wV9bymRmX5M7B1gn7Pha.jpg" group-title="MISTÉRIO",Longa Jornada Noite Adentro
 http://zzzip.lat:80/movie/65689527/29278256/1884833.mp4
@@ -1037,7 +1037,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1883836.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883697.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zG17L04rdnD5PFgOEzpAViEAqX0.jpg" group-title="MISTÉRIO",Maigret e a Jovem Morta
 http://zzzip.lat:80/movie/65689527/29278256/1884141.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pHYtq4wFaUy5Rfa8lRi24QMUwRY.jpg" group-title="MISTÉRIO",Mais Forte que o Ódio
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pHYtq4wFaUy5Rfa8lRi24QMUwRY.jpg" group-title="MISTÉRIO" tvg-description="Coronel Caldwell (Sean Connery) foi por anos o responsável pelo comando onde Jay Austin (Mark Harmon) servia. Agora, Austin é um detetive da polícia civil. Caldwell está afastado da polícia por um desacordo interno. Porém, uma série de assassinatos obriga o Coronel Caldwell a voltar ao trabalho justamento com Jay Austin. Eles não se dão muito bem, sobretudo por Jay namorad a filha de Caldwell.",Mais Forte que o Ódio
 http://zzzip.lat:80/movie/65689527/29278256/2420837.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oGzaG5vqSJkIiJmxcJ8EKzfFad3.jpg" group-title="MISTÉRIO",Maligno
 http://zzzip.lat:80/movie/65689527/29278256/1885684.mp4
@@ -1203,7 +1203,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2386624.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1884000.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4X2x5WlJnI7GG9qQVyISVgKUsKE.jpg" group-title="MISTÉRIO",Noite De Lobos
 http://zzzip.lat:80/movie/65689527/29278256/1886570.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ym0QcbrKNujzDyAU1IHGYUdRWub.jpg" group-title="MISTÉRIO",Noite do Terror
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ym0QcbrKNujzDyAU1IHGYUdRWub.jpg" group-title="MISTÉRIO" tvg-description="Na noite de Halloween de 1963, Michael Myers, de seis anos, assassina brutalmente sua irmã. Preso em uma instituição para doentes mentais sob os cuidados do dr. Sam Loomis, Michael cresce apenas para odiar. Em outubro de 1978, ele foge do hospital, seguido pelo dr. Loomis, que sabe que Michael vai matar novamente. O psicopata passa a perseguir a adolescente Laurie Strode e seus amigos, e prepara seu ataque mortal para a noite de Halloween.",Noite do Terror
 http://zzzip.lat:80/movie/65689527/29278256/2424835.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ngTVi6J4gLeHf9zLQu2xsZR7R7q.jpg" group-title="MISTÉRIO",Noite Interminável
 http://zzzip.lat:80/movie/65689527/29278256/1884371.mp4
@@ -1245,7 +1245,7 @@ http://zzzip.lat:80/movie/65689527/29278256/2387194.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885318.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6KQsrawCiO3KL5J3ugPGSTiQSID.jpg" group-title="MISTÉRIO",O Beijo da Tarântula
 http://zzzip.lat:80/movie/65689527/29278256/1883990.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oM41ds2r8AHxixLTQVK1EmjBrf5.jpg" group-title="MISTÉRIO",O Candidato
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oM41ds2r8AHxixLTQVK1EmjBrf5.jpg" group-title="MISTÉRIO" tvg-description="João Ernesto Praxedes é um político corrupto, candidato à presidência da República. Ele está no segundo turno das eleições, à frente nas pesquisas, quando recebe uma mandinga da avó, fazendo com que ele não possa mais mentir. Agora começa o problema: como vencer uma eleição falando apenas a verdade?",O Candidato
 http://zzzip.lat:80/movie/65689527/29278256/1886007.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q8gFImSuiQ3JbhDpfNpUZLYyMqE.jpg" group-title="MISTÉRIO",O Candidato Independente
 http://zzzip.lat:80/movie/65689527/29278256/1883683.mp4
@@ -1273,7 +1273,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1883605.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885940.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3ujIQNdwWpKOqEGIrtCWUTwW8ux.jpg" group-title="MISTÉRIO",O Contra-Ataque
 http://zzzip.lat:80/movie/65689527/29278256/1885169.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fx0M322yXfxq51mknIuR6kVI556.jpg" group-title="MISTÉRIO",O Corpo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fx0M322yXfxq51mknIuR6kVI556.jpg" group-title="MISTÉRIO" tvg-description="Um menino encontra um corpo na mata. Todos os olhares se voltam para o corpo.",O Corpo
 http://zzzip.lat:80/movie/65689527/29278256/1886549.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wu8vRHG403vzf171q3ZVg1jRpIR.jpg" group-title="MISTÉRIO",O Corpo Aberto
 http://zzzip.lat:80/movie/65689527/29278256/1886535.mp4
@@ -1285,7 +1285,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1886515.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1886341.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//feyfwGwJOdUAAqjTP3vXJmSesAt.jpg" group-title="MISTÉRIO",O Código Da Vinci
 http://zzzip.lat:80/movie/65689527/29278256/1885691.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//maNRYnQOgIkI4BYWza3hDO1yfKa.jpg" group-title="MISTÉRIO",O Desafio
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//maNRYnQOgIkI4BYWza3hDO1yfKa.jpg" group-title="MISTÉRIO" tvg-description="Passivamente enfrentando a repressão imposta pela ditadura militar no Brasil nos anos 60, um jornalista entra em uma crise pessoal, agravada por seu caso de amor com a esposa de um industrial, que não quer sair de sua casa por causa do filho.",O Desafio
 http://zzzip.lat:80/movie/65689527/29278256/1883847.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qUuuaN3bI57P403DWyY3XO7TkNF.jpg" group-title="MISTÉRIO",O Desafio de Marguerite
 http://zzzip.lat:80/movie/65689527/29278256/1884656.mp4
@@ -1361,7 +1361,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1885162.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883993.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vVCfUZKJaCDOOLegcrCIqVxzhH4.jpg" group-title="MISTÉRIO",O Invisivel
 http://zzzip.lat:80/movie/65689527/29278256/1883749.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mggqC6NsD3sYxDzcnzr0MIjuxUL.jpg" group-title="MISTÉRIO",O Irmão Mais Esperto de Sherlock Holmes
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mggqC6NsD3sYxDzcnzr0MIjuxUL.jpg" group-title="MISTÉRIO" tvg-description="Depois de anos à sombra do irmão famoso, Singerson Holmes é chamado para desvendar um intricado mistério, com resultados que deixarão seus clientes sem fôlego... De tanto rir!",O Irmão Mais Esperto de Sherlock Holmes
 http://zzzip.lat:80/movie/65689527/29278256/2424702.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//le6t0KcvYwL9ySOwuPafYMFEOrO.jpg" group-title="MISTÉRIO",O Jardineiro Fiel
 http://zzzip.lat:80/movie/65689527/29278256/1885979.mp4
@@ -1387,7 +1387,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1885407.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885245.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vqBvB8OlknHFHrHOAxfrWd0kjjP.jpg" group-title="MISTÉRIO",O Mal Que Não se Pode Ver
 http://zzzip.lat:80/movie/65689527/29278256/1884755.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8KvE6L1vfiPjEqGpdJFgcYxhSha.jpg" group-title="MISTÉRIO",O Maníaco de Hollywood
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8KvE6L1vfiPjEqGpdJFgcYxhSha.jpg" group-title="MISTÉRIO" tvg-description="Um desajustado e confuso garoto se torna suicida quando seu programa de tevê favorito é cancelado. Um agente prometeu lhe fazer uma estrela de TV, mas como isso não aconteceu, ele se torna o “Babyface Killer”.",O Maníaco de Hollywood
 http://zzzip.lat:80/movie/65689527/29278256/2420173.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Nk4qeNjHvr427RhccYZLSxndGj.jpg" group-title="MISTÉRIO",O Mensageiro do Último Dia
 http://zzzip.lat:80/movie/65689527/29278256/1884927.mp4
@@ -1429,7 +1429,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1884770.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885201.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kzk7XbUZIpDZWAjHumoFwMea9fF.jpg" group-title="MISTÉRIO",O Passageiro
 http://zzzip.lat:80/movie/65689527/29278256/1886112.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1JwjP8BgNwXai42nt3x8UAlhPBw.jpg" group-title="MISTÉRIO",O Passageiro da Chuva
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1JwjP8BgNwXai42nt3x8UAlhPBw.jpg" group-title="MISTÉRIO" tvg-description="Após sofrer uma tentativa de estupro em sua casa, Mellie (Marlène Jobert) mata o agressor em legítima defesa e esconde o corpo. No dia seguinte, conhece Harry Dobbs (Charles Bronson), um misterioso americano que parece saber o que aconteceu e começa a interrogá-la sobre uma bolsa desaparecida. Envolvida em uma investigação que inclui dinheiro roubado, criminosos e assassinatos, Mellie precisa descobrir quem é realmente Dobbs e até onde pode confiar nele. Um suspense policial marcado por mistério, tensão e reviravoltas, dirigido por René Clément.",O Passageiro da Chuva
 http://zzzip.lat:80/movie/65689527/29278256/2424806.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9scjnoZYrkNaOmIlpI1hm9LOMJL.jpg" group-title="MISTÉRIO",O Perfumista
 http://zzzip.lat:80/movie/65689527/29278256/1877444.mp4
@@ -1455,7 +1455,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1884445.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1884368.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AaXAYapF1bmSMekElaCuj1P1Xon.jpg" group-title="MISTÉRIO",O Rio do Terror
 http://zzzip.lat:80/movie/65689527/29278256/1883708.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//to3NxQoBCaqxbBDkJb3lPvhHpcN.jpg" group-title="MISTÉRIO",O Ritual
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//to3NxQoBCaqxbBDkJb3lPvhHpcN.jpg" group-title="MISTÉRIO" tvg-description="Inspirado em fatos reais, o filme dirigido por David Midell acompanha dois padres: um em crise de fé e outro com um passado conturbado. Juntos, eles enfrentam exorcismos perigosos para salvar Emma Schmidt, uma jovem possuída por forças demoníacas.",O Ritual
 http://zzzip.lat:80/movie/65689527/29278256/1883986.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mL3Zx7wXVKuTeH3eCGqV8sLP6WW.jpg" group-title="MISTÉRIO",O Sacrificio
 http://zzzip.lat:80/movie/65689527/29278256/1886237.mp4
@@ -1469,7 +1469,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1884064.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1884992.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//94Uo1TNBKzA5iBl5zOOrdTuWV9f.jpg" group-title="MISTÉRIO",O Segredo de Marrowbone
 http://zzzip.lat:80/movie/65689527/29278256/1886084.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//g22aBfTtVYncOMkRdd78jstdrUv.jpg" group-title="MISTÉRIO",O Segredo do Porão
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//g22aBfTtVYncOMkRdd78jstdrUv.jpg" group-title="MISTÉRIO" tvg-description="Quando uma jovem retorna ao Zimbábue para visitar seu pai doente, uma série de desaparecimentos na região revela um segredo assustador que ele vinha escondendo",O Segredo do Porão
 http://zzzip.lat:80/movie/65689527/29278256/2424818.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pefOYP69bB3ZC6p6B3ZbWc46ioT.jpg" group-title="MISTÉRIO",O Segredo dos seus Olhos
 http://zzzip.lat:80/movie/65689527/29278256/1885879.mp4
@@ -1579,7 +1579,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1885435.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885350.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gfcGAdYslNKrlbX9naKMPVUSnq6.jpg" group-title="MISTÉRIO",Os Malditos
 http://zzzip.lat:80/movie/65689527/29278256/1883859.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oPKffdRjZ5VOe0IcaxdVqG2BIsr.jpg" group-title="MISTÉRIO",Os Outros
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oPKffdRjZ5VOe0IcaxdVqG2BIsr.jpg" group-title="MISTÉRIO" tvg-description="Grace Stewart vive em uma casa velha com seus dois filhos e os criados. Uma condição rara das crianças, que são fotossensíveis, faz com que eles vivam na escuridão, algo que complica a rotina diária de todos. Acontece que coisas esquisitas têm acontecido na casa e Grace começa a suspeitar que sua casa é assombrada.",Os Outros
 http://zzzip.lat:80/movie/65689527/29278256/1884557.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bm0iIemhxBrgU5D4Me0HQZCKTcD.jpg" group-title="MISTÉRIO",Os Parentes
 http://zzzip.lat:80/movie/65689527/29278256/1884243.mp4
@@ -1637,7 +1637,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1883983.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2393765.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9Qlg8uc57qquj0W3Z5s6JX1IDXZ.jpg" group-title="MISTÉRIO",Perseguição Implacável
 http://zzzip.lat:80/movie/65689527/29278256/1884442.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nrs7xjq4iwZvk5bfOEGFLvr4B3v.jpg" group-title="MISTÉRIO",Pesadelo em Malibu
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nrs7xjq4iwZvk5bfOEGFLvr4B3v.jpg" group-title="MISTÉRIO" tvg-description="Um empreiteiro e sua esposa se mudam para Malibu para virar a casa de praia de sua mãe e são aterrorizados pela senhora desabrigada que mora embaixo da casa.",Pesadelo em Malibu
 http://zzzip.lat:80/movie/65689527/29278256/2399750.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fJA22FjlAW8rzrOw9Mwanl6oTc9.jpg" group-title="MISTÉRIO",Pi
 http://zzzip.lat:80/movie/65689527/29278256/1884836.mp4
@@ -1693,9 +1693,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1886616.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1886476.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg" group-title="MISTÉRIO",Psycho Killer
 http://zzzip.lat:80/movie/65689527/29278256/2069369.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sNrcBks0Wb5zhCE24J0WR5hChch.jpg" group-title="MISTÉRIO",Purgatorio
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sNrcBks0Wb5zhCE24J0WR5hChch.jpg" group-title="MISTÉRIO" tvg-description="Um bando de foras da lei foge de um grupo e entra em Refúgio, uma pequena cidade onde ninguém anda armado, bebe ou xinga. A cidade é, na verdade, o Purgatório, e os pacíficos habitantes são todos bandidos e criminosos famosos, como Doc Holiday e Wild Bill Hickok, que precisam se redimir antes de serem admitidos no Céu... ou cometer um erro e ir para o Inferno.",Purgatorio
 http://zzzip.lat:80/movie/65689527/29278256/2398336.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//o22g7myLjN6ldiHFiQTroqVamEJ.jpg" group-title="MISTÉRIO",Purgatorio
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//o22g7myLjN6ldiHFiQTroqVamEJ.jpg" group-title="MISTÉRIO" tvg-description="Um bando de foras da lei foge de um grupo e entra em Refúgio, uma pequena cidade onde ninguém anda armado, bebe ou xinga. A cidade é, na verdade, o Purgatório, e os pacíficos habitantes são todos bandidos e criminosos famosos, como Doc Holiday e Wild Bill Hickok, que precisam se redimir antes de serem admitidos no Céu... ou cometer um erro e ir para o Inferno.",Purgatorio
 http://zzzip.lat:80/movie/65689527/29278256/1885855.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cJj2gYzkPFSqYGGOhfLgeANlXkB.jpg" group-title="MISTÉRIO",Pânico
 http://zzzip.lat:80/movie/65689527/29278256/1886105.mp4
@@ -1735,13 +1735,13 @@ http://zzzip.lat:80/movie/65689527/29278256/1885025.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1884544.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mruUFlrVKiL994y3vvQBT8R2Vnf.jpg" group-title="MISTÉRIO",Ratsasan
 http://zzzip.lat:80/movie/65689527/29278256/1886444.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//f9McnICkCJGtWM01MW1cKJC9yO.jpg" group-title="MISTÉRIO",Rebecca
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//f9McnICkCJGtWM01MW1cKJC9yO.jpg" group-title="MISTÉRIO" tvg-description="Uma jovem de origem humilde se casa com um riquíssimo nobre inglês, que ainda vive atormentado por lembranças de sua falecida esposa. Após o casamento e já morando na mansão do marido, ela vai gradativamente descobrindo surpreendentes segredos sobre o passado dele.",Rebecca
 http://zzzip.lat:80/movie/65689527/29278256/2387652.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7efwXeiNPymjN3WBSe3OnnkhSOw.jpg" group-title="MISTÉRIO",Rebecca - A Mulher Inesquecível
 http://zzzip.lat:80/movie/65689527/29278256/1883732.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//WCfKI0rZc3ujUOcEkUBsOHMNvh.jpg" group-title="MISTÉRIO",Rebento
 http://zzzip.lat:80/movie/65689527/29278256/1883777.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4SWxSm9jW14J4GMdOOsuEj617P.jpg" group-title="MISTÉRIO",Receita: Violência
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4SWxSm9jW14J4GMdOOsuEj617P.jpg" group-title="MISTÉRIO" tvg-description="Dr. Peter Carey é patologista em um hospital de Boston. A filha do chefe da equipe do hospital morre após um aborto ilegal dar errado, e o amigo e colega de Carey, Dr. David Tao, é acusado de praticar o aborto. Carey não acredita nisso, então vai mais fundo, irritando o pai da garota no processo. Abundam as perguntas: Quem fez o aborto? A garota estava realmente grávida? E o que isso tem a ver com morfina roubada, tentativas de chantagem e um massagista misterioso e perigoso.",Receita: Violência
 http://zzzip.lat:80/movie/65689527/29278256/2424820.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//u871EfhtB6oJn9dJeSSiHlb8raX.jpg" group-title="MISTÉRIO",Red Stone - Caçada Mortal
 http://zzzip.lat:80/movie/65689527/29278256/1884233.mp4
@@ -1835,7 +1835,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1883591.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885414.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//EiDuvoq7EEbE3SyhxcxdHGV4TY.jpg" group-title="MISTÉRIO",Senhores do Crime
 http://zzzip.lat:80/movie/65689527/29278256/1886267.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cUSt25vs0D44bV4A7o37Uc2ppl6.jpg" group-title="MISTÉRIO",Separation
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cUSt25vs0D44bV4A7o37Uc2ppl6.jpg" group-title="MISTÉRIO" tvg-description="Jenny, de 8 anos, leva uma vida solitaria, mas imaginativa, rodeada por bonecos baseados nos trabalhos de seu pai artista. Quando sua mãe morre tragicamente em um atropelamento e seu avô pede sua guarda, os bonecos e outros personagens assustadores começam a criar vida. A princípio, Jenny é a única pessoa que acreditam que eles são reais, colocando a vida de todos em perigo.",Separation
 http://zzzip.lat:80/movie/65689527/29278256/1885283.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cNFCNa5jUYmFmSpCg7dJ3jWd22d.jpg" group-title="MISTÉRIO",Seven - Os Sete Crimes Capitais
 http://zzzip.lat:80/movie/65689527/29278256/1885449.mp4
@@ -1951,7 +1951,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1884581.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1886662.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mvjqqklMpHwOxc40rn7dMhGT0Fc.jpg" group-title="MISTÉRIO",The Flood
 http://zzzip.lat:80/movie/65689527/29278256/1886528.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//exm52ne5tPT2wE2VWui1Hdxre2G.jpg" group-title="MISTÉRIO",The Furies
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//exm52ne5tPT2wE2VWui1Hdxre2G.jpg" group-title="MISTÉRIO" tvg-description="Kayla desperta numa floresta sem saber como foi parar lá. Presa e desorientada, ela percebe que não está sozinha. Com outras seis vítimas, ela precisa lutar por sua vida quando se vê perseguida por um homem mascarado armado com um machado, assim como cada um dos outros prisioneiros também tem um 'caçador'. Mas o instinto assassino de Kayla agora está desperto e ela fará o que puder para sobreviver e buscar vingança contra aqueles que a sequestraram.",The Furies
 http://zzzip.lat:80/movie/65689527/29278256/2425827.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eCzmo6Lt8YUdq62QzurbgHe4gLS.jpg" group-title="MISTÉRIO",The Girl Who Got Away
 http://zzzip.lat:80/movie/65689527/29278256/1886480.mp4
@@ -2039,7 +2039,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1885178.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1885143.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qFarosDRwXQHiP2ZzApvjwdW0zH.jpg" group-title="MISTÉRIO",Um Lugar Sombrio
 http://zzzip.lat:80/movie/65689527/29278256/1886160.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zrzBIlMyAP7Ac9W5qAy5ssAUdK4.jpg" group-title="MISTÉRIO",Um Misterioso Assassinato em Manhattan
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zrzBIlMyAP7Ac9W5qAy5ssAUdK4.jpg" group-title="MISTÉRIO" tvg-description="Entediada, a dona de casa Carol Lipton passa a suspeitar que seu vizinho, um velhinho aparentemente pacato, matou a esposa.  Obcecada pelo possível homicídio, Carol tenta a todo custo convencer seu marido a ajudá-la a resolver o caso.  Em suas investigações, ela acaba conseguindo o apoio do apaixonado amigo Ted.",Um Misterioso Assassinato em Manhattan
 http://zzzip.lat:80/movie/65689527/29278256/2420205.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xkmcRI2BzuWP9lltlsB4x420O8d.jpg" group-title="MISTÉRIO",Um Palmo
 http://zzzip.lat:80/movie/65689527/29278256/1885883.mp4
