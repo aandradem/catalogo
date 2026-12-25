@@ -36,7 +36,6 @@ def main() -> None:
         print("[04_validar] ERRO: index.m3u sem cabeçalho #EXTM3U.", file=sys.stderr)
         sys.exit(1)
 
-    # Verifica amostra e existência de playlists referenciadas
     secoes = manifest.get("secoes") or {}
     faltando = 0
     for secao, entradas in secoes.items():
