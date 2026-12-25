@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Etapa 1: coleta fontes M3U (principal, reserva, extras e fallback local)."""
 
 from __future__ import annotations
