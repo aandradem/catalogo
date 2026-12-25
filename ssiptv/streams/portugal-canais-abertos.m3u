@@ -1,93 +1,47 @@
 #EXTM3U x-tvg-url="" playlist-name="Streams - PORTUGAL | CANAIS ABERTOS"
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/24kitchen.png" group-title="PORTUGAL | CANAIS ABERTOS",24 Kitchen
 http://zzzip.lat:80/65689527/29278256/2341205
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/24kitchen.png" group-title="PORTUGAL | CANAIS ABERTOS",24 Kitchen
-http://zzzip.lat:80/65689527/29278256/2341205.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/canalq.png" group-title="PORTUGAL | CANAIS ABERTOS",Canal Q
 http://zzzip.lat:80/65689527/29278256/2341206
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/canalq.png" group-title="PORTUGAL | CANAIS ABERTOS",Canal Q
-http://zzzip.lat:80/65689527/29278256/2341206.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/tvglobo.png" group-title="PORTUGAL | CANAIS ABERTOS",Globo Portugall
 http://zzzip.lat:80/65689527/29278256/2341207
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/tvglobo.png" group-title="PORTUGAL | CANAIS ABERTOS",Globo Portugall
-http://zzzip.lat:80/65689527/29278256/2341207.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/1rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 1
 http://zzzip.lat:80/65689527/29278256/2341208
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/1rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 1
 http://zzzip.lat:80/65689527/29278256/2341209
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/1rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 1
-http://zzzip.lat:80/65689527/29278256/2341208.m3u8
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/1rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 1
-http://zzzip.lat:80/65689527/29278256/2341209.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/2rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 2
 http://zzzip.lat:80/65689527/29278256/2341210
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/2rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 2
 http://zzzip.lat:80/65689527/29278256/2341211
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/2rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 2
-http://zzzip.lat:80/65689527/29278256/2341210.m3u8
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/2rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 2
-http://zzzip.lat:80/65689527/29278256/2341211.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/rtpacores.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Acores
 http://zzzip.lat:80/65689527/29278256/2341212
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/rtpacores.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Acores
-http://zzzip.lat:80/65689527/29278256/2341212.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/rtpafrica.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Africa
 http://zzzip.lat:80/65689527/29278256/2341213
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/rtpafrica.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Africa
-http://zzzip.lat:80/65689527/29278256/2341213.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/rtpmadeira.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Madeira
 http://zzzip.lat:80/65689527/29278256/2341214
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/rtpmadeira.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Madeira
-http://zzzip.lat:80/65689527/29278256/2341214.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/rtpmemoria.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Memória
 http://zzzip.lat:80/65689527/29278256/2341215
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/rtpmemoria.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Memória
-http://zzzip.lat:80/65689527/29278256/2341215.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/4sic.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic
 http://zzzip.lat:80/65689527/29278256/2341216
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/4sic.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic
 http://zzzip.lat:80/65689527/29278256/2341217
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/4sic.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic
-http://zzzip.lat:80/65689527/29278256/2341216.m3u8
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/4sic.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic
-http://zzzip.lat:80/65689527/29278256/2341217.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/siccaras.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Caras
 http://zzzip.lat:80/65689527/29278256/2341218
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/siccaras.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Caras
-http://zzzip.lat:80/65689527/29278256/2341218.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/sick.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic K
 http://zzzip.lat:80/65689527/29278256/2341219
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/sick.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic K
-http://zzzip.lat:80/65689527/29278256/2341219.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/sicmulher.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Mulher
 http://zzzip.lat:80/65689527/29278256/2341220
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/sicmulher.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Mulher
 http://zzzip.lat:80/65689527/29278256/2341221
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/sicmulher.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Mulher
-http://zzzip.lat:80/65689527/29278256/2341220.m3u8
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/sicmulher.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Mulher
-http://zzzip.lat:80/65689527/29278256/2341221.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/WkXDJ1h/sicnovelas.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Novelas
 http://zzzip.lat:80/65689527/29278256/2341222
-#EXTINF:-1 tvg-logo="https://i.ibb.co/WkXDJ1h/sicnovelas.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Novelas
-http://zzzip.lat:80/65689527/29278256/2341222.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/sicradical.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Radical
 http://zzzip.lat:80/65689527/29278256/2341223
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/sicradical.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Radical
-http://zzzip.lat:80/65689527/29278256/2341223.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/sicradical.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Rdical
 http://zzzip.lat:80/65689527/29278256/2341224
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/sicradical.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Rdical
-http://zzzip.lat:80/65689527/29278256/2341224.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RmZ1sDG.jpeg" group-title="PORTUGAL | CANAIS ABERTOS",Sic Replay
 http://zzzip.lat:80/65689527/29278256/2341225
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RmZ1sDG.jpeg" group-title="PORTUGAL | CANAIS ABERTOS",Sic Replay
-http://zzzip.lat:80/65689527/29278256/2341225.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/5tvi.png" group-title="PORTUGAL | CANAIS ABERTOS",Tvi
 http://zzzip.lat:80/65689527/29278256/2341226
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/5tvi.png" group-title="PORTUGAL | CANAIS ABERTOS",Tvi
 http://zzzip.lat:80/65689527/29278256/2341227
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/5tvi.png" group-title="PORTUGAL | CANAIS ABERTOS",Tvi
-http://zzzip.lat:80/65689527/29278256/2341226.m3u8
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/5tvi.png" group-title="PORTUGAL | CANAIS ABERTOS",Tvi
-http://zzzip.lat:80/65689527/29278256/2341227.m3u8

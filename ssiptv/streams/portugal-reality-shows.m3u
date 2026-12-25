@@ -1,9 +1,5 @@
 #EXTM3U x-tvg-url="" playlist-name="Streams - PORTUGAL | REALITY SHOWS"
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/tvireality.png" group-title="PORTUGAL | REALITY SHOWS",Tvi Reality
 http://zzzip.lat:80/65689527/29278256/2341186
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/tvireality.png" group-title="PORTUGAL | REALITY SHOWS",Tvi Reality
-http://zzzip.lat:80/65689527/29278256/2341186.m3u8
 #EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/tvireality.png" group-title="PORTUGAL | REALITY SHOWS",Tvi Reality Mosaico
 http://zzzip.lat:80/65689527/29278256/2341191
-#EXTINF:-1 tvg-logo="http://top-logos.xyz/pt/tvireality.png" group-title="PORTUGAL | REALITY SHOWS",Tvi Reality Mosaico
-http://zzzip.lat:80/65689527/29278256/2341191.m3u8

@@ -7,14 +7,6 @@ http://zzzip.lat:80/65689527/29278256/236286
 http://zzzip.lat:80/65689527/29278256/236284
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png" group-title="SPORTV",SPORTV 1
 http://zzzip.lat:80/65689527/29278256/809250
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png" group-title="SPORTV",SPORTV 1
-http://zzzip.lat:80/65689527/29278256/236288.m3u8
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png" group-title="SPORTV",SPORTV 1
-http://zzzip.lat:80/65689527/29278256/236286.m3u8
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png" group-title="SPORTV",SPORTV 1
-http://zzzip.lat:80/65689527/29278256/236284.m3u8
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png" group-title="SPORTV",SPORTV 1
-http://zzzip.lat:80/65689527/29278256/809250.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="SPORTV",SPORTV 2
 http://zzzip.lat:80/65689527/29278256/236294
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="SPORTV",SPORTV 2
@@ -23,14 +15,6 @@ http://zzzip.lat:80/65689527/29278256/236292
 http://zzzip.lat:80/65689527/29278256/236290
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="SPORTV",SPORTV 2
 http://zzzip.lat:80/65689527/29278256/809248
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="SPORTV",SPORTV 2
-http://zzzip.lat:80/65689527/29278256/236294.m3u8
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="SPORTV",SPORTV 2
-http://zzzip.lat:80/65689527/29278256/236292.m3u8
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="SPORTV",SPORTV 2
-http://zzzip.lat:80/65689527/29278256/236290.m3u8
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="SPORTV",SPORTV 2
-http://zzzip.lat:80/65689527/29278256/809248.m3u8
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV3_HD.png" group-title="SPORTV",SPORTV 3
 http://zzzip.lat:80/65689527/29278256/236300
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV3_HD.png" group-title="SPORTV",SPORTV 3
@@ -39,11 +23,3 @@ http://zzzip.lat:80/65689527/29278256/236298
 http://zzzip.lat:80/65689527/29278256/236296
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="SPORTV",SPORTV 3
 http://zzzip.lat:80/65689527/29278256/809249
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV3_HD.png" group-title="SPORTV",SPORTV 3
-http://zzzip.lat:80/65689527/29278256/236300.m3u8
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV3_HD.png" group-title="SPORTV",SPORTV 3
-http://zzzip.lat:80/65689527/29278256/236298.m3u8
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV3_HD.png" group-title="SPORTV",SPORTV 3
-http://zzzip.lat:80/65689527/29278256/236296.m3u8
-#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="SPORTV",SPORTV 3
-http://zzzip.lat:80/65689527/29278256/809249.m3u8
