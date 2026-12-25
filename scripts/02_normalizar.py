@@ -24,7 +24,7 @@ TERMOS_ADULTOS = (
     "sexy",
     "cam",
     "18+",
-    " Brasileirinhas",
+    "brasileirinhas",
     "private",
 )
 
@@ -44,7 +44,7 @@ def limpar_nome(texto: str) -> str:
 
 def detectar_adulto(grupo: str, titulo: str) -> bool:
     alvo = f"{grupo} {titulo}".lower()
-    return any(t.strip() in alvo for t in TERMOS_ADULTOS)
+    return any(t in alvo for t in TERMOS_ADULTOS)
 
 
 def classificar_item(grupo: str, titulo: str, url: str) -> tuple[str, str | None, int | None, int | None]:
@@ -123,7 +123,6 @@ def main() -> None:
         ano_match = RE_ANO.search(titulo_raw)
         ano = ano_match.group(1) if ano_match else ""
 
-        # Adultos permanecem intocados quanto à categoria e sem TMDB
         if tipo == "adultos":
             categoria = grupo_raw
             catalogo_nome = titulo_raw or titulo_limpo
