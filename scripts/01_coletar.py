@@ -1,102 +1,191 @@
+#!/usr/bin/env python3
+"""Etapa 1: coleta fontes M3U (principal, reserva, extras e fallback local)."""
+
+from __future__ import annotations
+
+import hashlib
 import json
 import os
 import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from pathlib import Path
-import requests
 
-TMP_DIR = Path(".tmp")
-TMP_DIR.mkdir(parents=True, exist_ok=True)
-
-HEADERS = {
-    "User-Agent": os.getenv("M3U_USER_AGENT", "VLC/3.0.20 LibVLC/3.0.20").strip(),
-}
-REFERER = os.getenv("M3U_REFERER", "").strip()
-if REFERER:
-    HEADERS["Referer"] = REFERER
-
-TIMEOUT = int(os.getenv("HTTP_TIMEOUT", "15"))
-RETRIES = int(os.getenv("MAX_RETRIES", "1"))
+BASE_DIR = Path(__file__).resolve().parent.parent
+CACHE_DIR = BASE_DIR / "cache"
+LISTAS_DIR = BASE_DIR / "listas"
 
 
-def _split_urls(raw: str) -> list[str]:
+def mascarar_url(url: str) -> str:
+    if not url:
+        return ""
+    parsed = urllib.parse.urlsplit(url)
+    if not parsed.scheme or not parsed.netloc:
+        return url
+    query_pairs = []
+    for k, v in urllib.parse.parse_qsl(parsed.query, keep_blank_values=True):
+        if k.lower() in {"password", "pass", "senha", "token", "key", "apikey", "api_key"}:
+            query_pairs.append((k, "***"))
+        else:
+            query_pairs.append((k, v))
+    netloc = parsed.netloc
+    if "@" in netloc:
+        _, host = netloc.rsplit("@", 1)
+        netloc = f"***:***@{host}"
+    return urllib.parse.urlunsplit(
+        (parsed.scheme, netloc, parsed.path, urllib.parse.urlencode(query_pairs), parsed.fragment)
+    )
+
+
+def parse_urls_extras(raw: str) -> list[str]:
     if not raw:
         return []
-    return [u.strip() for u in re.split(r"[\s,]+", raw) if u.strip()]
+    partes = re.split(r"[\s,;]+", raw.strip())
+    urls: list[str] = []
+    for p in partes:
+        p = p.strip()
+        if p.startswith(("http://", "https://")) and p not in urls:
+            urls.append(p)
+    return urls
 
 
-def baixar_m3u(url: str) -> str:
-    ultimo_erro = None
-    for _ in range(RETRIES + 1):
+def baixar_m3u(url: str, timeout: int, retries: int, user_agent: str, referer: str) -> str | None:
+    headers = {
+        "User-Agent": user_agent or "VLC/3.0.20 LibVLC/3.0.20",
+        "Accept": "*/*",
+    }
+    if referer:
+        headers["Referer"] = referer
+
+    for tentativa in range(1, retries + 1):
         try:
-            r = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
-            r.raise_for_status()
-            return r.text
-        except Exception as exc:
-            ultimo_erro = exc
-    raise RuntimeError(f"Falha ao baixar {url}: {ultimo_erro}")
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                raw = resp.read()
+            texto = raw.decode("utf-8", errors="replace")
+            if "#EXTM3U" in texto or "#EXTINF:" in texto:
+                return texto
+            print(f"[01_coletar] Aviso: resposta sem cabeçalho M3U em {mascarar_url(url)}")
+            return texto
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            print(
+                f"[01_coletar] Falha ({tentativa}/{retries}) em {mascarar_url(url)}: {exc}"
+            )
+            if tentativa < retries:
+                time.sleep(min(2 * tentativa, 6))
+    return None
 
 
-def parse_m3u(conteudo: str, origem: str) -> list[dict]:
-    itens = []
-    atual = None
-    for linha in conteudo.splitlines():
-        linha = linha.strip()
+def parse_m3u_itens(conteudo: str, origem: str) -> list[dict]:
+    itens: list[dict] = []
+    extinf_atual: str | None = None
+    extvlc_ref: str = ""
+
+    for linha_bruta in conteudo.splitlines():
+        linha = linha_bruta.strip()
         if not linha:
             continue
         if linha.startswith("#EXTINF:"):
-            grupo_m = re.search(r'group-title="([^"]*)"', linha)
-            logo_m = re.search(r'tvg-logo="([^"]*)"', linha)
-            nome = linha.split(",", 1)[-1].strip() if "," in linha else "Sem Nome"
-            grupo = (grupo_m.group(1) if grupo_m else "Geral").strip() or "Geral"
-            atual = {
-                "nome": nome,
-                "grupo": grupo,
-                "logo": logo_m.group(1).strip() if logo_m else "",
-                "origem": origem,
-                "url": "",
-            }
-        elif not linha.startswith("#") and atual is not None:
-            atual["url"] = linha
-            itens.append(atual)
-            atual = None
+            extinf_atual = linha
+            extvlc_ref = ""
+            continue
+        if linha.startswith("#EXTVLCOPT:http-referrer="):
+            extvlc_ref = linha.split("=", 1)[1].strip()
+            continue
+        if linha.startswith("#"):
+            continue
+
+        if extinf_atual is not None:
+            meta = extinf_atual
+            titulo_raw = meta.split(",", 1)[1].strip() if "," in meta else linha
+
+            def attr(nome: str) -> str:
+                m = re.search(rf'{nome}="([^"]*)"', meta, re.IGNORECASE)
+                return m.group(1).strip() if m else ""
+
+            tvg_id = attr("tvg-id")
+            tvg_name = attr("tvg-name")
+            logo = attr("tvg-logo")
+            grupo = attr("group-title") or "Sem Grupo"
+
+            uid = hashlib.sha1(f"{grupo}|{titulo_raw}|{linha}".encode("utf-8")).hexdigest()[:16]
+            itens.append(
+                {
+                    "id": uid,
+                    "origem": origem,
+                    "titulo_raw": titulo_raw,
+                    "tvg_id": tvg_id,
+                    "tvg_name": tvg_name,
+                    "logo": logo,
+                    "grupo_raw": grupo,
+                    "referrer": extvlc_ref,
+                    "url": linha,
+                }
+            )
+            extinf_atual = None
+
     return itens
 
 
 def main() -> None:
-    urls = (
-        _split_urls(os.getenv("M3U_FONTE_URL", ""))
-        + _split_urls(os.getenv("M3U_RESERVA_URL", ""))
-        + _split_urls(os.getenv("NOVAS_LISTAS", ""))
-    )
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    timeout = int(os.getenv("HTTP_TIMEOUT", "30"))
+    retries = int(os.getenv("MAX_RETRIES", "3"))
+    user_agent = os.getenv("M3U_USER_AGENT", "").strip()
+    referer = os.getenv("M3U_REFERER", "").strip()
 
-    todos_itens = []
+    fontes: list[tuple[str, str]] = []
+    for env_name, rotulo in [
+        ("M3U_FONTE_URL", "principal"),
+        ("M3U_RESERVA_URL", "reserva"),
+    ]:
+        val = os.getenv(env_name, "").strip()
+        if val:
+            fontes.append((rotulo, val))
+
+    for idx, extra in enumerate(parse_urls_extras(os.getenv("NOVAS_LISTAS", "")), start=1):
+        fontes.append((f"extra_{idx}", extra))
+
+    todos_itens: list[dict] = []
     fontes_ok = 0
 
-    for idx, url in enumerate(urls, start=1):
-        try:
-            conteudo = baixar_m3u(url)
-            parsed = parse_m3u(conteudo, f"fonte_{idx}")
+    for rotulo, url in fontes:
+        conteudo = baixar_m3u(url, timeout=timeout, retries=retries, user_agent=user_agent, referer=referer)
+        if conteudo:
+            parsed = parse_m3u_itens(conteudo, rotulo)
+            print(f"[01_coletar] Fonte {rotulo}: {len(parsed)} itens")
             todos_itens.extend(parsed)
             fontes_ok += 1
-            print(f"[OK] Fonte {idx}: {len(parsed)} itens.")
-        except Exception as exc:
-            print(f"[AVISO] Fonte {idx} falhou: {exc}")
-
-    fallback_local = Path("listas/entrada.m3u")
-    if fontes_ok == 0 and fallback_local.exists():
-        parsed = parse_m3u(fallback_local.read_text(encoding="utf-8", errors="ignore"), "local")
-        todos_itens.extend(parsed)
-        fontes_ok = 1
-        print(f"[FALLBACK] Usando listas/entrada.m3u: {len(parsed)} itens.")
 
     if fontes_ok == 0:
-        raise SystemExit("Todas as fontes falharam na coleta e não existe fallback local.")
+        fallback = LISTAS_DIR / "entrada.m3u"
+        if fallback.exists():
+            conteudo = fallback.read_text(encoding="utf-8", errors="replace")
+            parsed = parse_m3u_itens(conteudo, "fallback_local")
+            print(f"[01_coletar] Usando fallback local {fallback}: {len(parsed)} itens")
+            todos_itens.extend(parsed)
 
-    (TMP_DIR / "coletado.json").write_text(
-        json.dumps(todos_itens, ensure_ascii=False),
-        encoding="utf-8",
-    )
-    print(f"Total coletado: {len(todos_itens)} itens ({fontes_ok} fontes).")
+    # Deduplicação por URL preservando ordem
+    vistos: set[str] = set()
+    unicos: list[dict] = []
+    for item in todos_itens:
+        url = item["url"]
+        if url in vistos:
+            continue
+        vistos.add(url)
+        unicos.append(item)
+
+    payload = {
+        "total_bruto": len(todos_itens),
+        "total_unicos": len(unicos),
+        "fontes_ok": fontes_ok,
+        "itens": unicos,
+    }
+    out_path = CACHE_DIR / "coletado.json"
+    out_path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+    print(f"[01_coletar] Salvo {out_path} ({len(unicos)} itens únicos)")
 
 
 if __name__ == "__main__":
