@@ -93,9 +93,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1878667.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878290.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k9cJhUJHNj3g07lJiR6vzsIooPm.jpg" group-title="CRIME",A Fortuna
 http://zzzip.lat:80/movie/65689527/29278256/1877223.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5WAdcyfJf5t8HVkp8zvcYllqErO.jpg" group-title="CRIME",A Fronteira
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5WAdcyfJf5t8HVkp8zvcYllqErO.jpg" group-title="CRIME" tvg-description="Rodado no Brasil, México e EUA, o filme aborda o drama de brasileiros que tentam atravessar a fronteira norte-americana de forma ilegal na esperança de uma vida melhor.",A Fronteira
 http://zzzip.lat:80/movie/65689527/29278256/2394164.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//t6yWvmwGJp0Ci6hRMU9xN9LlYCa.jpg" group-title="CRIME",A Fronteira
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//t6yWvmwGJp0Ci6hRMU9xN9LlYCa.jpg" group-title="CRIME" tvg-description="Rodado no Brasil, México e EUA, o filme aborda o drama de brasileiros que tentam atravessar a fronteira norte-americana de forma ilegal na esperança de uma vida melhor.",A Fronteira
 http://zzzip.lat:80/movie/65689527/29278256/1878032.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xDR8WXaxuy84S4Q6tAYyByZve7L.jpg" group-title="CRIME",A Fuga
 http://zzzip.lat:80/movie/65689527/29278256/1880251.mp4
@@ -1693,7 +1693,7 @@ http://zzzip.lat:80/movie/65689527/29278256/1879495.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879429.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sLvNxyDfM9cHS3jwG0rEa7eR4lh.jpg" group-title="CRIME",O Poderoso Chefão: Parte III
 http://zzzip.lat:80/movie/65689527/29278256/1876987.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dXPB0WoySnYC4a1ToxcIMNPR314.jpg" group-title="CRIME",O Policial Desconhecido
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dXPB0WoySnYC4a1ToxcIMNPR314.jpg" group-title="CRIME" tvg-description="Cantinflas captura uma gangue que havia assaltado um banco na noite anterior. Considerado um herói, torna-se membro da força de missões especiais por causa de sua capacidade de se disfarçar de muitas formas diferentes.",O Policial Desconhecido
 http://zzzip.lat:80/movie/65689527/29278256/2393795.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nLNKX18xxW6RpkARYrmxDZvuB8r.jpg" group-title="CRIME",O Policial, O Diabo ' tvg-logo='https://image.tmdb.org/t/p/w500//nLNKX18xxW6RpkARYrmxDZvuB8r.jpg' group-title='CRIME',O Gangster, O Policial, O Diabo
 http://zzzip.lat:80/movie/65689527/29278256/1880312.mp4
