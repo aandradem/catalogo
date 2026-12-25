@@ -1,8 +1,24 @@
+# Python / ambiente local
 __pycache__/
 *.py[cod]
+*$py.class
 .venv/
+venv/
+*.egg-info/
 *.log
+
+# Temporários e saídas geradas
 .tmp/
 dist-pages/
-*.m3u.bak
-*.tmp.json
+teste_saida/
+listas/*.m3u
+
+# Caches pesados (geridos via actions/cache, fora do Git)
+cache/coletado.json
+cache/normalizado.json
+cache/sinopses.json
+cache/colecoes_tmdb.json
+cache/snapshot_anterior.json
+
+# Exceções mantidas com git add -f no workflow
+!cache/estado_arquivos.json
