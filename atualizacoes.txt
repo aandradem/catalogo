@@ -49641,3 +49641,5 @@ adultos/adultos/record.m3u: 8 -> 4
 adultos/adultos/sbt.m3u: 4 -> 2
 adultos/adultos/series-disney.m3u: 209 -> 264
 adultos/adultos/variedades.m3u: 6 -> 3
+
+streams/streams/eventos-do-dia.m3u: 7 -> 28
