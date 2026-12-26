@@ -1,6 +1,6 @@
 {
   "totais": {
-    "streams": 1739,
+    "streams": 1760,
     "filmes": 62546,
     "series": 581297,
     "adultos": 16920
@@ -125,7 +125,7 @@
       {
         "categoria": "EVENTOS DO DIA",
         "arquivo": "streams/eventos-do-dia.m3u",
-        "quantidade": 7
+        "quantidade": 28
       },
       {
         "categoria": "GLOBO | CAPITAIS",
