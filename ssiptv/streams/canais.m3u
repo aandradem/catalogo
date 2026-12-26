@@ -1,23 +1,59 @@
-#EXTM3U x-tvg-url="" playlist-name="Streams - CANAIS: ⭐"
-#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-bhqfFqAX53E/YY5EF7bpGzI/AAAAAAAAKuM/WAiHcM56noAXyWDzrATawvRtbGGrggDowCLcBGAsYHQ/axn%2B4k.png" group-title="CANAIS: ⭐",AXN
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/118251.ts
-#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-kExfT4wSg-M/YY5EFxpI2nI/AAAAAAAAKuI/iuEh2lM3cDsoOkNbj61QFtAzLQ6n50nTwCLcBGAsYHQ/cnn%2B4k.png" group-title="CANAIS: ⭐",CNN BRASIL
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/118254.ts
-#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-6WHUXIszhSo/Xk70ThUHf7I/AAAAAAAACEg/SiQTddgay9gyeGmfwBsvm57Fd4glh4wfgCLcBGAsYHQ/s1600/espn.png" group-title="CANAIS: ⭐",ESPN
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594844.ts
-#EXTINF:-1 tvg-logo="http://cdn.mitvstatic.com/channels/gt_espn-3_m.png" group-title="CANAIS: ⭐",ESPN 3
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594843.ts
-#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-LplNSODD5mg/YG2oh_rchJI/AAAAAAAAKLs/a3lcSRhEyjoQNrVWt80naFPVvGzZK0m0gCLcBGAsYHQ/GLOBO%2B4K.png" group-title="CANAIS: ⭐",GLOBO
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/118263.ts
-#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-r86p78r1-VM/YG2obM_tC3I/AAAAAAAAKK0/PliMIZ4gq6w7t1E6Tp6DZyMafEu6isEkACLcBGAsYHQ/PREMIERE%2BCLUBES%2B4K.png" group-title="CANAIS: ⭐",PREMIERE CLUBES
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594849.ts
-#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-8cciQ3FeGVI/YG2okEeyodI/AAAAAAAAKMA/YnmGz7_AwNIdQ0lvlTQBak1M0-VePlmhACLcBGAsYHQ/RECORD%2B4K.png" group-title="CANAIS: ⭐",RECORD
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594851.ts
-#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="CANAIS: ⭐",SBT
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594852.ts
-#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-kdLiMCHI79A/YY5EIStYvGI/AAAAAAAAKug/YN0qehCVFKsmwFMBir49ANnxf9O-ZRxggCLcBGAsYHQ/telecine%2Baction%2B4k.png" group-title="CANAIS: ⭐",TELECINE ACTION
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594856.ts
-#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-pHM7hGLrbQw/YG2ogmDzJ6I/AAAAAAAAKLk/1ouv9QUi2zM3v7VytxI1Vc1wMgAGR146gCLcBGAsYHQ/TELECINE%2BPIPOCA%2B4K.png" group-title="CANAIS: ⭐",TELECINE PIPOCA
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594855.ts
-#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-zEvGM3RsXUU/YG2oeQG_RNI/AAAAAAAAKLQ/2avBvOqVUXkx6XGU74ksoygBrzTL0-8WACLcBGAsYHQ/TELECINE%2BPREMIUM%2B4K.png" group-title="CANAIS: ⭐",TELECINE PREMIUM
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594854.ts
+#EXTM3U x-tvg-url="" playlist-name="Streams - CANAIS"
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Animal_Planet_HD.png" group-title="CANAIS",ANIMAL PLANET
+http://zzzip.lat:80/65689527/29278256/231448
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" group-title="CANAIS",AXN
+http://zzzip.lat:80/65689527/29278256/231449
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png" group-title="CANAIS",BAND SP
+http://zzzip.lat:80/65689527/29278256/231450
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png" group-title="CANAIS",CARTOON NETWORK
+http://zzzip.lat:80/65689527/29278256/231451
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CNN_brasil_HD.png" group-title="CANAIS",CNN BRASIL
+http://zzzip.lat:80/65689527/29278256/231452
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/COMBATE_HD.png" group-title="CANAIS",COMBATE
+http://zzzip.lat:80/65689527/29278256/231453
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_HD.png" group-title="CANAIS",DISCOVERY CHANNEL
+http://zzzip.lat:80/65689527/29278256/231455
+#EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png" group-title="CANAIS",DISCOVERY H&H
+http://zzzip.lat:80/65689527/29278256/231456
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/DISCOVERY_TURBO_HD.png" group-title="CANAIS",DISCOVERY TURBO
+http://zzzip.lat:80/65689527/29278256/231457
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="CANAIS",ESPN
+http://zzzip.lat:80/65689527/29278256/231459
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s38310_ll_h3_aa.png" group-title="CANAIS",GLOBO NEWS
+http://zzzip.lat:80/65689527/29278256/231460
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="CANAIS",GLOBO SP
+http://zzzip.lat:80/65689527/29278256/231461
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/GNT_HD.png" group-title="CANAIS",GNT
+http://zzzip.lat:80/65689527/29278256/231462
+#EXTINF:-1 tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0a81c6c5-42ab-4756-b565-0f62812ab86a/diclqu1-292bf47b-1c8d-47a1-9a85-5e667a83821b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wYTgxYzZjNS00MmFiLTQ3NTYtYjU2NS0wZjYyODEyYWI4NmEvZGljbHF1MS0yOTJiZjQ3Yi0xYzhkLTQ3YTEtOWE4NS01ZTY2N2E4MzgyMWIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.OIanTwmrMI_tyUuW__YvSFDZeTD92aTGWr4aOqXoQ5o" group-title="CANAIS",HBO
+http://zzzip.lat:80/65689527/29278256/231490
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/HGTV.png" group-title="CANAIS",HGTV
+http://zzzip.lat:80/65689527/29278256/674836
+#EXTINF:-1 tvg-logo="https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg" group-title="CANAIS",JOVEM PAN NEWS
+http://zzzip.lat:80/65689527/29278256/231463
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" group-title="CANAIS",MEGAPIX
+http://zzzip.lat:80/65689527/29278256/231465
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/MULTISHOW_HD.png" group-title="CANAIS",MULTISHOW
+http://zzzip.lat:80/65689527/29278256/231466
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png" group-title="CANAIS",PREMIERE CLUBES
+http://zzzip.lat:80/65689527/29278256/231467
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS",REDE TV
+http://zzzip.lat:80/65689527/29278256/671620
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SBT_Campinas.png" group-title="CANAIS",SBT SP
+http://zzzip.lat:80/65689527/29278256/231469
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SporTV_HD.png" group-title="CANAIS",SPORTV
+http://zzzip.lat:80/65689527/29278256/231470
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Action_HD.png" group-title="CANAIS",TELECINE ACTION
+http://zzzip.lat:80/65689527/29278256/231471
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" group-title="CANAIS",TELECINE PIPOCA
+http://zzzip.lat:80/65689527/29278256/231472
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png" group-title="CANAIS",TELECINE PREMIUM
+http://zzzip.lat:80/65689527/29278256/231473
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" group-title="CANAIS",TNT
+http://zzzip.lat:80/65689527/29278256/231474
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" group-title="CANAIS",TNT SERIES
+http://zzzip.lat:80/65689527/29278256/231475
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" group-title="CANAIS",UNIVERSAL TV
+http://zzzip.lat:80/65689527/29278256/231476
+#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s94120_ll_h3_aa.png" group-title="CANAIS",VIVA
+http://zzzip.lat:80/65689527/29278256/231478
