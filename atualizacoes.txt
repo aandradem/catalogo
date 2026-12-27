@@ -56821,3 +56821,5 @@ series/series/series-paramount/terra-da-mafia/t02.m3u: 10 -> 9
 adultos/adultos/series-disney.m3u: 209 -> 264
 
 streams/streams/eventos-do-dia.m3u: 28 -> 16
+
+filmes/filmes/lancamento.m3u: 986 -> 992
