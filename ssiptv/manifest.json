@@ -1,7 +1,7 @@
 {
   "totais": {
     "streams": 1748,
-    "filmes": 62546,
+    "filmes": 62552,
     "series": 581297,
     "adultos": 16920
   },
@@ -477,7 +477,7 @@
       {
         "categoria": "LANÇAMENTO",
         "arquivo": "filmes/lancamento.m3u",
-        "quantidade": 986
+        "quantidade": 992
       },
       {
         "categoria": "LEGENDADO",
