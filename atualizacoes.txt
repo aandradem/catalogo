@@ -56819,3 +56819,5 @@ series/series/series-netflix/as-forcas-armadas-mais-severas-do-mundo/t01.m3u: 7 
 series/series/series-netflix/legado-de-sangue/t02.m3u: 20 -> 15
 series/series/series-paramount/terra-da-mafia/t02.m3u: 10 -> 9
 adultos/adultos/series-disney.m3u: 209 -> 264
+
+streams/streams/eventos-do-dia.m3u: 28 -> 16
