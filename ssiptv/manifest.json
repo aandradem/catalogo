@@ -1,8 +1,8 @@
 {
   "totais": {
     "streams": 1748,
-    "filmes": 62552,
-    "series": 581297,
+    "filmes": 62569,
+    "series": 581519,
     "adultos": 16920
   },
   "secoes": {
@@ -277,17 +277,17 @@
       {
         "categoria": "ANIMAÇÃO",
         "arquivo": "filmes/animacao.m3u",
-        "quantidade": 1042
+        "quantidade": 1024
       },
       {
         "categoria": "AVENTURA",
         "arquivo": "filmes/aventura.m3u",
-        "quantidade": 1064
+        "quantidade": 1070
       },
       {
         "categoria": "AÇÃO",
         "arquivo": "filmes/acao.m3u",
-        "quantidade": 1273
+        "quantidade": 1280
       },
       {
         "categoria": "Cinema",
@@ -297,32 +297,32 @@
       {
         "categoria": "CINEMA TV",
         "arquivo": "filmes/cinema-tv.m3u",
-        "quantidade": 986
+        "quantidade": 989
       },
       {
         "categoria": "COMÉDIA",
         "arquivo": "filmes/comedia.m3u",
-        "quantidade": 1677
+        "quantidade": 1655
       },
       {
         "categoria": "CRIME",
         "arquivo": "filmes/crime.m3u",
-        "quantidade": 1273
+        "quantidade": 1277
       },
       {
         "categoria": "DOCUMENTÁRIO",
         "arquivo": "filmes/documentario.m3u",
-        "quantidade": 1305
+        "quantidade": 1302
       },
       {
         "categoria": "DRAMA",
         "arquivo": "filmes/drama.m3u",
-        "quantidade": 1775
+        "quantidade": 1788
       },
       {
         "categoria": "FAMÍLIA",
         "arquivo": "filmes/familia.m3u",
-        "quantidade": 1018
+        "quantidade": 1017
       },
       {
         "categoria": "FANTASIA",
@@ -332,12 +332,12 @@
       {
         "categoria": "FAROESTE",
         "arquivo": "filmes/faroeste.m3u",
-        "quantidade": 366
+        "quantidade": 385
       },
       {
         "categoria": "FICÇÃO CIENTÍFICA",
         "arquivo": "filmes/ficcao-cientifica.m3u",
-        "quantidade": 1061
+        "quantidade": 1063
       },
       {
         "categoria": "FILMES",
@@ -467,12 +467,12 @@
       {
         "categoria": "GUERRA",
         "arquivo": "filmes/guerra.m3u",
-        "quantidade": 549
+        "quantidade": 562
       },
       {
         "categoria": "HISTÓRIA",
         "arquivo": "filmes/historia.m3u",
-        "quantidade": 703
+        "quantidade": 699
       },
       {
         "categoria": "LANÇAMENTO",
@@ -487,32 +487,32 @@
       {
         "categoria": "MISTÉRIO",
         "arquivo": "filmes/misterio.m3u",
-        "quantidade": 1071
+        "quantidade": 1067
       },
       {
         "categoria": "MÚSICA",
         "arquivo": "filmes/musica.m3u",
-        "quantidade": 704
+        "quantidade": 699
       },
       {
         "categoria": "ROMANCE",
         "arquivo": "filmes/romance.m3u",
-        "quantidade": 1607
+        "quantidade": 1603
       },
       {
         "categoria": "TERROR",
         "arquivo": "filmes/terror.m3u",
-        "quantidade": 1265
+        "quantidade": 1273
       },
       {
         "categoria": "THRILLER",
         "arquivo": "filmes/thriller.m3u",
-        "quantidade": 1277
+        "quantidade": 1279
       },
       {
         "categoria": "VARIADOS",
         "arquivo": "filmes/variados.m3u",
-        "quantidade": 247
+        "quantidade": 248
       }
     ],
     "series": [
@@ -6814,7 +6814,7 @@
         "serie": "Miraculous: As Aventuras de LadyBug",
         "temporada": 7,
         "arquivo": "series/animacao-animacao/miraculous-as-aventuras-de-ladybug/t07.m3u",
-        "quantidade": 6
+        "quantidade": 7
       },
       {
         "categoria": "ANIMAÇÃO | ANIMAÇÃO",
@@ -7990,21 +7990,21 @@
         "serie": "O Show do Scooby Doo",
         "temporada": 1,
         "arquivo": "series/animacao-animacao/o-show-do-scooby-doo/t01.m3u",
-        "quantidade": 32
+        "quantidade": 48
       },
       {
         "categoria": "ANIMAÇÃO | ANIMAÇÃO",
         "serie": "O Show do Scooby Doo",
         "temporada": 2,
         "arquivo": "series/animacao-animacao/o-show-do-scooby-doo/t02.m3u",
-        "quantidade": 16
+        "quantidade": 24
       },
       {
         "categoria": "ANIMAÇÃO | ANIMAÇÃO",
         "serie": "O Show do Scooby Doo",
         "temporada": 3,
         "arquivo": "series/animacao-animacao/o-show-do-scooby-doo/t03.m3u",
-        "quantidade": 32
+        "quantidade": 48
       },
       {
         "categoria": "ANIMAÇÃO | ANIMAÇÃO",
@@ -18385,7 +18385,7 @@
         "serie": "Rezero Starting Life in Another World",
         "temporada": 1,
         "arquivo": "series/animes-animes/rezero-starting-life-in-another-world/t01.m3u",
-        "quantidade": 57
+        "quantidade": 58
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -19981,7 +19981,7 @@
         "serie": "Tougen Anki",
         "temporada": 2,
         "arquivo": "series/animes-animes/tougen-anki/t02.m3u",
-        "quantidade": 9
+        "quantidade": 10
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -25582,6 +25582,13 @@
         "temporada": 1,
         "arquivo": "series/novelas-mexicanas/coracao-indomavel/t01.m3u",
         "quantidade": 162
+      },
+      {
+        "categoria": "NOVELAS | MEXICANAS",
+        "serie": "Coração Que Mente",
+        "temporada": 1,
+        "arquivo": "series/novelas-mexicanas/coracao-que-mente/t01.m3u",
+        "quantidade": 70
       },
       {
         "categoria": "NOVELAS | MEXICANAS",
@@ -49231,13 +49238,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "The Ogre's Bride",
-        "temporada": 1,
-        "arquivo": "series/series/the-ogre-s-bride/t01.m3u",
-        "quantidade": 10
-      },
-      {
-        "categoria": "SERIES",
         "serie": "The Old Stories: Moses",
         "temporada": 1,
         "arquivo": "series/series/the-old-stories-moses/t01.m3u",
@@ -49826,13 +49826,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "The World's Strongest Rearguard",
-        "temporada": 1,
-        "arquivo": "series/series/the-world-s-strongest-rearguard/t01.m3u",
-        "quantidade": 9
-      },
-      {
-        "categoria": "SERIES",
         "serie": "The Wrong Way to Use Healing Magic",
         "temporada": 1,
         "arquivo": "series/series/the-wrong-way-to-use-healing-magic/t01.m3u",
@@ -50088,20 +50081,6 @@
         "serie": "Tom Scott: England",
         "temporada": 1,
         "arquivo": "series/series/tom-scott-england/t01.m3u",
-        "quantidade": 1
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Tomb Raider King",
-        "temporada": 1,
-        "arquivo": "series/series/tomb-raider-king/t01.m3u",
-        "quantidade": 12
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Tomb Raider King",
-        "temporada": 2,
-        "arquivo": "series/series/tomb-raider-king/t02.m3u",
         "quantidade": 1
       },
       {
@@ -54925,7 +54904,7 @@
         "serie": "9-1-1",
         "temporada": 10,
         "arquivo": "series/series-disney/9-1-1/t10.m3u",
-        "quantidade": 3
+        "quantidade": 4
       },
       {
         "categoria": "SERIES | DISNEY+",
@@ -69464,7 +69443,7 @@
         "serie": "Georgie e Mandy Seu Primeiro Casamento",
         "temporada": 3,
         "arquivo": "series/series-hbo-max/georgie-e-mandy-seu-primeiro-casamento/t03.m3u",
-        "quantidade": 8
+        "quantidade": 9
       },
       {
         "categoria": "SERIES | HBO MAX",
@@ -76037,7 +76016,7 @@
         "serie": "A Arena",
         "temporada": 1,
         "arquivo": "series/series-lancamento/a-arena/t01.m3u",
-        "quantidade": 5
+        "quantidade": 7
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76716,7 +76695,7 @@
         "serie": "Arquivos do Céu",
         "temporada": 1,
         "arquivo": "series/series-lancamento/arquivos-do-ceu/t01.m3u",
-        "quantidade": 1
+        "quantidade": 5
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76769,6 +76748,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Ayô",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/ayo/t01.m3u",
+        "quantidade": 6
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "BAKI DOU O Samurai Invencivel",
         "temporada": 1,
         "arquivo": "series/series-lancamento/baki-dou-o-samurai-invencivel/t01.m3u",
@@ -76807,7 +76793,7 @@
         "serie": "Ben-Hur: A Série",
         "temporada": 1,
         "arquivo": "series/series-lancamento/ben-hur-a-serie/t01.m3u",
-        "quantidade": 24
+        "quantidade": 38
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77217,6 +77203,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Desmascarando um Monstro: Aileen Wuornos",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/desmascarando-um-monstro-aileen-wuornos/t01.m3u",
+        "quantidade": 1
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Dinastia: A Família Murdoch",
         "temporada": 1,
         "arquivo": "series/series-lancamento/dinastia-a-familia-murdoch/t01.m3u",
@@ -77283,7 +77276,7 @@
         "serie": "Dragon Ball Super: Beerus",
         "temporada": 1,
         "arquivo": "series/series-lancamento/dragon-ball-super-beerus/t01.m3u",
-        "quantidade": 11
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77528,7 +77521,7 @@
         "serie": "Frisco King",
         "temporada": 1,
         "arquivo": "series/series-lancamento/frisco-king/t01.m3u",
-        "quantidade": 2
+        "quantidade": 3
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77637,10 +77630,24 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Hana Kimi",
+        "temporada": 2,
+        "arquivo": "series/series-lancamento/hana-kimi/t02.m3u",
+        "quantidade": 1
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Hanaori-san Still Wants to Fight in the Next Life",
         "temporada": 1,
         "arquivo": "series/series-lancamento/hanaori-san-still-wants-to-fight-in-the-n-42cc19/t01.m3u",
         "quantidade": 11
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Harry Potter",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/harry-potter/t01.m3u",
+        "quantidade": 4
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78018,7 +78025,7 @@
         "serie": "Lá na Minha Terra",
         "temporada": 1,
         "arquivo": "series/series-lancamento/la-na-minha-terra/t01.m3u",
-        "quantidade": 37
+        "quantidade": 41
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78414,6 +78421,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "O Bom Patrão",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/o-bom-patrao/t01.m3u",
+        "quantidade": 6
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "O Cavaleiro dos Sete Reinos",
         "temporada": 1,
         "arquivo": "series/series-lancamento/o-cavaleiro-dos-sete-reinos/t01.m3u",
@@ -78666,6 +78680,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Orgulho e Preconceito",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/orgulho-e-preconceito/t01.m3u",
+        "quantidade": 6
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Os 12 Signos de Valentina",
         "temporada": 1,
         "arquivo": "series/series-lancamento/os-12-signos-de-valentina/t01.m3u",
@@ -78820,6 +78841,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Paulo Gustavo em 3 Atos",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/paulo-gustavo-em-3-atos/t01.m3u",
+        "quantidade": 3
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Pela Metade",
         "temporada": 1,
         "arquivo": "series/series-lancamento/pela-metade/t01.m3u",
@@ -78886,7 +78914,7 @@
         "serie": "Por Você",
         "temporada": 1,
         "arquivo": "series/series-lancamento/por-voce/t01.m3u",
-        "quantidade": 108
+        "quantidade": 112
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78963,7 +78991,7 @@
         "serie": "Quem Ama Cuida",
         "temporada": 1,
         "arquivo": "series/series-lancamento/quem-ama-cuida/t01.m3u",
-        "quantidade": 188
+        "quantidade": 192
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79019,7 +79047,7 @@
         "serie": "Red River",
         "temporada": 1,
         "arquivo": "series/series-lancamento/red-river/t01.m3u",
-        "quantidade": 17
+        "quantidade": 18
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79544,7 +79572,7 @@
         "serie": "The Exiled Heavy Knight Knows How to Game the System",
         "temporada": 1,
         "arquivo": "series/series-lancamento/the-exiled-heavy-knight-knows-how-to-game-2f095d/t01.m3u",
-        "quantidade": 15
+        "quantidade": 16
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79611,6 +79639,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "The Ogre's Bride",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/the-ogre-s-bride/t01.m3u",
+        "quantidade": 11
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "The Old Stories: Moses",
         "temporada": 1,
         "arquivo": "series/series-lancamento/the-old-stories-moses/t01.m3u",
@@ -79639,6 +79674,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "The World's Strongest Rearguard",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/the-world-s-strongest-rearguard/t01.m3u",
+        "quantidade": 10
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Thunder 3",
         "temporada": 1,
         "arquivo": "series/series-lancamento/thunder-3/t01.m3u",
@@ -79653,10 +79695,31 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Tomb Raider King",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/tomb-raider-king/t01.m3u",
+        "quantidade": 13
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Tomb Raider King",
+        "temporada": 2,
+        "arquivo": "series/series-lancamento/tomb-raider-king/t02.m3u",
+        "quantidade": 1
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Toos: Um Sequestro Entre os Van der Valk",
         "temporada": 1,
         "arquivo": "series/series-lancamento/toos-um-sequestro-entre-os-van-der-valk/t01.m3u",
         "quantidade": 6
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Trinity",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/trinity/t01.m3u",
+        "quantidade": 7
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -85372,6 +85435,13 @@
       },
       {
         "categoria": "SERIES | NETFLIX",
+        "serie": "Emily em Paris",
+        "temporada": 6,
+        "arquivo": "series/series-netflix/emily-em-paris/t06.m3u",
+        "quantidade": 10
+      },
+      {
+        "categoria": "SERIES | NETFLIX",
         "serie": "Encontros Extraterrestres",
         "temporada": 1,
         "arquivo": "series/series-netflix/encontros-extraterrestres/t01.m3u",
@@ -90440,6 +90510,13 @@
       },
       {
         "categoria": "SERIES | NETFLIX",
+        "serie": "Os Assassinatos de Are",
+        "temporada": 2,
+        "arquivo": "series/series-netflix/os-assassinatos-de-are/t02.m3u",
+        "quantidade": 6
+      },
+      {
+        "categoria": "SERIES | NETFLIX",
         "serie": "Os Corretores de Beverly Hills",
         "temporada": 1,
         "arquivo": "series/series-netflix/os-corretores-de-beverly-hills/t01.m3u",
@@ -94769,7 +94846,7 @@
         "serie": "Yellowjackets",
         "temporada": 4,
         "arquivo": "series/series-netflix/yellowjackets/t04.m3u",
-        "quantidade": 5
+        "quantidade": 6
       },
       {
         "categoria": "SERIES | NETFLIX",
@@ -96050,7 +96127,7 @@
         "serie": "Dexter Ressurreicao",
         "temporada": 2,
         "arquivo": "series/series-paramount/dexter-ressurreicao/t02.m3u",
-        "quantidade": 8
+        "quantidade": 9
       },
       {
         "categoria": "SERIES | PARAMOUNT+",
@@ -105500,7 +105577,7 @@
         "serie": "Maxton Hall O Mundo Entre Nos",
         "temporada": 3,
         "arquivo": "series/series-prime-video/maxton-hall-o-mundo-entre-nos/t03.m3u",
-        "quantidade": 4
+        "quantidade": 6
       },
       {
         "categoria": "SERIES | PRIME VIDEO",
@@ -118321,6 +118398,13 @@
       },
       {
         "categoria": "SERIES | VARIADOS",
+        "serie": "Meninas e Estudantes 0",
+        "temporada": 1,
+        "arquivo": "series/series-variados/meninas-e-estudantes-0/t01.m3u",
+        "quantidade": 5
+      },
+      {
+        "categoria": "SERIES | VARIADOS",
         "serie": "Meninos de Aluguel",
         "temporada": 1,
         "arquivo": "series/series-variados/meninos-de-aluguel/t01.m3u",
@@ -119973,6 +120057,13 @@
       },
       {
         "categoria": "SERIES | VARIADOS",
+        "serie": "Perseguindo as Chuvas",
+        "temporada": 1,
+        "arquivo": "series/series-variados/perseguindo-as-chuvas/t01.m3u",
+        "quantidade": 3
+      },
+      {
+        "categoria": "SERIES | VARIADOS",
         "serie": "Perícia Lab",
         "temporada": 1,
         "arquivo": "series/series-variados/pericia-lab/t01.m3u",
@@ -120278,6 +120369,13 @@
         "temporada": 7,
         "arquivo": "series/series-variados/pretty-little-liars/t07.m3u",
         "quantidade": 40
+      },
+      {
+        "categoria": "SERIES | VARIADOS",
+        "serie": "Prisma",
+        "temporada": 1,
+        "arquivo": "series/series-variados/prisma/t01.m3u",
+        "quantidade": 3
       },
       {
         "categoria": "SERIES | VARIADOS",
@@ -123868,7 +123966,7 @@
         "serie": "Vizinhos",
         "temporada": 1,
         "arquivo": "series/series-variados/vizinhos/t01.m3u",
-        "quantidade": 13
+        "quantidade": 16
       },
       {
         "categoria": "SERIES | VARIADOS",
@@ -227366,7 +227464,7 @@
       {
         "categoria": "AVENTURA",
         "arquivo": "adultos/aventura.m3u",
-        "quantidade": 4
+        "quantidade": 3
       },
       {
         "categoria": "AÇÃO",
@@ -227431,7 +227529,7 @@
       {
         "categoria": "FICÇÃO CIENTÍFICA",
         "arquivo": "adultos/ficcao-cientifica.m3u",
-        "quantidade": 4
+        "quantidade": 5
       },
       {
         "categoria": "FILMES 4K",
@@ -227726,12 +227824,12 @@
       {
         "categoria": "TERROR",
         "arquivo": "adultos/terror.m3u",
-        "quantidade": 12
+        "quantidade": 13
       },
       {
         "categoria": "THRILLER",
         "arquivo": "adultos/thriller.m3u",
-        "quantidade": 6
+        "quantidade": 5
       },
       {
         "categoria": "VARIADOS",

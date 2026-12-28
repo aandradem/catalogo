@@ -1,6 +1,8 @@
 #EXTM3U x-tvg-url="" playlist-name="TERROR"
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//h8FGERBChcUNEUxegGFn16BNIvs.jpg" group-title="TERROR",Campo da Morte (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1872944.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iANNk5aJZecfESjS7CJGgZ49YtI.jpg" group-title="TERROR",Campo do Medo (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1871346.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//auVuw5JI9YLh81vwtRC8XqRuUo9.jpg" group-title="TERROR",Bloody Summer Camp (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1871155.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xdddNi35jI3u7e8vgXpo5eQVKrG.jpg" group-title="TERROR",Dashcam (2022)

@@ -1,8 +1,6 @@
 #EXTM3U x-tvg-url="" playlist-name="Filmes - DRAMA"
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dwLLqTWXWdD8CFWXdlmemxWPYas.jpg" group-title="DRAMA",1 Contra Todos
 http://zzzip.lat:80/movie/65689527/29278256/1813051.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ykeDbePv1xtyyWsE6PhmunvDTKw.jpg" group-title="DRAMA" tvg-description="Warren Stacy é um serial killer que sente prazer em ficar nu enquanto esfaqueia suas vítimas. Leo Kessler, um policial veterano, acredita que encontrou o assassino e 'planta' falsas evidências para obter uma condenação. Quando a 'evidência' é encontrada, o criminoso é preso e planeja se vingar em Laurie, a filha de Kessler.",10 Minutos Para Morrer
-http://zzzip.lat:80/movie/65689527/29278256/2394165.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eR0foDZSlDWt0Vy8STEEf0ioPph.jpg" group-title="DRAMA",100 Escovadas Antes de Dormir
 http://zzzip.lat:80/movie/65689527/29278256/1812686.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q8RGf4SbVCObCySZ4PIGsn5wFm6.jpg" group-title="DRAMA" tvg-description="Um jovem porto-riquenho é acusado do brutal crime de ter matado o próprio pai. Quando ele vai a julgamento, doze jurados se reúnem para decidir a sentença, levando em conta que o réu deve ser considerado inocente até que se prove o contrário. Onze dos jurados têm plena certeza de que ele é culpado, e votam pela condenação, mas um jurado acha que é melhor investigar mais para que a sentença seja correta. Para isso ele terá que enfrentar diferentes interpretações dos fatos, e a má vontade dos outros jurados, que só querem ir logo para suas casas.",12 Homens e Uma Sentença
@@ -35,6 +33,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1813978.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2412872.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//im8VaD4tu7lChxF9tUOG1H9sFzp.jpg" group-title="DRAMA" tvg-description="Yuma Takada (Mei Kayama) é uma jovem japonesa que possui o sonho de ser uma artista consagrada de mangás, mas vê em sua paralisia cerebral um obstáculo extremamente difícil de ultrapassar. Dividida entre as suas obrigações com a família e as suas aspirações cotidianas, ela se esforça o máximo para se manter sem a ajuda dos outros.",37
 http://zzzip.lat:80/movie/65689527/29278256/2393754.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hxtvnvWdeibiDc6mU5ftAUPGofe.jpg" group-title="DRAMA",4 Latas
+http://zzzip.lat:80/movie/65689527/29278256/1810291.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kyoSXlgV8OMGyAfBHwyDECp1m5f.jpg" group-title="DRAMA",40 Dias O Milagre Da Vida
 http://zzzip.lat:80/movie/65689527/29278256/2070740.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//p39xPrQuxxgOSGgruDRc38FOe0w.jpg" group-title="DRAMA",42 Segundos
@@ -693,6 +693,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1814359.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1815847.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iixcawSjjXSWNC1ChXK3SQDKGZW.jpg" group-title="DRAMA",Biutiful
 http://zzzip.lat:80/movie/65689527/29278256/1812543.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m270dUDEoLA4YDqVOVERE9RfDUp.jpg" group-title="DRAMA",Biz Böyleyiz
+http://zzzip.lat:80/movie/65689527/29278256/2401554.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gZiu9RIcMeQLUaDVqQffQTl6bhy.jpg" group-title="DRAMA",Black '47
 http://zzzip.lat:80/movie/65689527/29278256/1814893.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vvooawUDhc5FZSRWgb3n8CHKHk9.jpg" group-title="DRAMA",Blast Beat: Um Sonho na América
@@ -745,6 +747,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1813668.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2330516.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//owdk8D70ytw6Q0mPJBM7MRnUYJU.jpg" group-title="DRAMA",Brasília 18%
 http://zzzip.lat:80/movie/65689527/29278256/1815286.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ssQOcjvd0jR3uKRlNUISTdvkyCU.jpg" group-title="DRAMA",Break O Poder da Danca
+http://zzzip.lat:80/movie/65689527/29278256/1810189.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//k7ijpc3yvoynohvUGzI9MOmFoOA.jpg" group-title="DRAMA",Breaking Point: Paixão à Dança
 http://zzzip.lat:80/movie/65689527/29278256/1812458.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8XbMT03REyCOcFFZRf4J3XcOjaQ.jpg" group-title="DRAMA",Breve Miragem de Sol
@@ -1057,8 +1061,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1815504.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1815638.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vKyGnQz0hcvYaVABLM2ByDWcFAI.jpg" group-title="DRAMA",Direito à Vida
 http://zzzip.lat:80/movie/65689527/29278256/1812356.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//SmbCDYvQEJTWaGcwCUOxHAph39.jpg" group-title="DRAMA" tvg-description="Afetado por uma poderoso rede de corrupção, o departamento de polícia da cidade de Los Angeles está sendo investigado. O policial corrupto Armando Sancho está dividido entre a lealdade ao parceiro Salim Adel e o sentimento de culpa por seus crimes. Sabendo que os cabeças da operação vão fazer de tudo para manter seus nomes em segredo, Sancho teme que esteja sendo incriminado.",Dirty: O Poder da Corrupção
-http://zzzip.lat:80/movie/65689527/29278256/2393758.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vDgtkfcyG1Om7QFajtyEAfNxC5m.jpg" group-title="DRAMA",Disclosure
 http://zzzip.lat:80/movie/65689527/29278256/1816164.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mRENGTnQKdzBdg3pLitxrcLqTpk.jpg" group-title="DRAMA",Disfluency
@@ -1069,6 +1071,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1816149.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1812009.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7pvBKUEEs1kwZOtJMevZ9NUM2CH.jpg" group-title="DRAMA",Do Fundo do Coração
 http://zzzip.lat:80/movie/65689527/29278256/1813774.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6QPluAwHWB8yj0PtNsuAFgARmsB.jpg" group-title="DRAMA",Do Not Disturb
+http://zzzip.lat:80/movie/65689527/29278256/1808407.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1mC7n5YVSdo76qxgEjeeAb9c7s4.jpg" group-title="DRAMA",Doce Tentação
 http://zzzip.lat:80/movie/65689527/29278256/1812446.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xX5TRjkUxkIdWbOmXM0zaxGq5ru.jpg" group-title="DRAMA",Doente de Amor
@@ -1097,8 +1101,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1813876.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1814168.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//c5u8upKRX1vLbYeSQF4PwP1YHuI.jpg" group-title="DRAMA",Driveways: Uma Amizade Inesperada
 http://zzzip.lat:80/movie/65689527/29278256/1814171.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2Ko4vSYNyb8ewE6NnR2VaBUHT0M.jpg" group-title="DRAMA",Druker
-http://zzzip.lat:80/movie/65689527/29278256/2403256.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8bJ0eyI21JtjMo0obfwFYcZyjil.jpg" group-title="DRAMA",Duda
 http://zzzip.lat:80/movie/65689527/29278256/1815301.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hgqaQp7mJmtaAVDzYrXeFW9DFN3.jpg" group-title="DRAMA",Duelo de Irmaos A Historia de Adidas e Puma
@@ -1403,6 +1405,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1813969.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2416096.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//j2whO2w2pwTwxaO1NOojfGERSAb.jpg" group-title="DRAMA",Gol! - O Sonho Impossivel
 http://zzzip.lat:80/movie/65689527/29278256/1816240.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xofLK5N15pMfyoWKUZrPG5yPuEl.jpg" group-title="DRAMA",Golpe Parisiense
+http://zzzip.lat:80/movie/65689527/29278256/1811352.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cDAws6LhkKmIjoRGsxzo6RgBgNT.jpg" group-title="DRAMA",Grace by Night
 http://zzzip.lat:80/movie/65689527/29278256/2055685.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lnguNPnsaC4siq4TlzM2QEsTLsa.jpg" group-title="DRAMA",Gran Torino
@@ -1431,6 +1435,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1812044.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1811821.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ilurgUOp6SCl4cuhfjctj1qxlfZ.jpg" group-title="DRAMA" tvg-description="Hamlet é o príncipe da Dinamarca que deseja vingar o assassinato de seu pai e ocupar seu lugar como rei. Mas não será fácil, pois terá que brigar com sua própria família para recuperar o que lhe pertence.",Hamlet
 http://zzzip.lat:80/movie/65689527/29278256/2387681.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//546N4k22NkOnMvVI1OzRBTBQVoT.jpg" group-title="DRAMA",Hannah e Suas Irmãs
+http://zzzip.lat:80/movie/65689527/29278256/1809044.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg" group-title="DRAMA",Hardball - O Jogo da Vida
 http://zzzip.lat:80/movie/65689527/29278256/1814500.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ye8ztkPkvGvI9i8ESOTnFep3GwI.jpg" group-title="DRAMA",Harmonia Silenciosa
@@ -1481,6 +1487,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1814675.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1812219.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gP6xNBRTp2oGauqFZToIbXGTGnB.jpg" group-title="DRAMA",Homens Não Choram
 http://zzzip.lat:80/movie/65689527/29278256/1812715.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gEj0FAcl1eCho9nigWyCAc92cgi.jpg" group-title="DRAMA",Hooking Up
+http://zzzip.lat:80/movie/65689527/29278256/1809972.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ruifTIR0Jp7pHIlUR4Pnv5Xgm7Q.jpg" group-title="DRAMA",Horácio
 http://zzzip.lat:80/movie/65689527/29278256/1814476.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//x6BTg5C0VoPBljWFtQgYfKhufAL.jpg" group-title="DRAMA",Hot Milk
@@ -1595,8 +1603,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1813240.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2325304.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eJ0LagzKBCV9EVFxta0j7gUlPok.jpg" group-title="DRAMA",Kramer vs. Kramer
 http://zzzip.lat:80/movie/65689527/29278256/2381070.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1v7pUkiUFLuvTHEiAWuS6BjHCQw.jpg" group-title="DRAMA",Kötü Çocuk
-http://zzzip.lat:80/movie/65689527/29278256/2405603.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sByaTDqKKfWeLnfjxBG3ivraQ0e.jpg" group-title="DRAMA",L.S. Lowry – Retratos de Uma Paixão
 http://zzzip.lat:80/movie/65689527/29278256/2384322.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4mO1Asyzl3gmuvFWYtfzI73LhXQ.jpg" group-title="DRAMA" tvg-description="Uma cantora de ópera é acompanhada por seu filho durante uma turnê na Itália. Ao descobrir que ele é viciado em heroína, ela tenta salvá-lo e os dois se envolvem em uma relação incestuosa que pode revelar o segredo do verdadeiro pai do menino.",La Luna
@@ -1699,6 +1705,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1812400.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1814678.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7GYL46UXsbYQLLp2QDvp2SzCumq.jpg" group-title="DRAMA",Luzia Homem
 http://zzzip.lat:80/movie/65689527/29278256/2325051.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cp4391ubGqGkWLK3h2r8lMNCOHH.jpg" group-title="DRAMA",Lênin! ' tvg-logo='https://image.tmdb.org/t/p/w500//cp4391ubGqGkWLK3h2r8lMNCOHH.jpg' group-title='DRAMA',Adeus, Lênin!
+http://zzzip.lat:80/movie/65689527/29278256/1807773.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uzLXIUEDjGnskxTsKvxZtwzjYjT.jpg" group-title="DRAMA",Macbeth - Vozes do Harlem
 http://zzzip.lat:80/movie/65689527/29278256/1812187.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4DbzuePqGcUY7olAKzGly7kCEmU.jpg" group-title="DRAMA" tvg-description="Macbeth, o Cavaleiro de Glamis, recebe uma profecia de um trio de bruxas de que um dia ele se tornará rei da Escócia. Consumido pela ambição e impelido pela esposa, Macbeth assassina seu rei e toma o trono para si.",Macbeth: Reinado de Sangue
@@ -1723,6 +1731,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1814854.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1813322.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lkaemscrvzhVexiS4LYfBE6lvR0.jpg" group-title="DRAMA",Mais que Vencedores
 http://zzzip.lat:80/movie/65689527/29278256/1813917.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ljym9jQlw1HypwZxlfsjuWcjQV8.jpg" group-title="DRAMA",Mais Uma Chance
+http://zzzip.lat:80/movie/65689527/29278256/1808050.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rdglid2QKFMPH2cXrXZbxVK1369.jpg" group-title="DRAMA",Making a Murderer
 http://zzzip.lat:80/movie/65689527/29278256/1816055.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jMPczLymsusTdhmvPcPK5EBVOMS.jpg" group-title="DRAMA",Malu
@@ -1785,6 +1795,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2388016.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1815295.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//je0qIjmoEYmizlWtDEDTWcdHyRq.jpg" group-title="DRAMA",Mass
 http://zzzip.lat:80/movie/65689527/29278256/1815478.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rtMi9orJUG35XAabk5VHWfZR8bF.jpg" group-title="DRAMA",Matinee: Uma Sessão Muito Louca
+http://zzzip.lat:80/movie/65689527/29278256/1808992.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qeyNyRSCwgXgRAg9cwoYr4qN1EY.jpg" group-title="DRAMA",Matt and Mara
 http://zzzip.lat:80/movie/65689527/29278256/1816020.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4DFPG5v09IprXpH6I0E5fJKK8I.jpg" group-title="DRAMA",Mau Por Um Momento
@@ -2429,6 +2441,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1815156.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1814660.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hFsMLr9fAhZ1buWZTumeK3JHUlr.jpg" group-title="DRAMA",O Veredicto
 http://zzzip.lat:80/movie/65689527/29278256/1815348.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7Qp5Vmql5usbMbsf1QnUuSGB1fx.jpg" group-title="DRAMA",O Verão da Minha Vida
+http://zzzip.lat:80/movie/65689527/29278256/1808096.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6Aut3iie9LDaZgtlLfaR04K08im.jpg" group-title="DRAMA" tvg-description="Jo Tae-Oh (Ah-in Yoo) é um jovem mimado de família rica, que comanda uma enorme corporação de criminosos e comete quase todos os crimes que se pode pensar. Um dia, ele tenta comprar uma saída dessa vida, o que quase sempre funciona, mas o detetive Seo Do-Cheol (Jung-min Hwang) está disposto a não deixar isso acontecer e se dedica na captura de Jo Tae-Oh.",O Veterano
 http://zzzip.lat:80/movie/65689527/29278256/1813132.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iZa2asHRn6gIkc1kXH70kbNiZQX.jpg" group-title="DRAMA",O Viajante
@@ -2473,6 +2487,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1815354.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1814587.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1jiiCAqXpZtViDo34MR3g989VRs.jpg" group-title="DRAMA",Os Assassinos Ao Lado
 http://zzzip.lat:80/movie/65689527/29278256/1815378.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rakuuNLbDX0OdQ9QQjnVH6YwVzt.jpg" group-title="DRAMA",Os Banshees de Inisherin
+http://zzzip.lat:80/movie/65689527/29278256/1808581.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hWBF80q3NijaPuOMDg1d4LSjLZJ.jpg" group-title="DRAMA",Os Ceus do Norte sobre o Vazio
 http://zzzip.lat:80/movie/65689527/29278256/1815832.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yctfYDrHAPcJP54D2BCH9R5GTY2.jpg" group-title="DRAMA",Os Dez Mandamentos: O Filme
@@ -2531,6 +2547,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1812873.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1813127.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iNtRSY2AGjW1VDXDR79bKsNUdus.jpg" group-title="DRAMA" tvg-description="Noriko tem 27 anos de idade e ainda vive com o seu velho pai, o senhor Somiya. O pai é um professor viúvo que deseja casar sua filha, que de acordo com a sociedade, está na hora de entrar em um casamento. Só que Noriko quer continuar cuidado do pai e vivendo com ele para que o velho homem não se sinta sozinho. Ele então, vai fingir estar se casando de novo para que a filha não tenha culpa de se casar e ir embora.",Pai e Filha
 http://zzzip.lat:80/movie/65689527/29278256/2425782.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//VK9pTUt29zQf0DwmLO93T2XHt7.jpg" group-title="DRAMA",Pai Nosso
+http://zzzip.lat:80/movie/65689527/29278256/1811279.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xHKKK8H6DwWc1h1sTvtEUNbOOf8.jpg" group-title="DRAMA",Pais e Filhas
 http://zzzip.lat:80/movie/65689527/29278256/1814622.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mu1SL5M9oOoURbntTV1y4ZFKYwP.jpg" group-title="DRAMA" tvg-description="A barreira linguística tem consequências trágicas em uma série de histórias não relacionadas durante a Campanha Italiana da Segunda Guerra Mundial.",Paisa
@@ -2637,6 +2655,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1811925.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1814834.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jY2o0TPvATZ1bIpP8UUEPJvVrkP.jpg" group-title="DRAMA",Porto Príncipe
 http://zzzip.lat:80/movie/65689527/29278256/1812021.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xoOCw0fhOrZINnot9jHEonHYQch.jpg" group-title="DRAMA",Praca Publica
+http://zzzip.lat:80/movie/65689527/29278256/1810346.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5c2K6a2ADAOMCrddZUqdGCbsK2L.jpg" group-title="DRAMA",Prazer Sem Limites
 http://zzzip.lat:80/movie/65689527/29278256/1813747.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rU06B2IEdBdauvYgHOezE0ruWTr.jpg" group-title="DRAMA",Precisamos Falar Sobre Nossos Alunos
@@ -2867,6 +2887,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1813016.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1815107.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4UlrXufVYABxWtGxgRRMCq6lQsd.jpg" group-title="DRAMA",Saving Onome
 http://zzzip.lat:80/movie/65689527/29278256/1816123.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//boBSBZJyCDYfKL2GPH7kSzSH9xA.jpg" group-title="DRAMA",Scrapper
+http://zzzip.lat:80/movie/65689527/29278256/1811133.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mndNSyuqEQP2i4MNh31YKMKyDP2.jpg" group-title="DRAMA",Se Arrependimento Matasse
 http://zzzip.lat:80/movie/65689527/29278256/2386992.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4oaUZDnfG0HTRBR7ynw7aCOiU3v.jpg" group-title="DRAMA",Se Deus Vier Que Venha Armado
@@ -3427,6 +3449,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1815162.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1814875.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yWEkwq2FgCT3LYUflXqotzTzWfQ.jpg" group-title="DRAMA",Upon Entry
 http://zzzip.lat:80/movie/65689527/29278256/1815451.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pBt3CbqUra6Z6wBUBhAF908FSMu.jpg" group-title="DRAMA",Upstarts
+http://zzzip.lat:80/movie/65689527/29278256/1810050.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rY0MnhzxM8jzrV9greTHDswpfhf.jpg" group-title="DRAMA",Ursa
 http://zzzip.lat:80/movie/65689527/29278256/1813080.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//c590OZItnlYKm9tBS6XzaTWtN2E.jpg" group-title="DRAMA",Urubus
@@ -3519,6 +3543,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1812295.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1815425.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6Zbb0D7nXohvLuNGo2ywdVwGNFG.jpg" group-title="DRAMA",Wandering
 http://zzzip.lat:80/movie/65689527/29278256/1815814.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iSk0XAfcqOoqEGEsv5YdIlkp1AH.jpg" group-title="DRAMA" tvg-description="Frank Warren (Rutger Hauer) foi preso em uma penitenciária de segurança máxima por roubar milhões em diamantes, os quais não foram recuperados. Nessa prisão unisex, cada prisioneiro tem um parceiro desconhecido. Quando eles se separam por mais de 100 jardas, um colar explosivo é acionado e mata os dois parceiros. Frank e sua parceira Tracy (Mimi Rogers), fogem para recuperar o dinheiro, mas são perseguidos pelos companheiros de Frank que o traíram durante o assalto. Agora, Frank e Tracy precisam se unir mais do que nunca, pois suas vidas dependem um do outro. Se eles forem separados a morte é certa, mas se permanecerem juntos e lutarem, os milhões estão garantidos.",Wedlock
+http://zzzip.lat:80/movie/65689527/29278256/2431701.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6KKZ8NNVVXfURBeXXw2BrZhHjb4.jpg" group-title="DRAMA" tvg-description="Ele era uma lenda em seu tempo... e será para sempre. Jeff Bridges interpreta Wild Bill Hickok, o pistoleiro beberrão, rápido no gatilho, que vivia sempre em perigo. A incrível história de Hickok é contada em magnífico estilo e rápido desenrolar, demonstrando a personalidade de um dos mais interessantes heróis do Oeste americano. Wild Bill - Uma Lenda no Oeste é uma 'obra de arte do cinema de ação' (Paul Wunder,WBAI Radio). Na cidade de Deadwood, South Dakota,Wild Bill precisa enfrentar seu inimigo mais mortal. Um misterioso estrangeiro (David Arquette) chegou à cidade anunciando que não irá embora até que Hickok esteja morto. Wild Bill encontra abrigo nos braços da sensual Calamity Jane (Ellen Barkin), mas é perseguido pela memória da única mulher a quem ele verdadeiramente amou, uma saudade que pode custar sua vida. À medida que Hickok e seu adversário se aproximam do confronto decisivo, o cenário está pronto para um clímax intenso, dramático e excitante.",Wild Bill
 http://zzzip.lat:80/movie/65689527/29278256/2412104.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//39SHAfnH7xoP2SH7BQoUXMeXjUQ.jpg" group-title="DRAMA",Wolf

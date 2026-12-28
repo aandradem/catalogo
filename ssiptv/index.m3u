@@ -7363,6 +7363,8 @@ series/novelas-mexicanas/control-z/t02.m3u
 series/novelas-mexicanas/control-z/t03.m3u
 #EXTINF:-1 group-title="SERIES",Coração Indomável T01
 series/novelas-mexicanas/coracao-indomavel/t01.m3u
+#EXTINF:-1 group-title="SERIES",Coração Que Mente T01
+series/novelas-mexicanas/coracao-que-mente/t01.m3u
 #EXTINF:-1 group-title="SERIES",Cuidado com o Anjo T01
 series/novelas-mexicanas/cuidado-com-o-anjo/t01.m3u
 #EXTINF:-1 group-title="SERIES",Cúmplices de um Resgate T01
@@ -14119,8 +14121,6 @@ series/series/the-newsreader/t02.m3u
 series/series/the-north-water/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Oblivious Saint Can't Contain Her Power T01
 series/series/the-oblivious-saint-can-t-contain-her-power/t01.m3u
-#EXTINF:-1 group-title="SERIES",The Ogre's Bride T01
-series/series/the-ogre-s-bride/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Old Stories: Moses T01
 series/series/the-old-stories-moses/t01.m3u
 #EXTINF:-1 group-title="SERIES",The On1y One T01
@@ -14289,8 +14289,6 @@ series/series/the-witcher/t04.m3u
 series/series/the-woman-in-the-wall/t01.m3u
 #EXTINF:-1 group-title="SERIES",The World Is Dancing T01
 series/series/the-world-is-dancing/t01.m3u
-#EXTINF:-1 group-title="SERIES",The World's Strongest Rearguard T01
-series/series/the-world-s-strongest-rearguard/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Wrong Way to Use Healing Magic T01
 series/series/the-wrong-way-to-use-healing-magic/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Yearbook T01
@@ -14365,10 +14363,6 @@ series/series/tokyo-vice/t01.m3u
 series/series/tom-jones/t01.m3u
 #EXTINF:-1 group-title="SERIES",Tom Scott: England T01
 series/series/tom-scott-england/t01.m3u
-#EXTINF:-1 group-title="SERIES",Tomb Raider King T01
-series/series/tomb-raider-king/t01.m3u
-#EXTINF:-1 group-title="SERIES",Tomb Raider King T02
-series/series/tomb-raider-king/t02.m3u
 #EXTINF:-1 group-title="SERIES",Tomo-chan Is a Girl! T01
 series/series/tomo-chan-is-a-girl/t01.m3u
 #EXTINF:-1 group-title="SERIES",Tomodachi Game T01
@@ -21987,6 +21981,8 @@ series/series-lancamento/as-maes-do-time-beisebol/t01.m3u
 series/series-lancamento/assustadoramente-apaixonados/t01.m3u
 #EXTINF:-1 group-title="SERIES",Avatar: Os Sete Refúgios T01
 series/series-lancamento/avatar-os-sete-refugios/t01.m3u
+#EXTINF:-1 group-title="SERIES",Ayô T01
+series/series-lancamento/ayo/t01.m3u
 #EXTINF:-1 group-title="SERIES",BAKI DOU O Samurai Invencivel T01
 series/series-lancamento/baki-dou-o-samurai-invencivel/t01.m3u
 #EXTINF:-1 group-title="SERIES",Bandi T01
@@ -22115,6 +22111,8 @@ series/series-lancamento/dentro-do-circulo/t01.m3u
 series/series-lancamento/depois-daquele-ano/t01.m3u
 #EXTINF:-1 group-title="SERIES",Desaparecida T01
 series/series-lancamento/desaparecida/t01.m3u
+#EXTINF:-1 group-title="SERIES",Desmascarando um Monstro: Aileen Wuornos T01
+series/series-lancamento/desmascarando-um-monstro-aileen-wuornos/t01.m3u
 #EXTINF:-1 group-title="SERIES",Dinastia: A Família Murdoch T01
 series/series-lancamento/dinastia-a-familia-murdoch/t01.m3u
 #EXTINF:-1 group-title="SERIES",Direto pro Inferno T01
@@ -22235,8 +22233,12 @@ series/series-lancamento/habeas-corpus/t01.m3u
 series/series-lancamento/haibara-s-teenage-new-game/t01.m3u
 #EXTINF:-1 group-title="SERIES",Hana Kimi T01
 series/series-lancamento/hana-kimi/t01.m3u
+#EXTINF:-1 group-title="SERIES",Hana Kimi T02
+series/series-lancamento/hana-kimi/t02.m3u
 #EXTINF:-1 group-title="SERIES",Hanaori-san Still Wants to Fight in the Next Life T01
 series/series-lancamento/hanaori-san-still-wants-to-fight-in-the-n-42cc19/t01.m3u
+#EXTINF:-1 group-title="SERIES",Harry Potter T01
+series/series-lancamento/harry-potter/t01.m3u
 #EXTINF:-1 group-title="SERIES",Harry Quer Casar T01
 series/series-lancamento/harry-quer-casar/t01.m3u
 #EXTINF:-1 group-title="SERIES",Hell Mode: The Hardcore Gamer Dominates in Another World with Garbage Balancing T01
@@ -22457,6 +22459,8 @@ series/series-lancamento/o-assassino-do-tiktok/t01.m3u
 series/series-lancamento/o-auto-da-compadecida-2/t01.m3u
 #EXTINF:-1 group-title="SERIES",O Beijo da Sereia T01
 series/series-lancamento/o-beijo-da-sereia/t01.m3u
+#EXTINF:-1 group-title="SERIES",O Bom Patrão T01
+series/series-lancamento/o-bom-patrao/t01.m3u
 #EXTINF:-1 group-title="SERIES",O Cavaleiro dos Sete Reinos T01
 series/series-lancamento/o-cavaleiro-dos-sete-reinos/t01.m3u
 #EXTINF:-1 group-title="SERIES",O Corpo T01
@@ -22529,6 +22533,8 @@ series/series-lancamento/operacao-guerra-verde/t01.m3u
 series/series-lancamento/operacao-safed-sagar/t01.m3u
 #EXTINF:-1 group-title="SERIES",Orgulho T01
 series/series-lancamento/orgulho/t01.m3u
+#EXTINF:-1 group-title="SERIES",Orgulho e Preconceito T01
+series/series-lancamento/orgulho-e-preconceito/t01.m3u
 #EXTINF:-1 group-title="SERIES",Os 12 Signos de Valentina T01
 series/series-lancamento/os-12-signos-de-valentina/t01.m3u
 #EXTINF:-1 group-title="SERIES",Os Assassinatos de Idaho: Pesadelo Universitário T01
@@ -22573,6 +22579,8 @@ series/series-lancamento/parede-de-gelo/t02.m3u
 series/series-lancamento/party-of-none/t01.m3u
 #EXTINF:-1 group-title="SERIES",Patinando no Amor T01
 series/series-lancamento/patinando-no-amor/t01.m3u
+#EXTINF:-1 group-title="SERIES",Paulo Gustavo em 3 Atos T01
+series/series-lancamento/paulo-gustavo-em-3-atos/t01.m3u
 #EXTINF:-1 group-title="SERIES",Pela Metade T01
 series/series-lancamento/pela-metade/t01.m3u
 #EXTINF:-1 group-title="SERIES",Pelo Prisma do Amor T01
@@ -22799,6 +22807,8 @@ series/series-lancamento/the-killings-at-parrish-station/t01.m3u
 series/series-lancamento/the-klutzy-class-monitor-and-the-girl-wit-927909/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life T01
 series/series-lancamento/the-laid-off-cheat-granting-mage-enjoys-a-6b3ed2/t01.m3u
+#EXTINF:-1 group-title="SERIES",The Ogre's Bride T01
+series/series-lancamento/the-ogre-s-bride/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Old Stories: Moses T01
 series/series-lancamento/the-old-stories-moses/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Villager of Level 999 T01
@@ -22807,12 +22817,20 @@ series/series-lancamento/the-villager-of-level-999/t01.m3u
 series/series-lancamento/the-villainess-is-adored-by-the-prince-of-91b596/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Warrior Princess and the Barbaric King T01
 series/series-lancamento/the-warrior-princess-and-the-barbaric-king/t01.m3u
+#EXTINF:-1 group-title="SERIES",The World's Strongest Rearguard T01
+series/series-lancamento/the-world-s-strongest-rearguard/t01.m3u
 #EXTINF:-1 group-title="SERIES",Thunder 3 T01
 series/series-lancamento/thunder-3/t01.m3u
 #EXTINF:-1 group-title="SERIES",Tokyo MPD PR Unit 2 T01
 series/series-lancamento/tokyo-mpd-pr-unit-2/t01.m3u
+#EXTINF:-1 group-title="SERIES",Tomb Raider King T01
+series/series-lancamento/tomb-raider-king/t01.m3u
+#EXTINF:-1 group-title="SERIES",Tomb Raider King T02
+series/series-lancamento/tomb-raider-king/t02.m3u
 #EXTINF:-1 group-title="SERIES",Toos: Um Sequestro Entre os Van der Valk T01
 series/series-lancamento/toos-um-sequestro-entre-os-van-der-valk/t01.m3u
+#EXTINF:-1 group-title="SERIES",Trinity T01
+series/series-lancamento/trinity/t01.m3u
 #EXTINF:-1 group-title="SERIES",Troca Suspeita T01
 series/series-lancamento/troca-suspeita/t01.m3u
 #EXTINF:-1 group-title="SERIES",Tudo leva a Merdenburgo T01
@@ -24445,6 +24463,8 @@ series/series-netflix/emily-em-paris/t03.m3u
 series/series-netflix/emily-em-paris/t04.m3u
 #EXTINF:-1 group-title="SERIES",Emily em Paris T05
 series/series-netflix/emily-em-paris/t05.m3u
+#EXTINF:-1 group-title="SERIES",Emily em Paris T06
+series/series-netflix/emily-em-paris/t06.m3u
 #EXTINF:-1 group-title="SERIES",Encontros Extraterrestres T01
 series/series-netflix/encontros-extraterrestres/t01.m3u
 #EXTINF:-1 group-title="SERIES",Enfermeira T01
@@ -25893,6 +25913,8 @@ series/series-netflix/os-abandonados/t01.m3u
 series/series-netflix/os-agentes-secretos-de-churchill-novos-recrutas/t01.m3u
 #EXTINF:-1 group-title="SERIES",Os Assassinatos de Are T01
 series/series-netflix/os-assassinatos-de-are/t01.m3u
+#EXTINF:-1 group-title="SERIES",Os Assassinatos de Are T02
+series/series-netflix/os-assassinatos-de-are/t02.m3u
 #EXTINF:-1 group-title="SERIES",Os Corretores de Beverly Hills T01
 series/series-netflix/os-corretores-de-beverly-hills/t01.m3u
 #EXTINF:-1 group-title="SERIES",Os Crimes da Nossa Mãe T01
@@ -33859,6 +33881,8 @@ series/series-variados/medicina-do-amanha/t01.m3u
 series/series-variados/men-in-kilts-a-roadtrip-with-sam-and-graham/t01.m3u
 #EXTINF:-1 group-title="SERIES",Meninas do Benfica T01
 series/series-variados/meninas-do-benfica/t01.m3u
+#EXTINF:-1 group-title="SERIES",Meninas e Estudantes 0 T01
+series/series-variados/meninas-e-estudantes-0/t01.m3u
 #EXTINF:-1 group-title="SERIES",Meninos de Aluguel T01
 series/series-variados/meninos-de-aluguel/t01.m3u
 #EXTINF:-1 group-title="SERIES",Mentes Criminosas: Conduta Suspeita T01
@@ -34331,6 +34355,8 @@ series/series-variados/pennyworth-a-origem-de-alfred/t02.m3u
 series/series-variados/pequenos-grandes-lutadores/t01.m3u
 #EXTINF:-1 group-title="SERIES",Perdendo o Juizo T01
 series/series-variados/perdendo-o-juizo/t01.m3u
+#EXTINF:-1 group-title="SERIES",Perseguindo as Chuvas T01
+series/series-variados/perseguindo-as-chuvas/t01.m3u
 #EXTINF:-1 group-title="SERIES",Perícia Lab T01
 series/series-variados/pericia-lab/t01.m3u
 #EXTINF:-1 group-title="SERIES",Perícia Lab T02
@@ -34419,6 +34445,8 @@ series/series-variados/pretty-little-liars/t05.m3u
 series/series-variados/pretty-little-liars/t06.m3u
 #EXTINF:-1 group-title="SERIES",Pretty Little Liars T07
 series/series-variados/pretty-little-liars/t07.m3u
+#EXTINF:-1 group-title="SERIES",Prisma T01
+series/series-variados/prisma/t01.m3u
 #EXTINF:-1 group-title="SERIES",Projeto Prometheus T01
 series/series-variados/projeto-prometheus/t01.m3u
 #EXTINF:-1 group-title="SERIES",Protegido T01

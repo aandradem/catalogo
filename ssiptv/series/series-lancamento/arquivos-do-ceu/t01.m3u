@@ -1,3 +1,11 @@
 #EXTM3U x-tvg-url="" playlist-name="Arquivos do Céu - T01"
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qWRK9eHVO41ZFOV7ncdLQ47Ktl6.jpg" group-title="SERIES | LANÇAMENTO",Arquivos do Céu
 http://zzzip.lat:80/series/65689527/29278256/2394330.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hGTJCfsvd9nxviFLsA2qAZPPLiT.jpg" group-title="SERIES | LANÇAMENTO",Arquivos do Céu
+http://zzzip.lat:80/series/65689527/29278256/2431724.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/e3C9AHdYCLEfh90TzYyn6S1kqiy.jpg" group-title="SERIES | LANÇAMENTO",Arquivos do Céu
+http://zzzip.lat:80/series/65689527/29278256/2431725.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hQYIAEJ4Hzl0AMUM7DnulnzrMRY.jpg" group-title="SERIES | LANÇAMENTO",Arquivos do Céu
+http://zzzip.lat:80/series/65689527/29278256/2431726.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/czWdK1XCLIBL0yE3gCVU7w464Kc.jpg" group-title="SERIES | LANÇAMENTO",Arquivos do Céu
+http://zzzip.lat:80/series/65689527/29278256/2431727.mp4

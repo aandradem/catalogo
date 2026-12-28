@@ -1,4 +1,6 @@
 #EXTM3U x-tvg-url="" playlist-name="Filmes - FICÇÃO CIENTÍFICA"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qLWSt8edXmWG55I16DJt5VtXsR3.jpg" group-title="FICÇÃO CIENTÍFICA",007 Contra o Foguete da Morte
+http://zzzip.lat:80/movie/65689527/29278256/1881300.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9RSVyIwttjIMcCOgpszmkXka5wt.jpg" group-title="FICÇÃO CIENTÍFICA",1066: A Batalha Pela Terra Media 1
 http://zzzip.lat:80/movie/65689527/29278256/1883416.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2Wv6a0yNxTl7NH1f0FbPYC2kZvg.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Um homem acorda e descobre uma camisa ensanguentada em casa. Seu chefe foi assassinado na noite anterior, e ele não consegue se lembrar de nada. Esta ficção científica explora a possibilidade sinistra e assustadora de universos simulados por computadores, onde as pessoas apenas acreditam que são reais.",13º Andar
@@ -55,8 +57,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1883480.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882791.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cizUtoy1wRLhqnFu9EnI5TlQGFM.jpg" group-title="FICÇÃO CIENTÍFICA",A Casa
 http://zzzip.lat:80/movie/65689527/29278256/1881989.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2RV6aJqBztmkL0faL1aQsowtkPt.jpg" group-title="FICÇÃO CIENTÍFICA",A Caverna
-http://zzzip.lat:80/movie/65689527/29278256/1880839.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yw4zCsJ7iJBdiRlg9Qgznu6irzt.jpg" group-title="FICÇÃO CIENTÍFICA",A Cela
 http://zzzip.lat:80/movie/65689527/29278256/1882919.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//c6r89osQfchdtnQiB5snCg7uTqb.jpg" group-title="FICÇÃO CIENTÍFICA",A Cela 2
@@ -163,8 +163,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1881700.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2424754.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cYyVRSZZohW9lxXU1XTTzde6Vca.jpg" group-title="FICÇÃO CIENTÍFICA",A Maldição de Carrie
 http://zzzip.lat:80/movie/65689527/29278256/2387205.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//r9PDkqKhzdo54aqnOL88wUJY49B.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Enquanto aguarda execução por assassinato, o Barão Victor Frankenstein conta a história de uma criatura que ele construiu e deu vida, mas ela não se comportou como ele pretendia.",A Maldição de Frankenstein
-http://zzzip.lat:80/movie/65689527/29278256/2424827.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lASH7BmOwFauqVR9NHysgOS08Xr.jpg" group-title="FICÇÃO CIENTÍFICA",A Maldição de Samantha
 http://zzzip.lat:80/movie/65689527/29278256/1882365.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vZ3CUbcm17EXsO0k3Clv378hkqs.jpg" group-title="FICÇÃO CIENTÍFICA",A Maquina de Lembrancas
@@ -215,8 +213,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2054684.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880971.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//l0i7VfG5HAQT49ZKZNcef2booIq.jpg" group-title="FICÇÃO CIENTÍFICA",A Série Divergente: Insurgente
 http://zzzip.lat:80/movie/65689527/29278256/1881269.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qguPZu5mGIztDBx8k2btvpYuBlD.jpg" group-title="FICÇÃO CIENTÍFICA",A Terra Que o Tempo Esqueceu
-http://zzzip.lat:80/movie/65689527/29278256/1826141.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aIpVfGq2dBI2XTamMdnZbP8QFBw.jpg" group-title="FICÇÃO CIENTÍFICA",A Tumba do Diabo
 http://zzzip.lat:80/movie/65689527/29278256/1882690.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9zJQ7de1sZKxbG4wqXeeDPtxsK0.jpg" group-title="FICÇÃO CIENTÍFICA",A Ultima Galaxia
@@ -233,11 +229,11 @@ http://zzzip.lat:80/movie/65689527/29278256/2424807.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882104.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kMQUMhYc6PipkMRsShYr0yGwi5a.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="O Monstro do Pântano retorna para lutar contra o malvado Dr. Arcane, que tem um novo laboratório científico cheio de criaturas transformadas por mutação genética, e escolhe Heather Locklear como seu novo objeto de afeição.",A Volta do Monstro
 http://zzzip.lat:80/movie/65689527/29278256/2424751.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uGZ5R3e12QrMmPxjwEqQGsQ9qCT.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="O Monstro do Pântano retorna para lutar contra o malvado Dr. Arcane, que tem um novo laboratório científico cheio de criaturas transformadas por mutação genética, e escolhe Heather Locklear como seu novo objeto de afeição.",A Volta do Monstro do Pântano
-http://zzzip.lat:80/movie/65689527/29278256/2420839.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6DGsNitU2bO1n94GNwEeGX4PLMG.jpg" group-title="FICÇÃO CIENTÍFICA",A Volta dos Mortos Vivos
 http://zzzip.lat:80/movie/65689527/29278256/1880626.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4dz0hS7tk7D0uDha9ELuvqnwlKU.jpg" group-title="FICÇÃO CIENTÍFICA",A Última Esperança da Terra
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qlt65C43HeoDm5K5gYBtT20OeA1.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="O início de um guerra com armas biológicas faz com que o planeta fique próximo da aniquilação. O médico Robert Neville, que havia tomado uma vacina experimental, é o único a sobreviver, pelo menos na forma humana comum, uma vez que a praga biológica deixou os demais sobreviventes totalmente deformados. Estes crêem que a humanidade, por meio desenvolvimento da ciência e da tecnologia, causou a guerra e agora querem punir o único homem que sobrou, o Dr. Neville.",A Última Esperança da Terra
+http://zzzip.lat:80/movie/65689527/29278256/2431694.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4dz0hS7tk7D0uDha9ELuvqnwlKU.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="O início de um guerra com armas biológicas faz com que o planeta fique próximo da aniquilação. O médico Robert Neville, que havia tomado uma vacina experimental, é o único a sobreviver, pelo menos na forma humana comum, uma vez que a praga biológica deixou os demais sobreviventes totalmente deformados. Estes crêem que a humanidade, por meio desenvolvimento da ciência e da tecnologia, causou a guerra e agora querem punir o único homem que sobrou, o Dr. Neville.",A Última Esperança da Terra
 http://zzzip.lat:80/movie/65689527/29278256/1880775.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3DsigoWxV0S0z31OzNG6L42q4aj.jpg" group-title="FICÇÃO CIENTÍFICA",A Última Fagulha de Esperança
 http://zzzip.lat:80/movie/65689527/29278256/2325256.mp4
@@ -307,6 +303,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1881585.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2068415.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aSSIKUtveEn7tDkKLCagPNBFHGk.jpg" group-title="FICÇÃO CIENTÍFICA",Altered Reality
 http://zzzip.lat:80/movie/65689527/29278256/1881703.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xky2VN36HLPP6oSgMRS5ztSenA6.jpg" group-title="FICÇÃO CIENTÍFICA",Além da Escuridão - Star Trek
+http://zzzip.lat:80/movie/65689527/29278256/1880612.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pknOH5GAphceT7914g6AkJ1TJ17.jpg" group-title="FICÇÃO CIENTÍFICA",Além da Existência
 http://zzzip.lat:80/movie/65689527/29278256/1880722.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xue0BJsQMOz9ZfBZhX6rRLfWz0R.jpg" group-title="FICÇÃO CIENTÍFICA",Amanhecer Cósmico
@@ -321,6 +319,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1882129.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881065.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//a2Tsdtt58Q6Gq61nu6BF7hvdV1C.jpg" group-title="FICÇÃO CIENTÍFICA",Amores Canibais
 http://zzzip.lat:80/movie/65689527/29278256/1881852.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nqkF84Q0KmPcpzbjZY3rqiJTI0R.jpg" group-title="FICÇÃO CIENTÍFICA",Ancien e o Mundo Mágico
+http://zzzip.lat:80/movie/65689527/29278256/1823818.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//IBghsc7sRo1DteneBvvfnBEnzx.jpg" group-title="FICÇÃO CIENTÍFICA",Animal
 http://zzzip.lat:80/movie/65689527/29278256/1881643.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ej4JsH8KqbBONXm3jkFqVDBv0Ay.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Um thriller psicológico com narração em coro grego, inspirado na vida do diretor, que examina como o assédio sexual no local de trabalho impacta a vida familiar.",Animal Interior
@@ -355,6 +355,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1826796.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883452.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yVSsQEj6N9bJdXVnj3Qldf5SCM0.jpg" group-title="FICÇÃO CIENTÍFICA",Arqui-Inimigos
 http://zzzip.lat:80/movie/65689527/29278256/2387996.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mtt7m7mjWcuq7XeEdbnVWUikVfu.jpg" group-title="FICÇÃO CIENTÍFICA",Arquivo X Eu Quero Acreditar
+http://zzzip.lat:80/movie/65689527/29278256/1882438.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jDpIYH43c4g1CwKbroPSozxTrqi.jpg" group-title="FICÇÃO CIENTÍFICA",Arquivo X: O Filme
 http://zzzip.lat:80/movie/65689527/29278256/2335095.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tDCBaOuzoaW3bfna1umIdywiTTS.jpg" group-title="FICÇÃO CIENTÍFICA",As Strippers Zumbi
@@ -413,6 +415,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2424708.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881582.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mls3JPEznyt3QuOpzoccE5GXCnU.jpg" group-title="FICÇÃO CIENTÍFICA",Batalha dos Drones
 http://zzzip.lat:80/movie/65689527/29278256/1880829.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6KbcLXpbV7GeblzB4lJCGkXPJni.jpg" group-title="FICÇÃO CIENTÍFICA",Batman 4 - Batman & Robin
+http://zzzip.lat:80/movie/65689527/29278256/1827672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//h0CJm6DJkbH8RePTRqnK6bS7Hv6.jpg" group-title="FICÇÃO CIENTÍFICA",Batman Sem Limites: Robos Vs Mutantes
 http://zzzip.lat:80/movie/65689527/29278256/1823481.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2gM5PP0EAGz4iKN1AcuOzSBumC1.jpg" group-title="FICÇÃO CIENTÍFICA",Battle in Space The Armada Attacks
@@ -421,6 +425,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1881674.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883354.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//w6e0XZreiyW4mGlLRHEG8ipff7b.jpg" group-title="FICÇÃO CIENTÍFICA",Battlefield
 http://zzzip.lat:80/movie/65689527/29278256/1883242.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yYdpoeDERHY60vRg0Jj297V1L5N.jpg" group-title="FICÇÃO CIENTÍFICA",Ben 10: Destruição Alienígena
+http://zzzip.lat:80/movie/65689527/29278256/1821975.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kFiQ63QfQRRmMHXCXH8efeFJOoD.jpg" group-title="FICÇÃO CIENTÍFICA",Beneath
 http://zzzip.lat:80/movie/65689527/29278256/1883182.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rRiUSzPE9rCjAJJANw5yrRfQNbJ.jpg" group-title="FICÇÃO CIENTÍFICA",Best Cop Ever
@@ -483,12 +489,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1880591.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881389.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cCMHZpo9wsZ4tLakiXz6zRIlz6i.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Os membros do Esquadrão Alpha terão que liderar uma nova missão. O que era para ser uma simples missão se transforma em uma guerra pela sobrevivência quando descobrem uma onda de experimentos com mortos-vivos. Agora o Esquadrão Alpha deve lutar, não apenas pela sobrevivência de seus membros, mas também pelos habitantes da terra, pois o destino do mundo está em jogo.",Call to Duty - Fora de Alcance
 http://zzzip.lat:80/movie/65689527/29278256/2393710.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//88iNcBQl9eK6DWIlek9NG2b5fLX.jpg" group-title="FICÇÃO CIENTÍFICA",Capitão América 2: O Soldado Invernal
-http://zzzip.lat:80/movie/65689527/29278256/1826505.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yWOtVhuwJ6f5j9ELD2k3wKELEln.jpg" group-title="FICÇÃO CIENTÍFICA",Capitão América: Admirável Mundo Novo
 http://zzzip.lat:80/movie/65689527/29278256/1880452.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//19wxfSXHhuJBRbbfUweCsfXFhpv.jpg" group-title="FICÇÃO CIENTÍFICA",Capitão América: O Primeiro Vingador
-http://zzzip.lat:80/movie/65689527/29278256/1825278.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qbtAsFcRGuEpEe22VxtCl4CMz9C.jpg" group-title="FICÇÃO CIENTÍFICA",Capitão Sky e o Mundo de Amanhã
 http://zzzip.lat:80/movie/65689527/29278256/1825406.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bxsCARg2rxQ2PzFW5ZsADLT9e9c.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Nos anos 1970, em plena Guerra Fria, o Governo Americano e a Nasa unem-se numa farsa: uma missão tripulada até o planeta Marte é encenada num estúdio para enganar a opinião pública, forçando o mundo a acreditar nos progressos científicos e tecnológicos dos Estados Unidos. Três astronautas são obrigados a participar da farsa e das filmagens. O problema é que a cápsula não-tripulada enviada ao espaço explode na reentrada, e agora o governo não pode deixar os astronautas vivos para revelar a mentira. Segue-se uma diabólica perseguição.",Capricórnio Um
@@ -533,8 +535,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1880474.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880992.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1KpWSQIZThETSTgpmHBtpkMXNk8.jpg" group-title="FICÇÃO CIENTÍFICA",Cloverfield: Monstro
 http://zzzip.lat:80/movie/65689527/29278256/1882006.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2XKV8VyX7TMhQdOSUfVMSrYI0zg.jpg" group-title="FICÇÃO CIENTÍFICA",Cocoon - A Aventura dos Corais Perdidos
-http://zzzip.lat:80/movie/65689527/29278256/1883347.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ynRI69ind5gs4CO7gSAwtSHBlas.jpg" group-title="FICÇÃO CIENTÍFICA",Code 8: Renegados
 http://zzzip.lat:80/movie/65689527/29278256/1882313.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jwkzUuoTd4ISBNBMWPSp1qrVGNy.jpg" group-title="FICÇÃO CIENTÍFICA",Code 8: Renegados - Parte 2
@@ -545,6 +545,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1883340.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883336.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tBUYDwiJVDcnjPneOitVetJk2Rt.jpg" group-title="FICÇÃO CIENTÍFICA",Colonizadores
 http://zzzip.lat:80/movie/65689527/29278256/1883503.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4VOyofBd1pexblxtDZYtYIk7NI4.jpg" group-title="FICÇÃO CIENTÍFICA",Colossal
+http://zzzip.lat:80/movie/65689527/29278256/1855863.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uWuoiLRAwFLof9GeEmHjqEVzDT3.jpg" group-title="FICÇÃO CIENTÍFICA",Comando Kill
 http://zzzip.lat:80/movie/65689527/29278256/1881590.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7AvZ95jlupNMOBmu98A9Dx1YHrZ.jpg" group-title="FICÇÃO CIENTÍFICA",Conexão Mortal
@@ -619,8 +621,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1883049.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2419351.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//v7p1ReBzef8Lmnl6TBzpB8cST1v.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Um agente federal tenta deter um repórter de TV que roubou uma poderosa fonte de energia para alimentar um experimento científico diabólico, que pretende transformar estudantes em mercenários cibernéticos.",Cyborg Cop 3: Resgate Espetacular
 http://zzzip.lat:80/movie/65689527/29278256/2419346.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rryXmRGInU0hF6e6tv1saBg9fZj.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Jovem policial da Divisão Especial de Combate às Drogas, morto em combate, é transformado num andróide assassino por um gênio do crime. Seu irmão, o ex-policial Jack Ryan, tenta resgatá-lo das garras do bandido.",Cyborg Cop: A Guerra do Narcotráfico
-http://zzzip.lat:80/movie/65689527/29278256/2420204.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//38cIpqFnu4RSg5qhZlzdZCmGTXP.jpg" group-title="FICÇÃO CIENTÍFICA",Código 46
 http://zzzip.lat:80/movie/65689527/29278256/1882112.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//y96NfAi9lPUDZFmpDdpH2NEpSJ1.jpg" group-title="FICÇÃO CIENTÍFICA",Código Alfa
@@ -631,8 +631,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1880955.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883133.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q1ngkvPCnOYKeyNZjg8QqvaSnuZ.jpg" group-title="FICÇÃO CIENTÍFICA",Dark Cloud
 http://zzzip.lat:80/movie/65689527/29278256/1883489.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//NiAom7x6McYHZxGHi3r8fUgH1F.jpg" group-title="FICÇÃO CIENTÍFICA",Darken O Universo Paralelo
-http://zzzip.lat:80/movie/65689527/29278256/1857236.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4R3ZNl616kU6b6NF8DZbsMSJ1pi.jpg" group-title="FICÇÃO CIENTÍFICA",Darkman 3: Enfrentando a Morte
 http://zzzip.lat:80/movie/65689527/29278256/1882993.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kj80DkouUVUVxZ18gHqRBm2Kk21.jpg" group-title="FICÇÃO CIENTÍFICA",Darkman: Vingança Sem Rosto
@@ -655,8 +653,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1883286.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880557.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xq4v7JE8niZ75OYYPDGNn6Gzpyt.jpg" group-title="FICÇÃO CIENTÍFICA",Deadpool & Wolverine
 http://zzzip.lat:80/movie/65689527/29278256/1880479.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cWfObtBUrBsEol35YmFC3LtGBoM.jpg" group-title="FICÇÃO CIENTÍFICA",Deep
-http://zzzip.lat:80/movie/65689527/29278256/1882959.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8v2m7SAlJHKCU0QUtavBSPJ5O4K.jpg" group-title="FICÇÃO CIENTÍFICA",Deep Evil - Experiência Mortal
 http://zzzip.lat:80/movie/65689527/29278256/1880630.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//b9kI9N8uDJwkvaRs9Mf7REoC8fk.jpg" group-title="FICÇÃO CIENTÍFICA",Deep Sea Monster Raiga vs. Lava Beast Ohga
@@ -675,6 +671,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1882508.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882126.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wPOwalo1J7F6PxM8WsiVssKqKqh.jpg" group-title="FICÇÃO CIENTÍFICA",Depois do Fim do Mundo
 http://zzzip.lat:80/movie/65689527/29278256/1882121.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//765hS3KlZDDUiRmIbcH4Jp0V0s4.jpg" group-title="FICÇÃO CIENTÍFICA",Desculpe te Incomodar
+http://zzzip.lat:80/movie/65689527/29278256/1855057.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jM3pv9GEe137fdOzMgu3j7r2e0k.jpg" group-title="FICÇÃO CIENTÍFICA",Desejos Ocultos
 http://zzzip.lat:80/movie/65689527/29278256/2070902.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//j1eUV8aryxj6pDbuhVb7mBQ0Yif.jpg" group-title="FICÇÃO CIENTÍFICA",Deserto de Sangue
@@ -827,14 +825,20 @@ http://zzzip.lat:80/movie/65689527/29278256/1880574.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882330.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//izPVZlS3FcfVjiQ4kjQKppIwja0.jpg" group-title="FICÇÃO CIENTÍFICA",Fique Acordado
 http://zzzip.lat:80/movie/65689527/29278256/1881999.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eTdEaRjtVnFbd5KVhxLRfbYW46e.jpg" group-title="FICÇÃO CIENTÍFICA",Flash Gordon
+http://zzzip.lat:80/movie/65689527/29278256/1827567.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9q8xozOeYx9qcwjYYXtSiNIXtua.jpg" group-title="FICÇÃO CIENTÍFICA",Força Sinistra
 http://zzzip.lat:80/movie/65689527/29278256/1882747.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xIPi3A1GUjecPL5FhI2k19lMDGx.jpg" group-title="FICÇÃO CIENTÍFICA",Frankenstein
 http://zzzip.lat:80/movie/65689527/29278256/1883368.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cXsMxClCcAF1oMwoXZvbKwWoNeS.jpg" group-title="FICÇÃO CIENTÍFICA",Frankenstein
 http://zzzip.lat:80/movie/65689527/29278256/1881337.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tjCah5d0uM3BPRfdmAWVnYB6ZND.jpg" group-title="FICÇÃO CIENTÍFICA",Fuga de Los Angeles
+http://zzzip.lat:80/movie/65689527/29278256/1826055.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kvrMjyI5VZiRKP7toOI2ho4t4SY.jpg" group-title="FICÇÃO CIENTÍFICA",Fuga de Nova York
 http://zzzip.lat:80/movie/65689527/29278256/1883484.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//caGcgsmRTeaJkmt6HlBlGDVEuw9.jpg" group-title="FICÇÃO CIENTÍFICA",Fullmetal Alchemist
+http://zzzip.lat:80/movie/65689527/29278256/1826087.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sjbxvxcg9ndRsWt4IEzcezNcMRq.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Após a filha de Wang Wei ser sequestrada por uma rede criminosa e ele não receber ajuda da polícia corrupta, Wei decide encontrá-la por conta própria. Seu único aliado é Navin, um jornalista implacável cuja esposa desapareceu misteriosamente. Movidos por uma fúria vingativa, a dupla improvável enfrenta os sequestradores impiedosamente neste explosivo confronto de artes marciais.",Furia
 http://zzzip.lat:80/movie/65689527/29278256/2418479.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//429ot4ktpg6q7JR2ThaX9kthfLb.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="No século XXIII, um grupo de astronautas vai até os confins do universo numa missão de resgaste a um sobrevivente de uma nave desaparecida. Chegando lá eles descobrem uma ameaça muito maior que começa a matar a todos.",Galáxia do Terror
@@ -861,8 +865,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1882777.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882175.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uKJlyrPSvr3kRmyKLE6EEPvaZk7.jpg" group-title="FICÇÃO CIENTÍFICA",Gintama
 http://zzzip.lat:80/movie/65689527/29278256/1883470.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jEk8B0j2Ns5ulG04pqhiZPlYY4R.jpg" group-title="FICÇÃO CIENTÍFICA",Go Don't Go
-http://zzzip.lat:80/movie/65689527/29278256/1881447.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ea8609DKrceNJocKEUpDom6mHzx.jpg" group-title="FICÇÃO CIENTÍFICA",Gods of the Deep
 http://zzzip.lat:80/movie/65689527/29278256/1881514.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9dyFXQwmFHI1gMn2JEczgKD1hwO.jpg" group-title="FICÇÃO CIENTÍFICA",Godzilla
@@ -885,6 +887,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1881978.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2424821.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xaY92XMToaSnBuvCui3LHzNGqZB.jpg" group-title="FICÇÃO CIENTÍFICA",Guardiões da Galáxia
 http://zzzip.lat:80/movie/65689527/29278256/1826218.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jGtBLu0JAKf5JxhWgmF68HROzCA.jpg" group-title="FICÇÃO CIENTÍFICA",Guardiões da Galáxia - Vol. 2
+http://zzzip.lat:80/movie/65689527/29278256/1882633.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4yycSPnchdNAZirGkmCYQwTd3cr.jpg" group-title="FICÇÃO CIENTÍFICA",Guardiões da Galáxia: Vol. 3
+http://zzzip.lat:80/movie/65689527/29278256/1880406.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4trb7VI220GFVUvFlO0cj11SWyi.jpg" group-title="FICÇÃO CIENTÍFICA",Guerra Alienígena
 http://zzzip.lat:80/movie/65689527/29278256/1881849.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ri3zFC4E70j321qNPnO3LWYqTDU.jpg" group-title="FICÇÃO CIENTÍFICA",Guerra Contra Aliens
@@ -909,20 +915,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1883236.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882490.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1OmHJI83sqYH2y82EJHkqqEKOt9.jpg" group-title="FICÇÃO CIENTÍFICA",High Life - Uma Nova Vida
 http://zzzip.lat:80/movie/65689527/29278256/2070904.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xhlCp4P0X8YqeH7wsX0OpXycLaB.jpg" group-title="FICÇÃO CIENTÍFICA",Highlander 2: A Ressurreição
-http://zzzip.lat:80/movie/65689527/29278256/1856655.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vzROjQbgKWMVf2EldXipCcjpuBL.jpg" group-title="FICÇÃO CIENTÍFICA",Homem de Ferro 2
-http://zzzip.lat:80/movie/65689527/29278256/1827124.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2WIwz0qJpnVAiofTAhrmhbKxuvE.jpg" group-title="FICÇÃO CIENTÍFICA",Homem-Aranha
 http://zzzip.lat:80/movie/65689527/29278256/1882589.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5831VrgpYNPEokBwxurLVpQ3twM.jpg" group-title="FICÇÃO CIENTÍFICA",Homem-Aranha 3
-http://zzzip.lat:80/movie/65689527/29278256/1826637.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8V0hpq8BUzauB06eEfr7AmyTzbK.jpg" group-title="FICÇÃO CIENTÍFICA",Homem-Aranha: Longe de Casa
 http://zzzip.lat:80/movie/65689527/29278256/1825648.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pPmKIWhrpdttdRI5VwfiAIQZ9L2.jpg" group-title="FICÇÃO CIENTÍFICA",Homem-Formiga
 http://zzzip.lat:80/movie/65689527/29278256/1826951.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5BKRuGVxx8qsB7WGSJ0oWRCHsgN.jpg" group-title="FICÇÃO CIENTÍFICA",Homem-Formiga e a Vespa
-http://zzzip.lat:80/movie/65689527/29278256/1882698.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q7CfFjOvjLz9GZoh5RoCOSVniWm.jpg" group-title="FICÇÃO CIENTÍFICA",Homem-Formiga e a Vespa: Quantumania
 http://zzzip.lat:80/movie/65689527/29278256/1880459.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lDj5AEPO121NJIMZBFXrMs7Y06A.jpg" group-title="FICÇÃO CIENTÍFICA",Hotel Artemis
@@ -957,6 +955,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1882301.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881559.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xbid31YaAyhekE9rpf3IiNONzYi.jpg" group-title="FICÇÃO CIENTÍFICA",In the Earth
 http://zzzip.lat:80/movie/65689527/29278256/1881104.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q3yAegenSHZgkMceNAzXTlBJYPg.jpg" group-title="FICÇÃO CIENTÍFICA",Infinito
+http://zzzip.lat:80/movie/65689527/29278256/1825668.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qrcqNcct1Y2bAUoVDQalMQZg29o.jpg" group-title="FICÇÃO CIENTÍFICA",Infinitum: Subject Unknown
 http://zzzip.lat:80/movie/65689527/29278256/1881536.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6lQJNiNnOmeWzXya37Zi3q2eOY2.jpg" group-title="FICÇÃO CIENTÍFICA",Inimigo Meu
@@ -991,6 +991,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1882283.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2330728.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//s1zlj72JhgveCoLLUuYayGcVyhw.jpg" group-title="FICÇÃO CIENTÍFICA",IO - O Ultimo na Terra
 http://zzzip.lat:80/movie/65689527/29278256/1882442.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pel0rDZJm0f52hcenAqgSrcWn9s.jpg" group-title="FICÇÃO CIENTÍFICA",Iracema
+http://zzzip.lat:80/movie/65689527/29278256/2367241.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//irojlZd3fTBWgiLyxS7zmElokH7.jpg" group-title="FICÇÃO CIENTÍFICA",Isolados: Medo Invisível
 http://zzzip.lat:80/movie/65689527/29278256/1881033.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ggOND0hfoE0f3K857joSzEeIchb.jpg" group-title="FICÇÃO CIENTÍFICA",Jason X
@@ -1031,24 +1033,34 @@ http://zzzip.lat:80/movie/65689527/29278256/1881547.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881657.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//q3CfiZFnzMN6CEw0M5GWQW47Y0x.jpg" group-title="FICÇÃO CIENTÍFICA",Kamen Rider Zero-One The Movie: REAL × TIME
 http://zzzip.lat:80/movie/65689527/29278256/1881550.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yCWClPA1FL2VjO38MLJnzmsKoGH.jpg" group-title="FICÇÃO CIENTÍFICA",Kraken: Terror no Mar
+http://zzzip.lat:80/movie/65689527/29278256/2365326.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tAlGYFGssx7BoWtAPsz76uYCPWG.jpg" group-title="FICÇÃO CIENTÍFICA",Kronos O Fim da Humanidade
 http://zzzip.lat:80/movie/65689527/29278256/1880891.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//izDbySIrTmID0Nh6UqcWrUvOMjU.jpg" group-title="FICÇÃO CIENTÍFICA",Krull
 http://zzzip.lat:80/movie/65689527/29278256/1827549.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//f1QpIlCqlFXp1hjnLplXb5irxip.jpg" group-title="FICÇÃO CIENTÍFICA",Kung Fury
+http://zzzip.lat:80/movie/65689527/29278256/2387918.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rLx7lfjyTLy29cH1il6R5UP5ojq.jpg" group-title="FICÇÃO CIENTÍFICA",La Sombra del Juez
 http://zzzip.lat:80/movie/65689527/29278256/2387743.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pV3eGRiaCtoID31Jbpb730thQmF.jpg" group-title="FICÇÃO CIENTÍFICA",Labirinto do Terror
 http://zzzip.lat:80/movie/65689527/29278256/1883251.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ifUEtuvQeIrVh9ajaxMWKBBsDwx.jpg" group-title="FICÇÃO CIENTÍFICA",Lanterna Verde Primeiro Voo
+http://zzzip.lat:80/movie/65689527/29278256/1857489.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ntHjfpoOq1gD7PxMxw7pyH2fVXI.jpg" group-title="FICÇÃO CIENTÍFICA",Lapso Temporal
 http://zzzip.lat:80/movie/65689527/29278256/1881429.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//e8jIwfP8jr81UTFbh2qJVjBhIUL.jpg" group-title="FICÇÃO CIENTÍFICA",Laranja Mecânica
 http://zzzip.lat:80/movie/65689527/29278256/1880915.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7B9t8lTFCJQ6GVvSbhrbrA7nsVu.jpg" group-title="FICÇÃO CIENTÍFICA",Last and First Men
 http://zzzip.lat:80/movie/65689527/29278256/1883297.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nylT8v3H6Amnc7UakIp8ZhIAZXj.jpg" group-title="FICÇÃO CIENTÍFICA",LEGO Marvel Vingadores: Missão Demolição
+http://zzzip.lat:80/movie/65689527/29278256/1822532.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//glVIjhLmzmgtppLWb3lvnoPljGW.jpg" group-title="FICÇÃO CIENTÍFICA",Level 16
 http://zzzip.lat:80/movie/65689527/29278256/1883028.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//y1xm0jMIlx9Oo2a3jWNyLGm43sJ.jpg" group-title="FICÇÃO CIENTÍFICA",Levels
 http://zzzip.lat:80/movie/65689527/29278256/1881461.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iE9jB67ZITTkfOlKPsvBnOTn3de.jpg" group-title="FICÇÃO CIENTÍFICA",Liga da Justica: A Legiao do Mal
+http://zzzip.lat:80/movie/65689527/29278256/1824900.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//epdREWqn5CAvpBNtGS9jXb4Se3S.jpg" group-title="FICÇÃO CIENTÍFICA",Liga da Justiça: Crise nas Infinitas Terras - Parte Um
 http://zzzip.lat:80/movie/65689527/29278256/1822463.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//p9XUuQyDWJn4Tnn9iW2BGRCJf15.jpg" group-title="FICÇÃO CIENTÍFICA",Little Fish
@@ -1087,16 +1099,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1880950.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881072.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1sgKfP8faDICgLgKVZanNfIMznm.jpg" group-title="FICÇÃO CIENTÍFICA",Macacos Assassinos
 http://zzzip.lat:80/movie/65689527/29278256/1857213.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jmI9M04jZnfgAaA1kSiG2HKHUxt.jpg" group-title="FICÇÃO CIENTÍFICA",Mad Max 2
-http://zzzip.lat:80/movie/65689527/29278256/1881233.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ldrII2ppGO00dKNm6YdymCUH6h4.jpg" group-title="FICÇÃO CIENTÍFICA",Maldita Aranha Gigante
 http://zzzip.lat:80/movie/65689527/29278256/2344287.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pPaakmxnJl4hS4AMa1zc27KfD1b.jpg" group-title="FICÇÃO CIENTÍFICA",Malta
 http://zzzip.lat:80/movie/65689527/29278256/1881664.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3iMqQrmSoUTL0Q91yBv6KdHQ0aQ.jpg" group-title="FICÇÃO CIENTÍFICA",Man Underground
 http://zzzip.lat:80/movie/65689527/29278256/2343478.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3OOpLGW4Nz113XVyUCes6wm8M7E.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Um decorador de vitrines (Ragsdale), numa grande loja americana, liberta o espírito de uma mulher (Swanson), que está presa dentro de um manequim há quase mil anos. A descoberta muda completamente a sua vida.",Manequim: A Magia do Amor
-http://zzzip.lat:80/movie/65689527/29278256/2420177.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//e0Eo7TsarrZehKIZVP1xUipy9TU.jpg" group-title="FICÇÃO CIENTÍFICA",Mar Infinito
 http://zzzip.lat:80/movie/65689527/29278256/1882250.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hFDCZtNImFouWbA8NgyE7sTCbn6.jpg" group-title="FICÇÃO CIENTÍFICA",Mar.IA
@@ -1153,8 +1161,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1881208.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881210.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//60QTTSHQubpl4C78N6UWmb4TgQP.jpg" group-title="FICÇÃO CIENTÍFICA",Mente Criminosa
 http://zzzip.lat:80/movie/65689527/29278256/1882327.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2PKjoWF8Y46lYjPDS2ARgNAnzC0.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Os fazendeiros do pacato planeta Akir estão sendo ameaçados pelo tirano Sador (John Saxon). Shad (Richard Thomas) viaja pelo espaço tentando contratar mercenários que lutarão pela a liberdade do planeta.",Mercenários das Galáxias
-http://zzzip.lat:80/movie/65689527/29278256/2421607.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//zxdFoFQA710sxYzwucbvjQGFmI4.jpg" group-title="FICÇÃO CIENTÍFICA",Metamorphosis
 http://zzzip.lat:80/movie/65689527/29278256/1883496.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rwzvwEELD5uWJdJBmbS7h7xc0Wz.jpg" group-title="FICÇÃO CIENTÍFICA",Meteor
@@ -1309,8 +1315,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1882189.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880858.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2BjAYQNwmdIZF6XQQ2rLOrios1Q.jpg" group-title="FICÇÃO CIENTÍFICA",O Demolidor
 http://zzzip.lat:80/movie/65689527/29278256/1882257.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1lJgQ0cTKsU4gVEVkNOc6jEJU0o.jpg" group-title="FICÇÃO CIENTÍFICA",O Despertar das Tartarugas Ninja: O Filme
-http://zzzip.lat:80/movie/65689527/29278256/1823734.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//Of1UCdomAu0mJY2SNHHGjhnvx9.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Um guarda escolar em LA, marcado por uma tragédia familiar, tem visões estranhas após ver uma luz misteriosa. Com a data de nascimento da esposa se aproximando, ele precisa enfrentar seus demônios antes que sua obsessão o consuma.",O Descendente
+http://zzzip.lat:80/movie/65689527/29278256/2431688.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//c111nTTNsArsUqJx662hPrFymyz.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Para que a rainha Taramis cumpra a promessa de trazer a amada de Conan, Valeria, do mundo dos mortos, o bárbaro terá de cumprir uma perigosa missão que envolve a princesa Jehnna. Mas o que ele desconhece é que Taramis ordenou que, após a missão cumprida, Conan seja morto e a virginal princesa retorne para então ser sacrificada ao deus demônio Dagoth.",O Destruidor
 http://zzzip.lat:80/movie/65689527/29278256/2420211.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m0G0b528YVdrayoqmuuwKxRMXdS.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Repórteres britânicos suspeitam que um encobrimento internacional de um desastre global está em andamento. E eles estão certos. Um pânico histérico tomou o mundo depois que os Estados Unidos e a União Soviética simultaneamente detonaram dispositivos nucleares e fizeram com que a órbita da Terra se alterasse, enviando-a para mais perto do sol.",O Dia Em Que A Terra Incendiou
@@ -1345,6 +1351,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1882989.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882495.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7MpR3A0H0R2Uaatms9BNViKDQlV.jpg" group-title="FICÇÃO CIENTÍFICA",O Exterminador Do Futuro 4
 http://zzzip.lat:80/movie/65689527/29278256/1881236.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lyUZFIQj4CekCtGeR3smYNUJWtk.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Karl (Ted Marcoux), um psicopata assassino morre num acidente. Mas, naquela noite, por causa de uma forte tempestade, seu espírito é lançado para dentro de um computador. Agora, Karl poderá continuar com seu reinado de terror utilizando circuitos elétricos para matar. As próximas vítimas de sua lista são Terry (Karen Allen) e seu filho adolescente Josh (Wil Horneff). A única chance de sobrevivência de Terry e Josh está nas mãos de Bram Walker (Chris Mulkey), um fanático e brilhante técnico em computação.",O Fantasma da Máquina
+http://zzzip.lat:80/movie/65689527/29278256/2420189.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tlakU3uwNiUgd7aOlb2RoAsGTnY.jpg" group-title="FICÇÃO CIENTÍFICA",O Filme Mais Idiota do Mundo
 http://zzzip.lat:80/movie/65689527/29278256/1882540.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5iOkmTgzB64yBKnEjCnwylYBmNF.jpg" group-title="FICÇÃO CIENTÍFICA",O Fim do Dia
@@ -1375,6 +1383,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1882393.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883283.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tqDQzYGi1EWHgUZY91YRSJLDJVf.jpg" group-title="FICÇÃO CIENTÍFICA",O Hospedeiro
 http://zzzip.lat:80/movie/65689527/29278256/1883124.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pA6dp7I97HoTcZ30xKLxkYj59w2.jpg" group-title="FICÇÃO CIENTÍFICA",O Incrivel Hulk
+http://zzzip.lat:80/movie/65689527/29278256/1882751.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6e3cqZhCLOMxjmIOPynCLYfY6KY.jpg" group-title="FICÇÃO CIENTÍFICA",O Inferno Chega a Frogtown
 http://zzzip.lat:80/movie/65689527/29278256/1883203.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6D4yLH2gMBt8S64f8Arrt39cFFb.jpg" group-title="FICÇÃO CIENTÍFICA",O Jovem Einstein
@@ -1395,10 +1405,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1882013.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1826842.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//p7H8QBWlWhLMuRsZpNdCGnvYGFU.jpg" group-title="FICÇÃO CIENTÍFICA",O Misterio de Block Island
 http://zzzip.lat:80/movie/65689527/29278256/1881291.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//h6piGwroDcJDLZpszm7g2LIcHqw.jpg" group-title="FICÇÃO CIENTÍFICA",O Monstro da Lagoa Negra
+http://zzzip.lat:80/movie/65689527/29278256/1880935.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rDj7aUuVE3GDvw3EzJLoWaGw4Qc.jpg" group-title="FICÇÃO CIENTÍFICA",O Monstro de Duas Faces
 http://zzzip.lat:80/movie/65689527/29278256/1883010.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//a45mCN6BUPg0JHVnprDOPc2VIST.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Como resultado de um teste nuclear no Ártico, um carnívoro dinossauro desperta e segue em direção à costa Norte-Americana.",O Monstro do Mar
 http://zzzip.lat:80/movie/65689527/29278256/2425796.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hRgpTV76cAs4gkTADSjtmbD0smT.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Lola, uma menina de 11 anos, vai acampar com a turma da escola. Longe dos pais pela primeira vez, Lola precisa provar para si mesma que é uma menina corajosa depois de se deparar com uma criatura que emerge do lago. Pensando ser a personificação de uma antiga lenda da região, Lola e seus amigos correm de volta para o camping. No dia seguinte, Lola irá dedicar todo seu tempo e inteligência para desmascarar o que está por trás dessa estranha criatura.",O Monstro do Pântano
+http://zzzip.lat:80/movie/65689527/29278256/2421589.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rm2w8dEhOGDuckB6i0Spz9lTzpR.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Cientistas de uma estação de pesquisa do Ártico descobrem uma nave espacial enterrada no gelo. Após um exame mais detalhado, eles descobrem o piloto congelado. Todo o inferno surge quando o levam de volta à sua estação e ele é acidentalmente descongelado!",O Monstro do Ártico
 http://zzzip.lat:80/movie/65689527/29278256/2425851.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nhK5Np3A9wBXAYzropa298TylCa.jpg" group-title="FICÇÃO CIENTÍFICA",O Nevoeiro
@@ -1423,8 +1437,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1881845.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882848.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xvGHZhGhvi5Myeh9dUKfrf81x4A.jpg" group-title="FICÇÃO CIENTÍFICA",O Preço do Amanhã
 http://zzzip.lat:80/movie/65689527/29278256/1882362.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//avJpIDOjyfdoOLINYficKvW9dEa.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Reed Richards e Susan Storm estão prestes a se casar. Porém, durante a cerimônia, algo estranho surge nos céus de Nova York. Trata-se do Surfista Prateado, um ser alienígena que possui grandes poderes e que trabalha como arauto de Galactus, o destruidor de planetas. O Surfista veio à Terra para prepará-la para ser destruída por seu mestre, mas para atingir seu objetivo precisará enfrentar o Quarteto Fantástico.",O Quarteto Fantástico
-http://zzzip.lat:80/movie/65689527/29278256/2420197.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5HzK757cMoFxbRGxn8xo3gBUJcu.jpg" group-title="FICÇÃO CIENTÍFICA",O Quarto dos Desejos
 http://zzzip.lat:80/movie/65689527/29278256/1880692.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//iEOAmwH3T3Hrfc8pWtlcE47VJpr.jpg" group-title="FICÇÃO CIENTÍFICA",O Quarto Secreto
@@ -1487,8 +1499,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1882474.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881594.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xKJTPeOV5SE64b1i5zt6MFpwtFP.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Quando os monstros chegaram, as ogivas foram lançadas. Quase uma década depois, a ex-policial Pilar luta por sobrevivência em um mundo devastado, agarrada aos fragmentos de esperança que ainda lhe restam, enquanto um novo propósito brota em seu coração. Entre criaturas alienígenas e homens sem sanidade, o grande conflito de Pilar permanece em sua própria cabeça: Qual a razão de continuar lutando?",Ogiva O Mundo Não é Mais Nosso
 http://zzzip.lat:80/movie/65689527/29278256/2393641.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qUQ7niG9S0cGr1DlMZqlgVBObWG.jpg" group-title="FICÇÃO CIENTÍFICA",Okja
-http://zzzip.lat:80/movie/65689527/29278256/1827269.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//y1OkBSJZWCKSrMsT8JoHb31NuP.jpg" group-title="FICÇÃO CIENTÍFICA",Olhos Cinzentos
 http://zzzip.lat:80/movie/65689527/29278256/1883104.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pIDqKzz7Y0Unm9Sv4HW48EAW1CA.jpg" group-title="FICÇÃO CIENTÍFICA",Onde Esta Segunda
@@ -1515,8 +1525,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1882669.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882551.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uIoTlZf4NvSEXhAjQ1cn9tTvVQj.jpg" group-title="FICÇÃO CIENTÍFICA",Os Esquecidos
 http://zzzip.lat:80/movie/65689527/29278256/1882264.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//w8s5YdbaXmlaXYaumDxbsuCL3c0.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Em uma pós-apocalíptica Nova York, o Bronx tornou-se terra de ninguém onde a polícia não pisa, além de um campo de batalha onde diferentes gangues sanguinárias vivem em constante conflito. Seguindo as ordens de uma poderosa corporação empresarial que pretende revitalizar o bairro, Hammer, um policial fascista, se infiltra no Bronx e começa a jogar uma gangue contra a outra, dando início a um autêntico banho de sangue.",Os Guerreiros do Bronx
-http://zzzip.lat:80/movie/65689527/29278256/2421606.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//41ywUbgGvxKsoWBm4dS8Bbb2Af5.jpg" group-title="FICÇÃO CIENTÍFICA",Os Horrores do Caddo Lake
 http://zzzip.lat:80/movie/65689527/29278256/1881068.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wTa17vyDah7zgOpmETbiMPqE0Uy.jpg" group-title="FICÇÃO CIENTÍFICA",Os Invasores
@@ -1525,6 +1533,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1882046.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882414.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//r6tFSYCbjA72VAMfy2tKPH11ozT.jpg" group-title="FICÇÃO CIENTÍFICA",Os Invasores de Corpos - A Invasão Continua
 http://zzzip.lat:80/movie/65689527/29278256/1880537.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kaJPzTMa5c2auRragjzfBESR3RR.jpg" group-title="FICÇÃO CIENTÍFICA",Os Mortos Não Morrem
+http://zzzip.lat:80/movie/65689527/29278256/1857203.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cZ4RWlK7bZNfEubl1dKanoJWK7G.jpg" group-title="FICÇÃO CIENTÍFICA",Os Novos Mutantes
 http://zzzip.lat:80/movie/65689527/29278256/1880553.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//inOEAwyIveHVrg7rd3uu4bt7vDO.jpg" group-title="FICÇÃO CIENTÍFICA",Os Portais
@@ -1561,8 +1571,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1882278.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882310.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pms0w4qAQ0roWzd8T1AcKtZHpEz.jpg" group-title="FICÇÃO CIENTÍFICA",Panico no Lago 3
 http://zzzip.lat:80/movie/65689527/29278256/1883200.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nj9cgMhqXQJkXutKmvVelKNP1Aa.jpg" group-title="FICÇÃO CIENTÍFICA",Pantera Negra: Wakanda para Sempre
-http://zzzip.lat:80/movie/65689527/29278256/1825082.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tmGuklpV65Ve9vBNvGEMMQX6xR8.jpg" group-title="FICÇÃO CIENTÍFICA",Paraiso
 http://zzzip.lat:80/movie/65689527/29278256/2387121.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bD4VwV9VAcWz0ZKGI41dI2WiCyv.jpg" group-title="FICÇÃO CIENTÍFICA",Paralelos - 0
@@ -1571,10 +1579,10 @@ http://zzzip.lat:80/movie/65689527/29278256/2387294.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883144.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mCROV5jSrzPm1MS9BeffkO4IfNP.jpg" group-title="FICÇÃO CIENTÍFICA",Passageiros
 http://zzzip.lat:80/movie/65689527/29278256/1882471.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yR9WqTWubNbCG58EjHObNui9COr.jpg" group-title="FICÇÃO CIENTÍFICA",Paul: O Alien Fugitivo
+http://zzzip.lat:80/movie/65689527/29278256/1826790.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2E6AhLQz9WZWcdeygHORdchdDNH.jpg" group-title="FICÇÃO CIENTÍFICA",Pequena Grande Vida
 http://zzzip.lat:80/movie/65689527/29278256/1880695.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//h7GC3f0YBKw6DrLXxdFNMZ1BhwR.jpg" group-title="FICÇÃO CIENTÍFICA",Pequenos Espioes 1
-http://zzzip.lat:80/movie/65689527/29278256/1863802.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1O9cSxnkr8YFk2RvYupPS3vSA3Q.jpg" group-title="FICÇÃO CIENTÍFICA",Perdido na Terra
 http://zzzip.lat:80/movie/65689527/29278256/1881533.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gxxTpArxUnDH9oZnVkIzppJBcBs.jpg" group-title="FICÇÃO CIENTÍFICA",Personal Vivator
@@ -1645,6 +1653,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1882466.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882003.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5OnTlcjY4e0WhWqTOuGFYXmkFKJ.jpg" group-title="FICÇÃO CIENTÍFICA",Projeto Fantasma
 http://zzzip.lat:80/movie/65689527/29278256/1882062.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//oGYKbHCTOHNfjxXaiq0qPMQlrwc.jpg" group-title="FICÇÃO CIENTÍFICA",Projeto Gemini
+http://zzzip.lat:80/movie/65689527/29278256/2070756.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//intukgeK5NgPScg0GgjmKODbdr2.jpg" group-title="FICÇÃO CIENTÍFICA",Projeto Harmony
 http://zzzip.lat:80/movie/65689527/29278256/1881180.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//t6v8i1ND88pVztcftWdC2KFvFNa.jpg" group-title="FICÇÃO CIENTÍFICA",Projeto Ithaca: Destruição Alienígena
@@ -1657,6 +1667,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1882017.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881169.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//d4xUJ770FT7aoA03nQEqc5eOg23.jpg" group-title="FICÇÃO CIENTÍFICA",Proxima Parada Apocalipse
 http://zzzip.lat:80/movie/65689527/29278256/1880577.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nRGPjdG1E3REGrzuul3EClZGs7r.jpg" group-title="FICÇÃO CIENTÍFICA",Psycho-Pass: Pecadores do Sistema Caso 3 - No Reino Além é ____
+http://zzzip.lat:80/movie/65689527/29278256/2386827.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lDbTpRHTRFWBK4j0FAWpE4M5WT2.jpg" group-title="FICÇÃO CIENTÍFICA",Python 1 - A Cobra Assassina
 http://zzzip.lat:80/movie/65689527/29278256/1883330.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pZHg7QqjmovEx2m43aJf7lFGDZd.jpg" group-title="FICÇÃO CIENTÍFICA",Python 2
@@ -1785,8 +1797,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1883035.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881255.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//kOWO8CMDTnQy8qmFhCVMJ0aBgjg.jpg" group-title="FICÇÃO CIENTÍFICA",Sentidos do Amor
 http://zzzip.lat:80/movie/65689527/29278256/2337794.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mbz1Pn6ZFPl6WHFFEaYu4XhkR2t.jpg" group-title="FICÇÃO CIENTÍFICA",Sentinel
-http://zzzip.lat:80/movie/65689527/29278256/1881572.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cGOF9oIHt3xEJSlwO6kuSZGaPXQ.jpg" group-title="FICÇÃO CIENTÍFICA",Seobok
 http://zzzip.lat:80/movie/65689527/29278256/1883112.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bl9hnhQEfOafnKmgs8Sb0Oz23Ca.jpg" group-title="FICÇÃO CIENTÍFICA",Sequestro no Espaço
@@ -1811,6 +1821,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2387337.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881112.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//goBWQAaWpTBNIxhccmQbNruabYG.jpg" group-title="FICÇÃO CIENTÍFICA",Single8
 http://zzzip.lat:80/movie/65689527/29278256/1881632.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3NGzheDMGkKN3G0INcAqVkQOMBn.jpg" group-title="FICÇÃO CIENTÍFICA",Skyline - Alem do Horizonte
+http://zzzip.lat:80/movie/65689527/29278256/1827476.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9WAFnOEYC5RY1KiChSl6QE9VlyF.jpg" group-title="FICÇÃO CIENTÍFICA",Skyline: A Invasao
 http://zzzip.lat:80/movie/65689527/29278256/1881601.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4OheV3vZBNTeswFD93tmyR34PxA.jpg" group-title="FICÇÃO CIENTÍFICA",Skylines
@@ -1829,8 +1841,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1882290.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882841.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//gCIF7srS60AK6Ejrb3s5HkCOHSz.jpg" group-title="FICÇÃO CIENTÍFICA",Sombra Lunar
 http://zzzip.lat:80/movie/65689527/29278256/1883254.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//l0kUj5y1t6LDN9ssfYe7c1NVym1.jpg" group-title="FICÇÃO CIENTÍFICA",Something in the Dirt
-http://zzzip.lat:80/movie/65689527/29278256/1881615.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vmPnhMczqacfGCHHqHHWUTJfk33.jpg" group-title="FICÇÃO CIENTÍFICA",Sonhos Lúcidos
 http://zzzip.lat:80/movie/65689527/29278256/2381105.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eOC0FSGqyzcnnx7XFgLazI9nACT.jpg" group-title="FICÇÃO CIENTÍFICA",Sonic: O Filme
@@ -1855,14 +1865,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1882986.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386589.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="FICÇÃO CIENTÍFICA",Star Wars 3 - 0
 http://zzzip.lat:80/movie/65689527/29278256/2387309.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dLGT8b4Ut10z44uYLaip4QiwKta.jpg" group-title="FICÇÃO CIENTÍFICA",Star Wars 5
+http://zzzip.lat:80/movie/65689527/29278256/1826682.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lqMDbo4rXnakFgc4C6LzPv6pG7F.jpg" group-title="FICÇÃO CIENTÍFICA",Star Wars 7
 http://zzzip.lat:80/movie/65689527/29278256/1827184.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//eEKTtCpNgiQrxjW51JWcqSyhnUn.jpg" group-title="FICÇÃO CIENTÍFICA",Star Wars Biomas
 http://zzzip.lat:80/movie/65689527/29278256/1864455.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dw7X9YPjjAfIxKHW04V64Bb9TB0.jpg" group-title="FICÇÃO CIENTÍFICA",Star Wars Uma Nova Esperança
 http://zzzip.lat:80/movie/65689527/29278256/1882886.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//pfC6UU9Dik01e80aUPCHI9idDZ.jpg" group-title="FICÇÃO CIENTÍFICA",Star Wars: Episódio I - A Ameaça Fantasma
-http://zzzip.lat:80/movie/65689527/29278256/1825281.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//m8PpvsZqTb2RYYnPIF7DZii1DuA.jpg" group-title="FICÇÃO CIENTÍFICA",Star Wars: Episódio III - A Vingança dos Sith
 http://zzzip.lat:80/movie/65689527/29278256/1825261.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mKsXvzNdMJ6MhqNsO45zLdnyncS.jpg" group-title="FICÇÃO CIENTÍFICA",StarBeam - Aventura de Ano-Novo
@@ -1871,8 +1881,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1822496.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882979.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2wk4HYvaROrDJ1AgXo7lWI3c5zs.jpg" group-title="FICÇÃO CIENTÍFICA",Stargate: A Chave para o Futuro da Humanidade
 http://zzzip.lat:80/movie/65689527/29278256/1826225.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vdL154n9IEyeHg6Z13hWZgtaGNq.jpg" group-title="FICÇÃO CIENTÍFICA",Stargate: Continuum
-http://zzzip.lat:80/movie/65689527/29278256/1827435.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qSt68YS4hOhFXO8Pahk9EjaJN4R.jpg" group-title="FICÇÃO CIENTÍFICA",Stealth: Ameaca Invisivel
 http://zzzip.lat:80/movie/65689527/29278256/1881324.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wrW8LyrXi407t5YU7rYzMTKhoGw.jpg" group-title="FICÇÃO CIENTÍFICA",Sting: Aranha Assassina
@@ -1897,6 +1905,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1825908.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1827527.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2BLecfWT151cJJcACltXrmPqu4t.jpg" group-title="FICÇÃO CIENTÍFICA",Superman Brainiac Ataca
 http://zzzip.lat:80/movie/65689527/29278256/1863703.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//s9kn5wm8hRt1k7xzXPNNs682LBP.jpg" group-title="FICÇÃO CIENTÍFICA",Superman: O Homem do Amanhã
+http://zzzip.lat:80/movie/65689527/29278256/1823640.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yLat706hpDeiiihj8CremlPjotb.jpg" group-title="FICÇÃO CIENTÍFICA",Supernova
 http://zzzip.lat:80/movie/65689527/29278256/1882341.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//qqYOlCee3X7cKg05EOQH1htcHmy.jpg" group-title="FICÇÃO CIENTÍFICA",Tau
@@ -2003,6 +2013,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1881750.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881877.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8ySdwfiETQNN9prueRlo34i6t5N.jpg" group-title="FICÇÃO CIENTÍFICA",um Novo Começo ' tvg-logo='https://image.tmdb.org/t/p/w500//8ySdwfiETQNN9prueRlo34i6t5N.jpg' group-title='FICÇÃO CIENTÍFICA',Eva, um Novo Começo
 http://zzzip.lat:80/movie/65689527/29278256/1881241.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2cU9mM7JRCAPqiVo96xxhOcVN0k.jpg" group-title="FICÇÃO CIENTÍFICA",Um Passo para o Futuro
+http://zzzip.lat:80/movie/65689527/29278256/1827517.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cv7cWRzP7wHGNh1MtJuNSQfTL23.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Londres, 1893. A cidade está em pânico em razão das mortes cometidas por Jack, o Estripador. O escritor H.G. Wells está entusiasmado em mostrar aos seus amigos uma invenção extraordinária, que ainda não foi testada: Uma máquina do tempo. Neste momento chega a polícia dando uma busca no local, pois o perigoso assassino se encontra nas proximidades. Logo descobrem provas comprometedoras de que John Lesley Stevenson, um dos convidados do escritor, é o criminoso, mas ele desapareceu como por encanto. De repente, Wells entende o que aconteceu: Stevenson usou a máquina do tempo para escapar, mas como não tinha a chave, a invenção voltou ao ponto de partida.",Um Século em 43 Minutos
 http://zzzip.lat:80/movie/65689527/29278256/2393717.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9jP6rNoqLk3qZy3XwP3IuHxNeTb.jpg" group-title="FICÇÃO CIENTÍFICA",Um Tira do Outro Mundo
@@ -2065,8 +2077,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1881075.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386631.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//sFztq5Uq9JQoMwc4q7N5ELKs0kB.jpg" group-title="FICÇÃO CIENTÍFICA",Vizinhos Imediatos de 3º Grau
 http://zzzip.lat:80/movie/65689527/29278256/1882192.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ka5Z6z4duSKx0KsTrWFxv4FCiT2.jpg" group-title="FICÇÃO CIENTÍFICA",Voce e o Universo
-http://zzzip.lat:80/movie/65689527/29278256/1825970.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9Azlmj0MvhXvFIqUs5Jg0AS5sA2.jpg" group-title="FICÇÃO CIENTÍFICA",Volcano
 http://zzzip.lat:80/movie/65689527/29278256/1882855.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lTANN8yOF8fevkVk3ykea6qG494.jpg" group-title="FICÇÃO CIENTÍFICA",Vollúpya
@@ -2085,18 +2095,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1882902.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1882116.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xS0qoaeYDcZN0kDDgQEBybhuzP7.jpg" group-title="FICÇÃO CIENTÍFICA",X Men 4 Origens Wolverine
 http://zzzip.lat:80/movie/65689527/29278256/1827397.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//w8D2AnlP7YutsiJ6WbpxWHAazSs.jpg" group-title="FICÇÃO CIENTÍFICA",X-Men: Apocalipse
-http://zzzip.lat:80/movie/65689527/29278256/1880442.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//s83Vwn9FtrofNmFiie7SXVKpXa5.jpg" group-title="FICÇÃO CIENTÍFICA",X-Men: Dias de um Futuro Esquecido
 http://zzzip.lat:80/movie/65689527/29278256/1825147.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fD0vCQ4Bz5PF71QllSUF2ULAJV6.jpg" group-title="FICÇÃO CIENTÍFICA",X-Men: O Confronto Final
-http://zzzip.lat:80/movie/65689527/29278256/1827033.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//o6iCtz2uOybP5HXkjxFcW4Tfg5X.jpg" group-title="FICÇÃO CIENTÍFICA",Xenophobia
 http://zzzip.lat:80/movie/65689527/29278256/1881403.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//s4lE9QpFxXj5erOQn1PBMNReVvt.jpg" group-title="FICÇÃO CIENTÍFICA",Y2K: O Bug do Milênio
 http://zzzip.lat:80/movie/65689527/29278256/1881165.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//6qvQhJhvM7wWPB2LjVpivSNraIv.jpg" group-title="FICÇÃO CIENTÍFICA" tvg-description="Sean Connery apresenta uma interpretação poderosa nesta fantástica visão de um mundo futuro dividido em duas sociedades. O Vortex é uma luxuriante e exclusiva comunidade, formada por cientistas e intelectuais imortais completamente preservada do contato com o mundo exterior. Do lado de fora do Vortex, existe um mundo desolado arrasado pela guerra e poluição, povoado pelos Brutos, selvagens primitivos e assassinos que adoram um deus aterrorizante, Zardoz. Mas um bruto rebelde (Sean Connery) está decidido a sobreviver seguindo suas próprias leis, que podem ameaçar o equilíbrio da civilização e... possivelmente destruí-la.",Zardoz
-http://zzzip.lat:80/movie/65689527/29278256/2424714.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//r7HHBpntE8ygag10eiglEbkFDi.jpg" group-title="FICÇÃO CIENTÍFICA",Zero Contact
 http://zzzip.lat:80/movie/65689527/29278256/1881604.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//hagf4LA3FRD2o1wI3LhNzl0t5vo.jpg" group-title="FICÇÃO CIENTÍFICA",Zoe
