@@ -56887,3 +56887,7 @@ adultos/adultos/aventura.m3u: 4 -> 3
 adultos/adultos/ficcao-cientifica.m3u: 4 -> 5
 adultos/adultos/terror.m3u: 12 -> 13
 adultos/adultos/thriller.m3u: 6 -> 5
+
+streams/streams/eventos-do-dia.m3u: 16 -> 12
+filmes/filmes/lancamento.m3u: 992 -> 996
+filmes/filmes/variados.m3u: 248 -> 247
