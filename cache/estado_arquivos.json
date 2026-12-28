@@ -1,9 +1,9 @@
 {
   "totais": {
     "streams": 1748,
-    "filmes": 62552,
-    "series": 581297,
+    "filmes": 62569,
+    "series": 581519,
     "adultos": 16920
   },
-  "arquivos_gerados": 32586
+  "arquivos_gerados": 32600
 }
