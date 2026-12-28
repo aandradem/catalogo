@@ -1,9 +1,9 @@
 {
   "totais": {
     "streams": 1744,
-    "filmes": 62572,
-    "series": 581519,
-    "adultos": 16920
+    "filmes": 62581,
+    "series": 582231,
+    "adultos": 16930
   },
   "secoes": {
     "streams": [
@@ -477,7 +477,7 @@
       {
         "categoria": "LANÇAMENTO",
         "arquivo": "filmes/lancamento.m3u",
-        "quantidade": 996
+        "quantidade": 1004
       },
       {
         "categoria": "LEGENDADO",
@@ -512,7 +512,7 @@
       {
         "categoria": "VARIADOS",
         "arquivo": "filmes/variados.m3u",
-        "quantidade": 247
+        "quantidade": 248
       }
     ],
     "series": [
@@ -12897,7 +12897,7 @@
         "serie": "A Missao",
         "temporada": 2,
         "arquivo": "series/animes-animes/a-missao/t02.m3u",
-        "quantidade": 5
+        "quantidade": 10
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -13170,7 +13170,7 @@
         "serie": "Ascendance of a Bookworm",
         "temporada": 2,
         "arquivo": "series/animes-animes/ascendance-of-a-bookworm/t02.m3u",
-        "quantidade": 5
+        "quantidade": 10
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -13268,7 +13268,7 @@
         "serie": "AzurLane: Slow Ahead!",
         "temporada": 2,
         "arquivo": "series/animes-animes/azurlane-slow-ahead/t02.m3u",
-        "quantidade": 9
+        "quantidade": 21
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -14199,7 +14199,7 @@
         "serie": "Classroom of the Elite",
         "temporada": 4,
         "arquivo": "series/animes-animes/classroom-of-the-elite/t04.m3u",
-        "quantidade": 12
+        "quantidade": 13
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -14570,7 +14570,7 @@
         "serie": "Digimon Beatbreak",
         "temporada": 1,
         "arquivo": "series/animes-animes/digimon-beatbreak/t01.m3u",
-        "quantidade": 78
+        "quantidade": 84
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -14724,7 +14724,7 @@
         "serie": "Dr. Stone",
         "temporada": 4,
         "arquivo": "series/animes-animes/dr.-stone/t04.m3u",
-        "quantidade": 34
+        "quantidade": 37
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -15480,7 +15480,7 @@
         "serie": "Grand Blue Dreaming",
         "temporada": 3,
         "arquivo": "series/animes-animes/grand-blue-dreaming/t03.m3u",
-        "quantidade": 12
+        "quantidade": 24
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -15669,7 +15669,7 @@
         "serie": "Hitori No Shita - The Outcast",
         "temporada": 6,
         "arquivo": "series/animes-animes/hitori-no-shita---the-outcast/t06.m3u",
-        "quantidade": 43
+        "quantidade": 47
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -16831,7 +16831,7 @@
         "serie": "Meu Anjo de Vizinha Me Mima Demais",
         "temporada": 2,
         "arquivo": "series/animes-animes/meu-anjo-de-vizinha-me-mima-demais/t02.m3u",
-        "quantidade": 12
+        "quantidade": 16
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -17125,7 +17125,7 @@
         "serie": "Mr. Osomatsu",
         "temporada": 4,
         "arquivo": "series/animes-animes/mr.-osomatsu/t04.m3u",
-        "quantidade": 18
+        "quantidade": 19
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -17188,7 +17188,7 @@
         "serie": "Mushoku Tensei: Jobless Reincarnation",
         "temporada": 3,
         "arquivo": "series/animes-animes/mushoku-tensei-jobless-reincarnation/t03.m3u",
-        "quantidade": 3
+        "quantidade": 14
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -17801,6 +17801,20 @@
       },
       {
         "categoria": "ANIMES | ANIMES",
+        "serie": "One Piece S23E1179",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/one-piece-s23e1179/t01.m3u",
+        "quantidade": 1
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
+        "serie": "One Piece S23E1180",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/one-piece-s23e1180/t01.m3u",
+        "quantidade": 1
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
         "serie": "One Punch Man",
         "temporada": 1,
         "arquivo": "series/animes-animes/one-punch-man/t01.m3u",
@@ -18385,7 +18399,7 @@
         "serie": "Rezero Starting Life in Another World",
         "temporada": 1,
         "arquivo": "series/animes-animes/rezero-starting-life-in-another-world/t01.m3u",
-        "quantidade": 58
+        "quantidade": 68
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -18539,7 +18553,7 @@
         "serie": "Saga of Tanya the Evil",
         "temporada": 2,
         "arquivo": "series/animes-animes/saga-of-tanya-the-evil/t02.m3u",
-        "quantidade": 10
+        "quantidade": 22
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -19484,7 +19498,7 @@
         "serie": "That Time I Got Reincarnated as a Slime",
         "temporada": 4,
         "arquivo": "series/animes-animes/that-time-i-got-reincarnated-as-a-slime/t04.m3u",
-        "quantidade": 7
+        "quantidade": 11
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -19512,7 +19526,7 @@
         "serie": "The Beginning After the End",
         "temporada": 2,
         "arquivo": "series/animes-animes/the-beginning-after-the-end/t02.m3u",
-        "quantidade": 19
+        "quantidade": 21
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -26481,6 +26495,13 @@
       },
       {
         "categoria": "NOVELAS | NOVELAS",
+        "serie": "Betty A Feia A Historia Continua",
+        "temporada": 3,
+        "arquivo": "series/novelas-novelas/betty-a-feia-a-historia-continua/t03.m3u",
+        "quantidade": 10
+      },
+      {
+        "categoria": "NOVELAS | NOVELAS",
         "serie": "Cacau",
         "temporada": 1,
         "arquivo": "series/novelas-novelas/cacau/t01.m3u",
@@ -29187,13 +29208,6 @@
         "temporada": 1,
         "arquivo": "series/series/a-livraria-sangrenta/t01.m3u",
         "quantidade": 10
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "A Luz do Futuro",
-        "temporada": 1,
-        "arquivo": "series/series/a-luz-do-futuro/t01.m3u",
-        "quantidade": 12
       },
       {
         "categoria": "SERIES",
@@ -32683,13 +32697,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "Chainsmoker Cat",
-        "temporada": 1,
-        "arquivo": "series/series/chainsmoker-cat/t01.m3u",
-        "quantidade": 7
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Chamando da Galaxia",
         "temporada": 1,
         "arquivo": "series/series/chamando-da-galaxia/t01.m3u",
@@ -33324,13 +33331,6 @@
         "temporada": 1,
         "arquivo": "series/series/coreia-o-pais-do-kimchi/t01.m3u",
         "quantidade": 3
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Coroado em Cem Dias",
-        "temporada": 1,
-        "arquivo": "series/series/coroado-em-cem-dias/t01.m3u",
-        "quantidade": 18
       },
       {
         "categoria": "SERIES",
@@ -34776,13 +34776,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "Escola Minerva",
-        "temporada": 1,
-        "arquivo": "series/series/escola-minerva/t01.m3u",
-        "quantidade": 8
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Escolhendo o Destino",
         "temporada": 1,
         "arquivo": "series/series/escolhendo-o-destino/t01.m3u",
@@ -35735,13 +35728,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
-        "temporada": 1,
-        "arquivo": "series/series/from-overshadowed-to-overpowered-second-r-3e34af/t01.m3u",
-        "quantidade": 12
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Frontera Verde",
         "temporada": 1,
         "arquivo": "series/series/frontera-verde/t01.m3u",
@@ -36526,13 +36512,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "Grow Up Show",
-        "temporada": 1,
-        "arquivo": "series/series/grow-up-show/t01.m3u",
-        "quantidade": 9
-      },
-      {
-        "categoria": "SERIES",
         "serie": "GTO",
         "temporada": 1,
         "arquivo": "series/series/gto/t01.m3u",
@@ -36593,13 +36572,6 @@
         "temporada": 2,
         "arquivo": "series/series/gundam-build-fighters/t02.m3u",
         "quantidade": 25
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Gutiérrez Contra o Crime",
-        "temporada": 1,
-        "arquivo": "series/series/gutierrez-contra-o-crime/t01.m3u",
-        "quantidade": 8
       },
       {
         "categoria": "SERIES",
@@ -37415,13 +37387,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "I Want to Love You Till Your Dying Day",
-        "temporada": 1,
-        "arquivo": "series/series/i-want-to-love-you-till-your-dying-day/t01.m3u",
-        "quantidade": 3
-      },
-      {
-        "categoria": "SERIES",
         "serie": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
         "temporada": 1,
         "arquivo": "series/series/i-was-reincarnated-as-the-7th-prince-so-i-60f82e/t01.m3u",
@@ -37439,13 +37404,6 @@
         "serie": "I'd Even Defeat a Demon Lord",
         "temporada": 1,
         "arquivo": "series/series/i-d-even-defeat-a-demon-lord/t01.m3u",
-        "quantidade": 12
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "I'm an All-Works Maid !",
-        "temporada": 1,
-        "arquivo": "series/series/i-m-an-all-works-maid/t01.m3u",
         "quantidade": 12
       },
       {
@@ -37702,13 +37660,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "Iron Wok Jan",
-        "temporada": 1,
-        "arquivo": "series/series/iron-wok-jan/t01.m3u",
-        "quantidade": 8
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Is the Order a Rabbit?",
         "temporada": 2,
         "arquivo": "series/series/is-the-order-a-rabbit/t02.m3u",
@@ -37790,13 +37741,6 @@
         "temporada": 37,
         "arquivo": "series/series/itll-be-alright-on-the-night/t37.m3u",
         "quantidade": 1
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Jaadugar: A Witch in Mongolia",
-        "temporada": 1,
-        "arquivo": "series/series/jaadugar-a-witch-in-mongolia/t01.m3u",
-        "quantidade": 3
       },
       {
         "categoria": "SERIES",
@@ -38185,13 +38129,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "KAIJU GIRL CARAMELISE",
-        "temporada": 1,
-        "arquivo": "series/series/kaiju-girl-caramelise/t01.m3u",
-        "quantidade": 4
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Kakushite Makina san",
         "temporada": 1,
         "arquivo": "series/series/kakushite-makina-san/t01.m3u",
@@ -38486,13 +38423,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "Lara",
-        "temporada": 1,
-        "arquivo": "series/series/lara/t01.m3u",
-        "quantidade": 11
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Last Night Out",
         "temporada": 2,
         "arquivo": "series/series/last-night-out/t02.m3u",
@@ -38637,13 +38567,6 @@
         "temporada": 1,
         "arquivo": "series/series/let-this-grieving-soul-retire/t01.m3u",
         "quantidade": 24
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Let's go KAIKIGUMI",
-        "temporada": 1,
-        "arquivo": "series/series/let-s-go-kaikigumi/t01.m3u",
-        "quantidade": 12
       },
       {
         "categoria": "SERIES",
@@ -39053,13 +38976,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "Love Unseen Beneath the Clear Night Sky",
-        "temporada": 1,
-        "arquivo": "series/series/love-unseen-beneath-the-clear-night-sky/t01.m3u",
-        "quantidade": 12
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Loved One",
         "temporada": 1,
         "arquivo": "series/series/loved-one/t01.m3u",
@@ -39155,13 +39071,6 @@
         "temporada": 1,
         "arquivo": "series/series/magi/t01.m3u",
         "quantidade": 50
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance",
-        "temporada": 1,
-        "arquivo": "series/series/magical-girl-lyrical-nanoha-exceeds-gun-b-853cfc/t01.m3u",
-        "quantidade": 8
       },
       {
         "categoria": "SERIES",
@@ -39421,13 +39330,6 @@
         "temporada": 1,
         "arquivo": "series/series/me-hereafter/t01.m3u",
         "quantidade": 4
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Mebius Dust",
-        "temporada": 1,
-        "arquivo": "series/series/mebius-dust/t01.m3u",
-        "quantidade": 2
       },
       {
         "categoria": "SERIES",
@@ -45059,13 +44961,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "Recommendations from Iwamoto-Senpai",
-        "temporada": 1,
-        "arquivo": "series/series/recommendations-from-iwamoto-senpai/t01.m3u",
-        "quantidade": 3
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Red Alert",
         "temporada": 1,
         "arquivo": "series/series/red-alert/t01.m3u",
@@ -45406,13 +45301,6 @@
         "temporada": 1,
         "arquivo": "series/series/rich-and-sinful-the-lost-pleasure-palace-17c35d/t01.m3u",
         "quantidade": 1
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
-        "temporada": 1,
-        "arquivo": "series/series/rich-girl-caretaker-i-m-secretly-the-care-01b58e/t01.m3u",
-        "quantidade": 4
       },
       {
         "categoria": "SERIES",
@@ -46785,13 +46673,6 @@
         "temporada": 1,
         "arquivo": "series/series/smile-precure/t01.m3u",
         "quantidade": 48
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Smoking Behind the Supermarket with You",
-        "temporada": 1,
-        "arquivo": "series/series/smoking-behind-the-supermarket-with-you/t01.m3u",
-        "quantidade": 9
       },
       {
         "categoria": "SERIES",
@@ -48216,13 +48097,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "The Cat and the Dragon",
-        "temporada": 1,
-        "arquivo": "series/series/the-cat-and-the-dragon/t01.m3u",
-        "quantidade": 4
-      },
-      {
-        "categoria": "SERIES",
         "serie": "The Challenge UK",
         "temporada": 1,
         "arquivo": "series/series/the-challenge-uk/t01.m3u",
@@ -48640,13 +48514,6 @@
         "temporada": 1,
         "arquivo": "series/series/the-fragrant-flower-blooms-with-dignity/t01.m3u",
         "quantidade": 13
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "The Frontier Lord Begins with Zero Subjects",
-        "temporada": 1,
-        "arquivo": "series/series/the-frontier-lord-begins-with-zero-subjects/t01.m3u",
-        "quantidade": 8
       },
       {
         "categoria": "SERIES",
@@ -49228,13 +49095,6 @@
         "temporada": 1,
         "arquivo": "series/series/the-north-water/t01.m3u",
         "quantidade": 4
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "The Oblivious Saint Can't Contain Her Power",
-        "temporada": 1,
-        "arquivo": "series/series/the-oblivious-saint-can-t-contain-her-power/t01.m3u",
-        "quantidade": 7
       },
       {
         "categoria": "SERIES",
@@ -49907,13 +49767,6 @@
         "temporada": 1,
         "arquivo": "series/series/those-about-to-die/t01.m3u",
         "quantidade": 10
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Though I Am an Inept Villainess",
-        "temporada": 1,
-        "arquivo": "series/series/though-i-am-an-inept-villainess/t01.m3u",
-        "quantidade": 11
       },
       {
         "categoria": "SERIES",
@@ -51184,13 +51037,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "Victoria of Many Faces",
-        "temporada": 1,
-        "arquivo": "series/series/victoria-of-many-faces/t01.m3u",
-        "quantidade": 2
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Vida a Bordo: Mediterrâneo",
         "temporada": 11,
         "arquivo": "series/series/vida-a-bordo-mediterraneo/t11.m3u",
@@ -51496,13 +51342,6 @@
         "temporada": 2,
         "arquivo": "series/series/wandinha/t02.m3u",
         "quantidade": 8
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Was I Wrong About Her",
-        "temporada": 1,
-        "arquivo": "series/series/was-i-wrong-about-her/t01.m3u",
-        "quantidade": 11
       },
       {
         "categoria": "SERIES",
@@ -52056,13 +51895,6 @@
         "temporada": 1,
         "arquivo": "series/series/young-david/t01.m3u",
         "quantidade": 5
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Young Ladies Don't Play Fighting Games",
-        "temporada": 1,
-        "arquivo": "series/series/young-ladies-don-t-play-fighting-games/t01.m3u",
-        "quantidade": 4
       },
       {
         "categoria": "SERIES",
@@ -56003,7 +55835,7 @@
         "serie": "Bem-vindos ao Wrexham",
         "temporada": 5,
         "arquivo": "series/series-disney/bem-vindos-ao-wrexham/t05.m3u",
-        "quantidade": 2
+        "quantidade": 7
       },
       {
         "categoria": "SERIES | DISNEY+",
@@ -73307,7 +73139,7 @@
         "serie": "Quilos Mortais Brasil",
         "temporada": 2,
         "arquivo": "series/series-hbo-max/quilos-mortais-brasil/t02.m3u",
-        "quantidade": 5
+        "quantidade": 6
       },
       {
         "categoria": "SERIES | HBO MAX",
@@ -76016,7 +75848,7 @@
         "serie": "A Arena",
         "temporada": 1,
         "arquivo": "series/series-lancamento/a-arena/t01.m3u",
-        "quantidade": 7
+        "quantidade": 10
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76030,7 +75862,7 @@
         "serie": "A Batalha dos 100 Cozinheiros",
         "temporada": 1,
         "arquivo": "series/series-lancamento/a-batalha-dos-100-cozinheiros/t01.m3u",
-        "quantidade": 7
+        "quantidade": 9
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76038,6 +75870,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/a-batalha-dos-100-mexico/t01.m3u",
         "quantidade": 9
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "A Boneca",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/a-boneca/t01.m3u",
+        "quantidade": 6
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76142,7 +75981,7 @@
         "serie": "A Hundred Scenes of AWAJIMA",
         "temporada": 1,
         "arquivo": "series/series-lancamento/a-hundred-scenes-of-awajima/t01.m3u",
-        "quantidade": 6
+        "quantidade": 10
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76199,6 +76038,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/a-leste-do-eden/t01.m3u",
         "quantidade": 7
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "A Luz do Futuro",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/a-luz-do-futuro/t01.m3u",
+        "quantidade": 24
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76338,7 +76184,7 @@
         "serie": "Agents of the Four Seasons Dance of Spring",
         "temporada": 1,
         "arquivo": "series/series-lancamento/agents-of-the-four-seasons-dance-of-spring/t01.m3u",
-        "quantidade": 7
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76352,7 +76198,7 @@
         "serie": "Aile Bir İmtihandır",
         "temporada": 1,
         "arquivo": "series/series-lancamento/aile-bir-imtihandr/t01.m3u",
-        "quantidade": 15
+        "quantidade": 16
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76471,7 +76317,7 @@
         "serie": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
         "temporada": 1,
         "arquivo": "series/series-lancamento/an-observation-log-of-my-fiancee-who-call-0ffeb8/t01.m3u",
-        "quantidade": 18
+        "quantidade": 22
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76758,7 +76604,7 @@
         "serie": "BAKI DOU O Samurai Invencivel",
         "temporada": 1,
         "arquivo": "series/series-lancamento/baki-dou-o-samurai-invencivel/t01.m3u",
-        "quantidade": 13
+        "quantidade": 25
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76814,7 +76660,7 @@
         "serie": "BLACK TORCH",
         "temporada": 1,
         "arquivo": "series/series-lancamento/black-torch/t01.m3u",
-        "quantidade": 11
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76828,7 +76674,7 @@
         "serie": "Blogueirinha Entrevista",
         "temporada": 1,
         "arquivo": "series/series-lancamento/blogueirinha-entrevista/t01.m3u",
-        "quantidade": 8
+        "quantidade": 9
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76842,7 +76688,7 @@
         "serie": "Botan Kamiina Fully Blossoms When Drunk",
         "temporada": 1,
         "arquivo": "series/series-lancamento/botan-kamiina-fully-blossoms-when-drunk/t01.m3u",
-        "quantidade": 13
+        "quantidade": 18
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76863,7 +76709,7 @@
         "serie": "but an appraiser !",
         "temporada": 1,
         "arquivo": "series/series-lancamento/but-an-appraiser/t01.m3u",
-        "quantidade": 18
+        "quantidade": 22
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76871,6 +76717,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/cabo-do-medo/t01.m3u",
         "quantidade": 10
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Calabasas Confidential",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/calabasas-confidential/t01.m3u",
+        "quantidade": 8
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -76927,6 +76780,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/casar-com-um-assassino/t01.m3u",
         "quantidade": 3
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Chainsmoker Cat",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/chainsmoker-cat/t01.m3u",
+        "quantidade": 19
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77049,6 +76909,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Coroado em Cem Dias",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/coroado-em-cem-dias/t01.m3u",
+        "quantidade": 24
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Coven Academy",
         "temporada": 1,
         "arquivo": "series/series-lancamento/coven-academy/t01.m3u",
@@ -77080,7 +76947,7 @@
         "serie": "Daemons do Reino das Sombras",
         "temporada": 1,
         "arquivo": "series/series-lancamento/daemons-do-reino-das-sombras/t01.m3u",
-        "quantidade": 15
+        "quantidade": 24
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77206,7 +77073,7 @@
         "serie": "Desmascarando um Monstro: Aileen Wuornos",
         "temporada": 1,
         "arquivo": "series/series-lancamento/desmascarando-um-monstro-aileen-wuornos/t01.m3u",
-        "quantidade": 1
+        "quantidade": 3
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77360,7 +77227,7 @@
         "serie": "Em Ritmo de Vingança",
         "temporada": 1,
         "arquivo": "series/series-lancamento/em-ritmo-de-vinganca/t01.m3u",
-        "quantidade": 5
+        "quantidade": 8
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77402,7 +77269,7 @@
         "serie": "Eren the Southpaw",
         "temporada": 1,
         "arquivo": "series/series-lancamento/eren-the-southpaw/t01.m3u",
-        "quantidade": 6
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77410,6 +77277,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/erros-epicos/t01.m3u",
         "quantidade": 8
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Escola Minerva",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/escola-minerva/t01.m3u",
+        "quantidade": 16
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77465,7 +77339,7 @@
         "serie": "Even a Replica Can Fall in Love",
         "temporada": 1,
         "arquivo": "series/series-lancamento/even-a-replica-can-fall-in-love/t01.m3u",
-        "quantidade": 6
+        "quantidade": 11
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77525,6 +77399,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/from-overshadowed-to-overpowered-second-r-3e34af/t01.m3u",
+        "quantidade": 15
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Futuro Deserto",
         "temporada": 1,
         "arquivo": "series/series-lancamento/futuro-deserto/t01.m3u",
@@ -77542,7 +77423,7 @@
         "serie": "Gals Can't Be Kind to Otaku!?",
         "temporada": 1,
         "arquivo": "series/series-lancamento/gals-can-t-be-kind-to-otaku/t01.m3u",
-        "quantidade": 6
+        "quantidade": 7
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77577,7 +77458,7 @@
         "serie": "GHOST CONCERT : missing Songs",
         "temporada": 1,
         "arquivo": "series/series-lancamento/ghost-concert-missing-songs/t01.m3u",
-        "quantidade": 6
+        "quantidade": 10
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77595,6 +77476,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Grow Up Show",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/grow-up-show/t01.m3u",
+        "quantidade": 10
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Guerra",
         "temporada": 1,
         "arquivo": "series/series-lancamento/guerra/t01.m3u",
@@ -77609,6 +77497,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Gutiérrez Contra o Crime",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/gutierrez-contra-o-crime/t01.m3u",
+        "quantidade": 16
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Habeas Corpus",
         "temporada": 1,
         "arquivo": "series/series-lancamento/habeas-corpus/t01.m3u",
@@ -77619,7 +77514,7 @@
         "serie": "Haibara's Teenage New Game+",
         "temporada": 1,
         "arquivo": "series/series-lancamento/haibara-s-teenage-new-game/t01.m3u",
-        "quantidade": 7
+        "quantidade": 11
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77633,14 +77528,14 @@
         "serie": "Hana Kimi",
         "temporada": 2,
         "arquivo": "series/series-lancamento/hana-kimi/t02.m3u",
-        "quantidade": 1
+        "quantidade": 13
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
         "serie": "Hanaori-san Still Wants to Fight in the Next Life",
         "temporada": 1,
         "arquivo": "series/series-lancamento/hanaori-san-still-wants-to-fight-in-the-n-42cc19/t01.m3u",
-        "quantidade": 11
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77721,6 +77616,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Hora de Aventura: Missões Secundárias",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/hora-de-aventura-missoes-secundarias/t01.m3u",
+        "quantidade": 20
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "House of Lies – Casa de Mentiras",
         "temporada": 1,
         "arquivo": "series/series-lancamento/house-of-lies-casa-de-mentiras/t01.m3u",
@@ -77766,7 +77668,7 @@
         "serie": "I Made Friends with the Second Prettiest Girl in My Class",
         "temporada": 1,
         "arquivo": "series/series-lancamento/i-made-friends-with-the-second-prettiest-051bed/t01.m3u",
-        "quantidade": 15
+        "quantidade": 17
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77774,6 +77676,20 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/i-want-to-end-this-love-game/t01.m3u",
         "quantidade": 12
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "I Want to Love You Till Your Dying Day",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/i-want-to-love-you-till-your-dying-day/t01.m3u",
+        "quantidade": 4
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "I'm an All-Works Maid !",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/i-m-an-all-works-maid/t01.m3u",
+        "quantidade": 13
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77795,6 +77711,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/iconica-de-faxineira-a-fashionista/t01.m3u",
         "quantidade": 50
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Ilusão Mortal",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/ilusao-mortal/t01.m3u",
+        "quantidade": 6
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77826,6 +77749,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Instinto de Mãe",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/instinto-de-mae/t01.m3u",
+        "quantidade": 7
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Insubstituível",
         "temporada": 1,
         "arquivo": "series/series-lancamento/insubstituivel/t01.m3u",
@@ -77836,7 +77766,7 @@
         "serie": "Irmãos",
         "temporada": 1,
         "arquivo": "series/series-lancamento/irmaos/t01.m3u",
-        "quantidade": 4
+        "quantidade": 6
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77847,10 +77777,24 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Iron Wok Jan",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/iron-wok-jan/t01.m3u",
+        "quantidade": 19
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Isekai Office Worker: The Other World's Books Depend on the Bean Counter",
         "temporada": 1,
         "arquivo": "series/series-lancamento/isekai-office-worker-the-other-world-s-bo-a524f6/t01.m3u",
         "quantidade": 23
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Jaadugar: A Witch in Mongolia",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/jaadugar-a-witch-in-mongolia/t01.m3u",
+        "quantidade": 6
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77917,6 +77861,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "KAIJU GIRL CARAMELISE",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/kaiju-girl-caramelise/t01.m3u",
+        "quantidade": 15
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Karina e Pedro de Malhação Sonhos",
         "temporada": 1,
         "arquivo": "series/series-lancamento/karina-e-pedro-de-malhacao-sonhos/t01.m3u",
@@ -77927,7 +77878,7 @@
         "serie": "Karna the Guardian",
         "temporada": 1,
         "arquivo": "series/series-lancamento/karna-the-guardian/t01.m3u",
-        "quantidade": 2
+        "quantidade": 6
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77969,7 +77920,7 @@
         "serie": "Kusunoki's Garden of Gods",
         "temporada": 1,
         "arquivo": "series/series-lancamento/kusunoki-s-garden-of-gods/t01.m3u",
-        "quantidade": 18
+        "quantidade": 22
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77977,6 +77928,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/lanternas/t01.m3u",
         "quantidade": 8
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Lara",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/lara/t01.m3u",
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -77991,6 +77949,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/lego-one-piece-a-serie/t01.m3u",
         "quantidade": 2
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Let's go KAIKIGUMI",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/let-s-go-kaikigumi/t01.m3u",
+        "quantidade": 13
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78011,7 +77976,14 @@
         "serie": "LIAR GAME",
         "temporada": 1,
         "arquivo": "series/series-lancamento/liar-game/t01.m3u",
-        "quantidade": 17
+        "quantidade": 34
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Love Unseen Beneath the Clear Night Sky",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/love-unseen-beneath-the-clear-night-sky/t01.m3u",
+        "quantidade": 24
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78050,6 +78022,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/magical-girl-lyrical-nanoha-exceeds-gun-b-853cfc/t01.m3u",
+        "quantidade": 9
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Magnum",
         "temporada": 1,
         "arquivo": "series/series-lancamento/magnum/t01.m3u",
@@ -78067,7 +78046,7 @@
         "serie": "MAO",
         "temporada": 1,
         "arquivo": "series/series-lancamento/mao/t01.m3u",
-        "quantidade": 22
+        "quantidade": 40
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78081,7 +78060,7 @@
         "serie": "MARRIAGETOXIN",
         "temporada": 1,
         "arquivo": "series/series-lancamento/marriagetoxin/t01.m3u",
-        "quantidade": 7
+        "quantidade": 8
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78106,6 +78085,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Mebius Dust",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/mebius-dust/t01.m3u",
+        "quantidade": 14
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Memoria de um Assassino",
         "temporada": 1,
         "arquivo": "series/series-lancamento/memoria-de-um-assassino/t01.m3u",
@@ -78117,6 +78103,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/mestres-das-lembrancas/t01.m3u",
         "quantidade": 7
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Mestres do Universo: Histórias de Eternia",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/mestres-do-universo-historias-de-eternia/t01.m3u",
+        "quantidade": 10
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78179,7 +78172,7 @@
         "serie": "Mistress Kanan is Devilishly Easy",
         "temporada": 1,
         "arquivo": "series/series-lancamento/mistress-kanan-is-devilishly-easy/t01.m3u",
-        "quantidade": 6
+        "quantidade": 9
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78228,7 +78221,7 @@
         "serie": "Mr. Detective.",
         "temporada": 1,
         "arquivo": "series/series-lancamento/mr.-detective/t01.m3u",
-        "quantidade": 18
+        "quantidade": 22
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78236,6 +78229,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/muhammad-ali-o-maior/t01.m3u",
         "quantidade": 8
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Muhtemel Aşk",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/muhtemel-ask/t01.m3u",
+        "quantidade": 10
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78256,7 +78256,7 @@
         "serie": "My Ribdiculous Reincarnation",
         "temporada": 1,
         "arquivo": "series/series-lancamento/my-ribdiculous-reincarnation/t01.m3u",
-        "quantidade": 6
+        "quantidade": 11
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78312,14 +78312,14 @@
         "serie": "NIPPON SANGOKU A Guerra das Tres Nacoes",
         "temporada": 1,
         "arquivo": "series/series-lancamento/nippon-sangoku-a-guerra-das-tres-nacoes/t01.m3u",
-        "quantidade": 10
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
         "serie": "No Fogo Com Bronze",
         "temporada": 1,
         "arquivo": "series/series-lancamento/no-fogo-com-bronze/t01.m3u",
-        "quantidade": 5
+        "quantidade": 8
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78327,6 +78327,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/no-limite-da-lei/t01.m3u",
         "quantidade": 8
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Noruega: O Retorno Que Promete",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/noruega-o-retorno-que-promete/t01.m3u",
+        "quantidade": 2
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78886,7 +78893,7 @@
         "serie": "Petals of Reincarnation",
         "temporada": 1,
         "arquivo": "series/series-lancamento/petals-of-reincarnation/t01.m3u",
-        "quantidade": 7
+        "quantidade": 11
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -78900,7 +78907,7 @@
         "serie": "Please Excuse My Younger Brothers",
         "temporada": 1,
         "arquivo": "series/series-lancamento/please-excuse-my-younger-brothers/t01.m3u",
-        "quantidade": 5
+        "quantidade": 17
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79044,10 +79051,17 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Recommendations from Iwamoto-Senpai",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/recommendations-from-iwamoto-senpai/t01.m3u",
+        "quantidade": 14
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Red River",
         "temporada": 1,
         "arquivo": "series/series-lancamento/red-river/t01.m3u",
-        "quantidade": 18
+        "quantidade": 30
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79079,10 +79093,17 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/rich-girl-caretaker-i-m-secretly-the-care-01b58e/t01.m3u",
+        "quantidade": 16
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "RILAKKUMA",
         "temporada": 1,
         "arquivo": "series/series-lancamento/rilakkuma/t01.m3u",
-        "quantidade": 27
+        "quantidade": 32
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79145,7 +79166,14 @@
         "serie": "Salish e Jordan Matter",
         "temporada": 2,
         "arquivo": "series/series-lancamento/salish-e-jordan-matter/t02.m3u",
-        "quantidade": 6
+        "quantidade": 12
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Salish e Jordan Matter",
+        "temporada": 3,
+        "arquivo": "series/series-lancamento/salish-e-jordan-matter/t03.m3u",
+        "quantidade": 8
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79194,7 +79222,7 @@
         "serie": "Scum of the Brave",
         "temporada": 1,
         "arquivo": "series/series-lancamento/scum-of-the-brave/t01.m3u",
-        "quantidade": 38
+        "quantidade": 43
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79240,10 +79268,17 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Smoking Behind the Supermarket with You",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/smoking-behind-the-supermarket-with-you/t01.m3u",
+        "quantidade": 21
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "SNOWBALL EARTH",
         "temporada": 1,
         "arquivo": "series/series-lancamento/snowball-earth/t01.m3u",
-        "quantidade": 7
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79306,7 +79341,7 @@
         "serie": "Star Detective Precure!",
         "temporada": 1,
         "arquivo": "series/series-lancamento/star-detective-precure/t01.m3u",
-        "quantidade": 36
+        "quantidade": 41
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79436,6 +79471,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Super Subbu",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/super-subbu/t01.m3u",
+        "quantidade": 7
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Sócrates Brasileiro",
         "temporada": 1,
         "arquivo": "series/series-lancamento/socrates-brasileiro/t01.m3u",
@@ -79527,10 +79569,17 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "The Cat and the Dragon",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/the-cat-and-the-dragon/t01.m3u",
+        "quantidade": 7
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "The Classroom of a Black Cat and a Witch",
         "temporada": 1,
         "arquivo": "series/series-lancamento/the-classroom-of-a-black-cat-and-a-witch/t01.m3u",
-        "quantidade": 22
+        "quantidade": 27
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79551,7 +79600,7 @@
         "serie": "The Drops of God",
         "temporada": 1,
         "arquivo": "series/series-lancamento/the-drops-of-god/t01.m3u",
-        "quantidade": 9
+        "quantidade": 16
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79572,7 +79621,7 @@
         "serie": "The Exiled Heavy Knight Knows How to Game the System",
         "temporada": 1,
         "arquivo": "series/series-lancamento/the-exiled-heavy-knight-knows-how-to-game-2f095d/t01.m3u",
-        "quantidade": 16
+        "quantidade": 29
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79586,7 +79635,14 @@
         "serie": "The Food Diary of Miss Maid",
         "temporada": 1,
         "arquivo": "series/series-lancamento/the-food-diary-of-miss-maid/t01.m3u",
-        "quantidade": 6
+        "quantidade": 10
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "The Frontier Lord Begins with Zero Subjects",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/the-frontier-lord-begins-with-zero-subjects/t01.m3u",
+        "quantidade": 20
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79628,7 +79684,7 @@
         "serie": "The Klutzy Class Monitor and the Girl with the Short Skirt",
         "temporada": 1,
         "arquivo": "series/series-lancamento/the-klutzy-class-monitor-and-the-girl-wit-927909/t01.m3u",
-        "quantidade": 16
+        "quantidade": 20
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79639,10 +79695,17 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "The Oblivious Saint Can't Contain Her Power",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/the-oblivious-saint-can-t-contain-her-power/t01.m3u",
+        "quantidade": 19
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "The Ogre's Bride",
         "temporada": 1,
         "arquivo": "series/series-lancamento/the-ogre-s-bride/t01.m3u",
-        "quantidade": 11
+        "quantidade": 22
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79670,14 +79733,21 @@
         "serie": "The Warrior Princess and the Barbaric King",
         "temporada": 1,
         "arquivo": "series/series-lancamento/the-warrior-princess-and-the-barbaric-king/t01.m3u",
-        "quantidade": 15
+        "quantidade": 20
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
         "serie": "The World's Strongest Rearguard",
         "temporada": 1,
         "arquivo": "series/series-lancamento/the-world-s-strongest-rearguard/t01.m3u",
-        "quantidade": 10
+        "quantidade": 21
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Though I Am an Inept Villainess",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/though-i-am-an-inept-villainess/t01.m3u",
+        "quantidade": 22
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79685,6 +79755,13 @@
         "temporada": 1,
         "arquivo": "series/series-lancamento/thunder-3/t01.m3u",
         "quantidade": 12
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Tip Toe",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/tip-toe/t01.m3u",
+        "quantidade": 5
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79698,7 +79775,7 @@
         "serie": "Tomb Raider King",
         "temporada": 1,
         "arquivo": "series/series-lancamento/tomb-raider-king/t01.m3u",
-        "quantidade": 13
+        "quantidade": 24
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -79891,6 +79968,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Victoria of Many Faces",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/victoria-of-many-faces/t01.m3u",
+        "quantidade": 11
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Vida Interrompida: O Caso Natalee Holloway",
         "temporada": 1,
         "arquivo": "series/series-lancamento/vida-interrompida-o-caso-natalee-holloway/t01.m3u",
@@ -79947,6 +80031,13 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Was I Wrong About Her",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/was-i-wrong-about-her/t01.m3u",
+        "quantidade": 23
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Wash It All Away",
         "temporada": 1,
         "arquivo": "series/series-lancamento/wash-it-all-away/t01.m3u",
@@ -79957,7 +80048,7 @@
         "serie": "When You Can Warble?",
         "temporada": 1,
         "arquivo": "series/series-lancamento/when-you-can-warble/t01.m3u",
-        "quantidade": 6
+        "quantidade": 11
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -80003,17 +80094,24 @@
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
+        "serie": "Young Ladies Don't Play Fighting Games",
+        "temporada": 1,
+        "arquivo": "series/series-lancamento/young-ladies-don-t-play-fighting-games/t01.m3u",
+        "quantidade": 15
+      },
+      {
+        "categoria": "SERIES | LANÇAMENTO",
         "serie": "Youth",
         "temporada": 1,
         "arquivo": "series/series-lancamento/youth/t01.m3u",
-        "quantidade": 8
+        "quantidade": 11
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
         "serie": "Yowayowa Sensei",
         "temporada": 1,
         "arquivo": "series/series-lancamento/yowayowa-sensei/t01.m3u",
-        "quantidade": 5
+        "quantidade": 11
       },
       {
         "categoria": "SERIES | LANÇAMENTO",
@@ -106165,7 +106263,7 @@
         "serie": "Na Fazenda com Jeremy Clarkson",
         "temporada": 5,
         "arquivo": "series/series-prime-video/na-fazenda-com-jeremy-clarkson/t05.m3u",
-        "quantidade": 6
+        "quantidade": 8
       },
       {
         "categoria": "SERIES | PRIME VIDEO",
@@ -110386,7 +110484,7 @@
         "serie": "The Walking Dead Dead City",
         "temporada": 3,
         "arquivo": "series/series-prime-video/the-walking-dead-dead-city/t03.m3u",
-        "quantidade": 1
+        "quantidade": 8
       },
       {
         "categoria": "SERIES | PRIME VIDEO",
@@ -117204,7 +117302,7 @@
         "serie": "Invasao a Paris",
         "temporada": 2,
         "arquivo": "series/series-variados/invasao-a-paris/t02.m3u",
-        "quantidade": 6
+        "quantidade": 8
       },
       {
         "categoria": "SERIES | VARIADOS",
@@ -227719,12 +227817,12 @@
       {
         "categoria": "SERIES | LANÇAMENTO",
         "arquivo": "adultos/series-lancamento.m3u",
-        "quantidade": 124
+        "quantidade": 137
       },
       {
         "categoria": "SERIES | LEGENDADO",
         "arquivo": "adultos/series-legendado.m3u",
-        "quantidade": 247
+        "quantidade": 244
       },
       {
         "categoria": "SERIES | NETFLIX",

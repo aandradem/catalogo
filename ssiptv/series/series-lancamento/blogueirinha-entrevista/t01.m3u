@@ -1,4 +1,6 @@
 #EXTM3U x-tvg-url="" playlist-name="Blogueirinha Entrevista - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/o4ZuKPXqBBOTQy19ME9t91AQQZ3.jpg" group-title="SERIES | LANÇAMENTO",Blogueirinha Entrevista
+http://zzzip.lat:80/series/65689527/29278256/2432599.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/zKHexKSyKaMlMnBfnkcMki0t4VQ.jpg" group-title="SERIES | LANÇAMENTO",Blogueirinha Entrevista
 http://zzzip.lat:80/series/65689527/29278256/2394612.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/t6XDzIszzWIS0wvZWl18iqocdwT.jpg" group-title="SERIES | LANÇAMENTO",Blogueirinha Entrevista
