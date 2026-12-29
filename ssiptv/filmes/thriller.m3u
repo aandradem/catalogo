@@ -679,8 +679,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1874301.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873794.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4AB3bHhsNBpnhMDThJP6RI0tery.jpg" group-title="THRILLER",Criaturas do Farol
 http://zzzip.lat:80/movie/65689527/29278256/1871497.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nGGXXnR0CP2VqHsqSxFlsYdSTq4.jpg" group-title="THRILLER",Crime Story
-http://zzzip.lat:80/movie/65689527/29278256/1877983.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//foCTvlaX6Zs0QvNtw0QrHTsRqXy.jpg" group-title="THRILLER",Crimes Cruzados
 http://zzzip.lat:80/movie/65689527/29278256/2054333.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//2xRnBL1bgkSUTiFVyPfUmAqIlFE.jpg" group-title="THRILLER",Crimes de Guerra
@@ -857,6 +855,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1871510.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873612.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//mnSqnhE3DwfvgxaGeqp3QC4VjoE.jpg" group-title="THRILLER",Encurralados
 http://zzzip.lat:80/movie/65689527/29278256/1872995.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//cF3NwZvPwYNHcoErW5H5cuzzYaE.jpg" group-title="THRILLER",Enjaulada
+http://zzzip.lat:80/movie/65689527/29278256/1871837.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wBckruCibi1Z5y2LlVVe5hCp54O.jpg" group-title="THRILLER",Enquanto Ela Está Fora
 http://zzzip.lat:80/movie/65689527/29278256/1872252.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tRTaE89m8As6G6aqgYjCBmm6MKN.jpg" group-title="THRILLER",Enredada
@@ -1441,9 +1441,9 @@ http://zzzip.lat:80/movie/65689527/29278256/1859710.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873740.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//vSTh2Kcdaz0Dv5sSFA5OTRzqR9.jpg" group-title="THRILLER",O Acerto
 http://zzzip.lat:80/movie/65689527/29278256/1873970.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//u5AaSuL48lbDKnqyyQ51kaPtPRb.jpg" group-title="THRILLER",O Acordo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//u5AaSuL48lbDKnqyyQ51kaPtPRb.jpg" group-title="THRILLER" tvg-description="Aos 18 anos de idade, Jason é condenado a dez anos de prisão por posse de um pacote de drogas, embora não soubesse do conteúdo da embalagem. O pai do jovem começa a investigar e corre riscos quando um importante narcotraficante mexicano é exposto.",O Acordo
 http://zzzip.lat:80/movie/65689527/29278256/1873083.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8pv8Ipisrz7682hlThmS6b5WFoY.jpg" group-title="THRILLER",O Acordo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8pv8Ipisrz7682hlThmS6b5WFoY.jpg" group-title="THRILLER" tvg-description="Aos 18 anos de idade, Jason é condenado a dez anos de prisão por posse de um pacote de drogas, embora não soubesse do conteúdo da embalagem. O pai do jovem começa a investigar e corre riscos quando um importante narcotraficante mexicano é exposto.",O Acordo
 http://zzzip.lat:80/movie/65689527/29278256/1858230.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9lcVaSYlHAwsDqU3UFtUo4xvCZ.jpg" group-title="THRILLER",O Acusado
 http://zzzip.lat:80/movie/65689527/29278256/1873113.mp4
@@ -1847,6 +1847,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1874708.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873662.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//9kGP8JTrgRxPsBnYiqJ6fxhpDMT.jpg" group-title="THRILLER",Pacto de Fuga
 http://zzzip.lat:80/movie/65689527/29278256/1874730.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lgO2gzjYSKenJxWu4V4u1VhTQYX.jpg" group-title="THRILLER" tvg-description="Um agente de seguros encontra a atraente (e casada) Phyllis quando vai efetuar um negócio e ambos logo se apaixonam. Phyllis o convence a efetuar um plano para assassinar seu marido após fazer um seguro de vida para ele. O objetivo? Ficar com o dinheiro do seguro. Mas nem tudo dá certo na execução do plano.",Pacto de Sangue
+http://zzzip.lat:80/movie/65689527/29278256/2401570.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1UJjJCZLHbeBidD9RxVZLDZXypn.jpg" group-title="THRILLER",Paixao Obsessiva
 http://zzzip.lat:80/movie/65689527/29278256/1874546.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wmWwdSNezhrC5OFjugUQ8utwPlP.jpg" group-title="THRILLER",Paixão Mortal

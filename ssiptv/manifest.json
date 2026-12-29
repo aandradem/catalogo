@@ -1,8 +1,8 @@
 {
   "totais": {
     "streams": 1730,
-    "filmes": 32720,
-    "series": 298933,
+    "filmes": 32753,
+    "series": 299513,
     "adultos": 14313
   },
   "secoes": {
@@ -75,7 +75,7 @@
       {
         "categoria": "CANAIS LEGENDADOS",
         "arquivo": "streams/canais-legendados.m3u",
-        "quantidade": 81
+        "quantidade": 78
       },
       {
         "categoria": "CANAL GOAT",
@@ -120,7 +120,7 @@
       {
         "categoria": "EVENTOS DO DIA",
         "arquivo": "streams/eventos-do-dia.m3u",
-        "quantidade": 12
+        "quantidade": 15
       },
       {
         "categoria": "GLOBO | CAPITAIS",
@@ -272,7 +272,7 @@
       {
         "categoria": "ANIMAÇÃO",
         "arquivo": "filmes/animacao.m3u",
-        "quantidade": 1028
+        "quantidade": 1029
       },
       {
         "categoria": "AVENTURA",
@@ -287,27 +287,27 @@
       {
         "categoria": "CINEMA TV",
         "arquivo": "filmes/cinema-tv.m3u",
-        "quantidade": 990
+        "quantidade": 991
       },
       {
         "categoria": "COMÉDIA",
         "arquivo": "filmes/comedia.m3u",
-        "quantidade": 1657
+        "quantidade": 1661
       },
       {
         "categoria": "CRIME",
         "arquivo": "filmes/crime.m3u",
-        "quantidade": 1277
+        "quantidade": 1278
       },
       {
         "categoria": "DOCUMENTÁRIO",
         "arquivo": "filmes/documentario.m3u",
-        "quantidade": 1303
+        "quantidade": 1307
       },
       {
         "categoria": "DRAMA",
         "arquivo": "filmes/drama.m3u",
-        "quantidade": 1790
+        "quantidade": 1793
       },
       {
         "categoria": "FAMÍLIA",
@@ -317,17 +317,17 @@
       {
         "categoria": "FANTASIA",
         "arquivo": "filmes/fantasia.m3u",
-        "quantidade": 1047
+        "quantidade": 1049
       },
       {
         "categoria": "FAROESTE",
         "arquivo": "filmes/faroeste.m3u",
-        "quantidade": 385
+        "quantidade": 386
       },
       {
         "categoria": "FICÇÃO CIENTÍFICA",
         "arquivo": "filmes/ficcao-cientifica.m3u",
-        "quantidade": 1063
+        "quantidade": 1064
       },
       {
         "categoria": "FILMES",
@@ -347,12 +347,12 @@
       {
         "categoria": "HISTÓRIA",
         "arquivo": "filmes/historia.m3u",
-        "quantidade": 700
+        "quantidade": 701
       },
       {
         "categoria": "LANÇAMENTO",
         "arquivo": "filmes/lancamento.m3u",
-        "quantidade": 1004
+        "quantidade": 1005
       },
       {
         "categoria": "LEGENDADO",
@@ -362,32 +362,32 @@
       {
         "categoria": "MISTÉRIO",
         "arquivo": "filmes/misterio.m3u",
-        "quantidade": 1068
+        "quantidade": 1070
       },
       {
         "categoria": "MÚSICA",
         "arquivo": "filmes/musica.m3u",
-        "quantidade": 699
+        "quantidade": 701
       },
       {
         "categoria": "ROMANCE",
         "arquivo": "filmes/romance.m3u",
-        "quantidade": 1604
+        "quantidade": 1606
       },
       {
         "categoria": "TERROR",
         "arquivo": "filmes/terror.m3u",
-        "quantidade": 1273
+        "quantidade": 1275
       },
       {
         "categoria": "THRILLER",
         "arquivo": "filmes/thriller.m3u",
-        "quantidade": 1279
+        "quantidade": 1280
       },
       {
         "categoria": "VARIADOS",
         "arquivo": "filmes/variados.m3u",
-        "quantidade": 249
+        "quantidade": 253
       }
     ],
     "series": [
@@ -11789,6 +11789,13 @@
       },
       {
         "categoria": "ANIMAÇÃO | ANIMAÇÃO",
+        "serie": "Três Espiãs Demais!",
+        "temporada": 7,
+        "arquivo": "series/animacao-animacao/tres-espias-demais/t07.m3u",
+        "quantidade": 10
+      },
+      {
+        "categoria": "ANIMAÇÃO | ANIMAÇÃO",
         "serie": "Tubacão",
         "temporada": 1,
         "arquivo": "series/animacao-animacao/tubacao/t01.m3u",
@@ -12597,7 +12604,7 @@
         "serie": "#COMPASS2.0 ANIMATION PROJECT",
         "temporada": 1,
         "arquivo": "series/animes-animes/compass2.0-animation-project/t01.m3u",
-        "quantidade": 17
+        "quantidade": 22
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -12807,7 +12814,7 @@
         "serie": "A Record of a Mortal’s Journey to Immortality",
         "temporada": 1,
         "arquivo": "series/animes-animes/a-record-of-a-mortals-journey-to-immortality/t01.m3u",
-        "quantidade": 26
+        "quantidade": 43
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -12962,6 +12969,13 @@
         "temporada": 1,
         "arquivo": "series/animes-animes/amaama-to-inazuma/t01.m3u",
         "quantidade": 12
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
+        "serie": "Ameku M.D.: Doctor Detective",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/ameku-m.d.-doctor-detective/t01.m3u",
+        "quantidade": 24
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -13273,6 +13287,13 @@
       },
       {
         "categoria": "ANIMES | ANIMES",
+        "serie": "BEASTARS - O Lobo Bom",
+        "temporada": 3,
+        "arquivo": "series/animes-animes/beastars---o-lobo-bom/t03.m3u",
+        "quantidade": 12
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
         "serie": "Berserk",
         "temporada": 1,
         "arquivo": "series/animes-animes/berserk/t01.m3u",
@@ -13535,7 +13556,7 @@
         "serie": "Blue Box",
         "temporada": 1,
         "arquivo": "series/animes-animes/blue-box/t01.m3u",
-        "quantidade": 25
+        "quantidade": 47
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -13598,7 +13619,7 @@
         "serie": "Blue Miburo",
         "temporada": 1,
         "arquivo": "series/animes-animes/blue-miburo/t01.m3u",
-        "quantidade": 24
+        "quantidade": 47
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -13959,10 +13980,17 @@
       },
       {
         "categoria": "ANIMES | ANIMES",
+        "serie": "but I'll Solo Any Boss to Clock Out on Time",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/but-i-ll-solo-any-boss-to-clock-out-on-time/t01.m3u",
+        "quantidade": 24
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
         "serie": "Bye Bye Earth",
         "temporada": 1,
         "arquivo": "series/animes-animes/bye-bye-earth/t01.m3u",
-        "quantidade": 14
+        "quantidade": 19
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -14124,6 +14152,13 @@
         "temporada": 1,
         "arquivo": "series/animes-animes/como-raeliana-foi-parar-na-mansao-do-duque/t01.m3u",
         "quantidade": 12
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
+        "serie": "Como Você Se Atreve?",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/como-voce-se-atreve/t01.m3u",
+        "quantidade": 25
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -15642,7 +15677,7 @@
         "serie": "I'm Falling in Love with You.",
         "temporada": 1,
         "arquivo": "series/animes-animes/i-m-falling-in-love-with-you/t01.m3u",
-        "quantidade": 12
+        "quantidade": 24
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -16279,7 +16314,7 @@
         "serie": "KOWLOON GENERIC ROMANCE",
         "temporada": 1,
         "arquivo": "series/animes-animes/kowloon-generic-romance/t01.m3u",
-        "quantidade": 20
+        "quantidade": 25
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -17473,6 +17508,13 @@
       },
       {
         "categoria": "ANIMES | ANIMES",
+        "serie": "O Nascer da Lua",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/o-nascer-da-lua/t01.m3u",
+        "quantidade": 18
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
         "serie": "O Príncipe Dragão",
         "temporada": 2,
         "arquivo": "series/animes-animes/o-principe-dragao/t02.m3u",
@@ -18295,7 +18337,7 @@
         "serie": "Rezero Starting Life in Another World",
         "temporada": 1,
         "arquivo": "series/animes-animes/rezero-starting-life-in-another-world/t01.m3u",
-        "quantidade": 69
+        "quantidade": 83
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -18694,7 +18736,7 @@
         "serie": "Seirei Gensouki Spirit Chronicles",
         "temporada": 2,
         "arquivo": "series/animes-animes/seirei-gensouki-spirit-chronicles/t02.m3u",
-        "quantidade": 11
+        "quantidade": 12
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -18922,6 +18964,13 @@
       },
       {
         "categoria": "ANIMES | ANIMES",
+        "serie": "So I Might as Well Try Mastering Magic",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/so-i-might-as-well-try-mastering-magic/t01.m3u",
+        "quantidade": 23
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
         "serie": "So You're Raising a Warrior",
         "temporada": 1,
         "arquivo": "series/animes-animes/so-you-re-raising-a-warrior/t01.m3u",
@@ -19142,7 +19191,7 @@
         "serie": "Summer Pockets",
         "temporada": 1,
         "arquivo": "series/animes-animes/summer-pockets/t01.m3u",
-        "quantidade": 47
+        "quantidade": 52
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -19251,6 +19300,13 @@
       },
       {
         "categoria": "ANIMES | ANIMES",
+        "serie": "Sword Art Online Alternative: Gun Gale Online",
+        "temporada": 2,
+        "arquivo": "series/animes-animes/sword-art-online-alternative-gun-gale-online/t02.m3u",
+        "quantidade": 10
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
         "serie": "SWORDGAI: The Animation",
         "temporada": 1,
         "arquivo": "series/animes-animes/swordgai-the-animation/t01.m3u",
@@ -19275,7 +19331,7 @@
         "serie": "Takamine-san",
         "temporada": 1,
         "arquivo": "series/animes-animes/takamine-san/t01.m3u",
-        "quantidade": 18
+        "quantidade": 24
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -19429,7 +19485,7 @@
         "serie": "The Beginning After the End",
         "temporada": 1,
         "arquivo": "series/animes-animes/the-beginning-after-the-end/t01.m3u",
-        "quantidade": 18
+        "quantidade": 24
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -19444,6 +19500,13 @@
         "temporada": 1,
         "arquivo": "series/animes-animes/the-brilliant-healers-new-life-in-the-shadows/t01.m3u",
         "quantidade": 12
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
+        "serie": "The Daily Life of a Middle-Aged Online Shopper in Another World",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/the-daily-life-of-a-middle-aged-online-sh-7ed467/t01.m3u",
+        "quantidade": 26
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -19486,6 +19549,13 @@
         "temporada": 3,
         "arquivo": "series/animes-animes/the-duke-of-death-and-his-maid/t03.m3u",
         "quantidade": 13
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
+        "serie": "The Fable",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/the-fable/t01.m3u",
+        "quantidade": 26
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -19724,6 +19794,13 @@
         "temporada": 1,
         "arquivo": "series/animes-animes/the-vampire-dies-in-no-time/t01.m3u",
         "quantidade": 8
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
+        "serie": "The War of Cards",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/the-war-of-cards/t01.m3u",
+        "quantidade": 26
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -20330,6 +20407,13 @@
       {
         "categoria": "ANIMES | ANIMES",
         "serie": "Yamishibai Japanese Ghost Stories",
+        "temporada": 14,
+        "arquivo": "series/animes-animes/yamishibai-japanese-ghost-stories/t14.m3u",
+        "quantidade": 13
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
+        "serie": "Yamishibai Japanese Ghost Stories",
         "temporada": 15,
         "arquivo": "series/animes-animes/yamishibai-japanese-ghost-stories/t15.m3u",
         "quantidade": 8
@@ -20420,6 +20504,13 @@
       },
       {
         "categoria": "ANIMES | ANIMES",
+        "serie": "YOUR FORMA",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/your-forma/t01.m3u",
+        "quantidade": 18
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
         "serie": "Your lie in April",
         "temporada": 1,
         "arquivo": "series/animes-animes/your-lie-in-april/t01.m3u",
@@ -20476,6 +20567,13 @@
       },
       {
         "categoria": "ANIMES | ANIMES",
+        "serie": "Yu-Gi-Oh! Go Rush!!",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/yu-gi-oh-go-rush/t01.m3u",
+        "quantidade": 169
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
         "serie": "Zashiki Warashi no Tatami-chan",
         "temporada": 1,
         "arquivo": "series/animes-animes/zashiki-warashi-no-tatami-chan/t01.m3u",
@@ -20501,6 +20599,13 @@
         "temporada": 1,
         "arquivo": "series/animes-animes/zombie-land-saga/t01.m3u",
         "quantidade": 12
+      },
+      {
+        "categoria": "ANIMES | ANIMES",
+        "serie": "Übel Blatt",
+        "temporada": 1,
+        "arquivo": "series/animes-animes/ubel-blatt/t01.m3u",
+        "quantidade": 23
       },
       {
         "categoria": "ANIMES | ANIMES",
@@ -21782,6 +21887,13 @@
         "temporada": 1,
         "arquivo": "series/doramas-doramas/maldito-dia-de-sorte/t01.m3u",
         "quantidade": 10
+      },
+      {
+        "categoria": "DORAMAS | DORAMAS",
+        "serie": "mas...",
+        "temporada": 1,
+        "arquivo": "series/doramas-doramas/mas/t01.m3u",
+        "quantidade": 24
       },
       {
         "categoria": "DORAMAS | DORAMAS",
@@ -25694,7 +25806,7 @@
         "serie": "Me atrevo a amarte",
         "temporada": 1,
         "arquivo": "series/novelas-mexicanas/me-atrevo-a-amarte/t01.m3u",
-        "quantidade": 33
+        "quantidade": 87
       },
       {
         "categoria": "NOVELAS | MEXICANAS",
@@ -26289,7 +26401,7 @@
         "serie": "A Herança",
         "temporada": 1,
         "arquivo": "series/novelas-novelas/a-heranca/t01.m3u",
-        "quantidade": 36
+        "quantidade": 110
       },
       {
         "categoria": "NOVELAS | NOVELAS",
@@ -27213,7 +27325,7 @@
         "serie": "Can Bagi",
         "temporada": 1,
         "arquivo": "series/novelas-turcas/can-bagi/t01.m3u",
-        "quantidade": 120
+        "quantidade": 123
       },
       {
         "categoria": "NOVELAS | TURCAS",
@@ -27339,7 +27451,7 @@
         "serie": "Esref - Sonho Perfeito",
         "temporada": 1,
         "arquivo": "series/novelas-turcas/esref---sonho-perfeito/t01.m3u",
-        "quantidade": 14
+        "quantidade": 21
       },
       {
         "categoria": "NOVELAS | TURCAS",
@@ -27479,7 +27591,7 @@
         "serie": "İnci Taneleri",
         "temporada": 2,
         "arquivo": "series/novelas-turcas/inci-taneleri/t02.m3u",
-        "quantidade": 11
+        "quantidade": 20
       },
       {
         "categoria": "NOVELAS | TURCAS",
@@ -27689,7 +27801,7 @@
         "serie": "O Gênio",
         "temporada": 1,
         "arquivo": "series/novelas-turcas/o-genio/t01.m3u",
-        "quantidade": 17
+        "quantidade": 42
       },
       {
         "categoria": "NOVELAS | TURCAS",
@@ -29916,13 +30028,6 @@
         "temporada": 1,
         "arquivo": "series/series/ambicao-do-amor/t01.m3u",
         "quantidade": 32
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Ameku MD Doctor Detective",
-        "temporada": 1,
-        "arquivo": "series/series/ameku-md-doctor-detective/t01.m3u",
-        "quantidade": 12
       },
       {
         "categoria": "SERIES",
@@ -32369,13 +32474,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "Casada mas",
-        "temporada": 1,
-        "arquivo": "series/series/casada-mas/t01.m3u",
-        "quantidade": 12
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Casados",
         "temporada": 1,
         "arquivo": "series/series/casados/t01.m3u",
@@ -33031,13 +33129,6 @@
         "temporada": 1,
         "arquivo": "series/series/como-morrer-sozinha/t01.m3u",
         "quantidade": 8
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Como Voce Se Atreve",
-        "temporada": 1,
-        "arquivo": "series/series/como-voce-se-atreve/t01.m3u",
-        "quantidade": 24
       },
       {
         "categoria": "SERIES",
@@ -33815,13 +33906,6 @@
         "temporada": 1,
         "arquivo": "series/series/detetive-meena/t01.m3u",
         "quantidade": 8
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Deusa dos Golpes",
-        "temporada": 1,
-        "arquivo": "series/series/deusa-dos-golpes/t01.m3u",
-        "quantidade": 6
       },
       {
         "categoria": "SERIES",
@@ -34676,13 +34760,6 @@
         "temporada": 1,
         "arquivo": "series/series/eu-sei-o-que-voces-fizeram-no-verao-passado/t01.m3u",
         "quantidade": 8
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Eu Viciado",
-        "temporada": 1,
-        "arquivo": "series/series/eu-viciado/t01.m3u",
-        "quantidade": 6
       },
       {
         "categoria": "SERIES",
@@ -37150,13 +37227,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time",
-        "temporada": 1,
-        "arquivo": "series/series/i-may-be-a-guild-receptionist-but-ill-sol-2ce7c4/t01.m3u",
-        "quantidade": 12
-      },
-      {
-        "categoria": "SERIES",
         "serie": "I Parry Everything",
         "temporada": 1,
         "arquivo": "series/series/i-parry-everything/t01.m3u",
@@ -37252,13 +37322,6 @@
         "temporada": 1,
         "arquivo": "series/series/if-you-wish-upon-me/t01.m3u",
         "quantidade": 16
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic",
-        "temporada": 1,
-        "arquivo": "series/series/im-a-noble-on-the-brink-of-ruin-so-i-migh-d228a3/t01.m3u",
-        "quantidade": 12
       },
       {
         "categoria": "SERIES",
@@ -38533,13 +38596,6 @@
         "temporada": 1,
         "arquivo": "series/series/live-from-the-lycett-arms/t01.m3u",
         "quantidade": 2
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Lockerbie Em Busca da Verdade",
-        "temporada": 1,
-        "arquivo": "series/series/lockerbie-em-busca-da-verdade/t01.m3u",
-        "quantidade": 3
       },
       {
         "categoria": "SERIES",
@@ -47979,13 +48035,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "The Daily Life of a Middle Aged Online Shopper in Another World",
-        "temporada": 1,
-        "arquivo": "series/series/the-daily-life-of-a-middle-aged-online-sh-300e81/t01.m3u",
-        "quantidade": 13
-      },
-      {
-        "categoria": "SERIES",
         "serie": "The Daily Life of the Immortal King",
         "temporada": 1,
         "arquivo": "series/series/the-daily-life-of-the-immortal-king/t01.m3u",
@@ -48158,13 +48207,6 @@
         "temporada": 1,
         "arquivo": "series/series/the-ex-wife/t01.m3u",
         "quantidade": 4
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "The Fable",
-        "temporada": 1,
-        "arquivo": "series/series/the-fable/t01.m3u",
-        "quantidade": 25
       },
       {
         "categoria": "SERIES",
@@ -49372,13 +49414,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "The War of Cards",
-        "temporada": 1,
-        "arquivo": "series/series/the-war-of-cards/t01.m3u",
-        "quantidade": 13
-      },
-      {
-        "categoria": "SERIES",
         "serie": "The Wargame",
         "temporada": 1,
         "arquivo": "series/series/the-wargame/t01.m3u",
@@ -50167,13 +50202,6 @@
         "temporada": 1,
         "arquivo": "series/series/t/t01.m3u",
         "quantidade": 6
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Ubel Blatt",
-        "temporada": 1,
-        "arquivo": "series/series/ubel-blatt/t01.m3u",
-        "quantidade": 11
       },
       {
         "categoria": "SERIES",
@@ -51675,13 +51703,6 @@
       },
       {
         "categoria": "SERIES",
-        "serie": "YOUR FORMA",
-        "temporada": 1,
-        "arquivo": "series/series/your-forma/t01.m3u",
-        "quantidade": 13
-      },
-      {
-        "categoria": "SERIES",
         "serie": "Your Pretty Face Is Going to Hell",
         "temporada": 1,
         "arquivo": "series/series/your-pretty-face-is-going-to-hell/t01.m3u",
@@ -51721,13 +51742,6 @@
         "temporada": 1,
         "arquivo": "series/series/youth-water-polo/t01.m3u",
         "quantidade": 12
-      },
-      {
-        "categoria": "SERIES",
-        "serie": "Yu Gi Oh Go Rush",
-        "temporada": 1,
-        "arquivo": "series/series/yu-gi-oh-go-rush/t01.m3u",
-        "quantidade": 149
       },
       {
         "categoria": "SERIES",
@@ -53404,6 +53418,13 @@
       },
       {
         "categoria": "SERIES | APPLE TV+",
+        "serie": "Passado",
+        "temporada": 1,
+        "arquivo": "series/series-apple-tv/passado/t01.m3u",
+        "quantidade": 10
+      },
+      {
+        "categoria": "SERIES | APPLE TV+",
         "serie": "Pequenas Maravilhas",
         "temporada": 1,
         "arquivo": "series/series-apple-tv/pequenas-maravilhas/t01.m3u",
@@ -54875,6 +54896,13 @@
       {
         "categoria": "SERIES | DISNEY+",
         "serie": "Abbott Elementary",
+        "temporada": 4,
+        "arquivo": "series/series-disney/abbott-elementary/t04.m3u",
+        "quantidade": 20
+      },
+      {
+        "categoria": "SERIES | DISNEY+",
+        "serie": "Abbott Elementary",
         "temporada": 5,
         "arquivo": "series/series-disney/abbott-elementary/t05.m3u",
         "quantidade": 22
@@ -55493,7 +55521,7 @@
         "serie": "Assassinato Tem Duas Caras",
         "temporada": 1,
         "arquivo": "series/series-disney/assassinato-tem-duas-caras/t01.m3u",
-        "quantidade": 4
+        "quantidade": 6
       },
       {
         "categoria": "SERIES | DISNEY+",
@@ -56495,6 +56523,13 @@
         "temporada": 1,
         "arquivo": "series/series-disney/destinos-inesperados/t01.m3u",
         "quantidade": 6
+      },
+      {
+        "categoria": "SERIES | DISNEY+",
+        "serie": "Deusa dos Golpes",
+        "temporada": 1,
+        "arquivo": "series/series-disney/deusa-dos-golpes/t01.m3u",
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | DISNEY+",
@@ -60824,6 +60859,13 @@
       },
       {
         "categoria": "SERIES | DISNEY+",
+        "serie": "Viciado",
+        "temporada": 1,
+        "arquivo": "series/series-disney/viciado/t01.m3u",
+        "quantidade": 12
+      },
+      {
+        "categoria": "SERIES | DISNEY+",
         "serie": "Victor",
         "temporada": 1,
         "arquivo": "series/series-disney/victor/t01.m3u",
@@ -61790,6 +61832,13 @@
       },
       {
         "categoria": "SERIES | GLOBOPLAY",
+        "serie": "Cilada",
+        "temporada": 2,
+        "arquivo": "series/series-globoplay/cilada/t02.m3u",
+        "quantidade": 10
+      },
+      {
+        "categoria": "SERIES | GLOBOPLAY",
         "serie": "Cine Holliúdy",
         "temporada": 1,
         "arquivo": "series/series-globoplay/cine-holliudy/t01.m3u",
@@ -61843,6 +61892,20 @@
         "temporada": 7,
         "arquivo": "series/series-globoplay/conversa-com-bial/t07.m3u",
         "quantidade": 189
+      },
+      {
+        "categoria": "SERIES | GLOBOPLAY",
+        "serie": "Cosme & Damião: Quase Santos",
+        "temporada": 1,
+        "arquivo": "series/series-globoplay/cosme-damiao-quase-santos/t01.m3u",
+        "quantidade": 10
+      },
+      {
+        "categoria": "SERIES | GLOBOPLAY",
+        "serie": "Crime da 113 Sul",
+        "temporada": 1,
+        "arquivo": "series/series-globoplay/crime-da-113-sul/t01.m3u",
+        "quantidade": 4
       },
       {
         "categoria": "SERIES | GLOBOPLAY",
@@ -88656,6 +88719,13 @@
       },
       {
         "categoria": "SERIES | NETFLIX",
+        "serie": "Midas do Ferro-Velho",
+        "temporada": 6,
+        "arquivo": "series/series-netflix/midas-do-ferro-velho/t06.m3u",
+        "quantidade": 8
+      },
+      {
+        "categoria": "SERIES | NETFLIX",
         "serie": "Mindhunter",
         "temporada": 1,
         "arquivo": "series/series-netflix/mindhunter/t01.m3u",
@@ -104752,7 +104822,7 @@
         "serie": "Lei e Ordem Toronto Intencao Criminal",
         "temporada": 2,
         "arquivo": "series/series-prime-video/lei-e-ordem-toronto-intencao-criminal/t02.m3u",
-        "quantidade": 2
+        "quantidade": 7
       },
       {
         "categoria": "SERIES | PRIME VIDEO",
@@ -104984,6 +105054,13 @@
         "temporada": 1,
         "arquivo": "series/series-prime-video/lockdown-americano-desbancando-borat/t01.m3u",
         "quantidade": 7
+      },
+      {
+        "categoria": "SERIES | PRIME VIDEO",
+        "serie": "Lockerbie: Uma Busca pela Verdade",
+        "temporada": 1,
+        "arquivo": "series/series-prime-video/lockerbie-uma-busca-pela-verdade/t01.m3u",
+        "quantidade": 8
       },
       {
         "categoria": "SERIES | PRIME VIDEO",
@@ -106096,7 +106173,7 @@
         "serie": "Murder in a Small Town",
         "temporada": 1,
         "arquivo": "series/series-prime-video/murder-in-a-small-town/t01.m3u",
-        "quantidade": 8
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | PRIME VIDEO",
@@ -112233,6 +112310,13 @@
       {
         "categoria": "SERIES | VARIADOS",
         "serie": "A Promessa",
+        "temporada": 2,
+        "arquivo": "series/series-variados/a-promessa/t02.m3u",
+        "quantidade": 1
+      },
+      {
+        "categoria": "SERIES | VARIADOS",
+        "serie": "A Promessa",
         "temporada": 3,
         "arquivo": "series/series-variados/a-promessa/t03.m3u",
         "quantidade": 4
@@ -116902,6 +116986,13 @@
       {
         "categoria": "SERIES | VARIADOS",
         "serie": "Hudson & Rex",
+        "temporada": 7,
+        "arquivo": "series/series-variados/hudson-rex/t07.m3u",
+        "quantidade": 8
+      },
+      {
+        "categoria": "SERIES | VARIADOS",
+        "serie": "Hudson & Rex",
         "temporada": 8,
         "arquivo": "series/series-variados/hudson-rex/t08.m3u",
         "quantidade": 13
@@ -117702,7 +117793,7 @@
         "serie": "La Favorita 1922",
         "temporada": 1,
         "arquivo": "series/series-variados/la-favorita-1922/t01.m3u",
-        "quantidade": 5
+        "quantidade": 12
       },
       {
         "categoria": "SERIES | VARIADOS",
@@ -120369,7 +120460,7 @@
         "serie": "Prisma",
         "temporada": 1,
         "arquivo": "series/series-variados/prisma/t01.m3u",
-        "quantidade": 3
+        "quantidade": 8
       },
       {
         "categoria": "SERIES | VARIADOS",
@@ -123029,7 +123120,7 @@
         "serie": "The Wayfinders: Os Exploradores",
         "temporada": 1,
         "arquivo": "series/series-variados/the-wayfinders-os-exploradores/t01.m3u",
-        "quantidade": 5
+        "quantidade": 6
       },
       {
         "categoria": "SERIES | VARIADOS",
