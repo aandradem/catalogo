@@ -33,6 +33,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1870705.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387012.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tCd9zcdjHcidTkGNgwRx4hhXkI5.jpg" group-title="TERROR",A Academia do Diabo
 http://zzzip.lat:80/movie/65689527/29278256/1865933.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3aSpIz1wwQ93lFNpX342bwEC1ZM.jpg" group-title="TERROR",A Armadilha do Diabo
+http://zzzip.lat:80/movie/65689527/29278256/1868815.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ozT3LrHVBiA6IDJcQ28hs0hUAVI.jpg" group-title="TERROR" tvg-description="Susana deixa sua vida em Paris, onde trabalha como modelo, e retorna a Madri para cuidar de sua avó Pilar.",A Avó
 http://zzzip.lat:80/movie/65689527/29278256/1869474.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//wfs8vJ5TfEvKEK8OsUJzx3GriGg.jpg" group-title="TERROR",A Baba
@@ -147,8 +149,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1867916.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870072.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//HNZR6ndiLkaQlAdovVDVTl1LgL.jpg" group-title="TERROR",A Hora do Pesadelo 4
 http://zzzip.lat:80/movie/65689527/29278256/1870093.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8dixCFe1reuGK7Y0FvHfaKUE0IE.jpg" group-title="TERROR",A Hora do Pesadelo 5
-http://zzzip.lat:80/movie/65689527/29278256/1870042.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//7KP3ulHxEGo2fOGosmRsPoyPha0.jpg" group-title="TERROR",A Hora do Pesadelo 6
 http://zzzip.lat:80/movie/65689527/29278256/1870546.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//ybGTVT8kDF4vUi2iew9e2RPvJWm.jpg" group-title="TERROR",A Hora do Vampiro
@@ -917,6 +917,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1868112.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387248.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//yjNvyKZ3T3nqkZJH9EGFTbRaUJH.jpg" group-title="TERROR",Escolhida
 http://zzzip.lat:80/movie/65689527/29278256/1869683.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//tj6T8Y4JvVIsF7W6kXvBOSvEOXr.jpg" group-title="TERROR",Escondidos
+http://zzzip.lat:80/movie/65689527/29278256/1870522.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//t5pUkjo4dgTR1cYzunHi99AbJ2V.jpg" group-title="TERROR",Espantalho
 http://zzzip.lat:80/movie/65689527/29278256/1869821.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//be9Ozm3alAmAZlF6EIGoCqwFUMU.jpg" group-title="TERROR" tvg-description="Casal arremata num leilão um antigo espelho que decorava o quarto principal do último bordel de luxo da antiga República, no Rio de Janeiro. A esposa, Helena, decide colocar o espelho em seu próprio quarto. O que ela não esperava é que o objeto iria provocar diferentes sensações e desejos em todos que chegassem perto dele. Helena transa loucamente não só com o marido, mas com amigos e vizinhos que querem conhecer o famoso espelho.",Espelho de Carne
@@ -2059,8 +2061,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1868585.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869281.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//amo0kVRHtc7Ju4ngqCJKfTzCOa.jpg" group-title="TERROR",Rainha de Espadas
 http://zzzip.lat:80/movie/65689527/29278256/1868076.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1xIvYJ6HcmD5lcXlaOhChPxLLcY.jpg" group-title="TERROR",Raiva
-http://zzzip.lat:80/movie/65689527/29278256/1868096.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//rG3HizKgPrzl50m58kC2pb3psv2.jpg" group-title="TERROR",Raizes da Escuridao
 http://zzzip.lat:80/movie/65689527/29278256/1871105.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dTPxFvDWAi6sZD8oDN2RyVUW6vw.jpg" group-title="TERROR",Ravers
@@ -2125,8 +2125,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1873399.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869291.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8zWk9VMrYDGTC8FihERCxiSIQBW.jpg" group-title="TERROR",Sandman - Pesadelo Real
 http://zzzip.lat:80/movie/65689527/29278256/1868139.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uQ8SC6wCARc0pOTrHMCr8cFoHms.jpg" group-title="TERROR",Sangue da Familia
-http://zzzip.lat:80/movie/65689527/29278256/1874666.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//uTYT5t3ggGroIcxGgFec9fxqN4J.jpg" group-title="TERROR",Sangue de Pelicano
 http://zzzip.lat:80/movie/65689527/29278256/1870206.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bwM2wYUoTSvCHKPLJESfHeknoWm.jpg" group-title="TERROR" tvg-description="Nels é um tranquilo homem de família que trabalha como motorista de um removedor de neve e vê seu mundo virado de cabeça para baixo quando seu filho é morto por um poderoso traficante de drogas. Impulsionado pelo desejo de vingança e sem nada para perder, ele faz tudo o que for preciso para destruir o cartel.",Sangue Frio
@@ -2527,6 +2525,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1872013.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869232.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//krpWIfrPcDqkvwgfwP7HGBBsalR.jpg" group-title="TERROR",Wolf Creek - Viagem ao Inferno
 http://zzzip.lat:80/movie/65689527/29278256/1870668.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lXp4JIHNHf1vO5qcV0ISfwd0pG0.jpg" group-title="TERROR",Woman in the Maze
+http://zzzip.lat:80/movie/65689527/29278256/1870665.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//bfZXWHDlCjUAeDTG7kT7WNYmaQ2.jpg" group-title="TERROR",Womb
 http://zzzip.lat:80/movie/65689527/29278256/1870899.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lfL58qsUrmTRwrqjr0iezK0jUfq.jpg" group-title="TERROR",Xamã: O Exorcista Pagão

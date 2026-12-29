@@ -1,4 +1,6 @@
 #EXTM3U x-tvg-url="" playlist-name="DOCUMENTÁRIO"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//r8tKHGq3Vh2cl52vDeqdTt9SSqK.jpg" group-title="DOCUMENTÁRIO",um campo aberto (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433170.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="DOCUMENTÁRIO",CamGirls - 0
 http://zzzip.lat:80/movie/65689527/29278256/2393622.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//dNvQAOXPhNtNJaVlNwrkSEB643M.jpg" group-title="DOCUMENTÁRIO",Campeão (1981) (1981)' tvg-logo='https://image.tmdb.org/t/p/w500//dNvQAOXPhNtNJaVlNwrkSEB643M.jpg' group-title='DOCUMENTÁRIO',Hermeto, Campeão (1981) (1981)
