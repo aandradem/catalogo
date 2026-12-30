@@ -1,7 +1,7 @@
 {
   "totais": {
-    "streams": 1727,
-    "filmes": 32785,
+    "streams": 1739,
+    "filmes": 32786,
     "series": 299986,
     "adultos": 14319
   },
@@ -120,7 +120,7 @@
       {
         "categoria": "EVENTOS DO DIA",
         "arquivo": "streams/eventos-do-dia.m3u",
-        "quantidade": 15
+        "quantidade": 27
       },
       {
         "categoria": "GLOBO | CAPITAIS",
@@ -282,7 +282,7 @@
       {
         "categoria": "AÇÃO",
         "arquivo": "filmes/acao.m3u",
-        "quantidade": 1278
+        "quantidade": 1277
       },
       {
         "categoria": "CINEMA TV",
@@ -352,7 +352,7 @@
       {
         "categoria": "LANÇAMENTO",
         "arquivo": "filmes/lancamento.m3u",
-        "quantidade": 1005
+        "quantidade": 1007
       },
       {
         "categoria": "LEGENDADO",
