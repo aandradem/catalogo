@@ -11,12 +11,6 @@ http://zzzip.lat:80/65689527/29278256/235853
 http://zzzip.lat:80/65689527/29278256/235852
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" group-title="CANAIS LEGENDADOS",CANAL SONY
 http://zzzip.lat:80/65689527/29278256/235851
-#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s105609_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",CINE CANAL
-http://zzzip.lat:80/65689527/29278256/235850
-#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s105609_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",CINE CANAL
-http://zzzip.lat:80/65689527/29278256/235849
-#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s105609_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",CINE CANAL
-http://zzzip.lat:80/65689527/29278256/235848
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" group-title="CANAIS LEGENDADOS",CINEMAX
 http://zzzip.lat:80/65689527/29278256/235847
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" group-title="CANAIS LEGENDADOS",CINEMAX
@@ -29,12 +23,6 @@ http://zzzip.lat:80/65689527/29278256/235857
 http://zzzip.lat:80/65689527/29278256/235858
 #EXTINF:-1 tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" group-title="CANAIS LEGENDADOS",FILM & ARTS
 http://zzzip.lat:80/65689527/29278256/235859
-#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s98922_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",FX
-http://zzzip.lat:80/65689527/29278256/235844
-#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s98922_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",FX
-http://zzzip.lat:80/65689527/29278256/235842
-#EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s98922_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",FX
-http://zzzip.lat:80/65689527/29278256/235843
 #EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s76101_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",HBO
 http://zzzip.lat:80/65689527/29278256/235835
 #EXTINF:-1 tvg-logo="http://www.tmsimg.com/assets/s76101_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",HBO
@@ -149,6 +137,12 @@ http://zzzip.lat:80/65689527/29278256/235784
 http://zzzip.lat:80/65689527/29278256/235783
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Universal_HD.png" group-title="CANAIS LEGENDADOS",UNIVERSAL
 http://zzzip.lat:80/65689527/29278256/235782
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/USA_Network.webp" group-title="CANAIS LEGENDADOS",USA
+http://zzzip.lat:80/65689527/29278256/235781
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/USA_Network.webp" group-title="CANAIS LEGENDADOS",USA
+http://zzzip.lat:80/65689527/29278256/235780
+#EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/USA_Network.webp" group-title="CANAIS LEGENDADOS",USA
+http://zzzip.lat:80/65689527/29278256/235779
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" group-title="CANAIS LEGENDADOS",WARNER CHANNEL
 http://zzzip.lat:80/65689527/29278256/235778
 #EXTINF:-1 tvg-logo="https://img.onetv.plus/icones_channels/Warner_HD.png" group-title="CANAIS LEGENDADOS",WARNER CHANNEL

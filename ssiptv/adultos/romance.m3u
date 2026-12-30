@@ -1,4 +1,6 @@
 #EXTM3U x-tvg-url="" playlist-name="ROMANCE"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//8QgqXnQqVTVS4vCI269a1QPHi3z.jpg" group-title="ROMANCE",Boot Camp (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433863.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4YtQP4w1PJ1vcCvod4M55obC7h0.jpg" group-title="ROMANCE",Camille: Um Amor de Outro Mundo (2008) (2008)
 http://zzzip.lat:80/movie/65689527/29278256/2386983.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//o3Tmio1YT4WAc0u2wo88K1KCjE4.jpg" group-title="ROMANCE",Todos os Caminhos Levam a Roma (2016)

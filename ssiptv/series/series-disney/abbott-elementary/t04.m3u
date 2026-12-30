@@ -1,4 +1,8 @@
 #EXTM3U x-tvg-url="" playlist-name="Abbott Elementary - T04"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/pfhb3qfYKjccrGYyyvy8mWgubJ5.jpg" group-title="SERIES | DISNEY+",Abbott Elementary
+http://zzzip.lat:80/series/65689527/29278256/2434327.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/dkakmOOfhqbdqyvc1RlBSQ9unQ7.jpg" group-title="SERIES | DISNEY+",Abbott Elementary
+http://zzzip.lat:80/series/65689527/29278256/2434328.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6rcfk1VfCX1twObYER5OlSVcZPs.jpg" group-title="SERIES | DISNEY+",Abbott Elementary
 http://zzzip.lat:80/series/65689527/29278256/2433817.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/aIErojk3J2b0X1R2NWoIOSbQOCb.jpg" group-title="SERIES | DISNEY+",Abbott Elementary

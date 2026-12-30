@@ -253,6 +253,8 @@ series/animacao-animacao/a-guarda-do-leao/t02.m3u
 series/animacao-animacao/a-guarda-do-leao/t03.m3u
 #EXTINF:-1 group-title="SERIES",A Ilha da Caveira T01
 series/animacao-animacao/a-ilha-da-caveira/t01.m3u
+#EXTINF:-1 group-title="SERIES",A Jornada Heroica do Príncipe Ivandoé T01
+series/animacao-animacao/a-jornada-heroica-do-principe-ivandoe/t01.m3u
 #EXTINF:-1 group-title="SERIES",A Jornada Heroica do Príncipe Ivandoé T04
 series/animacao-animacao/a-jornada-heroica-do-principe-ivandoe/t04.m3u
 #EXTINF:-1 group-title="SERIES",A Jornada Heroica do Príncipe Ivandoé T05
@@ -1879,6 +1881,8 @@ series/animacao-animacao/magos-contos-da-arcadia/t01.m3u
 series/animacao-animacao/manda-chuva/t01.m3u
 #EXTINF:-1 group-title="SERIES",Mao Mao: Heróis de Coração Puro T01
 series/animacao-animacao/mao-mao-herois-de-coracao-puro/t01.m3u
+#EXTINF:-1 group-title="SERIES",mar T01
+series/animacao-animacao/mar/t01.m3u
 #EXTINF:-1 group-title="SERIES",Marvel - Guardiões da Galáxia T01
 series/animacao-animacao/marvel---guardioes-da-galaxia/t01.m3u
 #EXTINF:-1 group-title="SERIES",Marvel - Guardiões da Galáxia T02
@@ -3201,6 +3205,8 @@ series/animacao-animacao/superbook/t01.m3u
 series/animacao-animacao/superbook/t02.m3u
 #EXTINF:-1 group-title="SERIES",Superbook T03
 series/animacao-animacao/superbook/t03.m3u
+#EXTINF:-1 group-title="SERIES",Supergatinhos T02
+series/animacao-animacao/supergatinhos/t02.m3u
 #EXTINF:-1 group-title="SERIES",Supergatinhos T03
 series/animacao-animacao/supergatinhos/t03.m3u
 #EXTINF:-1 group-title="SERIES",Superman: A Série Animada T01
@@ -3839,6 +3845,8 @@ series/animes-animes/beastars---o-lobo-bom/t02.m3u
 series/animes-animes/beastars---o-lobo-bom/t03.m3u
 #EXTINF:-1 group-title="SERIES",Berserk T01
 series/animes-animes/berserk/t01.m3u
+#EXTINF:-1 group-title="SERIES",Berserk: The Golden Age Arc - Memorial Edition T01
+series/animes-animes/berserk-the-golden-age-arc---memorial-edition/t01.m3u
 #EXTINF:-1 group-title="SERIES",Beyblade T01
 series/animes-animes/beyblade/t01.m3u
 #EXTINF:-1 group-title="SERIES",Beyblade Burst T01
@@ -4081,6 +4089,8 @@ series/animes-animes/clevatess/t01.m3u
 series/animes-animes/clevatess/t02.m3u
 #EXTINF:-1 group-title="SERIES",Code Geass: Akito the Exiled T01
 series/animes-animes/code-geass-akito-the-exiled/t01.m3u
+#EXTINF:-1 group-title="SERIES",CODE GEASS: Rozé da Reconquista T01
+series/animes-animes/code-geass-roze-da-reconquista/t01.m3u
 #EXTINF:-1 group-title="SERIES",Como Raeliana Foi Parar na Mansão do Duque T01
 series/animes-animes/como-raeliana-foi-parar-na-mansao-do-duque/t01.m3u
 #EXTINF:-1 group-title="SERIES",Como Você Se Atreve? T01
@@ -4593,6 +4603,10 @@ series/animes-animes/juuou-mujin-no-fafnir/t01.m3u
 series/animes-animes/juushinki-pandora/t01.m3u
 #EXTINF:-1 group-title="SERIES",Juushinki Pandora T02
 series/animes-animes/juushinki-pandora/t02.m3u
+#EXTINF:-1 group-title="SERIES",Kage no Jitsuryokusha ni Naritakute T01
+series/animes-animes/kage-no-jitsuryokusha-ni-naritakute/t01.m3u
+#EXTINF:-1 group-title="SERIES",Kage no Jitsuryokusha ni Naritakute T02
+series/animes-animes/kage-no-jitsuryokusha-ni-naritakute/t02.m3u
 #EXTINF:-1 group-title="SERIES",Kaguya-sama: Love Is War T01
 series/animes-animes/kaguya-sama-love-is-war/t01.m3u
 #EXTINF:-1 group-title="SERIES",Kaguya-sama: Love Is War T02
@@ -4951,6 +4965,8 @@ series/animes-animes/my-little-monster/t01.m3u
 series/animes-animes/my-melody-e-kuromi/t01.m3u
 #EXTINF:-1 group-title="SERIES",My Status as an Assassin Obviously Exceeds the Hero's T01
 series/animes-animes/my-status-as-an-assassin-obviously-exceed-e0ae99/t01.m3u
+#EXTINF:-1 group-title="SERIES",My Wife Has No Emotion T01
+series/animes-animes/my-wife-has-no-emotion/t01.m3u
 #EXTINF:-1 group-title="SERIES",Nagatoro-san T01
 series/animes-animes/nagatoro-san/t01.m3u
 #EXTINF:-1 group-title="SERIES",Nagatoro-san T02
@@ -5017,6 +5033,8 @@ series/animes-animes/naruto-shippuden/t20.m3u
 series/animes-animes/neon-genesis-evangelion/t01.m3u
 #EXTINF:-1 group-title="SERIES",New Saga T01
 series/animes-animes/new-saga/t01.m3u
+#EXTINF:-1 group-title="SERIES",NieR:Automata Ver1.1a T01
+series/animes-animes/nier-automata-ver1.1a/t01.m3u
 #EXTINF:-1 group-title="SERIES",Nina the Starry Bride T01
 series/animes-animes/nina-the-starry-bride/t01.m3u
 #EXTINF:-1 group-title="SERIES",Ningen Fushin: Adventurers Who Don't Believe in Humanity Will Save the World T01
@@ -5173,6 +5191,8 @@ series/animes-animes/overlord/t01.m3u
 series/animes-animes/overlord/t02.m3u
 #EXTINF:-1 group-title="SERIES",Overlord T03
 series/animes-animes/overlord/t03.m3u
+#EXTINF:-1 group-title="SERIES",Overlord T04
+series/animes-animes/overlord/t04.m3u
 #EXTINF:-1 group-title="SERIES",Pac Man e as Aventuras Fantasmagoricas T01
 series/animes-animes/pac-man-e-as-aventuras-fantasmagoricas/t01.m3u
 #EXTINF:-1 group-title="SERIES",Panty & Stocking With Garterbelt T01
@@ -5237,6 +5257,8 @@ series/animes-animes/pokemon-horizontes-a-serie/t02.m3u
 series/animes-animes/pokemon-horizontes-a-serie/t03.m3u
 #EXTINF:-1 group-title="SERIES",Pokémon: As Neves de Hisui T01
 series/animes-animes/pokemon-as-neves-de-hisui/t01.m3u
+#EXTINF:-1 group-title="SERIES",Poputepipikku T02
+series/animes-animes/poputepipikku/t02.m3u
 #EXTINF:-1 group-title="SERIES",Possibly the Greatest Alchemist of All Time T01
 series/animes-animes/possibly-the-greatest-alchemist-of-all-time/t01.m3u
 #EXTINF:-1 group-title="SERIES",Princess T01
@@ -5249,6 +5271,8 @@ series/animes-animes/princess-connect-re-dive/t01.m3u
 series/animes-animes/project-scard-praeter-no-kizu/t01.m3u
 #EXTINF:-1 group-title="SERIES",Puraore! Pride of Orange T01
 series/animes-animes/puraore-pride-of-orange/t01.m3u
+#EXTINF:-1 group-title="SERIES",Quality Assurance in Another World T01
+series/animes-animes/quality-assurance-in-another-world/t01.m3u
 #EXTINF:-1 group-title="SERIES",Rail Wars! T01
 series/animes-animes/rail-wars/t01.m3u
 #EXTINF:-1 group-title="SERIES",Ranma ½ T01
@@ -5431,6 +5455,8 @@ series/animes-animes/shiranai-uchi-ni-level-max-ni-nattemashita/t01.m3u
 series/animes-animes/shiranai-uchi-ni-level-max-ni-nattemashita/t02.m3u
 #EXTINF:-1 group-title="SERIES",Shironeko Project: Zero Chronicle T01
 series/animes-animes/shironeko-project-zero-chronicle/t01.m3u
+#EXTINF:-1 group-title="SERIES",Shoot! Goal to the Future T01
+series/animes-animes/shoot-goal-to-the-future/t01.m3u
 #EXTINF:-1 group-title="SERIES",Shurato T01
 series/animes-animes/shurato/t01.m3u
 #EXTINF:-1 group-title="SERIES",SHY T01
@@ -5457,6 +5483,8 @@ series/animes-animes/skip-and-loafer/t01.m3u
 series/animes-animes/skip-beat/t01.m3u
 #EXTINF:-1 group-title="SERIES",Slam Dunk T01
 series/animes-animes/slam-dunk/t01.m3u
+#EXTINF:-1 group-title="SERIES",Smile of the Arsnotoria the Animation T01
+series/animes-animes/smile-of-the-arsnotoria-the-animation/t01.m3u
 #EXTINF:-1 group-title="SERIES",So I Might as Well Try Mastering Magic T01
 series/animes-animes/so-i-might-as-well-try-mastering-magic/t01.m3u
 #EXTINF:-1 group-title="SERIES",So You're Raising a Warrior T01
@@ -5809,6 +5837,8 @@ series/animes-animes/vinland-saga/t02.m3u
 series/animes-animes/violet-evergarden/t01.m3u
 #EXTINF:-1 group-title="SERIES",Vivy: Fluorite Eye’s Song T01
 series/animes-animes/vivy-fluorite-eyes-song/t01.m3u
+#EXTINF:-1 group-title="SERIES",VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream T01
+series/animes-animes/vtuber-legend-how-i-went-viral-after-forg-8cc216/t01.m3u
 #EXTINF:-1 group-title="SERIES",Wagami wo Tasukeru T01
 series/animes-animes/wagami-wo-tasukeru/t01.m3u
 #EXTINF:-1 group-title="SERIES",Walkure Romanze T01
@@ -5843,6 +5873,8 @@ series/animes-animes/with-you-our-love-will-make-it-through/t01.m3u
 series/animes-animes/wolf-s-rain/t01.m3u
 #EXTINF:-1 group-title="SERIES",WONDER EGG PRIORITY T01
 series/animes-animes/wonder-egg-priority/t01.m3u
+#EXTINF:-1 group-title="SERIES",Wonderful Precure! T01
+series/animes-animes/wonderful-precure/t01.m3u
 #EXTINF:-1 group-title="SERIES",YAIBA Samurai Legend T01
 series/animes-animes/yaiba-samurai-legend/t01.m3u
 #EXTINF:-1 group-title="SERIES",Yakitori: Soldados do Desastre T01
@@ -5869,6 +5901,8 @@ series/animes-animes/yamishibai-japanese-ghost-stories/t07.m3u
 series/animes-animes/yamishibai-japanese-ghost-stories/t08.m3u
 #EXTINF:-1 group-title="SERIES",Yamishibai Japanese Ghost Stories T09
 series/animes-animes/yamishibai-japanese-ghost-stories/t09.m3u
+#EXTINF:-1 group-title="SERIES",Yamishibai Japanese Ghost Stories T13
+series/animes-animes/yamishibai-japanese-ghost-stories/t13.m3u
 #EXTINF:-1 group-title="SERIES",Yamishibai Japanese Ghost Stories T14
 series/animes-animes/yamishibai-japanese-ghost-stories/t14.m3u
 #EXTINF:-1 group-title="SERIES",Yamishibai Japanese Ghost Stories T15
@@ -7149,6 +7183,8 @@ series/novelas-indianas/breathe/t01.m3u
 series/novelas-indianas/breathe-pelas-sombras/t01.m3u
 #EXTINF:-1 group-title="SERIES",Breathe: Pelas Sombras T02
 series/novelas-indianas/breathe-pelas-sombras/t02.m3u
+#EXTINF:-1 group-title="SERIES",Chai Chai T01
+series/novelas-indianas/chai-chai/t01.m3u
 #EXTINF:-1 group-title="SERIES",Classes T01
 series/novelas-indianas/classes/t01.m3u
 #EXTINF:-1 group-title="SERIES",Despedida de Casado T01
@@ -7829,6 +7865,8 @@ series/novelas-turcas/asas-da-ambicao/t03.m3u
 series/novelas-turcas/asas-do-amor/t01.m3u
 #EXTINF:-1 group-title="SERIES",Asla Vazgecmem T01
 series/novelas-turcas/asla-vazgecmem/t01.m3u
+#EXTINF:-1 group-title="SERIES",Aşk ve Umut T01
+series/novelas-turcas/ask-ve-umut/t01.m3u
 #EXTINF:-1 group-title="SERIES",Bahar T01
 series/novelas-turcas/bahar/t01.m3u
 #EXTINF:-1 group-title="SERIES",Bahar T02
@@ -8977,8 +9015,6 @@ series/series/benidorm-is-murder/t01.m3u
 series/series/beplaying-a-voz-por-tras-do-som/t01.m3u
 #EXTINF:-1 group-title="SERIES",Bernie Madoff O Golpista de Wall Street T01
 series/series/bernie-madoff-o-golpista-de-wall-street/t01.m3u
-#EXTINF:-1 group-title="SERIES",Berserk: The Golden Age Arc - Memorial Edition T01
-series/series/berserk-the-golden-age-arc---memorial-edition/t01.m3u
 #EXTINF:-1 group-title="SERIES",Best Medicine T01
 series/series/best-medicine/t01.m3u
 #EXTINF:-1 group-title="SERIES",Best Medicine T02
@@ -11667,8 +11703,6 @@ series/series/next-gen-nyc/t02.m3u
 series/series/nian-wushuang/t01.m3u
 #EXTINF:-1 group-title="SERIES",Nick e Aaron Carter A Queda dos Idolos T01
 series/series/nick-e-aaron-carter-a-queda-dos-idolos/t01.m3u
-#EXTINF:-1 group-title="SERIES",NieR:Automata Ver1.1a T01
-series/series/nier-automata-ver1.1a/t01.m3u
 #EXTINF:-1 group-title="SERIES",Nijiyon Animation T01
 series/series/nijiyon-animation/t01.m3u
 #EXTINF:-1 group-title="SERIES",Nijiyon Animation T02
@@ -13249,8 +13283,6 @@ series/series/shirohiyo-reincarnated-as-a-neglected-nob-87e2ae/t01.m3u
 series/series/shiyan-pin-jiating/t01.m3u
 #EXTINF:-1 group-title="SERIES",Shogun T01
 series/series/shogun/t01.m3u
-#EXTINF:-1 group-title="SERIES",Shoot Goal to the Future T01
-series/series/shoot-goal-to-the-future/t01.m3u
 #EXTINF:-1 group-title="SERIES",Shortland Street T35
 series/series/shortland-street/t35.m3u
 #EXTINF:-1 group-title="SERIES",Shoujo Kakumei Utena T01
@@ -13321,8 +13353,6 @@ series/series/smallville-as-aventuras-do-superboy/t10.m3u
 series/series/smartypants/t03.m3u
 #EXTINF:-1 group-title="SERIES",Smile After Tears T01
 series/series/smile-after-tears/t01.m3u
-#EXTINF:-1 group-title="SERIES",Smile of the Arsnotoria the Animation T01
-series/series/smile-of-the-arsnotoria-the-animation/t01.m3u
 #EXTINF:-1 group-title="SERIES",Smile Precure T01
 series/series/smile-precure/t01.m3u
 #EXTINF:-1 group-title="SERIES",Snack Basue T01
@@ -13797,10 +13827,6 @@ series/series/the-duke-of-death-and-his-maid/t03.m3u
 series/series/the-edge-of-horizon/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Elusive Samurai T02
 series/series/the-elusive-samurai/t02.m3u
-#EXTINF:-1 group-title="SERIES",The Eminence in Shadow T01
-series/series/the-eminence-in-shadow/t01.m3u
-#EXTINF:-1 group-title="SERIES",The Eminence in Shadow T02
-series/series/the-eminence-in-shadow/t02.m3u
 #EXTINF:-1 group-title="SERIES",The Equalizer A Protetora T01
 series/series/the-equalizer-a-protetora/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Equalizer A Protetora T02
@@ -14631,8 +14657,6 @@ series/series/voltando-por-voce/t01.m3u
 series/series/volume/t01.m3u
 #EXTINF:-1 group-title="SERIES",Vortex T01
 series/series/vortex/t01.m3u
-#EXTINF:-1 group-title="SERIES",VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream T01
-series/series/vtuber-legend-how-i-went-viral-after-forg-1bf174/t01.m3u
 #EXTINF:-1 group-title="SERIES",Vídeos Paranormais T12
 series/series/videos-paranormais/t12.m3u
 #EXTINF:-1 group-title="SERIES",Waiting for the Out T01
@@ -14749,8 +14773,6 @@ series/series/woke/t01.m3u
 series/series/wolf/t01.m3u
 #EXTINF:-1 group-title="SERIES",Woman of 9 9 Billion T01
 series/series/woman-of-9-9-billion/t01.m3u
-#EXTINF:-1 group-title="SERIES",Wonderful Precure T01
-series/series/wonderful-precure/t01.m3u
 #EXTINF:-1 group-title="SERIES",Work Later Drink Now T01
 series/series/work-later-drink-now/t01.m3u
 #EXTINF:-1 group-title="SERIES",World Dice Tour T01
@@ -15913,6 +15935,8 @@ series/series-disney/atlanta/t03.m3u
 series/series-disney/atlanta/t04.m3u
 #EXTINF:-1 group-title="SERIES",Até que se Prove o Contrário T01
 series/series-disney/ate-que-se-prove-o-contrario/t01.m3u
+#EXTINF:-1 group-title="SERIES",Até que se Prove o Contrário T02
+series/series-disney/ate-que-se-prove-o-contrario/t02.m3u
 #EXTINF:-1 group-title="SERIES",Até que se Prove o Contrário T03
 series/series-disney/ate-que-se-prove-o-contrario/t03.m3u
 #EXTINF:-1 group-title="SERIES",Austin & Ally T01
@@ -23683,6 +23707,8 @@ series/series-netflix/brincando-com-fogo/t03.m3u
 series/series-netflix/brincando-com-fogo/t04.m3u
 #EXTINF:-1 group-title="SERIES",Brincando Com Fogo T05
 series/series-netflix/brincando-com-fogo/t05.m3u
+#EXTINF:-1 group-title="SERIES",Brincando Com Fogo T06
+series/series-netflix/brincando-com-fogo/t06.m3u
 #EXTINF:-1 group-title="SERIES",Brincando com Fogo Espanha T01
 series/series-netflix/brincando-com-fogo-espanha/t01.m3u
 #EXTINF:-1 group-title="SERIES",Brincando Com Fogo Italia T01
@@ -23833,6 +23859,8 @@ series/series-netflix/casamento-as-cegas-brasil/t03.m3u
 series/series-netflix/casamento-as-cegas-brasil/t04.m3u
 #EXTINF:-1 group-title="SERIES",Casamento às Cegas: Brasil T05
 series/series-netflix/casamento-as-cegas-brasil/t05.m3u
+#EXTINF:-1 group-title="SERIES",Casamento às Cegas: México T01
+series/series-netflix/casamento-as-cegas-mexico/t01.m3u
 #EXTINF:-1 group-title="SERIES",Caso Arquivado Os Assassinatos do Tylenol T01
 series/series-netflix/caso-arquivado-os-assassinatos-do-tylenol/t01.m3u
 #EXTINF:-1 group-title="SERIES",Caso Arquivado Quem Matou JonBenet Ramsey T01
@@ -24309,6 +24337,8 @@ series/series-netflix/disjointed/t01.m3u
 series/series-netflix/disque-amiga-para-matar/t01.m3u
 #EXTINF:-1 group-title="SERIES",Disque Amiga para Matar T02
 series/series-netflix/disque-amiga-para-matar/t02.m3u
+#EXTINF:-1 group-title="SERIES",Disque Amiga para Matar T03
+series/series-netflix/disque-amiga-para-matar/t03.m3u
 #EXTINF:-1 group-title="SERIES",Disque Prazer T01
 series/series-netflix/disque-prazer/t01.m3u
 #EXTINF:-1 group-title="SERIES",Dissociacao T01
@@ -25387,6 +25417,8 @@ series/series-netflix/midas-do-ferro-velho/t01.m3u
 series/series-netflix/midas-do-ferro-velho/t02.m3u
 #EXTINF:-1 group-title="SERIES",Midas do Ferro-Velho T03
 series/series-netflix/midas-do-ferro-velho/t03.m3u
+#EXTINF:-1 group-title="SERIES",Midas do Ferro-Velho T04
+series/series-netflix/midas-do-ferro-velho/t04.m3u
 #EXTINF:-1 group-title="SERIES",Midas do Ferro-Velho T06
 series/series-netflix/midas-do-ferro-velho/t06.m3u
 #EXTINF:-1 group-title="SERIES",Mindhunter T01
@@ -29561,6 +29593,8 @@ series/series-prime-video/good-trouble/t01.m3u
 series/series-prime-video/good-trouble/t02.m3u
 #EXTINF:-1 group-title="SERIES",Good Trouble T03
 series/series-prime-video/good-trouble/t03.m3u
+#EXTINF:-1 group-title="SERIES",Good Trouble T04
+series/series-prime-video/good-trouble/t04.m3u
 #EXTINF:-1 group-title="SERIES",Grand Hotel T01
 series/series-prime-video/grand-hotel/t01.m3u
 #EXTINF:-1 group-title="SERIES",Grandes Fugas com Morgan Freeman T01
@@ -31487,6 +31521,10 @@ series/series-prime-video/the-grand-tour/t02.m3u
 series/series-prime-video/the-grand-tour/t03.m3u
 #EXTINF:-1 group-title="SERIES",The Grand Tour T04
 series/series-prime-video/the-grand-tour/t04.m3u
+#EXTINF:-1 group-title="SERIES",The Grand Tour T05
+series/series-prime-video/the-grand-tour/t05.m3u
+#EXTINF:-1 group-title="SERIES",The Grand Tour T06
+series/series-prime-video/the-grand-tour/t06.m3u
 #EXTINF:-1 group-title="SERIES",The Hot Zone T01
 series/series-prime-video/the-hot-zone/t01.m3u
 #EXTINF:-1 group-title="SERIES",The Hot Zone T02
@@ -32367,6 +32405,10 @@ series/series-variados/bad-blood/t01.m3u
 series/series-variados/bad-blood/t02.m3u
 #EXTINF:-1 group-title="SERIES",Bad Genius: The Series T01
 series/series-variados/bad-genius-the-series/t01.m3u
+#EXTINF:-1 group-title="SERIES",Badzaat T01
+series/series-variados/badzaat/t01.m3u
+#EXTINF:-1 group-title="SERIES",Baixo Custo T01
+series/series-variados/baixo-custo/t01.m3u
 #EXTINF:-1 group-title="SERIES",Bake Off Brasil - Cereja do Bolo T03
 series/series-variados/bake-off-brasil---cereja-do-bolo/t03.m3u
 #EXTINF:-1 group-title="SERIES",Bake Off Brasil - Cereja do Bolo T04
@@ -32397,6 +32439,8 @@ series/series-variados/barrados-no-baile-nova-geracao/t03.m3u
 series/series-variados/barrados-no-baile-nova-geracao/t04.m3u
 #EXTINF:-1 group-title="SERIES",Barrados no Baile Nova Geracao T05
 series/series-variados/barrados-no-baile-nova-geracao/t05.m3u
+#EXTINF:-1 group-title="SERIES",Barras Invisíveis T01
+series/series-variados/barras-invisiveis/t01.m3u
 #EXTINF:-1 group-title="SERIES",Barras Invisíveis T02
 series/series-variados/barras-invisiveis/t02.m3u
 #EXTINF:-1 group-title="SERIES",Barão 40 T01
@@ -32717,6 +32761,8 @@ series/series-variados/colony/t01.m3u
 series/series-variados/colony/t02.m3u
 #EXTINF:-1 group-title="SERIES",Colony T03
 series/series-variados/colony/t03.m3u
+#EXTINF:-1 group-title="SERIES",Colosseum T01
+series/series-variados/colosseum/t01.m3u
 #EXTINF:-1 group-title="SERIES",Columbo T01
 series/series-variados/columbo/t01.m3u
 #EXTINF:-1 group-title="SERIES",Columbo T02
@@ -33463,6 +33509,8 @@ series/series-variados/hudson-rex/t02.m3u
 series/series-variados/hudson-rex/t03.m3u
 #EXTINF:-1 group-title="SERIES",Hudson & Rex T04
 series/series-variados/hudson-rex/t04.m3u
+#EXTINF:-1 group-title="SERIES",Hudson & Rex T05
+series/series-variados/hudson-rex/t05.m3u
 #EXTINF:-1 group-title="SERIES",Hudson & Rex T07
 series/series-variados/hudson-rex/t07.m3u
 #EXTINF:-1 group-title="SERIES",Hudson & Rex T08
@@ -34173,6 +34221,8 @@ series/series-variados/o-residente/t03.m3u
 series/series-variados/o-residente/t04.m3u
 #EXTINF:-1 group-title="SERIES",O Residente T05
 series/series-variados/o-residente/t05.m3u
+#EXTINF:-1 group-title="SERIES",O Residente T06
+series/series-variados/o-residente/t06.m3u
 #EXTINF:-1 group-title="SERIES",O Retorno T01
 series/series-variados/o-retorno/t01.m3u
 #EXTINF:-1 group-title="SERIES",O Retorno T02
@@ -34209,6 +34259,8 @@ series/series-variados/oktoberfest-sangue-e-cerveja/t01.m3u
 series/series-variados/olive-kitteridge/t01.m3u
 #EXTINF:-1 group-title="SERIES",Onda Boa com Ivete T01
 series/series-variados/onda-boa-com-ivete/t01.m3u
+#EXTINF:-1 group-title="SERIES",Operação Fronteira: Itália T01
+series/series-variados/operacao-fronteira-italia/t01.m3u
 #EXTINF:-1 group-title="SERIES",Orgulho e Familia T01
 series/series-variados/orgulho-e-familia/t01.m3u
 #EXTINF:-1 group-title="SERIES",Orgulho e Preconceito T01
@@ -34361,6 +34413,8 @@ series/series-variados/pelados-e-solitarios/t01.m3u
 series/series-variados/pennyworth-a-origem-de-alfred/t01.m3u
 #EXTINF:-1 group-title="SERIES",Pennyworth: A Origem de Alfred T02
 series/series-variados/pennyworth-a-origem-de-alfred/t02.m3u
+#EXTINF:-1 group-title="SERIES",Pennyworth: A Origem de Alfred T03
+series/series-variados/pennyworth-a-origem-de-alfred/t03.m3u
 #EXTINF:-1 group-title="SERIES",Pequenos Grandes Lutadores T01
 series/series-variados/pequenos-grandes-lutadores/t01.m3u
 #EXTINF:-1 group-title="SERIES",Perdendo o Juizo T01
