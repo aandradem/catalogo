@@ -1,4 +1,10 @@
 #EXTM3U x-tvg-url="" playlist-name="Overlord - T04"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/iwkVCzzY3Z9utQKDIJbbRKR8QsJ.jpg" group-title="ANIMES | ANIMES",Overlord
+http://zzzip.lat:80/series/65689527/29278256/2434431.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/D2C1STGhW0v4fQLEpVFTXexb96.jpg" group-title="ANIMES | ANIMES",Overlord
+http://zzzip.lat:80/series/65689527/29278256/2434432.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/nihWW8H0xwqMIRhVzghWZHVJN3J.jpg" group-title="ANIMES | ANIMES",Overlord
+http://zzzip.lat:80/series/65689527/29278256/2434433.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/6JziYMFI5FA2Wi9Mzf1nrlt4QQ5.jpg" group-title="ANIMES | ANIMES",Overlord
 http://zzzip.lat:80/series/65689527/29278256/2433937.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8EODEwH5P98cBhASmtEgrjydDEI.jpg" group-title="ANIMES | ANIMES",Overlord

@@ -1,21 +1,37 @@
 #EXTM3U x-tvg-url="" playlist-name="iCarly - T03"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/wkYrzrYasAOIdmeHD197PxgzCHa.jpg" group-title="SERIES | PARAMOUNT+",iCarly
-http://zzzip.lat:80/series/65689527/29278256/1860895.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/p0u2XKuMvkNjjWOlpxSSaTxnax9.jpg" group-title="SERIES | PARAMOUNT+",iCarly
-http://zzzip.lat:80/series/65689527/29278256/1860896.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/lD9cuH8Nmy9cLiQko8KWjcGsKhe.jpg" group-title="SERIES | PARAMOUNT+",iCarly
-http://zzzip.lat:80/series/65689527/29278256/1860898.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/atn5QrOfg5l1Xy8EdiQEseySZn0.jpg" group-title="SERIES | PARAMOUNT+",iCarly
-http://zzzip.lat:80/series/65689527/29278256/1860899.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/49bafqBElwDEZSJtHdzFDGHOoRO.jpg" group-title="SERIES | PARAMOUNT+",iCarly
-http://zzzip.lat:80/series/65689527/29278256/1860901.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/vDqTABkcQMZNz8QqsMXuE3tgJ6E.jpg" group-title="SERIES | PARAMOUNT+",iCarly
-http://zzzip.lat:80/series/65689527/29278256/1860902.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/5lj18VmvfEU8BdDSrUBqbiaK5Hv.jpg" group-title="SERIES | PARAMOUNT+",iCarly
-http://zzzip.lat:80/series/65689527/29278256/1860903.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/m6h0WMYzUOia3XXCmZvYxuo1Qur.jpg" group-title="SERIES | PARAMOUNT+",iCarly
-http://zzzip.lat:80/series/65689527/29278256/1860905.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/bW6p61aYaVxg2kyUDbCA3uW0SfG.jpg" group-title="SERIES | PARAMOUNT+",iCarly
-http://zzzip.lat:80/series/65689527/29278256/1860906.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/tEo0f94inliUM3TSav6yjwzWdwR.jpg" group-title="SERIES | PARAMOUNT+",iCarly
-http://zzzip.lat:80/series/65689527/29278256/1860908.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229045.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229046.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229047.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229048.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229049.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229050.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229051.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229052.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229053.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229054.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229055.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229056.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229057.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229058.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229059.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229060.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229061.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vX5q7GqGWJOgR2r0kAyWAtGWfD0.jpg" group-title="SÉRIES | PARAMOUNT",iCarly
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/229062.mp4

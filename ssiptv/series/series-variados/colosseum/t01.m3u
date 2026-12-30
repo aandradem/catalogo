@@ -1,4 +1,8 @@
 #EXTM3U x-tvg-url="" playlist-name="Colosseum - T01"
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/3LKKAAIfMSyrIGkhAQkTgKV05ip.jpg" group-title="SERIES | VARIADOS",Colosseum
+http://zzzip.lat:80/series/65689527/29278256/2434444.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/fZtc5BGx4kQoOhLfHVzbISO6cIF.jpg" group-title="SERIES | VARIADOS",Colosseum
+http://zzzip.lat:80/series/65689527/29278256/2434445.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/oHEODvHCsldKFT1a3toyJ1ScdYg.jpg" group-title="SERIES | VARIADOS",Colosseum
 http://zzzip.lat:80/series/65689527/29278256/2433973.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hA2poo2g3WEYVlGfdtLiKKWHnfy.jpg" group-title="SERIES | VARIADOS",Colosseum
