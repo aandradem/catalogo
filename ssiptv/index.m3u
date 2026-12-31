@@ -1,24 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="STREAMS",24H | ANIMES
-streams/24h-animes.m3u
-#EXTINF:-1 group-title="STREAMS",24H | CINEMA
-streams/24h-cinema.m3u
-#EXTINF:-1 group-title="STREAMS",24H | COMÉDIA
-streams/24h-comedia.m3u
-#EXTINF:-1 group-title="STREAMS",24H | DC COMICS
-streams/24h-dc-comics.m3u
-#EXTINF:-1 group-title="STREAMS",24H | DESENHOS
-streams/24h-desenhos.m3u
-#EXTINF:-1 group-title="STREAMS",24H | DISCOVERY
-streams/24h-discovery.m3u
-#EXTINF:-1 group-title="STREAMS",24H | MARVEL
-streams/24h-marvel.m3u
-#EXTINF:-1 group-title="STREAMS",24H | PROGRAMAS DE TV
-streams/24h-programas-de-tv.m3u
-#EXTINF:-1 group-title="STREAMS",24H | SHOWS
-streams/24h-shows.m3u
-#EXTINF:-1 group-title="STREAMS",24H | SÉRIES
-streams/24h-series.m3u
 #EXTINF:-1 group-title="STREAMS",BAND
 streams/band.m3u
 #EXTINF:-1 group-title="STREAMS",CANAIS
@@ -35671,18 +35651,10 @@ series/series-variados/icone-fashion-a-queda-da-von-dutch/t01.m3u
 series/series-variados/ovnis-investigacao-secreta/t01.m3u
 #EXTINF:-1 group-title="SERIES",Óvnis: Investigação Secreta T02
 series/series-variados/ovnis-investigacao-secreta/t02.m3u
-#EXTINF:-1 group-title="ADULTOS",24H | CINEMA
-adultos/24h-cinema.m3u
-#EXTINF:-1 group-title="ADULTOS",24H | DESENHOS
-adultos/24h-desenhos.m3u
-#EXTINF:-1 group-title="ADULTOS",ADULTOS | 24H
-adultos/adultos-24h.m3u
 #EXTINF:-1 group-title="ADULTOS",ADULTOS | AO VIVO
 adultos/adultos-ao-vivo.m3u
 #EXTINF:-1 group-title="ADULTOS",ADULTOS | EM ALTA
 adultos/adultos-em-alta.m3u
-#EXTINF:-1 group-title="ADULTOS",ADULTOS | ONLYFANS E PRIVACY 24H
-adultos/adultos-onlyfans-e-privacy-24h.m3u
 #EXTINF:-1 group-title="ADULTOS",ANIMAÇÃO
 adultos/animacao.m3u
 #EXTINF:-1 group-title="ADULTOS",ANIMAÇÃO | ANIMAÇÃO

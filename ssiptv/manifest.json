@@ -1,62 +1,12 @@
 {
   "totais": {
-    "streams": 1739,
+    "streams": 1382,
     "filmes": 32791,
     "series": 300185,
-    "adultos": 14319
+    "adultos": 14246
   },
   "secoes": {
     "streams": [
-      {
-        "categoria": "24H | ANIMES",
-        "arquivo": "streams/24h-animes.m3u",
-        "quantidade": 79
-      },
-      {
-        "categoria": "24H | CINEMA",
-        "arquivo": "streams/24h-cinema.m3u",
-        "quantidade": 6
-      },
-      {
-        "categoria": "24H | COMÉDIA",
-        "arquivo": "streams/24h-comedia.m3u",
-        "quantidade": 18
-      },
-      {
-        "categoria": "24H | DC COMICS",
-        "arquivo": "streams/24h-dc-comics.m3u",
-        "quantidade": 6
-      },
-      {
-        "categoria": "24H | DESENHOS",
-        "arquivo": "streams/24h-desenhos.m3u",
-        "quantidade": 99
-      },
-      {
-        "categoria": "24H | DISCOVERY",
-        "arquivo": "streams/24h-discovery.m3u",
-        "quantidade": 24
-      },
-      {
-        "categoria": "24H | MARVEL",
-        "arquivo": "streams/24h-marvel.m3u",
-        "quantidade": 7
-      },
-      {
-        "categoria": "24H | PROGRAMAS DE TV",
-        "arquivo": "streams/24h-programas-de-tv.m3u",
-        "quantidade": 16
-      },
-      {
-        "categoria": "24H | SHOWS",
-        "arquivo": "streams/24h-shows.m3u",
-        "quantidade": 45
-      },
-      {
-        "categoria": "24H | SÉRIES",
-        "arquivo": "streams/24h-series.m3u",
-        "quantidade": 57
-      },
       {
         "categoria": "BAND",
         "arquivo": "streams/band.m3u",
@@ -272,7 +222,7 @@
       {
         "categoria": "ANIMAÇÃO",
         "arquivo": "filmes/animacao.m3u",
-        "quantidade": 1033
+        "quantidade": 1028
       },
       {
         "categoria": "AVENTURA",
@@ -282,52 +232,52 @@
       {
         "categoria": "AÇÃO",
         "arquivo": "filmes/acao.m3u",
-        "quantidade": 1277
+        "quantidade": 1282
       },
       {
         "categoria": "CINEMA TV",
         "arquivo": "filmes/cinema-tv.m3u",
-        "quantidade": 992
+        "quantidade": 986
       },
       {
         "categoria": "COMÉDIA",
         "arquivo": "filmes/comedia.m3u",
-        "quantidade": 1661
+        "quantidade": 1664
       },
       {
         "categoria": "CRIME",
         "arquivo": "filmes/crime.m3u",
-        "quantidade": 1281
+        "quantidade": 1283
       },
       {
         "categoria": "DOCUMENTÁRIO",
         "arquivo": "filmes/documentario.m3u",
-        "quantidade": 1312
+        "quantidade": 1306
       },
       {
         "categoria": "DRAMA",
         "arquivo": "filmes/drama.m3u",
-        "quantidade": 1800
+        "quantidade": 1798
       },
       {
         "categoria": "FAMÍLIA",
         "arquivo": "filmes/familia.m3u",
-        "quantidade": 1019
+        "quantidade": 1029
       },
       {
         "categoria": "FANTASIA",
         "arquivo": "filmes/fantasia.m3u",
-        "quantidade": 1049
+        "quantidade": 1047
       },
       {
         "categoria": "FAROESTE",
         "arquivo": "filmes/faroeste.m3u",
-        "quantidade": 386
+        "quantidade": 389
       },
       {
         "categoria": "FICÇÃO CIENTÍFICA",
         "arquivo": "filmes/ficcao-cientifica.m3u",
-        "quantidade": 1066
+        "quantidade": 1068
       },
       {
         "categoria": "FILMES",
@@ -347,7 +297,7 @@
       {
         "categoria": "HISTÓRIA",
         "arquivo": "filmes/historia.m3u",
-        "quantidade": 700
+        "quantidade": 702
       },
       {
         "categoria": "LANÇAMENTO",
@@ -367,22 +317,22 @@
       {
         "categoria": "MÚSICA",
         "arquivo": "filmes/musica.m3u",
-        "quantidade": 701
+        "quantidade": 699
       },
       {
         "categoria": "ROMANCE",
         "arquivo": "filmes/romance.m3u",
-        "quantidade": 1607
+        "quantidade": 1610
       },
       {
         "categoria": "TERROR",
         "arquivo": "filmes/terror.m3u",
-        "quantidade": 1277
+        "quantidade": 1275
       },
       {
         "categoria": "THRILLER",
         "arquivo": "filmes/thriller.m3u",
-        "quantidade": 1288
+        "quantidade": 1283
       },
       {
         "categoria": "VARIADOS",
@@ -124714,21 +124664,6 @@
     ],
     "adultos": [
       {
-        "categoria": "24H | CINEMA",
-        "arquivo": "adultos/24h-cinema.m3u",
-        "quantidade": 1
-      },
-      {
-        "categoria": "24H | DESENHOS",
-        "arquivo": "adultos/24h-desenhos.m3u",
-        "quantidade": 1
-      },
-      {
-        "categoria": "ADULTOS | 24H",
-        "arquivo": "adultos/adultos-24h.m3u",
-        "quantidade": 25
-      },
-      {
         "categoria": "ADULTOS | AO VIVO",
         "arquivo": "adultos/adultos-ao-vivo.m3u",
         "quantidade": 199
@@ -124737,11 +124672,6 @@
         "categoria": "ADULTOS | EM ALTA",
         "arquivo": "adultos/adultos-em-alta.m3u",
         "quantidade": 11208
-      },
-      {
-        "categoria": "ADULTOS | ONLYFANS E PRIVACY 24H",
-        "arquivo": "adultos/adultos-onlyfans-e-privacy-24h.m3u",
-        "quantidade": 46
       },
       {
         "categoria": "ANIMAÇÃO",
@@ -124761,7 +124691,7 @@
       {
         "categoria": "AVENTURA",
         "arquivo": "adultos/aventura.m3u",
-        "quantidade": 5
+        "quantidade": 4
       },
       {
         "categoria": "AÇÃO",
@@ -124791,7 +124721,7 @@
       {
         "categoria": "CRIME",
         "arquivo": "adultos/crime.m3u",
-        "quantidade": 9
+        "quantidade": 10
       },
       {
         "categoria": "DOCUMENTÁRIO",
@@ -124811,7 +124741,7 @@
       {
         "categoria": "FAMÍLIA",
         "arquivo": "adultos/familia.m3u",
-        "quantidade": 22
+        "quantidade": 23
       },
       {
         "categoria": "FANTASIA",
@@ -124956,7 +124886,7 @@
       {
         "categoria": "THRILLER",
         "arquivo": "adultos/thriller.m3u",
-        "quantidade": 6
+        "quantidade": 5
       },
       {
         "categoria": "VARIADOS",

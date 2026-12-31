@@ -1,12 +1,8 @@
 #EXTM3U x-tvg-url="" playlist-name="Filmes - MISTÉRIO"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//xIWq2DZedeY4I9lNpeEQ66qInIP.jpg" group-title="MISTÉRIO",12
-http://zzzip.lat:80/movie/65689527/29278256/2414424.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//fgE599tMFzidu8x1IgtSQDRi06j.jpg" group-title="MISTÉRIO" tvg-description="O veterano do exército chinês Lei Jun se vê em uma verdadeira corrida contra o tempo após uma comunidade de compatriotas no exterior se tornar alvo de um ataque terrorista. Com o relógio correndo e apenas 12 horas para agir, ele precisará usar todo o seu treinamento militar e bravura para proteger seu povo e escapar com vida do caos iminente.",12 Horas de Fúria Infinda
 http://zzzip.lat:80/movie/65689527/29278256/2383767.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//nBwGQFymu3EhnBnhNSN1GX7zsZL.jpg" group-title="MISTÉRIO",1408
 http://zzzip.lat:80/movie/65689527/29278256/1886348.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//aCRp0XB7EG0wX6SEPnIWdYrkpAX.jpg" group-title="MISTÉRIO" tvg-description="O policial aéreo Gu Chaoyang enfrenta um sequestro durante seu voo para a China. Guiado pelas suas habilidades de elite em artes marciais, ele confronta os sequestradores em um combate mortal a trinta e dois mil pés de altitude.",32
-http://zzzip.lat:80/movie/65689527/29278256/2403265.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//1FHo1tTKMWGwv9gxXASWhkctuC3.jpg" group-title="MISTÉRIO" tvg-description="O patriarca da família foi esfaqueado. Sete mulheres, todas com motivos para cometer o crime, ficam presas em uma mansão para tentar desvendar o assassinato.",7 Mulheres e Um Mistério
 http://zzzip.lat:80/movie/65689527/29278256/1884193.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//lRdItHjAj2kUP50VN6aKybHpVJw.jpg" group-title="MISTÉRIO",7:07
@@ -1453,6 +1449,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1883617.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883770.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4453GL9YGkqzbIQHvoyLm3u4J9Q.jpg" group-title="MISTÉRIO",O Reencontro da Turma
 http://zzzip.lat:80/movie/65689527/29278256/1884445.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//jJatuRAVIsxAIszL3QTxrbIzxzc.jpg" group-title="MISTÉRIO",O Rei Piu-Piu
+http://zzzip.lat:80/movie/65689527/29278256/1823812.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//3yd6tCEOa7KYlIVTPhGybrbK0uU.jpg" group-title="MISTÉRIO",O Retrato
 http://zzzip.lat:80/movie/65689527/29278256/1884368.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//AaXAYapF1bmSMekElaCuj1P1Xon.jpg" group-title="MISTÉRIO",O Rio do Terror
@@ -1743,6 +1741,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2387652.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883732.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//WCfKI0rZc3ujUOcEkUBsOHMNvh.jpg" group-title="MISTÉRIO",Rebento
 http://zzzip.lat:80/movie/65689527/29278256/1883777.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//4SWxSm9jW14J4GMdOOsuEj617P.jpg" group-title="MISTÉRIO" tvg-description="Dr. Peter Carey é patologista em um hospital de Boston. A filha do chefe da equipe do hospital morre após um aborto ilegal dar errado, e o amigo e colega de Carey, Dr. David Tao, é acusado de praticar o aborto. Carey não acredita nisso, então vai mais fundo, irritando o pai da garota no processo. Abundam as perguntas: Quem fez o aborto? A garota estava realmente grávida? E o que isso tem a ver com morfina roubada, tentativas de chantagem e um massagista misterioso e perigoso.",Receita: Violência
+http://zzzip.lat:80/movie/65689527/29278256/2424820.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//u871EfhtB6oJn9dJeSSiHlb8raX.jpg" group-title="MISTÉRIO",Red Stone - Caçada Mortal
 http://zzzip.lat:80/movie/65689527/29278256/1884233.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500//5MkaYWKrR3JBP1XmUM07Sq4Agk8.jpg" group-title="MISTÉRIO",Reencarnacao
