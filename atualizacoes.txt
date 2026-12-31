@@ -69915,3 +69915,24 @@ series/series/series-paramount/star-trek-strange-new-worlds/t04.m3u: 8 -> 10
 adultos/adultos/series-globoplay.m3u: 110 -> 16
 adultos/adultos/series-netflix.m3u: 175 -> 156
 adultos/adultos/series-paramount.m3u: 12 -> 21
+
+filmes/filmes/animacao.m3u: 1033 -> 1028
+filmes/filmes/acao.m3u: 1277 -> 1282
+filmes/filmes/cinema-tv.m3u: 992 -> 986
+filmes/filmes/comedia.m3u: 1661 -> 1664
+filmes/filmes/crime.m3u: 1281 -> 1283
+filmes/filmes/documentario.m3u: 1312 -> 1306
+filmes/filmes/drama.m3u: 1800 -> 1798
+filmes/filmes/familia.m3u: 1019 -> 1029
+filmes/filmes/fantasia.m3u: 1049 -> 1047
+filmes/filmes/faroeste.m3u: 386 -> 389
+filmes/filmes/ficcao-cientifica.m3u: 1066 -> 1068
+filmes/filmes/historia.m3u: 700 -> 702
+filmes/filmes/musica.m3u: 701 -> 699
+filmes/filmes/romance.m3u: 1607 -> 1610
+filmes/filmes/terror.m3u: 1277 -> 1275
+filmes/filmes/thriller.m3u: 1288 -> 1283
+adultos/adultos/aventura.m3u: 5 -> 4
+adultos/adultos/crime.m3u: 9 -> 10
+adultos/adultos/familia.m3u: 22 -> 23
+adultos/adultos/thriller.m3u: 6 -> 5
