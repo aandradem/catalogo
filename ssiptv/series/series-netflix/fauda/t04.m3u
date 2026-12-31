@@ -1,25 +1,49 @@
 #EXTM3U x-tvg-url="" playlist-name="Fauda - T04"
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250604.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250605.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250606.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250607.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250608.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250609.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250610.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250611.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250612.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250613.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250614.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awgmWk2TrCLrwynSjeK4zmI6iXR.jpg" group-title="SÉRIES | NETFLIX",Fauda
-http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250615.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/z97TOBMaAVIYwhqcqKdP7yfKRHb.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392548.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/z97TOBMaAVIYwhqcqKdP7yfKRHb.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053402.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/bh5J9Tsvc15oZfcUDzFESKqVbqX.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392553.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/bh5J9Tsvc15oZfcUDzFESKqVbqX.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053403.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qWF7QeWHq2CvAXtYseB6CUCxxfC.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392558.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qWF7QeWHq2CvAXtYseB6CUCxxfC.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053404.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/sENlBsurrN21gLLNdmtBbFaqTGY.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392563.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/sENlBsurrN21gLLNdmtBbFaqTGY.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053405.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hYHOaAoaGg5cEUnwZYZl67g1vMG.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392568.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/hYHOaAoaGg5cEUnwZYZl67g1vMG.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053406.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/o9rlNdzCy5fAolRYgrvv6BoxGBy.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392573.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/o9rlNdzCy5fAolRYgrvv6BoxGBy.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053407.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/lpQKNvlw3dJCVNcrDbPXsjGYsWr.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392578.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/lpQKNvlw3dJCVNcrDbPXsjGYsWr.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053408.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8mlNAiDL8nlDvUnd4OaqsCp83em.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392583.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/8mlNAiDL8nlDvUnd4OaqsCp83em.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053409.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/z3guEyzD77cjqVZ9S8GuLp1ugkq.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392588.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/z3guEyzD77cjqVZ9S8GuLp1ugkq.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053410.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/9edkGUbsJKEsS0VMej0oMFeB0Gv.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392593.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/9edkGUbsJKEsS0VMej0oMFeB0Gv.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053411.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7jtR8QixP07lPLqNuHSUihFjJ6o.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392598.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/7jtR8QixP07lPLqNuHSUihFjJ6o.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053412.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/z9LvuWwbq2og6a6PmdgUzH6ZN8w.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2392603.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/z9LvuWwbq2og6a6PmdgUzH6ZN8w.jpg" group-title="SERIES | NETFLIX",Fauda
+http://zzzip.lat:80/series/65689527/29278256/2053413.mp4
