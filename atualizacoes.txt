@@ -69936,3 +69936,5 @@ adultos/adultos/aventura.m3u: 5 -> 4
 adultos/adultos/crime.m3u: 9 -> 10
 adultos/adultos/familia.m3u: 22 -> 23
 adultos/adultos/thriller.m3u: 6 -> 5
+
+streams/streams/eventos-do-dia.m3u: 27 -> 8
